@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "layoffs": [
     {
       "id": "LAY001",
@@ -905,6 +905,48 @@
           "mirror_url": "https://t.me/s/xhsyp/70084"
         }
       ]
+    },
+    {
+      "id": "LAY042",
+      "company_key": "小米",
+      "published": "2026-11-28",
+      "status": "first_person",
+      "platform": "X",
+      "title": "小米机器人灵巧手负责人卢泽宇称已重返 Tesla Optimus 团队",
+      "scope": "小米机器人灵巧手研发团队的负责人变动",
+      "summary": "卢泽宇发文称已离开小米并重返 Tesla 的 Optimus 团队。他此前在小米负责建设和带领灵巧手研发团队。",
+      "note": "发帖时间换算为北京时间 11 月 28 日。X 原帖暂无法直接打开，已核对 RuntimeWire 刊出的帖文引述。暂未查到小米或 Tesla 的公开回应，离任生效日和小米接任人均未披露。",
+      "url": "https://x.com/Zachary__Lu/status/2126507183043219890",
+      "evidence_label": "读附原帖引文的报道",
+      "evidence_url": "https://runtimewire.com/article/zeyu-lu-says-he-has-left-xiaomi-and-rejoined-tesla-s-optimus-team"
+    },
+    {
+      "id": "LAY043",
+      "company_key": "Anthropic",
+      "published": "2026-11-28",
+      "status": "first_person",
+      "platform": "X",
+      "title": "Dillon Mulroy 称将加入 Anthropic 平台部门",
+      "scope": "Anthropic 平台工程团队的个别人员流动",
+      "summary": "Dillon Mulroy 发文称当日是他在 Cloudflare 的最后一个工作日，下一站是 Anthropic 的平台部门。",
+      "note": "按北京时间 11 月 28 日收录，X 帖文标注的 UTC 日期为 11 月 27 日。原帖正文可通过公开转载核对。Anthropic 平台工程负责人 Katelyn Lesse 用个人账号公开欢迎，具体职级和入职日期未披露。",
+      "url": "https://x.com/dillon_mulroy/status/2126416656712790175",
+      "evidence_label": "读原帖转载及平台负责人回复",
+      "evidence_url": "https://www.xitter.gq/dillon_mulroy/status/2126416656712790175"
+    },
+    {
+      "id": "LAY044",
+      "company_key": "月之暗面",
+      "published": "2026-11-28",
+      "status": "first_person",
+      "platform": "X",
+      "title": "Kimi 开发者关系负责人唐飞虎再次发文提到离职",
+      "scope": "Kimi 开发者关系负责人岗位",
+      "summary": "唐飞虎在 11 月 28 日的个人帖文中提到已离职。凤凰网科技 11 月 29 日刊出的《千千晚星》截图显示，他曾与公司人力资源部门沟通离职及工作交接。",
+      "note": "11 月 28 日的帖子已通过 X 的公开嵌入核对。最早的离职长文有媒体记在 11 月 27 日晚，原文直链和确切发帖时间暂未核实。正式离岗日、接任人及后续去向未公开，暂未查到月之暗面的公开回应。",
+      "url": "https://x.com/MinakoOikawa/status/2126574705733710125",
+      "evidence_label": "看凤凰网科技刊出的离职长文截图",
+      "evidence_url": "https://original.ifeng.com/c/8yRQ9iZjKBl"
     }
   ]
 }

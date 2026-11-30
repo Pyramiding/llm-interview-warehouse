@@ -2,10 +2,11 @@
 
 [打开网页专题](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs#library) · [平台索引](#platform-index) · [公司清单](#employer-index) · [回到岗位索引](recruiting/README.md)
 
-截至 2026-11-27，已收录 41 条公开动态，涉及 20 家公司。按公告或报道日期倒序。
+截至 2026-11-30，已收录 44 条公开动态，涉及 22 家公司。按条目所引公告、报道或帖文的发布日期倒序。
 
 - **正式披露**以公司公告、媒体引述的公司确认或监管文件为依据。
 - **媒体报道**按报道所述记录范围，保留人数和执行进度的不确定性。
+- **当事人自述**记录本人公开说法。离职生效日、交接安排及公司回应按各条备注核对。
 - **公司回应**收录对流传说法的澄清，离职人数、岗位减少和人员调动各按原文口径记录。
 
 公司清单沿用岗位库。页面上的「暂无收录」表示暂缺可查证的公开资料。
@@ -14,7 +15,7 @@
 
 ## 平台索引
 
-平台原帖随相关事件列出，能核对的发帖日期单独标注。每条链接标明阅读情况，发帖者身份、个案细节和公司回应的核实范围见备注。事件的状态、人数和范围以条目里的公告或报道为准。
+平台原帖随相关事件列出，能核对的发帖日期单独标注。每条链接标明阅读情况，发帖者身份、个案细节和公司回应的核实范围见备注。涉及人数和范围沿用各条目注明的来源口径。
 
 | 平台 | 有平台原帖的动态 | 入口 |
 | --- | ---: | --- |
@@ -26,6 +27,48 @@
 | 微博 | 6 | [查看记录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&platform=%E5%BE%AE%E5%8D%9A#library) |
 
 ## 时间线
+
+<a id="lay044"></a>
+
+### Kimi 开发者关系负责人唐飞虎再次发文提到离职
+
+2026-11-28 · 月之暗面 · 当事人自述 · X
+
+**涉及范围** Kimi 开发者关系负责人岗位
+
+唐飞虎在 11 月 28 日的个人帖文中提到已离职。凤凰网科技 11 月 29 日刊出的《千千晚星》截图显示，他曾与公司人力资源部门沟通离职及工作交接。
+
+11 月 28 日的帖子已通过 X 的公开嵌入核对。最早的离职长文有媒体记在 11 月 27 日晚，原文直链和确切发帖时间暂未核实。正式离岗日、接任人及后续去向未公开，暂未查到月之暗面的公开回应。
+
+[原始来源](https://x.com/MinakoOikawa/status/2126574705733710125) · [看凤凰网科技刊出的离职长文截图](https://original.ifeng.com/c/8yRQ9iZjKBl) · [看同公司岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2#library)
+
+<a id="lay043"></a>
+
+### Dillon Mulroy 称将加入 Anthropic 平台部门
+
+2026-11-28 · Anthropic · 当事人自述 · X
+
+**涉及范围** Anthropic 平台工程团队的个别人员流动
+
+Dillon Mulroy 发文称当日是他在 Cloudflare 的最后一个工作日，下一站是 Anthropic 的平台部门。
+
+按北京时间 11 月 28 日收录，X 帖文标注的 UTC 日期为 11 月 27 日。原帖正文可通过公开转载核对。Anthropic 平台工程负责人 Katelyn Lesse 用个人账号公开欢迎，具体职级和入职日期未披露。
+
+[原始来源](https://x.com/dillon_mulroy/status/2126416656712790175) · [读原帖转载及平台负责人回复](https://www.xitter.gq/dillon_mulroy/status/2126416656712790175) · [看同公司岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Anthropic#library)
+
+<a id="lay042"></a>
+
+### 小米机器人灵巧手负责人卢泽宇称已重返 Tesla Optimus 团队
+
+2026-11-28 · 小米 · 当事人自述 · X
+
+**涉及范围** 小米机器人灵巧手研发团队的负责人变动
+
+卢泽宇发文称已离开小米并重返 Tesla 的 Optimus 团队。他此前在小米负责建设和带领灵巧手研发团队。
+
+发帖时间换算为北京时间 11 月 28 日。X 原帖暂无法直接打开，已核对 RuntimeWire 刊出的帖文引述。暂未查到小米或 Tesla 的公开回应，离任生效日和小米接任人均未披露。
+
+[原始来源](https://x.com/Zachary__Lu/status/2126507183043219890) · [读附原帖引文的报道](https://runtimewire.com/article/zeyu-lu-says-he-has-left-xiaomi-and-rejoined-tesla-s-optimus-team) · [看同公司岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3#library)
 
 <a id="lay030"></a>
 
@@ -718,7 +761,7 @@ Alphabet 首席执行官在员工信中公布缩减规模，称美国受影响�
 | 公司 | 裁员专题 | 岗位 |
 | --- | --- | --- |
 | Amazon | [4 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=Amazon#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Amazon#library) |
-| Anthropic | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=Anthropic#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Anthropic#library) |
+| Anthropic | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=Anthropic#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Anthropic#library) |
 | Apple | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=Apple#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Apple#library) |
 | DeepSeek | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=DeepSeek#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=DeepSeek#library) |
 | Google | [3 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=Google#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=Google#library) |
@@ -740,7 +783,7 @@ Alphabet 首席执行官在员工信中公布缩减规模，称美国受影响�
 | 同花顺 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%90%8C%E8%8A%B1%E9%A1%BA#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%90%8C%E8%8A%B1%E9%A1%BA#library) |
 | 商汤科技 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80#library) |
 | 字节 | [7 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%AD%97%E8%8A%82#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82#library) |
-| 小米 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%B0%8F%E7%B1%B3#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3#library) |
+| 小米 | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%B0%8F%E7%B1%B3#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3#library) |
 | 小红书 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) |
 | 工银科技 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%B7%A5%E9%93%B6%E7%A7%91%E6%8A%80#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B7%A5%E9%93%B6%E7%A7%91%E6%8A%80#library) |
 | 建信金科 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E5%BB%BA%E4%BF%A1%E9%87%91%E7%A7%91#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BB%BA%E4%BF%A1%E9%87%91%E7%A7%91#library) |
@@ -755,7 +798,7 @@ Alphabet 首席执行官在员工信中公布缩减规模，称美国受影响�
 | 智元机器人 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA#library) |
 | 智源研究院 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%99%BA%E6%BA%90%E7%A0%94%E7%A9%B6%E9%99%A2#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%99%BA%E6%BA%90%E7%A0%94%E7%A9%B6%E9%99%A2#library) |
 | 智谱 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%99%BA%E8%B0%B1#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%99%BA%E8%B0%B1#library) |
-| 月之暗面 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2#library) |
+| 月之暗面 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2#library) |
 | 滴普科技 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%BB%B4%E6%99%AE%E7%A7%91%E6%8A%80#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%BB%B4%E6%99%AE%E7%A7%91%E6%8A%80#library) |
 | 滴滴 | [暂无收录](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E6%BB%B4%E6%BB%B4#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%BB%B4%E6%BB%B4#library) |
 | 百川智能 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=layoffs&company=%E7%99%BE%E5%B7%9D%E6%99%BA%E8%83%BD#library) | [看岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%B7%9D%E6%99%BA%E8%83%BD#library) |
