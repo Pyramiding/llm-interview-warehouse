@@ -2,11 +2,20 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-industry#library) · [人物总目录](people.md) · [全部公司和实验室](people-by-team.md)
 
-收录 97 位研究者，涵盖 34 个公司或团队。按论文署名或公开项目记录列出各人在对应团队的方向，含历史贡献。
+收录 785 位研究者，涵盖 50 个公司或团队。按论文署名或公开项目记录列出各人在对应团队的方向，含历史贡献。
 
 [搜索与信息检索](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-industry#library) · [计算广告](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-industry#library) · [推荐系统](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-industry#library) · [自然语言处理（NLP）](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-industry#library) · [计算机视觉](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-industry#library) · [语音与音频](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-industry#library) · [图学习与数据挖掘](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-industry#library)
 
-[字节跳动 Seed](#industry-seed) · [商汤科技](#industry-sensetime) · [京东 / JD AI Research](#industry-jd) · [小红书 / RedNote](#industry-rednote) · [哔哩哔哩 / IndexTeam](#industry-bilibili) · [滴滴 / DiDi AI Labs](#industry-didi) · [旷视科技 / Megvii Research](#industry-megvii) · [vivo AI Lab / 蓝心](#industry-vivo) · [阿里巴巴 / 搜索、广告与推荐](#industry-alibaba-research) · [百度 / 网页搜索](#industry-baidu-search) · [百度 / 视觉与机器翻译](#industry-baidu-research) · [华为诺亚方舟实验室](#industry-huawei-noah) · [美团 / 搜索、推荐与增长](#industry-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#industry-ant-graph) · [科大讯飞 / 语音与音频](#industry-iflytek-speech) · [阿里巴巴达摩院](#industry-alibaba-damo) · [腾讯 / 微信 AI](#industry-wechat-ai) · [腾讯 AI Lab](#industry-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#industry-oppo) · [地平线](#industry-horizon) · [Momenta](#industry-momenta) · [小鹏 / 小鹏机器人](#industry-xpeng) · [海康威视](#industry-hikvision) · [网易游戏 / 网易伏羲](#industry-netease-games) · [知乎 / 推荐技术](#industry-zhihu-recsys) · [小米 / 语音与音频](#industry-xiaomi-speech) · [微众银行 / FATE](#industry-webank) · [字节跳动 / 抖音搜索与推荐](#industry-bytedance-recsys) · [腾讯 / 平台与内容事业群](#industry-tencent-pcg) · [腾讯广告](#industry-tencent-ads) · [快手 / 搜索与推荐](#industry-kuaishou-recsys) · [网易云音乐](#industry-netease-cloud-music) · [腾讯 / 微信视觉](#industry-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#industry-bilibili-recsys)
+[DeepSeek](#industry-deepseek) · [字节跳动 Seed](#industry-seed) · [智谱（Z.ai / GLM）](#industry-glm) · [商汤科技](#industry-sensetime) · [阶跃星辰](#industry-stepfun) · [百川智能](#industry-baichuan) · [京东 / JD AI Research](#industry-jd) · [小红书 / RedNote](#industry-rednote) · [哔哩哔哩 / IndexTeam](#industry-bilibili) · [滴滴 / DiDi AI Labs](#industry-didi) · [旷视科技 / Megvii Research](#industry-megvii) · [vivo AI Lab / 蓝心](#industry-vivo) · [阿里巴巴 / 搜索、广告与推荐](#industry-alibaba-research) · [百度 / 网页搜索](#industry-baidu-search) · [百度 / 视觉与机器翻译](#industry-baidu-research) · [华为诺亚方舟实验室](#industry-huawei-noah) · [美团 / 搜索、推荐与增长](#industry-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#industry-ant-graph) · [科大讯飞 / 语音与音频](#industry-iflytek-speech) · [阿里巴巴达摩院](#industry-alibaba-damo) · [腾讯 / 微信 AI](#industry-wechat-ai) · [腾讯 AI Lab](#industry-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#industry-oppo) · [地平线](#industry-horizon) · [Momenta](#industry-momenta) · [小鹏 / 小鹏机器人](#industry-xpeng) · [海康威视](#industry-hikvision) · [网易游戏 / 网易伏羲](#industry-netease-games) · [知乎 / 推荐技术](#industry-zhihu-recsys) · [小米 / 语音与音频](#industry-xiaomi-speech) · [微众银行 / FATE](#industry-webank) · [字节跳动 / 抖音搜索与推荐](#industry-bytedance-recsys) · [腾讯 / 平台与内容事业群](#industry-tencent-pcg) · [腾讯广告](#industry-tencent-ads) · [快手 / 搜索与推荐](#industry-kuaishou-recsys) · [网易云音乐](#industry-netease-cloud-music) · [腾讯 / 微信视觉](#industry-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#industry-bilibili-recsys) · [阿里巴巴 / Alibaba](#industry-alibaba-company) · [蚂蚁集团 / Ant Group](#industry-ant-company) · [百度 / Baidu](#industry-baidu-company) · [字节跳动 / ByteDance](#industry-bytedance-company) · [华为 / Huawei](#industry-huawei-company) · [科大讯飞 / iFLYTEK](#industry-iflytek-company) · [京东 / JD.com](#industry-jd-company) · [快手 / Kuaishou](#industry-kuaishou-company) · [美团 / Meituan](#industry-meituan-company) · [网易 / NetEase](#industry-netease-company) · [腾讯 / Tencent](#industry-tencent-company) · [小米 / Xiaomi](#industry-xiaomi-company)
+
+<a id="industry-deepseek"></a>
+
+## DeepSeek
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=deepseek&people_focus=domestic-industry#library)
+
+[在网页查本公司 1 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=deepseek&people_focus=domestic-industry#library)
+
 
 <a id="industry-seed"></a>
 
@@ -17,16 +26,45 @@
 - **[鲍宇 Yu Bao](people.md#ppl400)**（自然语言处理（NLP））。个人主页列出字节 Seed 研究员身份和曾在字节 AI Lab 从事非自回归翻译的经历。 [个人主页](https://baoy-nlp.github.io/) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
 - **[Shanbo Cheng](people.md#ppl401)**（自然语言处理（NLP））。个人主页列出字节 Seed 和 VolcTrans 团队经历。 [个人主页](https://sites.google.com/view/chengshanbo/home) · [AR: Auto-Repair the Synthetic Data for Neural Machine Translation](https://arxiv.org/abs/2004.02196)
 
+<a id="industry-glm"></a>
+
+## 智谱（Z.ai / GLM）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=glm&people_focus=domestic-industry#library)
+
+[在网页查本公司 15 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=glm&people_focus=domestic-industry#library)
+
+
 <a id="industry-sensetime"></a>
 
 ## 商汤科技
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sensetime&people_focus=domestic-industry#library)
 
+[在网页查本公司 16 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sensetime&people_focus=domestic-industry#library)
+
 - **[Kai Chen](people.md#ppl163)**（计算机视觉）。个人主页记录在商汤管理计算机视觉研发团队，署名当时的 MMDetection 合作研究。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
 - **[王晓刚 Xiaogang Wang](people.md#ppl387)**（计算机视觉）。商汤公司治理页列出联合创始人身份。 [机构人物页](https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp) · [Deformable DETR](https://arxiv.org/abs/2010.04159) · [公司或项目出处](https://www.sensetime.com/en/investor_corp_governance)
 - **[代季峰 Jifeng Dai](people.md#ppl388)**（计算机视觉）。个人履历列出商汤研究院执行研究总监经历。 [个人主页](https://jifengdai.org/) · [Google Scholar](https://scholar.google.com/citations?user=SH_-B_AAAAAJ) · [Deformable DETR](https://arxiv.org/abs/2010.04159)
 - **[林达华 Dahua Lin](people.md#ppl392)**（计算机视觉）。香港人才服务办公室嘉宾简介列出商汤联合创始人与研发负责人经历。 [机构人物页](https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/) · [MMDetection](https://arxiv.org/abs/1906.07155) · [公司或项目出处](https://gts.hkengage.gov.hk/en/gts-speaker/spk-011)
+
+<a id="industry-stepfun"></a>
+
+## 阶跃星辰
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=stepfun&people_focus=domestic-industry#library)
+
+[在网页查本公司 12 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=stepfun&people_focus=domestic-industry#library)
+
+
+<a id="industry-baichuan"></a>
+
+## 百川智能
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baichuan&people_focus=domestic-industry#library)
+
+[在网页查本公司 10 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baichuan&people_focus=domestic-industry#library)
+
 
 <a id="industry-jd"></a>
 
@@ -47,6 +85,8 @@
 ## 小红书 / RedNote
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote&people_focus=domestic-industry#library)
+
+[在网页查本公司 16 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote&people_focus=domestic-industry#library)
 
 - **[Karl Luo](people.md#ppl205)**（搜索与信息检索、计算广告、推荐系统）。个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。 [个人主页](https://whitelok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tKJPx-oAAAAJ) · [OneModel 排序模型论文](https://arxiv.org/abs/2608.18606)
 - **[Yinqi Zhang](people.md#ppl358)**（推荐系统、计算广告）。OneModel 论文列为小红书算法团队。 [学术作者页](https://dblp.org/pid/74/2371.html) · [OneModel：A Unified Foundation for Platform-Scale Multi-Scenario Ranking](https://arxiv.org/abs/2608.18606) · [公司或项目出处](https://arxiv.org/html/2608.18606v1)
@@ -76,6 +116,8 @@
 ## 旷视科技 / Megvii Research
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=megvii&people_focus=domestic-industry#library)
+
+[在网页查本公司 15 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=megvii&people_focus=domestic-industry#library)
 
 - **[张祥雨 Xiangyu Zhang](people.md#ppl203)**（计算机视觉）。在旷视研究移动端视觉模型，署名 ShuffleNet。 [学术作者页](https://dblp.org/rec/conf/cvpr/ZhangZLS18.html) · [Google Scholar](https://scholar.google.com/citations?user=yuB-cfoAAAAJ) · [ShuffleNet](https://arxiv.org/abs/1707.01083)
 - **[孙剑 Jian Sun](people.md#ppl208)**（计算机视觉）。曾任旷视首席科学家，与团队研究轻量目标检测器 ThunderNet。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [公司或项目出处](https://openaccess.thecvf.com/content_ICCV_2019/html/Qin_ThunderNet_Towards_Real-Time_Generic_Object_Detection_on_Mobile_Devices_ICCV_2019_paper.html)
@@ -215,6 +257,8 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=horizon&people_focus=domestic-industry#library)
 
+[在网页查本公司 10 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=horizon&people_focus=domestic-industry#library)
+
 - **[Xuewu Lin](people.md#ppl389)**（计算机视觉）。地平线维护 Sparse4D 官方项目并在引用中列出作者。 [个人开发主页](https://github.com/linxuewu) · [Sparse4D](https://arxiv.org/abs/2211.10581) · [公司或项目出处](https://github.com/HorizonRobotics/Sparse4D)
 - **[Tianwei Lin](people.md#ppl394)**（计算机视觉）。个人主页列出地平线研究员身份。 [个人主页](https://wzmsltw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9oQiDgsAAAAJ) · [Sparse4D](https://arxiv.org/abs/2211.10581)
 
@@ -232,6 +276,8 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xpeng&people_focus=domestic-industry#library)
 
+[在网页查本公司 7 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xpeng&people_focus=domestic-industry#library)
+
 - **[张啸宇 Xiaoyu Zhang](people.md#ppl385)**（计算机视觉）。个人主页列出小鹏机器人研究岗位。 [个人主页](https://fishmarch.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=GUbdeFsAAAAJ) · [Efficient Map Sparsification Based on 2D and 3D Discretized Grids](https://arxiv.org/abs/2303.10882)
 - **[Jiacheng Wei](people.md#ppl396)**（计算机视觉）。小鹏机器人项目页列出团队和作者。 [个人主页](https://plusmultiply.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Dnp03EEAAAAJ) · [XPACE](https://arxiv.org/abs/2609.17372) · [公司或项目出处](https://xpeng-robotics.github.io/xpace/)
 
@@ -240,6 +286,8 @@
 ## 海康威视
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hikvision&people_focus=domestic-industry#library)
+
+[在网页查本公司 16 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hikvision&people_focus=domestic-industry#library)
 
 - **[程展展 Zhanzhan Cheng](people.md#ppl397)**（计算机视觉）。论文首页记录海康威视研究院署名，个人主页列出萤石算法经历。 [个人主页](https://chengzhanzhan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=YrafmOUAAAAJ) · [Focusing Attention: Towards Accurate Text Recognition in Natural Images](https://arxiv.org/abs/1709.02054) · [公司或项目出处](https://arxiv.org/pdf/1709.02054)
 
@@ -345,3 +393,110 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili-recsys&people_focus=domestic-industry#library)
 
 - **[HevLfreis](people.md#ppl368)**（搜索与信息检索、推荐系统）。哔哩哔哩技术发布全文，按文章公开署名收录。 [个人开发主页](https://github.com/HevLfreis) · [B 站搜推大规模召回系统工程实践](https://www.bilibili.com/opus/1019556520899117064)
+
+<a id="industry-alibaba-company"></a>
+
+## 阿里巴巴 / Alibaba
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 75 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-ant-company"></a>
+
+## 蚂蚁集团 / Ant Group
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ant-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 35 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ant-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-baidu-company"></a>
+
+## 百度 / Baidu
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 91 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-bytedance-company"></a>
+
+## 字节跳动 / ByteDance
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 68 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-huawei-company"></a>
+
+## 华为 / Huawei
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huawei-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 50 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huawei-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-iflytek-company"></a>
+
+## 科大讯飞 / iFLYTEK
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=iflytek-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 22 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=iflytek-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-jd-company"></a>
+
+## 京东 / JD.com
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 29 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-kuaishou-company"></a>
+
+## 快手 / Kuaishou
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 35 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-meituan-company"></a>
+
+## 美团 / Meituan
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 35 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-netease-company"></a>
+
+## 网易 / NetEase
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 27 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-tencent-company"></a>
+
+## 腾讯 / Tencent
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 83 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-xiaomi-company"></a>
+
+## 小米 / Xiaomi
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 20 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)

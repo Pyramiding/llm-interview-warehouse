@@ -1,0 +1,222 @@
+{
+  "team": "stepfun",
+  "organization": {
+    "label": "阶跃星辰",
+    "group": "domestic",
+    "url": "https://www.stepfun.com/"
+  },
+  "works": {
+    "W4391045969": {
+      "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2401.09670"
+    },
+    "W4403795281": {
+      "title": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
+      "year": 2024,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2409.13221"
+    },
+    "W4407308251": {
+      "title": "PerPO: Perceptual Preference Optimization via Discriminative Rewarding",
+      "year": 2025,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2502.04371"
+    },
+    "W4414633748": {
+      "title": "StreamRL: Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2504.15930"
+    },
+    "W4416433474": {
+      "title": "MULTI-Bench: A Multi-Turn Interactive Benchmark for Assessing Emotional Intelligence ability of Spoken Dialogue Models",
+      "year": 2025,
+      "area": "natural-language-processing",
+      "url": "https://arxiv.org/abs/2511.00850"
+    },
+    "W4417515309": {
+      "title": "DialogueReason: Rule-Based RL Sparks Dialogue Reasoning in LLMs",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2505.07049"
+    },
+    "W7147400264": {
+      "title": "GEditBench v2: A Human-Aligned Benchmark for General Image Editing",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2603.28547"
+    },
+    "W7161251955": {
+      "title": "Head Forcing: Long Autoregressive Video Generation via Head Heterogeneity",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2605.14487"
+    },
+    "W7165187599": {
+      "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2606.18394"
+    },
+    "W7165381686": {
+      "title": "FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2606.20506"
+    },
+    "W7220464508": {
+      "title": "DyadMem: A Long-Term Memory Benchmark of How Agents Work with Users",
+      "year": 2026,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2610.03020"
+    }
+  },
+  "people": [
+    {
+      "name": "Bojun Wang",
+      "author": "A5101612492",
+      "work": "W7165187599",
+      "id": "PPL1705"
+    },
+    {
+      "name": "Changyi Wan",
+      "author": "A5081111995",
+      "work": "W4403795281",
+      "id": "PPL1706"
+    },
+    {
+      "name": "Guoqiang Hu",
+      "author": "A5025777969",
+      "work": "W4416433474",
+      "id": "PPL1707"
+    },
+    {
+      "name": "Haiyang Sun",
+      "author": "A5066697166",
+      "work": "W4416433474",
+      "id": "PPL1708"
+    },
+    {
+      "name": "Hanpeng Hu",
+      "author": "A5064502028",
+      "work": "W4403795281",
+      "id": "PPL1709"
+    },
+    {
+      "name": "Haoyang Zhang",
+      "author": "A5100461126",
+      "work": "W4416433474",
+      "id": "PPL1710"
+    },
+    {
+      "name": "Hu Chen",
+      "author": "A5057426807",
+      "work": "W4417515309",
+      "id": "PPL1711"
+    },
+    {
+      "name": "jinghong lan",
+      "author": "A5130736618",
+      "work": "W7165381686",
+      "id": "PPL1712"
+    },
+    {
+      "name": "Lei Xia",
+      "author": "A5100725812",
+      "work": "W4403795281",
+      "id": "PPL1713"
+    },
+    {
+      "name": "Liang Zhao",
+      "author": "A5115603829",
+      "work": "W4407308251",
+      "id": "PPL1714"
+    },
+    {
+      "name": "Nuo Chen",
+      "author": "A5004059120",
+      "work": "W4414633748",
+      "id": "PPL1715"
+    },
+    {
+      "name": "Wei Cheng",
+      "author": "A5132705150",
+      "work": "W7147400264",
+      "id": "PPL1716"
+    },
+    {
+      "name": "Xianfang Zeng",
+      "author": "A5132592030",
+      "work": "W7147400264",
+      "id": "PPL1717"
+    },
+    {
+      "name": "Xiaoniu Song",
+      "author": "A5101882157",
+      "work": "W4414633748",
+      "id": "PPL1718"
+    },
+    {
+      "name": "Xuanyang Zhang",
+      "author": "A5041793389",
+      "work": "W7147400264",
+      "id": "PPL1719"
+    },
+    {
+      "name": "Xuerui Yang",
+      "author": "A5068931297",
+      "work": "W4416433474",
+      "id": "PPL1720"
+    },
+    {
+      "name": "Yayue Deng",
+      "author": "A5120698236",
+      "work": "W4416433474",
+      "id": "PPL1721"
+    },
+    {
+      "name": "Yibo Zhu",
+      "author": "A5101365888",
+      "work": "W4391045969",
+      "id": "PPL1722"
+    },
+    {
+      "name": "Yifei Tao",
+      "author": "A5023578378",
+      "work": "W7220464508",
+      "id": "PPL1723"
+    },
+    {
+      "name": "Yiwei Wang",
+      "author": "A5136241574",
+      "work": "W7161251955",
+      "id": "PPL1724"
+    },
+    {
+      "name": "Yufeng Yang",
+      "author": "A5132607734",
+      "work": "W7147400264",
+      "id": "PPL1725"
+    },
+    {
+      "name": "Yukun Chen",
+      "author": "A5050482887",
+      "work": "W4403795281",
+      "id": "PPL1726"
+    },
+    {
+      "name": "Zheng Sun",
+      "author": "A5132684348",
+      "work": "W7147400264",
+      "id": "PPL1727"
+    },
+    {
+      "name": "Zhewei Huang",
+      "author": "A5075221287",
+      "work": "W4417515309",
+      "id": "PPL1728"
+    }
+  ]
+}

@@ -383,6 +383,22 @@ test('domestic academic profiles can be filtered by university', async ({page}) 
   await expect(page.getByRole('link', {name: /刘挺/}).first()).toHaveAttribute('href', /^https:\/\//);
 });
 
+test('domestic enterprise publication profiles keep the company and primary sources', async ({page}) => {
+  await ready(page, '/?view=people&people_focus=domestic-publications&people_team=alibaba-company#library');
+  await expect(page.getByRole('combobox', {name: '人物专题'})).toHaveValue('domestic-publications');
+  const team = page.getByRole('combobox', {name: '按公司或实验室'});
+  await expect(team).toHaveValue('alibaba-company');
+  const first = page.locator('.person-card').first();
+  await expect(first.getByRole('link', {name: /学术作者页/})).toHaveAttribute('href', /^https:\/\/openalex\.org\/A\d+$/);
+  await first.getByRole('button', {name: /代表作/}).click();
+  const detail = page.getByRole('dialog');
+  await expect(detail.getByText(/论文署名机构为 阿里巴巴/)).toBeVisible();
+  await expect(detail.getByRole('link', {name: '团队或任职出处'})).toHaveAttribute('href', /^https:\/\/openalex\.org\/W\d+$/);
+  await page.reload();
+  await expect(detail).toBeVisible();
+  await expect(team).toHaveValue('alibaba-company');
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

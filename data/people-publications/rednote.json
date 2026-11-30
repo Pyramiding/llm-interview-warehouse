@@ -1,0 +1,336 @@
+{
+  "team": "rednote",
+  "organization": {
+    "label": "小红书 / RedNote",
+    "group": "domestic",
+    "url": "https://github.com/rednote-hilab"
+  },
+  "works": {
+    "W4367721767": {
+      "title": "Continuous Remote Sensing Image Super-Resolution Based on Context Interaction in Implicit Function Space",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tgrs.2023.3272473"
+    },
+    "W4393026657": {
+      "title": "StableGarment: Garment-Centric Generation via Stable Diffusion",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2403.10783"
+    },
+    "W4393259344": {
+      "title": "TOMGPT: Reliable Text-Only Training Approach for Cost-Effective Multi-modal Large Language Model",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3654674"
+    },
+    "W4399649615": {
+      "title": "OV-DAR: Open-Vocabulary Object Detection and Attributes Recognition",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-024-02144-1"
+    },
+    "W4399880762": {
+      "title": "M-to-N Backdoor Paradigm: A Multi-Trigger and Multi-Target Attack to Deep Learning Models",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tcsvt.2024.3417410"
+    },
+    "W4401357939": {
+      "title": "RSBuilding: Toward General Remote Sensing Image Building Extraction and Change Detection With Foundation Model",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tgrs.2024.3439395"
+    },
+    "W4405920902": {
+      "title": "Pseudo-Plane Regularized Signed Distance Field for Neural Indoor Scene Reconstruction",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-024-02319-w"
+    },
+    "W4406840946": {
+      "title": "FireRedASR: Open-Source Industrial-Grade Mandarin Speech Recognition Models from Encoder-Decoder to LLM Integration",
+      "year": 2025,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2501.14350"
+    },
+    "W4414942225": {
+      "title": "SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users",
+      "year": 2025,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2504.10157"
+    },
+    "W4415335497": {
+      "title": "RedChronos: A Large Language Model-Based Log Analysis System for Insider Threat Detection in Enterprises",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2503.02702"
+    },
+    "W4416095455": {
+      "title": "Towards Large-scale Generative Ranking",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2505.04180"
+    },
+    "W4416225347": {
+      "title": "ShapefileGPT: a multi-agent large language model framework for automated shapefile processing",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1080/17538947.2025.2577884"
+    },
+    "W4417006752": {
+      "title": "dots.ocr: Multilingual Document Layout Parsing in a Single Vision-Language Model",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2512.02498"
+    },
+    "W7139936135": {
+      "title": "CausalRM: Causal-Theoretic Reward Modeling for RLHF from Observational User Feedbacks",
+      "year": 2026,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2603.18736"
+    },
+    "W7151295397": {
+      "title": "OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search",
+      "year": 2026,
+      "area": "information-retrieval",
+      "url": "https://arxiv.org/abs/2604.03675"
+    },
+    "W7154220992": {
+      "title": "Relax: An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+      "year": 2026,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2604.11554"
+    },
+    "W7160829750": {
+      "title": "HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents",
+      "year": 2026,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2605.07177"
+    },
+    "W7161676639": {
+      "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2605.18740"
+    },
+    "W7163048720": {
+      "title": "Preference-Aware Rubric Learning for Personalized Evaluation",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2605.31545"
+    },
+    "W7171943207": {
+      "title": "Hierarchical Latent Reasoning for LLM-based Recommendation",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2607.27760"
+    },
+    "W7171952032": {
+      "title": "VAD: Attributing Visual Evidence for Target Reconstruction in Multimodal On-Policy Distillation",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2607.28590"
+    },
+    "W7201864904": {
+      "title": "StreamArena: Toward Continuous, Interactive, and Long-Horizon Agentic Streaming Video Understanding",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2608.05703"
+    }
+  },
+  "people": [
+    {
+      "name": "Bowen Wang",
+      "author": "A5061210959",
+      "work": "W4417006752",
+      "id": "PPL1372"
+    },
+    {
+      "name": "Fenglong Xie",
+      "author": "A5101692260",
+      "work": "W4406840946",
+      "id": "PPL1373"
+    },
+    {
+      "name": "Guankai Li",
+      "author": "A5135845638",
+      "work": "W7160829750",
+      "id": "PPL1374"
+    },
+    {
+      "name": "Hao Wang",
+      "author": "A5130215411",
+      "work": "W7139936135",
+      "id": "PPL1375"
+    },
+    {
+      "name": "Huaxia Li",
+      "author": "A5001895964",
+      "work": "W4416225347",
+      "id": "PPL1376"
+    },
+    {
+      "name": "Jiaming Liu",
+      "author": "A5100440965",
+      "work": "W4393026657",
+      "id": "PPL1377"
+    },
+    {
+      "name": "Jie Lou",
+      "author": "A5129604129",
+      "work": "W7161676639",
+      "id": "PPL1378"
+    },
+    {
+      "name": "Jing Li",
+      "author": "A5100337001",
+      "work": "W4405920902",
+      "id": "PPL1379"
+    },
+    {
+      "name": "Kaituo Xu",
+      "author": "A5046129146",
+      "work": "W4406840946",
+      "id": "PPL1380"
+    },
+    {
+      "name": "Kangning Zhang",
+      "author": "A5132635104",
+      "work": "W7171952032",
+      "id": "PPL1381"
+    },
+    {
+      "name": "Keyan Chen",
+      "author": "A5101518544",
+      "work": "W4399649615",
+      "id": "PPL1382"
+    },
+    {
+      "name": "Leilei Ma",
+      "author": "A5109938149",
+      "work": "W4416095455",
+      "id": "PPL1383"
+    },
+    {
+      "name": "Leo Yu Zhang",
+      "author": "A5015011245",
+      "work": "W4399880762",
+      "id": "PPL1384"
+    },
+    {
+      "name": "Ling Yan",
+      "author": "A5100984917",
+      "work": "W4414942225",
+      "id": "PPL1385"
+    },
+    {
+      "name": "Linshan Hou",
+      "author": "A5034711873",
+      "work": "W4399880762",
+      "id": "PPL1386"
+    },
+    {
+      "name": "Liujie Zhang",
+      "author": "A5016293831",
+      "work": "W7154220992",
+      "id": "PPL1387"
+    },
+    {
+      "name": "Peiyu Hu",
+      "author": "A5035528580",
+      "work": "W7171943207",
+      "id": "PPL1388"
+    },
+    {
+      "name": "Pengcheng Yuan",
+      "author": "A5102703106",
+      "work": "W4401357939",
+      "id": "PPL1389"
+    },
+    {
+      "name": "Qimeng Wang",
+      "author": "A5083340374",
+      "work": "W4393259344",
+      "id": "PPL1390"
+    },
+    {
+      "name": "Ruiwen Xu",
+      "author": "A5111151872",
+      "work": "W4416095455",
+      "id": "PPL1391"
+    },
+    {
+      "name": "Xiaolong Jiang",
+      "author": "A5103125047",
+      "work": "W4367721767",
+      "id": "PPL1392"
+    },
+    {
+      "name": "Xichen Zhang",
+      "author": "A5139846562",
+      "work": "W7201864904",
+      "id": "PPL1393"
+    },
+    {
+      "name": "Xuefeng Yao",
+      "author": "A5101511723",
+      "work": "W4416095455",
+      "id": "PPL1394"
+    },
+    {
+      "name": "Yan Gao",
+      "author": "A5134781614",
+      "work": "W7151295397",
+      "id": "PPL1395"
+    },
+    {
+      "name": "Yanhua Huang",
+      "author": "A5049117134",
+      "work": "W4416095455",
+      "id": "PPL1396"
+    },
+    {
+      "name": "Yi Wu",
+      "author": "A5133138612",
+      "work": "W7151295397",
+      "id": "PPL1397"
+    },
+    {
+      "name": "Yifeng Zheng",
+      "author": "A5086945099",
+      "work": "W4399880762",
+      "id": "PPL1398"
+    },
+    {
+      "name": "Yilun Qiu",
+      "author": "A5137379926",
+      "work": "W7163048720",
+      "id": "PPL1399"
+    },
+    {
+      "name": "Yuhong Li",
+      "author": "A5100341177",
+      "work": "W4399880762",
+      "id": "PPL1400"
+    },
+    {
+      "name": "Yumeng Li",
+      "author": "A5100775183",
+      "work": "W4417006752",
+      "id": "PPL1401"
+    },
+    {
+      "name": "Zhengjia Zhu",
+      "author": "A5069241493",
+      "work": "W4415335497",
+      "id": "PPL1402"
+    },
+    {
+      "name": "Zhongyun Hua",
+      "author": "A5007080915",
+      "work": "W4399880762",
+      "id": "PPL1403"
+    }
+  ]
+}

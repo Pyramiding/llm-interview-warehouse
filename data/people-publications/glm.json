@@ -1,0 +1,288 @@
+{
+  "team": "glm",
+  "organization": {
+    "label": "智谱（Z.ai / GLM）",
+    "group": "domestic",
+    "url": "https://github.com/zai-org"
+  },
+  "works": {
+    "W4293704747": {
+      "title": "GCCAD: Graph Contrastive Learning for Anomaly Detection",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2022.3200459"
+    },
+    "W4389116038": {
+      "title": "Optimizing and Fine-tuning Large Language Model for Urban Renewal",
+      "year": 2023,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2311.15490"
+    },
+    "W4389156999": {
+      "title": "CharacterGLM: Customizing Chinese Conversational AI Characters with Large Language Models",
+      "year": 2023,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2311.16832"
+    },
+    "W4400025310": {
+      "title": "SampleAttention: Near-Lossless Acceleration of Long Context LLM Inference with Adaptive Structured Sparse Attention",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2406.15486"
+    },
+    "W4403028789": {
+      "title": "MCAP: Low-Pass GNNs with Matrix Completion for Academic Recommendations",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3698193"
+    },
+    "W4403601997": {
+      "title": "CogCartoon: Towards Practical Story Visualization",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-024-02267-5"
+    },
+    "W4403752320": {
+      "title": "MathGLM-Vision: Solving Mathematical Problems with Multi-Modal Large Language Model",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2409.13729"
+    },
+    "W4403752322": {
+      "title": "VisScience: An Extensive Benchmark for Evaluating K12 Educational Multi-modal Scientific Reasoning",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2409.13730"
+    },
+    "W4405253793": {
+      "title": "Does RLHF Scale? Exploring the Impacts From Data, Model, and Method",
+      "year": 2024,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2412.06000"
+    },
+    "W4411108312": {
+      "title": "A review on synergizing knowledge graphs and large language models",
+      "year": 2025,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1007/s00607-025-01499-8"
+    },
+    "W4415071980": {
+      "title": "Knowledge Graph-based Recommendation via Generative Denoising and Multi-Level Contrastive Learning",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.3724/2096-7004.di.2025.0099"
+    },
+    "W4417429541": {
+      "title": "LPS-GNN: Deploying Graph Neural Networks on Graphs with 100-Billion Edges",
+      "year": 2026,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1145/3801100"
+    },
+    "W7105610646": {
+      "title": "Generalizing Graph Transformers Across Diverse Graphs and Tasks via Pre-Training",
+      "year": 2025,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2025.3632394"
+    },
+    "W7156754828": {
+      "title": "AeSlides: Incentivizing Aesthetic Layout in LLM-Based Slide Generation via Verifiable Rewards",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2604.22840"
+    },
+    "W7161545988": {
+      "title": "Modeling Music as a Time-Frequency Image: A 2D Tokenizer for Music Generation",
+      "year": 2026,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2605.15831"
+    },
+    "W7164154222": {
+      "title": "SCAIL-2: Unifying Controlled Character Animation with End-to-End In-Context Conditioning",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2606.10804"
+    },
+    "W7166706159": {
+      "title": "Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2606.30552"
+    },
+    "W7170175756": {
+      "title": "Generative Retrieval for Unsupervised Text-Based Person Search",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2026.3713379"
+    },
+    "W7204088469": {
+      "title": "Towards Lightweight and Accurate Remote-Sensing Image Super-Resolution via Reparameterized Feature Enhancement Network",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.3390/rs18172850"
+    },
+    "W7215121376": {
+      "title": "GFD-OPD: Guidance-Folded On-Policy Distillation of Diffusion Models Across Scales",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2609.39692"
+    }
+  },
+  "people": [
+    {
+      "name": "Chengwei Hu",
+      "author": "A5134818179",
+      "work": "W7156754828",
+      "id": "PPL1653"
+    },
+    {
+      "name": "Chenhui Zhang",
+      "author": "A5101963245",
+      "work": "W4417429541",
+      "id": "PPL1654"
+    },
+    {
+      "name": "Fengjia Guo",
+      "author": "A5138330494",
+      "work": "W7164154222",
+      "id": "PPL1655"
+    },
+    {
+      "name": "Guanyu Feng",
+      "author": "A5113217577",
+      "work": "W4400025310",
+      "id": "PPL1656"
+    },
+    {
+      "name": "Guochen Yu",
+      "author": "A5136359090",
+      "work": "W7161545988",
+      "id": "PPL1657"
+    },
+    {
+      "name": "Haomin Song",
+      "author": "A5012169680",
+      "work": "W4415071980",
+      "id": "PPL1658"
+    },
+    {
+      "name": "Huihui Yuan",
+      "author": "A5100557105",
+      "work": "W4403028789",
+      "id": "PPL1659"
+    },
+    {
+      "name": "Jian Song",
+      "author": "A5100403294",
+      "work": "W4293704747",
+      "id": "PPL1660"
+    },
+    {
+      "name": "Liangying Peng",
+      "author": "A5004004415",
+      "work": "W4415071980",
+      "id": "PPL1661"
+    },
+    {
+      "name": "Mingming Zhao",
+      "author": "A5134833944",
+      "work": "W7156754828",
+      "id": "PPL1662"
+    },
+    {
+      "name": "Pengfan Du",
+      "author": "A5104211343",
+      "work": "W4405253793",
+      "id": "PPL1663"
+    },
+    {
+      "name": "Siyuan Chai",
+      "author": "A5143517255",
+      "work": "W7170175756",
+      "id": "PPL1664"
+    },
+    {
+      "name": "Tong Yang",
+      "author": "A5139679125",
+      "work": "W7166706159",
+      "id": "PPL1665"
+    },
+    {
+      "name": "Weihan Wang",
+      "author": "A5101942389",
+      "work": "W4403752322",
+      "id": "PPL1666"
+    },
+    {
+      "name": "Wenmeng Yu",
+      "author": "A5112899268",
+      "work": "W4403752320",
+      "id": "PPL1667"
+    },
+    {
+      "name": "Wenxu Wu",
+      "author": "A5153802229",
+      "work": "W7215121376",
+      "id": "PPL1668"
+    },
+    {
+      "name": "Xiaohan Zhang",
+      "author": "A5100431077",
+      "work": "W4389156999",
+      "id": "PPL1669"
+    },
+    {
+      "name": "Xingyu Ma",
+      "author": "A5136363619",
+      "work": "W7161545988",
+      "id": "PPL1670"
+    },
+    {
+      "name": "Yangping Yuan",
+      "author": "A5147985162",
+      "work": "W7204088469",
+      "id": "PPL1671"
+    },
+    {
+      "name": "Yilin Niu",
+      "author": "A5109718198",
+      "work": "W4405253793",
+      "id": "PPL1672"
+    },
+    {
+      "name": "Yuean Bi",
+      "author": "A5126297261",
+      "work": "W7156754828",
+      "id": "PPL1673"
+    },
+    {
+      "name": "Yukuo Cen",
+      "author": "A5035985651",
+      "work": "W7105610646",
+      "id": "PPL1674"
+    },
+    {
+      "name": "Yuqing Cheng",
+      "author": "A5135360105",
+      "work": "W7161545988",
+      "id": "PPL1675"
+    },
+    {
+      "name": "Zhixing Li",
+      "author": "A5100655056",
+      "work": "W4389116038",
+      "id": "PPL1676"
+    },
+    {
+      "name": "Zhongyang Zhu",
+      "author": "A5053762007",
+      "work": "W4403601997",
+      "id": "PPL1677"
+    },
+    {
+      "name": "Zhou Shao",
+      "author": "A5087454508",
+      "work": "W4411108312",
+      "id": "PPL1678"
+    }
+  ]
+}

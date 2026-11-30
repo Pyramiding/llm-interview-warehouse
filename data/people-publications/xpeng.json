@@ -1,0 +1,156 @@
+{
+  "team": "xpeng",
+  "organization": {
+    "label": "小鹏 / 小鹏机器人",
+    "group": "domestic",
+    "url": "https://xpeng-robotics.github.io/"
+  },
+  "works": {
+    "W3013338555": {
+      "title": "Advancing Image Understanding in Poor Visibility Environments: A Collective Benchmark Study",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2020.2981922"
+    },
+    "W4400668356": {
+      "title": "MetaFood CVPR 2024 Challenge on Physically Informed 3D Food Reconstruction: Methods and Results",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2407.09285"
+    },
+    "W4414920245": {
+      "title": "FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.48550/arxiv.2507.23318"
+    },
+    "W4416243751": {
+      "title": "A Survey on Parallel Text Generation: From Parallel Decoding to Diffusion Language Models",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2508.08712"
+    },
+    "W7128449306": {
+      "title": "Longitudinal and Lateral Control for Discretionary Lane Change via Safe Multi-Agent Reinforcement Learning",
+      "year": 2026,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tvt.2026.3662991"
+    },
+    "W7212279608": {
+      "title": "X-AuT: Progressive Audio-Encoder Compression for Speech LLMs with Cross-Scale Distillation",
+      "year": 2026,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2609.11412"
+    },
+    "W7215132078": {
+      "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2609.39601"
+    },
+    "W7220458334": {
+      "title": "BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2610.02800"
+    }
+  },
+  "people": [
+    {
+      "name": "bo lan",
+      "author": "A5125740965",
+      "work": "W4414920245",
+      "id": "PPL1745"
+    },
+    {
+      "name": "Changdi Yang",
+      "author": "A5033198334",
+      "work": "W7220458334",
+      "id": "PPL1746"
+    },
+    {
+      "name": "Chaoxian Wu",
+      "author": "A5125471698",
+      "work": "W7128449306",
+      "id": "PPL1747"
+    },
+    {
+      "name": "Chence Yang",
+      "author": "A5121011462",
+      "work": "W7220458334",
+      "id": "PPL1748"
+    },
+    {
+      "name": "Chengyu Shi",
+      "author": "A5011977189",
+      "work": "W4400668356",
+      "id": "PPL1749"
+    },
+    {
+      "name": "Haojun Zhang",
+      "author": "A5151282465",
+      "work": "W7212279608",
+      "id": "PPL1750"
+    },
+    {
+      "name": "Lianrui Fan",
+      "author": "A5151384956",
+      "work": "W7215132078",
+      "id": "PPL1751"
+    },
+    {
+      "name": "Qize Yu",
+      "author": "A5123323373",
+      "work": "W7215132078",
+      "id": "PPL1752"
+    },
+    {
+      "name": "Shiyu Huang",
+      "author": "A5042237956",
+      "work": "W4416243751",
+      "id": "PPL1753"
+    },
+    {
+      "name": "Siqiao Huang",
+      "author": "A5154161588",
+      "work": "W7215132078",
+      "id": "PPL1754"
+    },
+    {
+      "name": "Wei Wei",
+      "author": "A5154027723",
+      "work": "W7215132078",
+      "id": "PPL1755"
+    },
+    {
+      "name": "Xiaoan Zhang",
+      "author": "A5101820650",
+      "work": "W4414920245",
+      "id": "PPL1756"
+    },
+    {
+      "name": "Xini Ding",
+      "author": "A5151300782",
+      "work": "W7215132078",
+      "id": "PPL1757"
+    },
+    {
+      "name": "Xuhui Zhao",
+      "author": "A5120312071",
+      "work": "W4414920245",
+      "id": "PPL1758"
+    },
+    {
+      "name": "Yandong Guo",
+      "author": "A5038064028",
+      "work": "W3013338555",
+      "id": "PPL1759"
+    },
+    {
+      "name": "Yi Zou",
+      "author": "A5153935776",
+      "work": "W7215132078",
+      "id": "PPL1760"
+    }
+  ]
+}

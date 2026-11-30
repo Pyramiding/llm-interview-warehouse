@@ -1,0 +1,168 @@
+{
+  "team": "baichuan",
+  "organization": {
+    "label": "百川智能",
+    "group": "domestic",
+    "url": "https://www.baichuan-ai.com/"
+  },
+  "works": {
+    "W4396601223": {
+      "title": "Clover: Regressive Lightweight Speculative Decoding with Sequential Knowledge",
+      "year": 2024,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2405.00263"
+    },
+    "W4399837530": {
+      "title": "RichRAG: Crafting Rich Responses for Multi-faceted Queries in Retrieval-Augmented Generation",
+      "year": 2024,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2406.12566"
+    },
+    "W4400601239": {
+      "title": "Flooding spread of manipulated knowledge in LLM-based multi-agent communities",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s11432-024-4663-2"
+    },
+    "W4403821502": {
+      "title": "Uncertainty-aware Reward Model: Teaching Reward Models to Know What is Unknown",
+      "year": 2024,
+      "area": "natural-language-processing",
+      "url": "https://arxiv.org/abs/2410.00847"
+    },
+    "W4405713891": {
+      "title": "Baichuan4-Finance Technical Report",
+      "year": 2024,
+      "area": "chinese-models",
+      "url": "https://arxiv.org/abs/2412.15270"
+    },
+    "W4406093553": {
+      "title": "Virgo: A Preliminary Exploration on Reproducing o1-like MLLM",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2501.01904"
+    },
+    "W4406880731": {
+      "title": "Ocean-OCR: Towards General OCR Application via a Vision-Language Model",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2501.15558"
+    },
+    "W4411403450": {
+      "title": "PQCache: Product Quantization-based KVCache for Long Context LLM Inference",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3725338"
+    },
+    "W4414849600": {
+      "title": "Baichuan-Audio: A Unified Framework for End-to-End Speech Interaction",
+      "year": 2025,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2502.17239"
+    },
+    "W4414897626": {
+      "title": "K12Vista: Exploring the Boundaries of MLLMs in K-12 Education",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2506.01676"
+    }
+  },
+  "people": [
+    {
+      "name": "Bin Xiao",
+      "author": "A5100365935",
+      "work": "W4396601223",
+      "id": "PPL1729"
+    },
+    {
+      "name": "Chen Song",
+      "author": "A5100636931",
+      "work": "W4406880731",
+      "id": "PPL1730"
+    },
+    {
+      "name": "Chong Li",
+      "author": "A5100424932",
+      "work": "W4414897626",
+      "id": "PPL1731"
+    },
+    {
+      "name": "Guosheng Dong",
+      "author": "A5112223588",
+      "work": "W4414849600",
+      "id": "PPL1732"
+    },
+    {
+      "name": "Hanyu Zhang",
+      "author": "A5100778118",
+      "work": "W4405713891",
+      "id": "PPL1733"
+    },
+    {
+      "name": "Haoze Sun",
+      "author": "A5102777251",
+      "work": "W4414849600",
+      "id": "PPL1734"
+    },
+    {
+      "name": "Jian Xie",
+      "author": "A5102086589",
+      "work": "W4403821502",
+      "id": "PPL1735"
+    },
+    {
+      "name": "Jianhua Xu",
+      "author": "A5100699455",
+      "work": "W4414849600",
+      "id": "PPL1736"
+    },
+    {
+      "name": "Mang Wang",
+      "author": "A5102813228",
+      "work": "W4399837530",
+      "id": "PPL1737"
+    },
+    {
+      "name": "Tao Zhang",
+      "author": "A5100375823",
+      "work": "W4414849600",
+      "id": "PPL1738"
+    },
+    {
+      "name": "Tianpeng Li",
+      "author": "A5054795082",
+      "work": "W4414849600",
+      "id": "PPL1739"
+    },
+    {
+      "name": "Weipeng Chen",
+      "author": "A5035684435",
+      "work": "W4411403450",
+      "id": "PPL1740"
+    },
+    {
+      "name": "Yifan Du",
+      "author": "A5115780996",
+      "work": "W4406093553",
+      "id": "PPL1741"
+    },
+    {
+      "name": "Yulong Wang",
+      "author": "A5100449198",
+      "work": "W4400601239",
+      "id": "PPL1742"
+    },
+    {
+      "name": "Yuqi Huo",
+      "author": "A5115781001",
+      "work": "W4406093553",
+      "id": "PPL1743"
+    },
+    {
+      "name": "Zheng Liang",
+      "author": "A5100767139",
+      "work": "W4414849600",
+      "id": "PPL1744"
+    }
+  ]
+}

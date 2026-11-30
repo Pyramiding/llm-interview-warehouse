@@ -1,0 +1,114 @@
+{
+  "team": "minimax",
+  "organization": {
+    "label": "MiniMax",
+    "group": "domestic",
+    "url": "https://www.minimax.io/"
+  },
+  "works": {
+    "W4415975221": {
+      "title": "Rethinking RL Scaling for Vision Language Models: A Transparent, From-Scratch Framework and Comprehensive Evaluation Scheme",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2504.02587"
+    },
+    "W7126241822": {
+      "title": "HER: Human-like Reasoning and Reinforcement Learning for LLM Role-playing",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2601.21459"
+    },
+    "W7161980080": {
+      "title": "ClaimDiff-RL: Fine-Grained Caption Reinforcement Learning through Visual Claim Comparison",
+      "year": 2026,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2605.20278"
+    }
+  },
+  "people": [
+    {
+      "name": "Chengyu Du",
+      "author": "A5035585332",
+      "work": "W7126241822",
+      "id": "PPL1691"
+    },
+    {
+      "name": "Haochen Wang",
+      "author": "A5100645300",
+      "work": "W7161980080",
+      "id": "PPL1692"
+    },
+    {
+      "name": "Hongyang Tang",
+      "author": "A5136689322",
+      "work": "W7161980080",
+      "id": "PPL1693"
+    },
+    {
+      "name": "Jiacheng Chen",
+      "author": "A5151796789",
+      "work": "W7161980080",
+      "id": "PPL1694"
+    },
+    {
+      "name": "Pengyu Zhao",
+      "author": "A5124343350",
+      "work": "W7126241822",
+      "id": "PPL1695"
+    },
+    {
+      "name": "Rong Tian",
+      "author": "A5124407703",
+      "work": "W7126241822",
+      "id": "PPL1696"
+    },
+    {
+      "name": "Rongxin Guo",
+      "author": "A5153444532",
+      "work": "W7161980080",
+      "id": "PPL1697"
+    },
+    {
+      "name": "Xuyang Shen",
+      "author": "A5063135412",
+      "work": "W4415975221",
+      "id": "PPL1698"
+    },
+    {
+      "name": "Yan Ma",
+      "author": "A5136671503",
+      "work": "W7161980080",
+      "id": "PPL1699"
+    },
+    {
+      "name": "Yiran Zhong",
+      "author": "A5066621365",
+      "work": "W4415975221",
+      "id": "PPL1700"
+    },
+    {
+      "name": "Yucong Zhou",
+      "author": "A5007052694",
+      "work": "W7161980080",
+      "id": "PPL1701"
+    },
+    {
+      "name": "Yuhao Li",
+      "author": "A5124456902",
+      "work": "W7126241822",
+      "id": "PPL1702"
+    },
+    {
+      "name": "Zijun Sun",
+      "author": "A5124308849",
+      "work": "W7126241822",
+      "id": "PPL1703"
+    },
+    {
+      "name": "Zishan Huang",
+      "author": "A5125121160",
+      "work": "W7126241822",
+      "id": "PPL1704"
+    }
+  ]
+}

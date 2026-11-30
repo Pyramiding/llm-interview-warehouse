@@ -1,0 +1,312 @@
+{
+  "team": "megvii",
+  "organization": {
+    "label": "旷视科技 / Megvii Research",
+    "group": "domestic",
+    "url": "https://www.megvii.com/"
+  },
+  "works": {
+    "W2219124274": {
+      "title": "Approaching human level facial landmark localization by deep learning",
+      "year": 2015,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.imavis.2015.11.004"
+    },
+    "W2653504903": {
+      "title": "Balanced Quantization: An Effective and Efficient Approach to Quantized Neural Networks",
+      "year": 2017,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1007/s11390-017-1750-y"
+    },
+    "W2769346661": {
+      "title": "AlignedReID: Surpassing Human-Level Performance in Person Re-Identification",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1711.08184"
+    },
+    "W2779160359": {
+      "title": "Multi-Target, Multi-Camera Tracking by Hierarchical Clustering: Recent Progress on DukeMTMC Project",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1712.09531"
+    },
+    "W2798542761": {
+      "title": "CrowdHuman: A Benchmark for Detecting Human in a Crowd",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1805.00123"
+    },
+    "W2914924014": {
+      "title": "RPC: A Large-Scale Retail Product Checkout Dataset",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1901.07249"
+    },
+    "W2969987486": {
+      "title": "Class-balanced Grouping and Sampling for Point Cloud 3D Object Detection",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1908.09492"
+    },
+    "W2970910956": {
+      "title": "Mask TextSpotter: An End-to-End Trainable Neural Network for Spotting Text with Arbitrary Shapes",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2019.2937086"
+    },
+    "W2973552304": {
+      "title": "Double Anchor R-CNN for Human Detection in a Crowd",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1909.09998"
+    },
+    "W3090590028": {
+      "title": "Spherical Motion Dynamics: Learning Dynamics of Neural Network with Normalization, Weight Decay, and SGD",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2006.08419"
+    },
+    "W3126366999": {
+      "title": "Label-guided Attention Distillation for lane segmentation",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.neucom.2021.01.100"
+    },
+    "W3135745701": {
+      "title": "Learning Graph Convolutional Networks for Multi-Label Recognition and Applications",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tpami.2021.3063496"
+    },
+    "W3169317859": {
+      "title": "Graph-MLP: Node Classification without Message Passing in Graph",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://arxiv.org/abs/2106.04051"
+    },
+    "W3184090563": {
+      "title": "Delving deep into spatial pooling for squeeze-and-excitation networks",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.patcog.2021.108159"
+    },
+    "W4377864950": {
+      "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2305.12954"
+    },
+    "W4389347891": {
+      "title": "Low-Light Image Enhancement with Wavelet-Based Diffusion Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3618373"
+    },
+    "W4389708725": {
+      "title": "Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2312.06109"
+    },
+    "W4399152130": {
+      "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4403584133": {
+      "title": "Recent Advances in Attack and Defense Approaches of Large Language Models",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2409.03274"
+    },
+    "W4404390452": {
+      "title": "Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2411.02564"
+    }
+  },
+  "people": [
+    {
+      "name": "Ao Luo",
+      "author": "A5073908409",
+      "work": "W4389347891",
+      "id": "PPL1478"
+    },
+    {
+      "name": "Benjin Zhu",
+      "author": "A5112896225",
+      "work": "W2969987486",
+      "id": "PPL1479"
+    },
+    {
+      "name": "Borui Zhao",
+      "author": "A5102351764",
+      "work": "W3184090563",
+      "id": "PPL1480"
+    },
+    {
+      "name": "Boxun Li",
+      "author": "A5101982776",
+      "work": "W2798542761",
+      "id": "PPL1481"
+    },
+    {
+      "name": "Chunrui Han",
+      "author": "A5091891330",
+      "work": "W4389708725",
+      "id": "PPL1482"
+    },
+    {
+      "name": "Erjin Zhou",
+      "author": "A5060050139",
+      "work": "W3169317859",
+      "id": "PPL1483"
+    },
+    {
+      "name": "Haoqiang Fan",
+      "author": "A5080414420",
+      "work": "W2219124274",
+      "id": "PPL1484"
+    },
+    {
+      "name": "Hu Yang",
+      "author": "A5100338243",
+      "work": "W3169317859",
+      "id": "PPL1485"
+    },
+    {
+      "name": "Jianbin Jiao",
+      "author": "A5110088325",
+      "work": "W4403584133",
+      "id": "PPL1486"
+    },
+    {
+      "name": "Jianjian Sun",
+      "author": "A5106407569",
+      "work": "W4389708725",
+      "id": "PPL1487"
+    },
+    {
+      "name": "Kevin Zhang",
+      "author": "A5100629181",
+      "work": "W2973552304",
+      "id": "PPL1488"
+    },
+    {
+      "name": "Qinyao He",
+      "author": "A5068467123",
+      "work": "W2653504903",
+      "id": "PPL1489"
+    },
+    {
+      "name": "Renjie Song",
+      "author": "A5101779857",
+      "work": "W4377864950",
+      "id": "PPL1490"
+    },
+    {
+      "name": "Ruosi Wan",
+      "author": "A5010826431",
+      "work": "W3090590028",
+      "id": "PPL1491"
+    },
+    {
+      "name": "Shuchang Zhou",
+      "author": "A5008993224",
+      "work": "W2653504903",
+      "id": "PPL1492"
+    },
+    {
+      "name": "Tiancai Wang",
+      "author": "A5110647238",
+      "work": "W4404390452",
+      "id": "PPL1493"
+    },
+    {
+      "name": "Weixin Mao",
+      "author": "A5005056360",
+      "work": "W4399152130",
+      "id": "PPL1494"
+    },
+    {
+      "name": "Wenhao Wu",
+      "author": "A5015819673",
+      "work": "W2970910956",
+      "id": "PPL1495"
+    },
+    {
+      "name": "Xiu-Shen Wei",
+      "author": "A5066964304",
+      "work": "W2914924014",
+      "id": "PPL1496"
+    },
+    {
+      "name": "Xuan Zhang",
+      "author": "A5100342879",
+      "work": "W2769346661",
+      "id": "PPL1497"
+    },
+    {
+      "name": "Yingfei Liu",
+      "author": "A5102960174",
+      "work": "W4404390452",
+      "id": "PPL1498"
+    },
+    {
+      "name": "Yixiao Sun",
+      "author": "A5102975624",
+      "work": "W2769346661",
+      "id": "PPL1499"
+    },
+    {
+      "name": "Yuzhi Wang",
+      "author": "A5100669043",
+      "work": "W2653504903",
+      "id": "PPL1500"
+    },
+    {
+      "name": "Zhao-Min Chen",
+      "author": "A5065549500",
+      "work": "W3135745701",
+      "id": "PPL1501"
+    },
+    {
+      "name": "Zhecan Wang",
+      "author": "A5026256051",
+      "work": "W3169317859",
+      "id": "PPL1502"
+    },
+    {
+      "name": "Zhicheng Wang",
+      "author": "A5100429173",
+      "work": "W3169317859",
+      "id": "PPL1503"
+    },
+    {
+      "name": "Zhikang Liu",
+      "author": "A5081147343",
+      "work": "W3126366999",
+      "id": "PPL1504"
+    },
+    {
+      "name": "Zhimeng Zhang",
+      "author": "A5001871515",
+      "work": "W2779160359",
+      "id": "PPL1505"
+    },
+    {
+      "name": "Ziheng Zhang",
+      "author": "A5100613120",
+      "work": "W4399152130",
+      "id": "PPL1506"
+    },
+    {
+      "name": "Zijian Zhao",
+      "author": "A5017575132",
+      "work": "W2798542761",
+      "id": "PPL1507"
+    }
+  ]
+}

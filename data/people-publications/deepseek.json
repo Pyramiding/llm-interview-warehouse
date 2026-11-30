@@ -1,0 +1,186 @@
+{
+  "team": "deepseek",
+  "organization": {
+    "label": "DeepSeek",
+    "group": "domestic",
+    "url": "https://github.com/deepseek-ai"
+  },
+  "works": {
+    "W4392678661": {
+      "title": "DeepSeek-VL: Towards Real-World Vision-Language Understanding",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2403.05525"
+    },
+    "W4414281281": {
+      "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+      "year": 2025,
+      "area": "chinese-models",
+      "url": "https://doi.org/10.1038/s41586-025-09422-z"
+    },
+    "W4415124086": {
+      "title": "The Faiss Library",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tbdata.2025.3618474"
+    },
+    "W4417525574": {
+      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+      "year": 2025,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2504.21801"
+    },
+    "W7167612858": {
+      "title": "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2607.05147"
+    }
+  },
+  "people": [
+    {
+      "name": "Bingxuan Wang",
+      "author": "A5114179761",
+      "work": "W4392678661",
+      "id": "PPL1629"
+    },
+    {
+      "name": "Chengqi Deng",
+      "author": "A5084839131",
+      "work": "W4415124086",
+      "id": "PPL1630"
+    },
+    {
+      "name": "Dejian Yang",
+      "author": "A5110130182",
+      "work": "W4417525574",
+      "id": "PPL1631"
+    },
+    {
+      "name": "Hanwei Xu",
+      "author": "A5100966558",
+      "work": "W4392678661",
+      "id": "PPL1632"
+    },
+    {
+      "name": "Haoyu Lu",
+      "author": "A5110986785",
+      "work": "W4392678661",
+      "id": "PPL1633"
+    },
+    {
+      "name": "Hui Qu",
+      "author": "A5163929027",
+      "work": "W4414281281",
+      "id": "PPL1634"
+    },
+    {
+      "name": "Jingxiang Sun",
+      "author": "A5112992364",
+      "work": "W4392678661",
+      "id": "PPL1635"
+    },
+    {
+      "name": "Kai Dong",
+      "author": "A5163840829",
+      "work": "W4414281281",
+      "id": "PPL1636"
+    },
+    {
+      "name": "Kuai Yu",
+      "author": "A5163816190",
+      "work": "W4414281281",
+      "id": "PPL1637"
+    },
+    {
+      "name": "Liyue Zhang",
+      "author": "A5106671151",
+      "work": "W4417525574",
+      "id": "PPL1638"
+    },
+    {
+      "name": "Muyang Chen",
+      "author": "A5140205975",
+      "work": "W7167612858",
+      "id": "PPL1639"
+    },
+    {
+      "name": "Ning Tian",
+      "author": "A5163793122",
+      "work": "W4414281281",
+      "id": "PPL1640"
+    },
+    {
+      "name": "Qiancheng Wang",
+      "author": "A5163870906",
+      "work": "W4414281281",
+      "id": "PPL1641"
+    },
+    {
+      "name": "Tao Yun",
+      "author": "A5163752145",
+      "work": "W4414281281",
+      "id": "PPL1642"
+    },
+    {
+      "name": "Wanjia Zhao",
+      "author": "A5112946948",
+      "work": "W4417525574",
+      "id": "PPL1643"
+    },
+    {
+      "name": "Wenfeng Liang",
+      "author": "A5146676383",
+      "work": "W7167612858",
+      "id": "PPL1644"
+    },
+    {
+      "name": "Wentao Zhang",
+      "author": "A5140183698",
+      "work": "W7167612858",
+      "id": "PPL1645"
+    },
+    {
+      "name": "Xin Cheng",
+      "author": "A5140174895",
+      "work": "W7167612858",
+      "id": "PPL1646"
+    },
+    {
+      "name": "Yaofeng Sun",
+      "author": "A5102212666",
+      "work": "W4392678661",
+      "id": "PPL1647"
+    },
+    {
+      "name": "Yuxuan Liu",
+      "author": "A5114734508",
+      "work": "W4417525574",
+      "id": "PPL1648"
+    },
+    {
+      "name": "Z. Z. Ren",
+      "author": "A5113209526",
+      "work": "W4417525574",
+      "id": "PPL1649"
+    },
+    {
+      "name": "Zhenda Xie",
+      "author": "A5112985153",
+      "work": "W4392678661",
+      "id": "PPL1650"
+    },
+    {
+      "name": "Zhengyan Zhang",
+      "author": "A5146887410",
+      "work": "W7167612858",
+      "id": "PPL1651"
+    },
+    {
+      "name": "Zhibin Gou",
+      "author": "A5094077400",
+      "work": "W4417525574",
+      "id": "PPL1652"
+    }
+  ]
+}

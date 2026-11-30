@@ -1,0 +1,258 @@
+{
+  "team": "horizon",
+  "organization": {
+    "label": "地平线",
+    "group": "domestic",
+    "url": "https://www.horizon.auto/"
+  },
+  "works": {
+    "W2787211795": {
+      "title": "Elements of Effective Deep Reinforcement Learning towards Tactical Driving Decision Making",
+      "year": 2018,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/1802.00332"
+    },
+    "W2811294003": {
+      "title": "LaneNet: Real-Time Lane Detection Networks for Autonomous Driving",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1807.01726"
+    },
+    "W2886055894": {
+      "title": "Assessing Image Retrieval Quality at the First Glance",
+      "year": 2018,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1109/tip.2018.2864919"
+    },
+    "W2907197374": {
+      "title": "EANet: Enhancing Alignment for Cross-Domain Person Re-identification",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1812.11369"
+    },
+    "W2993973109": {
+      "title": "Machine Learning Assisted Side-Channel-Attack Countermeasure and Its Application on a 28-nm AES Circuit",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jssc.2019.2953855"
+    },
+    "W3000255543": {
+      "title": "Connecting Image Denoising and High-Level Vision Tasks via Deep Learning",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tip.2020.2964518"
+    },
+    "W3036853234": {
+      "title": "AFDet: Anchor Free One Stage 3D Object Detection",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2006.12671"
+    },
+    "W3081605498": {
+      "title": "Deep 3D Object Detection Networks Using LiDAR Data: A Review",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/jsen.2020.3020626"
+    },
+    "W3093672386": {
+      "title": "Semi-Blind Source Separation for Nonlinear Acoustic Echo Cancellation",
+      "year": 2021,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/lsp.2021.3060325"
+    },
+    "W3122173535": {
+      "title": "Focal and efficient IOU loss for accurate bounding box regression",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.neucom.2022.07.042"
+    },
+    "W3207725326": {
+      "title": "MLife: a lite framework for machine learning lifecycle initialization",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1007/s10994-021-06052-0"
+    },
+    "W4285504888": {
+      "title": "Inference Skipping for More Efficient Real-Time Speech Enhancement With Parallel RNNs",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/taslp.2022.3190738"
+    },
+    "W4378468525": {
+      "title": "Sparse4D v2: Recurrent Temporal Fusion with Sparse Model",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2305.14018"
+    },
+    "W4403570669": {
+      "title": "DOME: Taming Diffusion Model into High-Fidelity Controllable Occupancy World Model",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2410.10429"
+    },
+    "W4404341829": {
+      "title": "Senna: Bridging Large Vision-Language Models and End-to-End Autonomous Driving",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1007/s11263-026-03002-y"
+    },
+    "W4404405116": {
+      "title": "Enhancing real-world far-field speech with supervised adversarial training",
+      "year": 2024,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1016/j.apacoust.2024.110407"
+    },
+    "W7111213928": {
+      "title": "DiffusionDriveV2: Reinforcement Learning-Constrained Truncated Diffusion Modeling in End-to-End Autonomous Driving",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2512.07745"
+    },
+    "W7114776436": {
+      "title": "InfiniteVL: Synergizing Linear and Sparse Attention for Highly-Efficient, Unlimited-Input Vision-Language Models",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2512.08829"
+    },
+    "W7196977530": {
+      "title": "Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2608.04404"
+    }
+  },
+  "people": [
+    {
+      "name": "Chang Huang",
+      "author": "A5111354846",
+      "work": "W4404341829",
+      "id": "PPL1585"
+    },
+    {
+      "name": "Cong Yang",
+      "author": "A5037082005",
+      "work": "W3207725326",
+      "id": "PPL1586"
+    },
+    {
+      "name": "Guoliang Cheng",
+      "author": "A5088747023",
+      "work": "W3093672386",
+      "id": "PPL1587"
+    },
+    {
+      "name": "Hongyuan Tao",
+      "author": "A5065454973",
+      "work": "W7114776436",
+      "id": "PPL1588"
+    },
+    {
+      "name": "Houjing Huang",
+      "author": "A5074896945",
+      "work": "W2907197374",
+      "id": "PPL1589"
+    },
+    {
+      "name": "Jialv Zou",
+      "author": "A5101317824",
+      "work": "W7111213928",
+      "id": "PPL1590"
+    },
+    {
+      "name": "Jingchu Liu",
+      "author": "A5008923027",
+      "work": "W2787211795",
+      "id": "PPL1591"
+    },
+    {
+      "name": "Junming Wang",
+      "author": "A5101541204",
+      "work": "W4403570669",
+      "id": "PPL1592"
+    },
+    {
+      "name": "Liu Liu",
+      "author": "A5145521609",
+      "work": "W7196977530",
+      "id": "PPL1593"
+    },
+    {
+      "name": "Ming Yang",
+      "author": "A5019934281",
+      "work": "W2886055894",
+      "id": "PPL1594"
+    },
+    {
+      "name": "Qian Zhang",
+      "author": "A5109796064",
+      "work": "W4404341829",
+      "id": "PPL1595"
+    },
+    {
+      "name": "Qiang Qiu",
+      "author": "A5101992408",
+      "work": "W2811294003",
+      "id": "PPL1596"
+    },
+    {
+      "name": "Runzhou Ge",
+      "author": "A5032064784",
+      "work": "W3036853234",
+      "id": "PPL1597"
+    },
+    {
+      "name": "Shuai Zhang",
+      "author": "A5100328952",
+      "work": "W2993973109",
+      "id": "PPL1598"
+    },
+    {
+      "name": "Tong Lei",
+      "author": "A5056414497",
+      "work": "W4404405116",
+      "id": "PPL1599"
+    },
+    {
+      "name": "Weiqiang Ren",
+      "author": "A5100512461",
+      "work": "W3122173535",
+      "id": "PPL1600"
+    },
+    {
+      "name": "Xianming Liu",
+      "author": "A5100654390",
+      "work": "W3000255543",
+      "id": "PPL1601"
+    },
+    {
+      "name": "Xiaohuai Le",
+      "author": "A5009836479",
+      "work": "W4285504888",
+      "id": "PPL1602"
+    },
+    {
+      "name": "Xingyu Zhang",
+      "author": "A5100432037",
+      "work": "W4404341829",
+      "id": "PPL1603"
+    },
+    {
+      "name": "Yueyu Wang",
+      "author": "A5059872392",
+      "work": "W3081605498",
+      "id": "PPL1604"
+    },
+    {
+      "name": "Zhizhong Su",
+      "author": "A5146819069",
+      "work": "W7196977530",
+      "id": "PPL1605"
+    },
+    {
+      "name": "Zixiang Pei",
+      "author": "A5078093006",
+      "work": "W4378468525",
+      "id": "PPL1606"
+    }
+  ]
+}

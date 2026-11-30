@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from build_site import ROOT, STATIC_FILES, build, script_json
-from people import FOCUS_LABELS, domestic_academic_teams, person_focuses
+from people import FOCUS_LABELS, domestic_academic_teams, load_people, person_focuses
 
 
 class PageParser(HTMLParser):
@@ -78,7 +78,7 @@ def main():
         assert published['company_keys'] == [source['company_key']]
         assert source['company_key'] in recruiting_companies, source['id']
         assert set(published['platforms']) == {source['platform'], *(post['platform'] for post in source.get('community_sources', []))}
-    people_data = json.loads((ROOT / 'data/people.json').read_text())
+    people_data = load_people()
     assert catalog['people_areas'] == people_data['areas']
     assert catalog['people_teams'] == people_data.get('teams', {})
     assert catalog['people_focus_labels'] == FOCUS_LABELS

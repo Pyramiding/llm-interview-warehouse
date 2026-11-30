@@ -1,0 +1,222 @@
+{
+  "team": "hikvision",
+  "organization": {
+    "label": "海康威视",
+    "group": "domestic",
+    "url": "https://www.hikvision.com/cn/"
+  },
+  "works": {
+    "W2963497947": {
+      "title": "Cascade region proposal and global context for deep object detection",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.neucom.2017.12.070"
+    },
+    "W3004351857": {
+      "title": "Voxel-FPN: Multi-Scale Voxel Feature Aggregation for 3D Object Detection from LIDAR Point Clouds",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.3390/s20030704"
+    },
+    "W3093319256": {
+      "title": "PolarDet: a fast, more precise detector for rotated target in aerial images",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1080/01431161.2021.1931535"
+    },
+    "W3110042387": {
+      "title": "Fusion of Low-Illuminance Visible and Near-Infrared Images Based on Convolutional Neural Networks",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.3788/aos202040.1610001"
+    },
+    "W3204875270": {
+      "title": "RPVNet: A Deep and Efficient Range-Point-Voxel Fusion Network for LiDAR Point Cloud Segmentation",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2103.12978"
+    },
+    "W4225339745": {
+      "title": "Weakly Supervised Regional and Temporal Learning for Facial Action Unit Recognition",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2022.3160061"
+    },
+    "W4226175622": {
+      "title": "Cross-Modal ASR Post-Processing System for Error Correction and Utterance Rejection",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2201.03313"
+    },
+    "W4292973282": {
+      "title": "Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2022.3200865"
+    },
+    "W4376607822": {
+      "title": "MTHM: Self-Supervised Multitask Anomaly Detection With Hard Example Mining",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tim.2023.3276529"
+    },
+    "W4390565159": {
+      "title": "An Attention Reinforcement Learning–Based Strategy for Large-Scale Adaptive Traffic Signal Control System",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1061/jtepbs.teeng-8261"
+    },
+    "W4393549635": {
+      "title": "Video anomaly detection based on a multi-layer reconstruction autoencoder with a variance attention strategy",
+      "year": 2024,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.imavis.2024.105011"
+    },
+    "W4408250632": {
+      "title": "Graph convolutional networks with multi-scale dynamics for traffic speed forecasting",
+      "year": 2025,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.asoc.2025.112966"
+    },
+    "W4411143903": {
+      "title": "Adaptive Edge Task Offloading via Parameterized Multi-Objective Reinforcement Learning with Hybrid Action Space",
+      "year": 2025,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tnse.2025.3577628"
+    }
+  },
+  "people": [
+    {
+      "name": "Chao Jin",
+      "author": "A5100457177",
+      "work": "W4226175622",
+      "id": "PPL1607"
+    },
+    {
+      "name": "Di Xie",
+      "author": "A5100636142",
+      "work": "W4292973282",
+      "id": "PPL1608"
+    },
+    {
+      "name": "Hongwei Zhou",
+      "author": "A5101676741",
+      "work": "W4226175622",
+      "id": "PPL1609"
+    },
+    {
+      "name": "Hongwu Kuang",
+      "author": "A5089022714",
+      "work": "W3004351857",
+      "id": "PPL1610"
+    },
+    {
+      "name": "Huimin Tong",
+      "author": "A5084139626",
+      "work": "W4411143903",
+      "id": "PPL1611"
+    },
+    {
+      "name": "Jianping An",
+      "author": "A5044674658",
+      "work": "W3004351857",
+      "id": "PPL1612"
+    },
+    {
+      "name": "Jianyun Xu",
+      "author": "A5101430397",
+      "work": "W3204875270",
+      "id": "PPL1613"
+    },
+    {
+      "name": "Jingwei Yan",
+      "author": "A5101408262",
+      "work": "W4225339745",
+      "id": "PPL1614"
+    },
+    {
+      "name": "Liang Ma",
+      "author": "A5035843722",
+      "work": "W4292973282",
+      "id": "PPL1615"
+    },
+    {
+      "name": "Pengbo Zhao",
+      "author": "A5080133084",
+      "work": "W3093319256",
+      "id": "PPL1616"
+    },
+    {
+      "name": "Qiaoyong Zhong",
+      "author": "A5047098807",
+      "work": "W2963497947",
+      "id": "PPL1617"
+    },
+    {
+      "name": "Qinbo Dong",
+      "author": "A5034247057",
+      "work": "W4226175622",
+      "id": "PPL1618"
+    },
+    {
+      "name": "Ruixuan Zhang",
+      "author": "A5101700329",
+      "work": "W4393549635",
+      "id": "PPL1619"
+    },
+    {
+      "name": "Shifeng Zhang",
+      "author": "A5100757131",
+      "work": "W4408250632",
+      "id": "PPL1620"
+    },
+    {
+      "name": "Shiliang Pu",
+      "author": "A5085955762",
+      "work": "W4292973282",
+      "id": "PPL1621"
+    },
+    {
+      "name": "Wenming Tan",
+      "author": "A5031951156",
+      "work": "W4376607822",
+      "id": "PPL1622"
+    },
+    {
+      "name": "Wu Ru",
+      "author": "A5101154850",
+      "work": "W4226175622",
+      "id": "PPL1623"
+    },
+    {
+      "name": "Xiaohan Liu",
+      "author": "A5100758658",
+      "work": "W4390565159",
+      "id": "PPL1624"
+    },
+    {
+      "name": "Xin Qi",
+      "author": "A5069645092",
+      "work": "W4226175622",
+      "id": "PPL1625"
+    },
+    {
+      "name": "Yingjia Bu",
+      "author": "A5021229104",
+      "work": "W3093319256",
+      "id": "PPL1626"
+    },
+    {
+      "name": "Zehan Zhang",
+      "author": "A5034785385",
+      "work": "W3004351857",
+      "id": "PPL1627"
+    },
+    {
+      "name": "唐超影 Tang Chaoying",
+      "author": "A5067752867",
+      "work": "W3110042387",
+      "id": "PPL1628"
+    }
+  ]
+}

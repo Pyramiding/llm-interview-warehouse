@@ -1,0 +1,456 @@
+{
+  "team": "jd-company",
+  "organization": {
+    "label": "京东 / JD.com",
+    "url": "https://www.jd.com/",
+    "group": "domestic"
+  },
+  "works": {
+    "W2910892140": {
+      "title": "Flow Prediction in Spatio-Temporal Networks Based on Multitask Deep Learning",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tkde.2019.2891537"
+    },
+    "W2926645869": {
+      "title": "Self-Supervised Spatiotemporal Feature Learning via Video Rotation Prediction",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1811.11387"
+    },
+    "W2964001806": {
+      "title": "Decoupled Spatial Neural Attention for Weakly Supervised Semantic Segmentation",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2019.2914870"
+    },
+    "W2965512832": {
+      "title": "\"Deep reinforcement learning for search, recommendation, and online advertising: a survey\" by Xiangyu Zhao, Long Xia, Jiliang Tang, and Dawei Yin with Martin Vesely as coordinator",
+      "year": 2019,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1145/3320496.3320500"
+    },
+    "W2985076077": {
+      "title": "Multimodal Intelligence: Representation Learning, Information Fusion, and Applications",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jstsp.2020.2987728"
+    },
+    "W3011208089": {
+      "title": "Pose-Guided Tracking-by-Detection: Robust Multi-Person Pose Tracking",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2020.2980194"
+    },
+    "W3012252768": {
+      "title": "DeepMV: Multi-View Deep Learning for Device-Free Human Activity Recognition",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1145/3380980"
+    },
+    "W3040248848": {
+      "title": "MetaSearch: Incremental Product Search via Deep Meta-Learning",
+      "year": 2020,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1109/tip.2020.3004249"
+    },
+    "W3047385447": {
+      "title": "Scene Segmentation With Dual Relation-Aware Attention Network",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2020.3006524"
+    },
+    "W3084045086": {
+      "title": "The role of text-extracted investor sentiment in Chinese stock price prediction with the enhancement of deep learning",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.ijforecast.2020.05.001"
+    },
+    "W3087845270": {
+      "title": "The Elements of End-to-end Deep Face Recognition: A Survey of Recent Advances",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1145/3507902"
+    },
+    "W3099106497": {
+      "title": "Stochastic Client Selection for Federated Learning With Volatile Clients",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jiot.2022.3172113"
+    },
+    "W3139081114": {
+      "title": "Multilevel Graph Matching Networks for Deep Graph Similarity Learning",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tnnls.2021.3102234"
+    },
+    "W3157441214": {
+      "title": "Recent Advances of Monocular 2D and 3D Human Pose Estimation: A Deep Learning Perspective",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1145/3524497"
+    },
+    "W3183430956": {
+      "title": "Contextual Transformer Networks for Visual Recognition",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2022.3164083"
+    },
+    "W3186860856": {
+      "title": "End2End Occluded Face Recognition by Masking Corrupted Features",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2021.3098962"
+    },
+    "W3216759837": {
+      "title": "A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tkde.2021.3130191"
+    },
+    "W4210525157": {
+      "title": "Tracker Meets Night: A Transformer Enhancer for UAV Tracking",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/lra.2022.3146911"
+    },
+    "W4221167467": {
+      "title": "Visualizing and Understanding Patch Interactions in Vision Transformer",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2023.3270479"
+    },
+    "W4226087081": {
+      "title": "An End-to-end Supervised Domain Adaptation Framework for Cross-Domain Change Detection",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.patcog.2022.108960"
+    },
+    "W4226359564": {
+      "title": "An Empirical Study of Remote Sensing Pretraining",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tgrs.2022.3176603"
+    },
+    "W4226502176": {
+      "title": "Semi-supervised medical image segmentation via a tripled-uncertainty guided mean teacher model with contrastive learning",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102447"
+    },
+    "W4285404926": {
+      "title": "Image dehazing via enhancement, restoration, and fusion: A survey",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.inffus.2022.07.005"
+    },
+    "W4290742115": {
+      "title": "A Survey on Dialogue Systems: Recent Advances and New Frontiers",
+      "year": 2017,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1145/3166054.3166058"
+    },
+    "W4301391975": {
+      "title": "The Dilemma of Quantum Neural Networks",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tnnls.2022.3208313"
+    },
+    "W4317931697": {
+      "title": "Graph Neural Networks for Natural Language Processing: A Survey",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1561/9781638281436"
+    },
+    "W4360584537": {
+      "title": "Towards Making the Most of ChatGPT for Machine Translation",
+      "year": 2023,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.2139/ssrn.4390455"
+    },
+    "W4361760217": {
+      "title": "LT-Fall: The Design and Implementation of a Life-threatening Fall Detection and Alarming System",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1145/3580835"
+    },
+    "W4366352791": {
+      "title": "Dual Vision Transformer",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3268446"
+    },
+    "W4383503846": {
+      "title": "Multi-Task Learning With Multi-Query Transformer for Dense Prediction",
+      "year": 2023,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tcsvt.2023.3292995"
+    },
+    "W4384820618": {
+      "title": "TransVG++: End-to-End Visual Grounding With Language Conditioned Vision Transformer",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3296823"
+    },
+    "W4387385613": {
+      "title": "Parameter-Efficient and Student-Friendly Knowledge Distillation",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2023.3321480"
+    },
+    "W4399728346": {
+      "title": "A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2024.3415112"
+    }
+  },
+  "people": [
+    {
+      "name": "Bo Long",
+      "author": "A5101920986",
+      "work": "W4317931697",
+      "id": "PPL1220"
+    },
+    {
+      "name": "Boyan Zhou",
+      "author": "A5047437386",
+      "work": "W3011208089",
+      "id": "PPL1221"
+    },
+    {
+      "name": "Chao Zhang",
+      "author": "A5100460206",
+      "work": "W2985076077",
+      "id": "PPL1222"
+    },
+    {
+      "name": "Chaoyue Wang",
+      "author": "A5101701657",
+      "work": "W4285404926",
+      "id": "PPL1223"
+    },
+    {
+      "name": "Chen Zu",
+      "author": "A5009301235",
+      "work": "W4226502176",
+      "id": "PPL1224"
+    },
+    {
+      "name": "Dacheng Tao",
+      "author": "A5074103823",
+      "work": "W3216759837",
+      "id": "PPL1225"
+    },
+    {
+      "name": "Daqing Liu",
+      "author": "A5101424059",
+      "work": "W4384820618",
+      "id": "PPL1226"
+    },
+    {
+      "name": "Di Wang",
+      "author": "A5100401385",
+      "work": "W4226359564",
+      "id": "PPL1227"
+    },
+    {
+      "name": "Haibo Qiu",
+      "author": "A5036129573",
+      "work": "W3186860856",
+      "id": "PPL1228"
+    },
+    {
+      "name": "Hailin Shi",
+      "author": "A5086834120",
+      "work": "W3087845270",
+      "id": "PPL1229"
+    },
+    {
+      "name": "Hongshen Chen",
+      "author": "A5102966812",
+      "work": "W4290742115",
+      "id": "PPL1230"
+    },
+    {
+      "name": "Jiahong Li",
+      "author": "A5100658801",
+      "work": "W3084045086",
+      "id": "PPL1231"
+    },
+    {
+      "name": "Jingen Liu",
+      "author": "A5032552506",
+      "work": "W2926645869",
+      "id": "PPL1232"
+    },
+    {
+      "name": "Jun Rao",
+      "author": "A5053687590",
+      "work": "W4387385613",
+      "id": "PPL1233"
+    },
+    {
+      "name": "Junbo Zhang",
+      "author": "A5100778479",
+      "work": "W2910892140",
+      "id": "PPL1234"
+    },
+    {
+      "name": "Li Shen",
+      "author": "A5042802004",
+      "work": "W3099106497",
+      "id": "PPL1235"
+    },
+    {
+      "name": "Liang Ding",
+      "author": "A5100456723",
+      "work": "W4360584537",
+      "id": "PPL1236"
+    },
+    {
+      "name": "Lingfei Wu",
+      "author": "A5011825081",
+      "work": "W3139081114",
+      "id": "PPL1237"
+    },
+    {
+      "name": "Long Xia",
+      "author": "A5103251082",
+      "work": "W2965512832",
+      "id": "PPL1238"
+    },
+    {
+      "name": "Qian Bao",
+      "author": "A5101795593",
+      "work": "W3011208089",
+      "id": "PPL1239"
+    },
+    {
+      "name": "Qihuang Zhong",
+      "author": "A5053183023",
+      "work": "W4360584537",
+      "id": "PPL1240"
+    },
+    {
+      "name": "Qiong Cao",
+      "author": "A5101467863",
+      "work": "W4399728346",
+      "id": "PPL1241"
+    },
+    {
+      "name": "Shan An",
+      "author": "A5021902921",
+      "work": "W4210525157",
+      "id": "PPL1242"
+    },
+    {
+      "name": "Shengjie Li",
+      "author": "A5001512004",
+      "work": "W4361760217",
+      "id": "PPL1243"
+    },
+    {
+      "name": "Ting Yao",
+      "author": "A5088760097",
+      "work": "W3183430956",
+      "id": "PPL1244"
+    },
+    {
+      "name": "Tong Shen",
+      "author": "A5101715784",
+      "work": "W2964001806",
+      "id": "PPL1245"
+    },
+    {
+      "name": "Wu Liu",
+      "author": "A5068917997",
+      "work": "W3157441214",
+      "id": "PPL1246"
+    },
+    {
+      "name": "Xinbiao Wang",
+      "author": "A5055883101",
+      "work": "W4301391975",
+      "id": "PPL1247"
+    },
+    {
+      "name": "Xinchen Liu",
+      "author": "A5030704926",
+      "work": "W3040248848",
+      "id": "PPL1248"
+    },
+    {
+      "name": "Xingyao Wu",
+      "author": "A5007528209",
+      "work": "W4301391975",
+      "id": "PPL1249"
+    },
+    {
+      "name": "Yalong Bai",
+      "author": "A5054533256",
+      "work": "W4221167467",
+      "id": "PPL1250"
+    },
+    {
+      "name": "Ye Yuan",
+      "author": "A5101495692",
+      "work": "W3012252768",
+      "id": "PPL1251"
+    },
+    {
+      "name": "Yehao Li",
+      "author": "A5041154840",
+      "work": "W3183430956",
+      "id": "PPL1252"
+    },
+    {
+      "name": "Yibing Zhan",
+      "author": "A5074672983",
+      "work": "W4226087081",
+      "id": "PPL1253"
+    },
+    {
+      "name": "Yibo Yang",
+      "author": "A5103072699",
+      "work": "W4383503846",
+      "id": "PPL1254"
+    },
+    {
+      "name": "Yingwei Pan",
+      "author": "A5085403640",
+      "work": "W3183430956",
+      "id": "PPL1255"
+    },
+    {
+      "name": "Yongjun Bao",
+      "author": "A5033318669",
+      "work": "W3047385447",
+      "id": "PPL1256"
+    },
+    {
+      "name": "Yu Wang",
+      "author": "A5100445377",
+      "work": "W4366352791",
+      "id": "PPL1257"
+    },
+    {
+      "name": "Yu Zheng",
+      "author": "A5100681023",
+      "work": "W2910892140",
+      "id": "PPL1258"
+    },
+    {
+      "name": "Yuhao Cheng",
+      "author": "A5040096430",
+      "work": "W3011208089",
+      "id": "PPL1259"
+    },
+    {
+      "name": "Yuxuan Du",
+      "author": "A5102777227",
+      "work": "W4301391975",
+      "id": "PPL1260"
+    }
+  ]
+}
