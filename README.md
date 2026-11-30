@@ -22,6 +22,10 @@
 
 传统方向人物索引 [搜索与信息检索](docs/people.md#information-retrieval) · [计算广告](docs/people.md#computational-advertising) · [推荐系统](docs/people.md#recommender-systems) · [自然语言处理](docs/people.md#natural-language-processing) · [计算机视觉](docs/people.md#computer-vision) · [语音与音频](docs/people.md#speech-and-audio) · [图学习与数据挖掘](docs/people.md#graph-learning-and-mining)
 
+[国内公司传统 AI 人物](docs/people-domestic-industry.md) · [网页版按公司和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-industry#library)
+
+[国内高校与科研院所人物](docs/people-by-team.md#teams-academic-domestic) · [网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
+
 ## 找岗位
 
 [打开岗位列表](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [在 GitHub 按公司、方向查岗位](docs/recruiting/README.md)。

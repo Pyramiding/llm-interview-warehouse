@@ -126,7 +126,7 @@
     },
     "shanghai-ai": {
       "label": "上海人工智能实验室",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://www.shlab.org.cn/"
     },
     "xiaomi": {
@@ -161,7 +161,7 @@
     },
     "baai": {
       "label": "北京智源人工智能研究院",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://github.com/FlagOpen/FlagEmbedding"
     },
     "openbmb": {
@@ -256,42 +256,42 @@
     },
     "ruc-ir": {
       "label": "中国人民大学 / 信息检索与数据科学",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://ai.ruc.edu.cn/"
     },
     "thuir": {
       "label": "清华大学 / THUIR",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://ai.thuir.cn/"
     },
     "tsinghua-nlp": {
       "label": "清华大学 / 自然语言处理",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://thunlp.github.io/"
     },
     "ict-cas": {
       "label": "中国科学院计算技术研究所",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://www.ict.cas.cn/"
     },
     "sjtu": {
       "label": "上海交通大学 / 人工智能研究",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://www.cs.sjtu.edu.cn/"
     },
     "ustc": {
       "label": "中国科学技术大学 / 计算机科学",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://cs.ustc.edu.cn/"
     },
     "fudan-nlp": {
       "label": "复旦大学 / FudanNLP",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://nlp.fudan.edu.cn/"
     },
     "hit-scir": {
       "label": "哈尔滨工业大学 / 社会计算与信息检索",
-      "group": "domestic",
+      "group": "academic-domestic",
       "url": "https://ir.hit.edu.cn/"
     },
     "alibaba-research": {
@@ -683,6 +683,241 @@
       "label": "巴伊兰大学 / 自然语言处理",
       "group": "international",
       "url": "https://dsai.biu.ac.il/"
+    },
+    "baidu-search": {
+      "label": "百度 / 网页搜索",
+      "group": "domestic",
+      "url": "https://www.baidu.com/"
+    },
+    "baidu-research": {
+      "label": "百度 / 视觉与机器翻译",
+      "group": "domestic",
+      "url": "https://research.baidu.com/"
+    },
+    "huawei-noah": {
+      "label": "华为诺亚方舟实验室",
+      "group": "domestic",
+      "url": "https://www.noahlab.com.hk/"
+    },
+    "meituan-search-recsys": {
+      "label": "美团 / 搜索、推荐与增长",
+      "group": "domestic",
+      "url": "https://tech.meituan.com/"
+    },
+    "ant-graph": {
+      "label": "蚂蚁集团 / 图学习与风控",
+      "group": "domestic",
+      "url": "https://www.antgroup.com/"
+    },
+    "iflytek-speech": {
+      "label": "科大讯飞 / 语音与音频",
+      "group": "domestic",
+      "url": "https://www.iflytek.com/"
+    },
+    "alibaba-damo": {
+      "label": "阿里巴巴达摩院",
+      "group": "domestic",
+      "url": "https://damo.alibaba.com/"
+    },
+    "wechat-ai": {
+      "label": "腾讯 / 微信 AI",
+      "group": "domestic",
+      "url": "https://ai.weixin.qq.com/"
+    },
+    "tencent-ai-lab": {
+      "label": "腾讯 AI Lab",
+      "group": "domestic",
+      "url": "https://ailab.tencent.com/"
+    },
+    "oppo": {
+      "label": "OPPO 研究院 / OPPO US Research",
+      "group": "domestic",
+      "url": "https://oppo-us-research.github.io/OPPO_US_Research_Center_XR_Team/"
+    },
+    "horizon": {
+      "label": "地平线",
+      "group": "domestic",
+      "url": "https://www.horizon.auto/"
+    },
+    "momenta": {
+      "label": "Momenta",
+      "group": "domestic",
+      "url": "https://www.momenta.ai/"
+    },
+    "xpeng": {
+      "label": "小鹏 / 小鹏机器人",
+      "group": "domestic",
+      "url": "https://xpeng-robotics.github.io/"
+    },
+    "hikvision": {
+      "label": "海康威视",
+      "group": "domestic",
+      "url": "https://www.hikvision.com/cn/"
+    },
+    "netease-games": {
+      "label": "网易游戏 / 网易伏羲",
+      "group": "domestic",
+      "url": "https://fuxi.163.com/"
+    },
+    "zhihu-recsys": {
+      "label": "知乎 / 推荐技术",
+      "group": "domestic",
+      "url": "https://www.zhihu.com/"
+    },
+    "xiaomi-speech": {
+      "label": "小米 / 语音与音频",
+      "group": "domestic",
+      "url": "https://github.com/k2-fsa"
+    },
+    "webank": {
+      "label": "微众银行 / FATE",
+      "group": "domestic",
+      "url": "https://www.webank.com/"
+    },
+    "casia": {
+      "label": "中国科学院自动化研究所",
+      "group": "academic-domestic",
+      "url": "https://www.ia.cas.cn/"
+    },
+    "bupt-ai": {
+      "label": "北京邮电大学 / 人工智能学院",
+      "group": "academic-domestic",
+      "url": "https://ai.bupt.edu.cn/"
+    },
+    "nju-cs": {
+      "label": "南京大学 / 计算机学院",
+      "group": "academic-domestic",
+      "url": "https://cs.nju.edu.cn/"
+    },
+    "hkust-cse": {
+      "label": "香港科技大学 / 计算机科学与工程学系",
+      "group": "academic-domestic",
+      "url": "https://cse.hkust.edu.hk/"
+    },
+    "tsinghua-air": {
+      "label": "清华大学 / 智能产业研究院",
+      "group": "academic-domestic",
+      "url": "https://air.tsinghua.edu.cn/"
+    },
+    "bytedance-recsys": {
+      "label": "字节跳动 / 抖音搜索与推荐",
+      "group": "domestic",
+      "url": "https://github.com/bytedance/monolith"
+    },
+    "tencent-pcg": {
+      "label": "腾讯 / 平台与内容事业群",
+      "group": "domestic",
+      "url": "https://v.qq.com/"
+    },
+    "tencent-ads": {
+      "label": "腾讯广告",
+      "group": "domestic",
+      "url": "https://e.qq.com/ads/"
+    },
+    "kuaishou-recsys": {
+      "label": "快手 / 搜索与推荐",
+      "group": "domestic",
+      "url": "https://kuaisar.github.io/"
+    },
+    "netease-cloud-music": {
+      "label": "网易云音乐",
+      "group": "domestic",
+      "url": "https://music.163.com/"
+    },
+    "wechat-vision": {
+      "label": "腾讯 / 微信视觉",
+      "group": "domestic",
+      "url": "https://tencent.github.io/WeMM-Embedding/"
+    },
+    "bilibili-recsys": {
+      "label": "哔哩哔哩 / 搜索与推荐",
+      "group": "domestic",
+      "url": "https://www.bilibili.com/opus/1019556520899117064"
+    },
+    "pku-cs": {
+      "label": "北京大学 / 计算机相关院系",
+      "group": "academic-domestic",
+      "url": "https://cs.pku.edu.cn/"
+    },
+    "buaa-ai": {
+      "label": "北京航空航天大学 / 人工智能学院",
+      "group": "academic-domestic",
+      "url": "https://iai.buaa.edu.cn/"
+    },
+    "zju-cs": {
+      "label": "浙江大学 / 计算机学院",
+      "group": "academic-domestic",
+      "url": "https://www.cs.zju.edu.cn/"
+    },
+    "nju-nlp": {
+      "label": "南京大学 / 自然语言处理组",
+      "group": "academic-domestic",
+      "url": "https://nlp.nju.edu.cn/"
+    },
+    "nankai-vision": {
+      "label": "南开大学 / 计算机视觉",
+      "group": "academic-domestic",
+      "url": "https://cc.nankai.edu.cn/"
+    },
+    "pku-ai": {
+      "label": "北京大学 / 人工智能研究院",
+      "group": "academic-domestic",
+      "url": "https://www.ai.pku.edu.cn/"
+    },
+    "nwpu-aslp": {
+      "label": "西北工业大学 / 音频语音与语言处理",
+      "group": "academic-domestic",
+      "url": "https://www.npu-aslp.org/"
+    },
+    "hit-vision": {
+      "label": "哈尔滨工业大学 / 计算机视觉",
+      "group": "academic-domestic",
+      "url": "https://cs.hit.edu.cn/"
+    },
+    "fudan-vision": {
+      "label": "复旦大学 / 视觉与学习",
+      "group": "academic-domestic",
+      "url": "https://cs.fudan.edu.cn/"
+    },
+    "cuhk-se": {
+      "label": "香港中文大学 / 系统工程与工程管理学系",
+      "group": "academic-domestic",
+      "url": "https://www.se.cuhk.edu.hk/"
+    },
+    "hkust-gz-data": {
+      "label": "香港科技大学（广州） / 数据科学与分析",
+      "group": "academic-domestic",
+      "url": "https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/data-science-and-analytics/"
+    },
+    "fudan-kw": {
+      "label": "复旦大学 / 知识工场实验室",
+      "group": "academic-domestic",
+      "url": "https://kw.fudan.edu.cn/"
+    },
+    "hust-vision": {
+      "label": "华中科技大学 / 视觉实验室",
+      "group": "academic-domestic",
+      "url": "https://hustvl.github.io/"
+    },
+    "sysu-hcp": {
+      "label": "中山大学 / 人机智能融合实验室",
+      "group": "academic-domestic",
+      "url": "https://cse.sysu.edu.cn/hcp/"
+    },
+    "ustc-ivc": {
+      "label": "中国科学技术大学 / 视觉手语研究组",
+      "group": "academic-domestic",
+      "url": "https://ustc-slr.github.io/"
+    },
+    "dlut-vision": {
+      "label": "大连理工大学 / 计算机视觉",
+      "group": "academic-domestic",
+      "url": "https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm"
+    },
+    "nju-ai-rl": {
+      "label": "南京大学 / LAMDA 强化学习实验室",
+      "group": "academic-domestic",
+      "url": "https://lamda-rl.nju.edu.cn/"
     }
   },
   "people": [
@@ -4212,6 +4447,13 @@
         "baidu": {
           "credit": "在百度参与文心预训练研究，署名 ERNIE 3.0。",
           "url": "https://wuhuanlp.github.io/"
+        },
+        "baidu-research": {
+          "credit": "署名百度的 WMT19 神经机器翻译系统报告。",
+          "url": "https://aclanthology.org/W19-5341/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
         }
       },
       "scholar_url": "https://scholar.google.com/citations?user=9X2ThuAAAAAJ",
@@ -4237,6 +4479,13 @@
         "baidu": {
           "credit": "个人主页公开百度研发管理经历，署名 ERNIE 3.0。",
           "url": "https://haifengwang.net/"
+        },
+        "baidu-research": {
+          "credit": "署名百度的 WMT19 神经机器翻译系统报告。",
+          "url": "https://aclanthology.org/W19-5341/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
         }
       },
       "scholar_url": "https://scholar.google.com/citations?user=jgy4jCAAAAAJ",
@@ -4289,7 +4538,10 @@
         },
         "sensetime": {
           "credit": "个人主页记录在商汤管理计算机视觉研发团队，署名当时的 MMDetection 合作研究。",
-          "url": "https://chenkai.site/"
+          "url": "https://chenkai.site/",
+          "industry_areas": [
+            "computer-vision"
+          ]
         }
       },
       "scholar_url": "https://scholar.google.com/citations?user=eGD0b7IAAAAJ",
@@ -5058,6 +5310,13 @@
         "iflytek": {
           "credit": "中国电子学会报告资料列为科大讯飞研究院院长，介绍讯飞星火在具身智能和语音交互中的应用。",
           "url": "https://www.cie.org.cn/list_42/13406.html"
+        },
+        "iflytek-speech": {
+          "credit": "代表科大讯飞研究院介绍语音交互等相关应用。",
+          "url": "https://www.cie.org.cn/list_42/13406.html",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
         }
       },
       "related_areas": [
@@ -5264,7 +5523,10 @@
         },
         "megvii": {
           "credit": "在旷视研究移动端视觉模型，署名 ShuffleNet。",
-          "url": "https://arxiv.org/abs/1707.01083"
+          "url": "https://arxiv.org/abs/1707.01083",
+          "industry_areas": [
+            "computer-vision"
+          ]
         }
       },
       "leadership": {
@@ -5321,7 +5583,12 @@
       "affiliations": {
         "rednote": {
           "credit": "个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。",
-          "url": "https://whitelok.github.io/"
+          "url": "https://whitelok.github.io/",
+          "industry_areas": [
+            "information-retrieval",
+            "computational-advertising",
+            "recommender-systems"
+          ]
         }
       },
       "leadership": {
@@ -5379,14 +5646,20 @@
       "evidence_url": "https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a",
       "affiliations": {
         "didi": {
-          "credit": "曾任职滴滴 AI Labs，署名滴滴的强化学习调度研究。",
-          "url": "https://pubsonline.informs.org/doi/10.1287/inte.2020.1047"
+          "credit": "署名滴滴 AI Labs 参与的出行需求多图学习预测研究，并参与在线派单与调度研究。",
+          "url": "https://arxiv.org/abs/2011.05602",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
         }
       },
       "leadership": {
         "credit": "曾参与滴滴 AI Labs 的研究领导工作，并署名结合强化学习和组合优化的派单研究。",
         "url": "https://sites.google.com/site/hkustdidilab/home/directors"
-      }
+      },
+      "related_areas": [
+        "graph-learning-and-mining"
+      ]
     },
     {
       "id": "PPL208",
@@ -5404,8 +5677,11 @@
       "evidence_url": "https://arxiv.org/abs/1512.03385",
       "affiliations": {
         "megvii": {
-          "credit": "旷视历史公开资料列为首席科学家、研究院院长。",
-          "url": "https://static.cninfo.com.cn/finalpage/2021-09-30/1211501466.PDF"
+          "credit": "曾任旷视首席科学家，与团队研究轻量目标检测器 ThunderNet。",
+          "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Qin_ThunderNet_Towards_Real-Time_Generic_Object_Detection_on_Mobile_Devices_ICCV_2019_paper.html",
+          "industry_areas": [
+            "computer-vision"
+          ]
         },
         "microsoft": {
           "credit": "在微软亚洲研究院期间署名 ResNet。",
@@ -5441,7 +5717,10 @@
         },
         "jd": {
           "credit": "个人主页记载曾负责京东 AI 研究和多媒体研发。",
-          "url": "https://taomei.me/"
+          "url": "https://taomei.me/",
+          "industry_areas": [
+            "computer-vision"
+          ]
         },
         "microsoft": {
           "credit": "个人主页记录此前在 Microsoft Research 担任资深研究经理，参与多媒体和计算机视觉研究。",
@@ -5852,8 +6131,11 @@
       "evidence_url": "https://arxiv.org/abs/2506.21619",
       "affiliations": {
         "bilibili": {
-          "credit": "署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音模型。",
-          "url": "https://index-tts.github.io/index-tts2.github.io/"
+          "credit": "署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音合成系统。",
+          "url": "https://index-tts.github.io/index-tts2.github.io/",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
         }
       },
       "related_areas": [
@@ -6991,6 +7273,14 @@
         "huawei": {
           "credit": "个人学术主页列有华为诺亚方舟实验室的推荐与广告研究。",
           "url": "https://jiemingzhu.github.io/"
+        },
+        "huawei-noah": {
+          "credit": "公开主页列有华为诺亚方舟实验室的推荐与广告研究。",
+          "url": "https://jiemingzhu.github.io/",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
         }
       },
       "related_areas": [
@@ -7908,6 +8198,13 @@
         "kaldi": {
           "credit": "个人主页列有 Kaldi 工具和语音识别研究。",
           "url": "https://www.danielpovey.com/"
+        },
+        "xiaomi-speech": {
+          "credit": "ICLR 2024 的 Zipformer 语音识别论文列为小米研发团队共同作者。",
+          "url": "https://arxiv.org/pdf/2310.11230",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
         }
       }
     },
@@ -8109,6 +8406,14 @@
         "huawei": {
           "credit": "署名华为诺亚方舟实验室等团队的 DeepFM 研究。",
           "url": "https://ijcai.org/Proceedings/2017/239"
+        },
+        "huawei-noah": {
+          "credit": "署名华为诺亚方舟实验室等团队的 DeepFM 研究。",
+          "url": "https://ijcai.org/Proceedings/2017/239",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
         }
       },
       "related_areas": [
@@ -8133,7 +8438,11 @@
       "affiliations": {
         "alibaba-research": {
           "credit": "在阿里巴巴署名 DIN 与 DIEN 等广告点击预测研究。",
-          "url": "https://arxiv.org/abs/1706.06978"
+          "url": "https://arxiv.org/abs/1706.06978",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
         }
       },
       "related_areas": [
@@ -8292,7 +8601,2996 @@
       "affiliations": {
         "alibaba-research": {
           "credit": "署名阿里巴巴的 CTR 与用户行为建模研究。",
-          "url": "https://arxiv.org/abs/1704.05194"
+          "url": "https://arxiv.org/abs/1704.05194",
+          "industry_areas": [
+            "computational-advertising"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL328",
+      "title": "殷大伟 Dawei Yin",
+      "area": "information-retrieval",
+      "homepage_kind": "personal",
+      "url": "https://www.yindawei.com/",
+      "keywords": [
+        "网页搜索",
+        "相关性",
+        "排序",
+        "推荐"
+      ],
+      "summary": "长期研究大规模搜索排序，参与把预训练语言模型用于百度搜索。主页也记录了他在京东负责推荐工程的经历。",
+      "evidence_label": "Pre-trained Language Model based Ranking in Baidu Search",
+      "evidence_url": "https://arxiv.org/abs/2105.11108",
+      "scholar_url": "https://scholar.google.com/citations?user=GuQ9bpAAAAAJ",
+      "related_areas": [
+        "recommender-systems",
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "baidu-search": {
+          "credit": "个人主页注明担任百度 Search Science 工程高级总监，曾负责京东推荐工程。",
+          "url": "https://www.yindawei.com/",
+          "industry_areas": [
+            "information-retrieval"
+          ]
+        },
+        "jd": {
+          "credit": "个人主页记载曾负责京东推荐工程。",
+          "url": "https://www.yindawei.com/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL329",
+      "title": "邹立新 Lixin Zou",
+      "area": "information-retrieval",
+      "homepage_kind": "personal",
+      "url": "https://www.zoulixin.site/",
+      "keywords": [
+        "网页搜索",
+        "预训练",
+        "神经排序"
+      ],
+      "summary": "以第一作者记录语言模型如何适配百度网页排序。论文可以与其后续对检索和高效语言模型的工作一起读。",
+      "evidence_label": "Pre-trained Language Model based Ranking in Baidu Search",
+      "evidence_url": "https://arxiv.org/abs/2105.11108",
+      "scholar_url": "https://scholar.google.com/citations?user=J8tHYjIAAAAJ",
+      "related_areas": [
+        "natural-language-processing",
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "baidu-search": {
+          "credit": "个人履历注明 2020–2022 年在百度任算法工程师，后任武汉大学教师。",
+          "url": "https://www.zoulixin.site/",
+          "industry_areas": [
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL330",
+      "title": "Shengqiang Zhang",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/185/7946.html",
+      "keywords": [
+        "搜索排序",
+        "语义匹配",
+        "预训练"
+      ],
+      "summary": "参与百度搜索预训练排序研究，论文涵盖相关性模型的训练数据和线上部署。",
+      "evidence_label": "Pre-trained Language Model based Ranking in Baidu Search",
+      "evidence_url": "https://arxiv.org/abs/2105.11108",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "baidu-search": {
+          "credit": "论文署名记录百度搜索相关研究。",
+          "url": "https://arxiv.org/pdf/2105.11108",
+          "industry_areas": [
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL331",
+      "title": "Ruidong Han",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp1.uni-trier.de/pid/225/2691.html",
+      "keywords": [
+        "外卖推荐",
+        "生成式排序",
+        "Scaling Law"
+      ],
+      "summary": "作为 MTGR 第一作者，介绍生成式推荐在美团外卖首页的排序建模和工业落地。",
+      "evidence_label": "MTGR: Industrial-Scale Generative Recommendation Framework in Meituan",
+      "evidence_url": "https://arxiv.org/abs/2505.18654",
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "美团外卖推荐团队署名论文，技术博客说明业务场景。",
+          "url": "https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL332",
+      "title": "Shangyu Chen",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://csyhhu.github.io/",
+      "keywords": [
+        "推荐排序",
+        "迁移学习",
+        "生成式推荐"
+      ],
+      "summary": "参与美团外卖首页的 MTGR 研究，个人主页还记录了在淘宝搜索排序团队的经历。",
+      "evidence_label": "MTGR: Industrial-Scale Generative Recommendation Framework in Meituan",
+      "evidence_url": "https://arxiv.org/abs/2505.18654",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "个人履历注明曾任美团外卖首页推荐和淘宝搜索排序算法工程师。",
+          "url": "https://csyhhu.github.io/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL333",
+      "title": "Yulong Gu",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://guyulongcs.github.io/",
+      "keywords": [
+        "推荐排序",
+        "多目标优化",
+        "自注意力"
+      ],
+      "summary": "参与京东大规模电商推荐中的多目标 Transformer 排序研究，可结合论文看如何共享行为序列信息。",
+      "evidence_label": "Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems",
+      "evidence_url": "https://doi.org/10.1145/3340531.3412697",
+      "scholar_url": "https://scholar.google.com/citations?user=_p_9y7wAAAAJ",
+      "related_areas": [
+        "computational-advertising"
+      ],
+      "affiliations": {
+        "jd": {
+          "credit": "个人履历注明 2017–2020 年在京东数据科学实验室从事电商推荐。",
+          "url": "https://guyulongcs.github.io/bio/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL334",
+      "title": "Sulong Xu",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/267/9561.html",
+      "keywords": [
+        "电商推荐",
+        "推荐新颖性",
+        "搜索平台"
+      ],
+      "summary": "参与京东电商惊喜推荐框架的研究，从业务实践看用户熟悉的商品兴趣如何与推荐探索结合。",
+      "evidence_label": "An Industrial Framework for Personalized Serendipitous Recommendation in E-commerce",
+      "evidence_url": "https://dblp.org/rec/conf/recsys/WangZDHQZMDX23.html",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "jd": {
+          "credit": "AI Magazine 论文作者简介记载曾负责京东搜索推荐平台。",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL335",
+      "title": "胡斌斌 Binbin Hu",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://librahu.github.io/",
+      "keywords": [
+        "交易风控",
+        "动态图",
+        "反欺诈"
+      ],
+      "summary": "研究图机器学习在大规模风控中的用法，这篇论文从带属性的动态图中识别异常交易。",
+      "evidence_label": "Unsupervised Fraud Transaction Detection on Dynamic Attributed Networks",
+      "evidence_url": "https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf",
+      "scholar_url": "https://scholar.google.com/citations?user=a70Jt9oAAAAJ",
+      "related_areas": [
+        "recommender-systems",
+        "computational-advertising"
+      ],
+      "affiliations": {
+        "ant-graph": {
+          "credit": "个人主页注明自 2019 年起在蚂蚁集团开展图机器学习研究。",
+          "url": "https://librahu.github.io/",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL336",
+      "title": "Ziqi Liu",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://sites.google.com/site/ziqilau/ziqi-liu",
+      "keywords": [
+        "图神经网络",
+        "支付宝",
+        "恶意账号检测"
+      ],
+      "summary": "以第一作者研究如何用异构关系建模支付宝恶意账号，还参与了工业图学习和分布式机器学习工作。",
+      "evidence_label": "Heterogeneous Graph Neural Networks for Malicious Account Detection",
+      "evidence_url": "https://arxiv.org/abs/2002.12307",
+      "scholar_url": "https://scholar.google.com/citations?user=4NYzqlcAAAAJ",
+      "affiliations": {
+        "ant-graph": {
+          "credit": "个人主页注明自 2017 年起在蚂蚁集团工作，主页列出 CIKM 论文。",
+          "url": "https://sites.google.com/site/ziqilau/ziqi-liu",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL337",
+      "title": "Xiao Ma",
+      "area": "computational-advertising",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/35/573-28.html",
+      "keywords": [
+        "广告转化率",
+        "ESMM",
+        "多任务学习"
+      ],
+      "summary": "以第一作者提出 ESMM，把点击和点击后转化联合起来建模，讨论点击样本选择偏差和转化样本稀疏。",
+      "evidence_label": "Entire Space Multi-Task Model",
+      "evidence_url": "https://arxiv.org/abs/1804.07931",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "alibaba-research": {
+          "credit": "SIGIR 论文署名单位为阿里巴巴。",
+          "url": "https://arxiv.org/pdf/1804.07931",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL338",
+      "title": "Han Zhu",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/02/1555-1.html",
+      "keywords": [
+        "树索引",
+        "候选召回",
+        "淘宝推荐"
+      ],
+      "summary": "作为 TDM 第一作者研究树结构如何缩小候选集合，使深度兴趣模型能用于大规模召回。",
+      "evidence_label": "Learning Tree-based Deep Model for Recommender Systems",
+      "evidence_url": "https://arxiv.org/abs/1801.02294",
+      "scholar_url": "https://scholar.google.com/citations?user=kAT8BcIAAAAJ",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "alibaba-research": {
+          "credit": "KDD 论文署名单位为阿里巴巴，研究使用淘宝推荐数据。",
+          "url": "https://arxiv.org/pdf/1801.02294",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL339",
+      "title": "Daiting Shi",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/293/8193.html",
+      "keywords": [
+        "网页检索",
+        "语义相关性",
+        "学习排序"
+      ],
+      "summary": "参与将预训练模型引入百度搜索排序的研究，用于理解查询与网页的语义相关性。",
+      "evidence_label": "Pre-trained Language Model based Ranking in Baidu Search",
+      "evidence_url": "https://arxiv.org/abs/2105.11108",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "baidu-search": {
+          "credit": "KDD 论文署名记录百度搜索相关研究。",
+          "url": "https://arxiv.org/pdf/2105.11108",
+          "industry_areas": [
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL340",
+      "title": "Jiongnan Liu",
+      "area": "information-retrieval",
+      "homepage_kind": "personal",
+      "url": "https://rucliujn.github.io/",
+      "keywords": [
+        "电商检索",
+        "检索数据集",
+        "个性化搜索"
+      ],
+      "summary": "以第一作者发布 JDsearch，把真实查询和不同类型的用户交互纳入个性化商品搜索评测。",
+      "evidence_label": "JDsearch: A Personalized Product Search Dataset with Real Queries and Full Interactions",
+      "evidence_url": "https://arxiv.org/abs/2305.14810",
+      "scholar_url": "https://scholar.google.com/citations?user=9El3sbQAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "jd": {
+          "credit": "个人履历记录 2022–2023 年在京东研究实习，附源项目和 SIGIR 论文。",
+          "url": "https://rucliujn.github.io/",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL341",
+      "title": "Zhuoye Ding",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/14/7676.html",
+      "keywords": [
+        "电商推荐",
+        "排序",
+        "推荐平台"
+      ],
+      "summary": "参与京东面向多个目标的 Transformer 排序建模，亦发表过电商商品文案和推荐探索的研究。",
+      "evidence_label": "Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems",
+      "evidence_url": "https://doi.org/10.1145/3340531.3412697",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "jd": {
+          "credit": "AI Magazine 论文作者简介记载负责京东推荐平台。",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL342",
+      "title": "Qi Pi",
+      "area": "computational-advertising",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/167/0263.html",
+      "keywords": [
+        "点击率",
+        "长期行为序列",
+        "兴趣建模"
+      ],
+      "summary": "作为第一作者研究如何从很长的历史行为序列中建模用户兴趣，可与后续的 SIM 一起看。",
+      "evidence_label": "Practice on Long Sequential User Behavior Modeling for Click-Through Rate Prediction",
+      "evidence_url": "https://arxiv.org/abs/1905.09248",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "alibaba-research": {
+          "credit": "KDD 论文署名单位为阿里巴巴，论文记录电商广告生产实践。",
+          "url": "https://arxiv.org/pdf/1905.09248",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL343",
+      "title": "Xiaoqiang Zhu",
+      "area": "computational-advertising",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/118/5116.html",
+      "keywords": [
+        "广告点击率",
+        "用户兴趣",
+        "长序列"
+      ],
+      "summary": "参与阿里展示广告的 DIN 和 SIM，SIM 先从历史行为里筛选与候选广告相关的记录，再估计点击率。",
+      "evidence_label": "Search-based User Interest Modeling with Lifelong Sequential Behavior Data for Click-Through Rate Prediction",
+      "evidence_url": "https://arxiv.org/abs/2006.05639",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "alibaba-research": {
+          "credit": "CIKM 论文署名单位为阿里巴巴。",
+          "url": "https://arxiv.org/pdf/2006.05639",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL344",
+      "title": "Chaochao Chen",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://sites.google.com/site/ccchomepage/",
+      "keywords": [
+        "图学习",
+        "反欺诈",
+        "联邦学习"
+      ],
+      "summary": "参与设计用于支付宝恶意账号检测的异构图模型，把设备、账号等多种关系纳入风险表示。",
+      "evidence_label": "Heterogeneous Graph Neural Networks for Malicious Account Detection",
+      "evidence_url": "https://arxiv.org/abs/2002.12307",
+      "scholar_url": "https://scholar.google.com/citations?user=qZTMyzwAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "ant-graph": {
+          "credit": "论文署名记录蚂蚁金服经历，后任浙江大学教师。",
+          "url": "https://arxiv.org/pdf/2002.12307",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL345",
+      "title": "Xiang Li",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/40/1491-67.html",
+      "keywords": [
+        "搜索推荐联合建模",
+        "外卖推荐",
+        "排序"
+      ],
+      "summary": "参与美团搜索与推荐的联合建模，也参与外卖首页的生成式推荐框架研究。",
+      "evidence_label": "Unified Dual-Intent Translation for Joint Modeling of Search and Recommendation",
+      "evidence_url": "https://arxiv.org/abs/2407.00912",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "美团官方 KDD 论文解读列其为美团作者。",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL346",
+      "title": "Wei Lin",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/99/2649-22.html",
+      "keywords": [
+        "推荐平台",
+        "因果学习",
+        "营销优化"
+      ],
+      "summary": "参与美团推荐与营销研究，覆盖工业生成式排序和把因果建模用于营销决策的两类工作。",
+      "evidence_label": "Decision Focused Causal Learning for Direct Counterfactual Marketing Optimization",
+      "evidence_url": "https://arxiv.org/abs/2407.13664",
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "美团官方 KDD 论文解读列其为美团作者。",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL347",
+      "title": "Bin Yin",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/00/9196-4.html",
+      "keywords": [
+        "生成式推荐",
+        "交易转化",
+        "工业排序"
+      ],
+      "summary": "参与美团 MTGR，研究将外卖推荐行为序列和排序目标放进一套生成式框架。",
+      "evidence_label": "MTGR: Industrial-Scale Generative Recommendation Framework in Meituan",
+      "evidence_url": "https://arxiv.org/abs/2505.18654",
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "CIKM 论文署名单位为美团。",
+          "url": "https://arxiv.org/pdf/2505.18654",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL348",
+      "title": "Hao Zhou",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/63/778-16.html",
+      "keywords": [
+        "因果推断",
+        "营销补贴",
+        "增长实验"
+      ],
+      "summary": "研究如何让用户触达或补贴的效果模型直接服务于预算分配，也发表过在线实验的方差缩减方法。",
+      "evidence_label": "STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments",
+      "evidence_url": "https://arxiv.org/abs/2407.16337",
+      "affiliations": {
+        "meituan-search-recsys": {
+          "credit": "美团官方 KDD 论文解读列为美团共同第一作者。",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL349",
+      "title": "邹燕燕 Yanyan Zou",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://yanyan.page/",
+      "keywords": [
+        "电商文案生成",
+        "推荐",
+        "自然语言处理"
+      ],
+      "summary": "参与京东商品文案生成系统，论文同时记录了推荐文案和直播写作辅助两类应用。",
+      "evidence_label": "Automatic product copywriting for e-commerce",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "jd": {
+          "credit": "AI Magazine 作者简介记载在京东推荐平台任应用科学家，后任中科院信工所高级工程师。",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084",
+          "industry_areas": [
+            "natural-language-processing",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL350",
+      "title": "吴世康 Shikang Wu",
+      "area": "information-retrieval",
+      "homepage_kind": "personal",
+      "url": "https://shikangwu.github.io/",
+      "keywords": [
+        "抖音搜索",
+        "统一召回与排序",
+        "稀疏激活",
+        "工业推荐"
+      ],
+      "summary": "在抖音搜索负责搜索排序和大规模模型。与合作者提出 MSN，用外部记忆和稀疏激活扩充模型容量，控制在线推理开销。",
+      "evidence_label": "MSN：Memory-based Sparse Activation Scaling",
+      "evidence_url": "https://arxiv.org/abs/2602.07526",
+      "scholar_url": "https://scholar.google.com/citations?user=RfZaFMcAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "bytedance-recsys": {
+          "credit": "个人主页列为抖音搜索排序技术负责人。",
+          "url": "https://shikangwu.github.io/",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL351",
+      "title": "牟善磊 Shanlei Mu",
+      "area": "information-retrieval",
+      "homepage_kind": "personal",
+      "url": "https://shanleimu.github.io/",
+      "keywords": [
+        "抖音搜索",
+        "推荐排序",
+        "多场景学习",
+        "RecBole"
+      ],
+      "summary": "在抖音搜索做生成式检索和推荐大模型。与合作者用 Token 化统一多个推荐场景与目标，并参与开源推荐实验框架 RecBole。",
+      "evidence_label": "MDL：A Unified Multi-Distribution Learner",
+      "evidence_url": "https://arxiv.org/abs/2602.07520",
+      "scholar_url": "https://scholar.google.com/citations?user=KZMCwdgAAAAJ",
+      "related_areas": [
+        "recommender-systems",
+        "computational-advertising"
+      ],
+      "affiliations": {
+        "bytedance-recsys": {
+          "credit": "个人主页列为抖音搜索工程师，参与 MDL 多场景学习研究。",
+          "url": "https://shanleimu.github.io/",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems"
+          ]
+        },
+        "alibaba-research": {
+          "credit": "个人主页记载曾在阿里妈妈做广告算法。",
+          "url": "https://shanleimu.github.io/",
+          "industry_areas": [
+            "computational-advertising"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL352",
+      "title": "Zhuoran Liu",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/137/6081-4.html",
+      "keywords": [
+        "Monolith",
+        "在线训练",
+        "特征嵌入",
+        "推荐基础设施"
+      ],
+      "summary": "担任 Monolith 论文第一作者。系统用支持淘汰的无冲突嵌入表存储动态稀疏特征，并持续把在线用户行为用于模型训练。",
+      "evidence_label": "Monolith：Real Time Recommendation System",
+      "evidence_url": "https://arxiv.org/abs/2209.07663",
+      "affiliations": {
+        "bytedance-recsys": {
+          "credit": "Monolith 论文署名字节跳动，框架用于 BytePlus Recommend。",
+          "url": "https://arxiv.org/html/2209.07663",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL353",
+      "title": "Zhifang Fan",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/125/6586.html",
+      "keywords": [
+        "RankMixer",
+        "精排",
+        "Token 混合",
+        "推荐模型扩展"
+      ],
+      "summary": "与合作者把工业推荐中的异构特征组织为 Token，通过混合和逐 Token 变换提高排序模型容量，并评估线上推理成本。",
+      "evidence_label": "RankMixer：Scaling Up Ranking Models in Industrial Recommenders",
+      "evidence_url": "https://arxiv.org/abs/2507.15551",
+      "affiliations": {
+        "bytedance-recsys": {
+          "credit": "RankMixer 论文以字节跳动署名，列为共同贡献作者。",
+          "url": "https://arxiv.org/html/2507.15551v1",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL354",
+      "title": "Hongyan Tang",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/72/6851.html",
+      "keywords": [
+        "腾讯视频",
+        "多任务学习",
+        "PLE",
+        "负迁移"
+      ],
+      "summary": "担任 PLE 论文第一作者。模型把任务专用专家和共享专家分层组织，缓解内容推荐中播放次数、观看时长等目标相互牵制的问题。",
+      "evidence_label": "PLE：Progressive Layered Extraction",
+      "evidence_url": "https://doi.org/10.1145/3383313.3412236",
+      "affiliations": {
+        "tencent-pcg": {
+          "credit": "ACM RecSys 作者简介列为腾讯平台与内容事业群（PCG），论文在腾讯视频推荐验证。",
+          "url": "https://recsys.acm.org/recsys20/session-4/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL355",
+      "title": "Junwei Pan",
+      "area": "computational-advertising",
+      "homepage_kind": "personal",
+      "url": "https://junwei-pan.github.io/",
+      "keywords": [
+        "腾讯广告",
+        "点击率预测",
+        "表征坍缩",
+        "生成式推荐"
+      ],
+      "summary": "研究大规模广告排序和推荐。与合作者分析共享特征嵌入造成的表征坍缩和任务耦合，并用能保留更多特征信息的模型做工业广告实验。",
+      "evidence_label": "Ads Recommendation in a Collapsed and Entangled World",
+      "evidence_url": "https://arxiv.org/abs/2403.00793",
+      "scholar_url": "https://scholar.google.com/citations?user=sUaBkFkAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "tencent-ads": {
+          "credit": "个人主页列为腾讯研究科学家，研究计算广告与推荐系统。",
+          "url": "https://junwei-pan.github.io/",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL356",
+      "title": "Xiaoxue Zang",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/202/7370.html",
+      "keywords": [
+        "KuaiSAR",
+        "短视频搜索",
+        "搜索推荐协同",
+        "数据集"
+      ],
+      "summary": "与合作者发布 KuaiSAR，把搜索与信息流推荐的行为记录纳入同一数据集，用于研究搜索和推荐之间的切换及兴趣迁移。",
+      "evidence_label": "KuaiSAR：A Unified Search and Recommendation Dataset",
+      "evidence_url": "https://arxiv.org/abs/2306.07705",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "kuaishou-recsys": {
+          "credit": "KuaiSAR 发表时署名快手，数据来自快手 App。",
+          "url": "https://arxiv.org/html/2306.07705",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL357",
+      "title": "Chi Liu",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/36/1312-3.html",
+      "keywords": [
+        "快手短视频",
+        "KuaiFormer",
+        "序列召回",
+        "多兴趣建模"
+      ],
+      "summary": "担任 KuaiFormer 论文第一作者。模型用 Transformer 预测用户下一步行为，把近期兴趣和多种长期兴趣用于短视频候选召回。",
+      "evidence_label": "KuaiFormer：Transformer-Based Retrieval at Kuaishou",
+      "evidence_url": "https://arxiv.org/abs/2411.10057",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "kuaishou-recsys": {
+          "credit": "KuaiFormer 论文署名快手，报告在快手短视频推荐部署。",
+          "url": "https://arxiv.org/html/2411.10057v1",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL358",
+      "title": "Yinqi Zhang",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/74/2371.html",
+      "keywords": [
+        "小红书",
+        "OneModel",
+        "跨场景排序",
+        "长序列"
+      ],
+      "summary": "担任 OneModel 论文第一作者。该模型联合使用小红书内容推荐、广告和商家服务的用户行为，在共享的跨场景模型上做多目标排序。",
+      "evidence_label": "OneModel：A Unified Foundation for Platform-Scale Multi-Scenario Ranking",
+      "evidence_url": "https://arxiv.org/abs/2608.18606",
+      "related_areas": [
+        "computational-advertising"
+      ],
+      "affiliations": {
+        "rednote": {
+          "credit": "OneModel 论文列为小红书算法团队。",
+          "url": "https://arxiv.org/html/2608.18606v1",
+          "industry_areas": [
+            "recommender-systems",
+            "computational-advertising"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL359",
+      "title": "Yao Hu",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/41/8206-2.html",
+      "keywords": [
+        "小红书搜索",
+        "查询理解",
+        "多任务学习",
+        "广告与推荐"
+      ],
+      "summary": "参与小红书搜索和跨场景排序研究。QP-OneModel 用一个生成式模型统一多项查询理解任务，在多任务间复用查询表示，减少独立模型的维护成本。",
+      "evidence_label": "QP-OneModel：Multi-Task Query Understanding in Xiaohongshu Search",
+      "evidence_url": "https://arxiv.org/abs/2602.09901",
+      "related_areas": [
+        "recommender-systems",
+        "computational-advertising"
+      ],
+      "affiliations": {
+        "rednote": {
+          "credit": "QP-OneModel 署名小红书，OneModel 技术报告另列为团队负责人。",
+          "url": "https://arxiv.org/html/2608.18606v1",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems",
+            "computational-advertising"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL360",
+      "title": "Chuanjiang Luo",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/64/1835.html",
+      "keywords": [
+        "网易云音乐",
+        "多模态音乐推荐",
+        "残差量化",
+        "偏好建模"
+      ],
+      "summary": "参与网易云音乐的音乐推荐研究。与合作者用渐进式残差量化为音乐建立语义编码，并结合多模态信号建模听歌偏好。",
+      "evidence_label": "Progressive Semantic Residual Quantization for Multimodal-Joint Interest Modeling in Music Recommendation",
+      "evidence_url": "https://arxiv.org/abs/2508.20359",
+      "affiliations": {
+        "netease-cloud-music": {
+          "credit": "论文作者署名网易云音乐。",
+          "url": "https://arxiv.org/html/2508.20359v1",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL361",
+      "title": "Jie Jiang",
+      "area": "computational-advertising",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/32/7018-15.html",
+      "keywords": [
+        "腾讯广告",
+        "广告预训练",
+        "跨场景迁移",
+        "LFM4Ads"
+      ],
+      "summary": "参与腾讯广告大模型 LFM4Ads。把预训练得到的用户、广告及两者交互表征迁移到下游模型，在朋友圈和视频号等场景部署。",
+      "evidence_label": "LFM4Ads：Large Foundation Model for Ads Recommendation",
+      "evidence_url": "https://arxiv.org/abs/2508.14948",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "tencent-ads": {
+          "credit": "LFM4Ads 最新公开版本以腾讯署名，列为共同贡献作者。",
+          "url": "https://arxiv.org/html/2508.14948",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL362",
+      "title": "Ke Mei",
+      "area": "information-retrieval",
+      "homepage_kind": "developer",
+      "url": "https://github.com/Raykoooo",
+      "keywords": [
+        "微信视觉",
+        "多模态检索",
+        "嵌入学习",
+        "相关性"
+      ],
+      "summary": "负责微信 WeMM-Embedding 项目。与合作者将文本、图像和视频映射到可比较的表示，用两阶段训练同时覆盖跨模态对齐和细粒度检索。",
+      "evidence_label": "WeMM-Embedding：WeChat Multi-Modal Embedding",
+      "evidence_url": "https://arxiv.org/abs/2608.24053",
+      "related_areas": [
+        "computer-vision"
+      ],
+      "affiliations": {
+        "wechat-vision": {
+          "credit": "微信视觉项目主页列为核心贡献者和项目负责人。",
+          "url": "https://tencent.github.io/WeMM-Embedding/",
+          "industry_areas": [
+            "information-retrieval",
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL363",
+      "title": "刘展宇 Zhanyu Liu",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://zhyliu00.github.io/",
+      "keywords": [
+        "快手推荐",
+        "OneRec-Think",
+        "生成式推荐",
+        "偏好推理"
+      ],
+      "summary": "在快手 OneRec 团队实习期间参与生成式推荐研究。OneRec-Think 把推荐和可读的文本推理放进同一个模型，并用提前推理方案支持线上服务。",
+      "evidence_label": "OneRec-Think：In-Text Reasoning for Generative Recommendation",
+      "evidence_url": "https://aclanthology.org/2026.acl-long.123/",
+      "scholar_url": "https://scholar.google.com/citations?user=VAnWz0IAAAAJ",
+      "affiliations": {
+        "kuaishou-recsys": {
+          "credit": "个人主页列为快手 OneRec 团队算法实习，论文列为共同第一作者。",
+          "url": "https://zhyliu00.github.io/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL364",
+      "title": "Ruiming Tang",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/24/10003.html",
+      "keywords": [
+        "快手推荐",
+        "生成式排序",
+        "OneRec-V2",
+        "强化学习"
+      ],
+      "summary": "参与快手推荐系统研究。OneRec-V2 将推荐作为端到端生成任务，研究如何扩展模型并用强化学习进行偏好对齐。",
+      "evidence_label": "OneRec-V2 Technical Report",
+      "evidence_url": "https://arxiv.org/abs/2508.20900",
+      "scholar_url": "https://scholar.google.com/citations?user=vXbEJfQAAAAJ",
+      "affiliations": {
+        "kuaishou-recsys": {
+          "credit": "搜推研讨会公开议程列为快手高级总监。",
+          "url": "https://shopify.github.io/gensr/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        },
+        "huawei-noah": {
+          "credit": "署名华为诺亚方舟实验室等团队的 DeepFM，研究 CTR 预测和特征交互。",
+          "url": "https://ijcai.org/Proceedings/2017/239",
+          "industry_areas": [
+            "computational-advertising",
+            "recommender-systems"
+          ]
+        }
+      },
+      "related_areas": [
+        "computational-advertising"
+      ]
+    },
+    {
+      "id": "PPL365",
+      "title": "Shaosheng Cao",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/169/1773.html",
+      "keywords": [
+        "小红书搜索",
+        "查询理解",
+        "语义排序",
+        "检索相关性"
+      ],
+      "summary": "参与小红书生成式查询理解和排序。与合作者用强化学习训练排序模型，直接优化排序相关性并利用搜索场景的反馈验证效果。",
+      "evidence_label": "Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search",
+      "evidence_url": "https://arxiv.org/abs/2512.00968",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "rednote": {
+          "credit": "论文署名小红书搜索相关研究。",
+          "url": "https://arxiv.org/html/2512.00968",
+          "industry_areas": [
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL366",
+      "title": "梁家浩 Jiahao Liang",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://jh-aliang.github.io/",
+      "keywords": [
+        "推荐算法",
+        "多场景排序",
+        "知识图谱",
+        "分布外泛化"
+      ],
+      "summary": "在小红书推荐算法团队实习期间参与 OneModel，也研究推荐图谱分布变化下的表征泛化。",
+      "evidence_label": "C-HyPOD：Causal Hyperbolic Representation Learning for Graph Out-of-Distribution Recommendation",
+      "evidence_url": "https://doi.org/10.1145/3774904.3792553",
+      "scholar_url": "https://scholar.google.com/citations?user=0jPs70wAAAAJ",
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "affiliations": {
+        "rednote": {
+          "credit": "个人主页公开记录在小红书推荐算法团队的实习和 OneModel 署名。",
+          "url": "https://jh-aliang.github.io/",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL367",
+      "title": "Da Guo",
+      "area": "recommender-systems",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/08/4955.html",
+      "keywords": [
+        "网易云音乐",
+        "Melo",
+        "音乐推荐",
+        "工具编排"
+      ],
+      "summary": "参与网易云音乐推荐代理 Melo 的研究。系统组合音乐目录、检索和用户偏好工具，在工具链失效时根据具体错误放宽或修改请求后重试。",
+      "evidence_label": "Melo：A Production LLM-Powered Music Recommendation Agent",
+      "evidence_url": "https://arxiv.org/abs/2607.23718",
+      "affiliations": {
+        "netease-cloud-music": {
+          "credit": "Melo 论文署名网易云音乐。",
+          "url": "https://arxiv.org/html/2607.23718v1",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL368",
+      "title": "HevLfreis",
+      "area": "information-retrieval",
+      "homepage_kind": "developer",
+      "url": "https://github.com/HevLfreis",
+      "keywords": [
+        "哔哩哔哩",
+        "搜推召回",
+        "多通道检索",
+        "近邻索引"
+      ],
+      "summary": "是哔哩哔哩技术团队召回系统文章的联名作者。文章介绍站内搜索和推荐的多通道召回工程，涉及文本召回、向量索引及在线更新。",
+      "evidence_label": "B 站搜推大规模召回系统工程实践",
+      "evidence_url": "https://www.bilibili.com/opus/1019556520899117064",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "bilibili-recsys": {
+          "credit": "哔哩哔哩技术发布全文，按文章公开署名收录。",
+          "url": "https://www.bilibili.com/opus/1019556520899117064",
+          "industry_areas": [
+            "information-retrieval",
+            "recommender-systems"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL369",
+      "title": "秦志伟 Zhiwei (Tony) Qin",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://tonyzqin.wordpress.com/research/",
+      "keywords": [
+        "滴滴",
+        "强化学习",
+        "资源分配",
+        "出行推荐与调度"
+      ],
+      "summary": "研究供需平台上的强化学习和资源分配。领衔发表滴滴派单研究，用历史订单估计状态价值，在司机与乘客匹配时兼顾当前收益和后续接单机会。",
+      "evidence_label": "Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning",
+      "evidence_url": "https://doi.org/10.1287/inte.2020.1047",
+      "scholar_url": "https://scholar.google.com/citations?user=ihrsE0sAAAAJ",
+      "affiliations": {
+        "didi": {
+          "credit": "论文发表时署名 DiDi Labs，并担任通讯作者。",
+          "url": "https://pubsonline.informs.org/doi/10.1287/inte.2020.1047",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL370",
+      "title": "Zeming Li",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://www.zemingli.com/",
+      "keywords": [
+        "目标检测",
+        "两阶段检测",
+        "实例分割"
+      ],
+      "summary": "曾负责旷视基础检测团队。Light-Head R-CNN 减少了两阶段检测器在逐候选区域处理上的开销，可和 Faster R-CNN 一起对照。",
+      "evidence_label": "Light-Head R-CNN",
+      "evidence_url": "https://arxiv.org/abs/1711.07264",
+      "affiliations": {
+        "megvii": {
+          "credit": "个人履历列出曾任旷视研究院基础检测团队负责人。",
+          "url": "https://www.zemingli.com/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL371",
+      "title": "Zheng Ge",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://joker316701882.github.io/",
+      "keywords": [
+        "目标检测",
+        "YOLO",
+        "标签分配",
+        "自动驾驶感知"
+      ],
+      "summary": "YOLOX 第一作者。论文把无锚框检测、解耦检测头和 SimOTA 标签分配放到同一条工程可复现的基线上。",
+      "evidence_label": "YOLOX",
+      "evidence_url": "https://arxiv.org/abs/2107.08430",
+      "affiliations": {
+        "megvii": {
+          "credit": "个人主页列出旷视经历及 YOLOX 团队工作。",
+          "url": "https://joker316701882.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL372",
+      "title": "王云鹤 Yunhe Wang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://www.wangyunhe.site/",
+      "keywords": [
+        "轻量网络",
+        "模型压缩",
+        "端侧视觉"
+      ],
+      "summary": "研究手机等端侧环境下的视觉模型效率。AdderNet 用 L1 距离替换传统卷积中的乘加相关运算，比较这类算子对训练和推理的影响。",
+      "evidence_label": "AdderNet",
+      "evidence_url": "https://arxiv.org/abs/1912.13200",
+      "scholar_url": "https://scholar.google.com/citations?user=isizOkYAAAAJ",
+      "affiliations": {
+        "huawei-noah": {
+          "credit": "个人主页列出华为应用 AI 实验室和诺亚方舟实验室经历。",
+          "url": "https://www.wangyunhe.site/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL373",
+      "title": "Kai Han",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://iamhankai.github.io/",
+      "keywords": [
+        "轻量网络",
+        "模型压缩",
+        "知识蒸馏"
+      ],
+      "summary": "GhostNet 第一作者。适合从特征图之间的冗余出发，理解轻量网络结构设计与延迟、算力之间的关系。",
+      "evidence_label": "GhostNet",
+      "evidence_url": "https://arxiv.org/abs/1911.11907",
+      "affiliations": {
+        "huawei-noah": {
+          "credit": "GhostNet 论文首页载有华为诺亚方舟实验室署名。",
+          "url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Han_GhostNet_More_Features_From_Cheap_Operations_CVPR_2020_paper.pdf",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL374",
+      "title": "田奇 Qi Tian",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://www.qitian1987.com/index.html",
+      "keywords": [
+        "计算机视觉",
+        "图像检索",
+        "轻量网络"
+      ],
+      "summary": "长期研究图像检索和计算机视觉。参与 GhostNet，可从特征构造与重复计算的角度理解轻量网络。",
+      "evidence_label": "GhostNet",
+      "evidence_url": "https://arxiv.org/abs/1911.11907",
+      "scholar_url": "https://scholar.google.com/citations?user=61b6eYkAAAAJ",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "huawei-noah": {
+          "credit": "个人主页列出华为消费者业务和华为诺亚方舟实验室经历。",
+          "url": "https://www.qitian1987.com/index.html",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL375",
+      "title": "王井东 Jingdong Wang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://jingdongwang2017.github.io/",
+      "keywords": [
+        "语义分割",
+        "姿态估计",
+        "高分辨率特征"
+      ],
+      "summary": "曾任百度计算机视觉首席科学家。HRNet 通过并行的多分辨率分支和反复融合保留高分辨率特征，可用于姿态估计和语义分割。",
+      "evidence_label": "Deep High-Resolution Representation Learning for Visual Recognition",
+      "evidence_url": "https://arxiv.org/abs/1908.07919",
+      "scholar_url": "https://scholar.google.com/citations?user=z5SPCmgAAAAJ",
+      "affiliations": {
+        "baidu-research": {
+          "credit": "个人履历列出曾任百度计算机视觉首席科学家。",
+          "url": "https://jingdongwang2017.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL376",
+      "title": "孟凡东 Fandong Meng",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://fandongmeng.github.io/",
+      "keywords": [
+        "机器翻译",
+        "神经机器翻译",
+        "跨语言生成"
+      ],
+      "summary": "微信机器翻译研究者。WMT21 的系统论文披露了微信翻译参加多语言方向评测的系统设计与实验设置。",
+      "evidence_label": "WeChat Neural Machine Translation Systems for WMT21",
+      "evidence_url": "https://aclanthology.org/2021.wmt-1.23/",
+      "scholar_url": "https://scholar.google.com/citations?user=sA8U4S0AAAAJ",
+      "affiliations": {
+        "wechat-ai": {
+          "credit": "个人主页列出腾讯微信首席研究员及团队负责人经历。",
+          "url": "https://fandongmeng.github.io/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL377",
+      "title": "涂兆鹏 Zhaopeng Tu",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://tuzhaopeng.github.io/",
+      "keywords": [
+        "神经机器翻译",
+        "注意力",
+        "数字人"
+      ],
+      "summary": "早期机器翻译工作用覆盖向量记录已处理的源词，帮助减轻漏译和重复翻译。其主页也列出在腾讯混元负责数字人算法的经历。",
+      "evidence_label": "Modeling Coverage for Neural Machine Translation",
+      "evidence_url": "https://aclanthology.org/P16-1008/",
+      "affiliations": {
+        "tencent-ai-lab": {
+          "credit": "署名腾讯 AI Lab 的 WMT20 对话机器翻译系统。",
+          "url": "https://aclanthology.org/2020.wmt-1.60/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL378",
+      "title": "俞栋 Dong Yu",
+      "area": "speech-and-audio",
+      "homepage_kind": "personal",
+      "url": "https://dongyu888.github.io/",
+      "keywords": [
+        "自动语音识别",
+        "语音分离",
+        "排列不变训练"
+      ],
+      "summary": "研究多人混叠语音识别。排列不变训练在损失计算中处理说话人输出顺序，适合入门单通道语音分离。",
+      "evidence_label": "Recognizing Multi-Talker Speech With Permutation Invariant Training",
+      "evidence_url": "https://arxiv.org/abs/1704.01985",
+      "affiliations": {
+        "tencent-ai-lab": {
+          "credit": "个人主页列出腾讯 AI Lab 杰出科学家及副总经理的历史经历。",
+          "url": "https://dongyu888.github.io/",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL379",
+      "title": "Zhifu Gao",
+      "area": "speech-and-audio",
+      "homepage_kind": "developer",
+      "url": "https://github.com/LauraGPT",
+      "keywords": [
+        "语音识别",
+        "端到端 ASR",
+        "开源工具"
+      ],
+      "summary": "FunASR 第一作者。该工具把识别、语音活动检测及文本后处理纳入可运行的流程，便于复现实验和部署。",
+      "evidence_label": "FunASR",
+      "evidence_url": "https://arxiv.org/abs/2305.11013",
+      "affiliations": {
+        "alibaba-damo": {
+          "credit": "Interspeech 论文首页列出阿里巴巴达摩院署名。",
+          "url": "https://www.isca-archive.org/interspeech_2023/gao23g_interspeech.pdf",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL380",
+      "title": "杜俊 Jun Du",
+      "area": "speech-and-audio",
+      "homepage_kind": "institution",
+      "url": "https://faculty.ustc.edu.cn/dujun/zh_CN/index.htm",
+      "keywords": [
+        "远场语音",
+        "语音增强",
+        "阵列信号处理"
+      ],
+      "summary": "与科大讯飞团队参与 CHiME-5 远场语音挑战，适合了解真实家庭噪声下的多麦克风语音识别。",
+      "evidence_label": "The USTC-iFlytek Systems for CHiME-5 Challenge",
+      "evidence_url": "https://www.isca-archive.org/chime_2018/du18_chime.html",
+      "affiliations": {
+        "iflytek-speech": {
+          "credit": "论文记录中科大与科大讯飞联合参赛。",
+          "url": "https://www.isca-archive.org/chime_2018/du18_chime.html",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL381",
+      "title": "Bo Li",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://libraboli.github.io/",
+      "keywords": [
+        "移动影像",
+        "图像编辑",
+        "人类偏好数据"
+      ],
+      "summary": "负责 vivo 蓝图影像实验室研究。参与构建 EditHF-1M，为图像编辑结果提供细粒度的人类偏好反馈。",
+      "evidence_label": "EditHF-1M",
+      "evidence_url": "https://arxiv.org/abs/2603.14916",
+      "scholar_url": "https://scholar.google.com/citations?user=NVzQ87sAAAAJ",
+      "affiliations": {
+        "vivo": {
+          "credit": "个人主页列出 vivo 影像研究经历及此前腾讯优图经历。",
+          "url": "https://libraboli.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL382",
+      "title": "Shanyan Guan",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://syguan96.github.io/",
+      "keywords": [
+        "手机影像",
+        "图像编辑",
+        "高分辨率生成"
+      ],
+      "summary": "在 vivo 从事 AI 影像研发。参与 BluePixel，研究 4K 图像编辑时如何平衡细节保真和编辑指令遵循。",
+      "evidence_label": "BluePixel",
+      "evidence_url": "https://arxiv.org/abs/2610.19882",
+      "affiliations": {
+        "vivo": {
+          "credit": "vivo 技术官网项目页列出作者及影像团队。",
+          "url": "https://tech.vivo.com/BluePixel/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL383",
+      "title": "Qingan Yan",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://yanqingan.github.io/",
+      "keywords": [
+        "三维视觉",
+        "主动建图",
+        "可穿戴设备"
+      ],
+      "summary": "曾在 OPPO 美国研究中心带队做三维空间理解。参与 ActiveGAMER，可用于学习主动探索与 3D 高斯建图的结合。",
+      "evidence_label": "ActiveGAMER",
+      "evidence_url": "https://github.com/oppo-us-research/ActiveGAMER",
+      "scholar_url": "https://scholar.google.com/citations?user=EBQuyRAAAAAJ",
+      "affiliations": {
+        "oppo": {
+          "credit": "个人主页记录在 OPPO 美国研究中心负责三维空间理解研究。",
+          "url": "https://yanqingan.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL384",
+      "title": "高继扬 Jiyang Gao",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://jiyanggao.github.io/",
+      "keywords": [
+        "自动驾驶",
+        "轨迹预测",
+        "高精地图"
+      ],
+      "summary": "参与 Momenta 的感知、规划与定位研发。其在 Waymo 时期发表的 VectorNet 使用向量化地图和交通参与者轨迹做运动预测。",
+      "evidence_label": "VectorNet",
+      "evidence_url": "https://openaccess.thecvf.com/content_CVPR_2020/html/Gao_VectorNet_Encoding_HD_Maps_and_Agent_Dynamics_From_Vectorized_Representation_CVPR_2020_paper.html",
+      "affiliations": {
+        "momenta": {
+          "credit": "个人主页列出在 Momenta 负责自动驾驶相关团队工作。",
+          "url": "https://jiyanggao.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL385",
+      "title": "张啸宇 Xiaoyu Zhang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://fishmarch.github.io/",
+      "keywords": [
+        "地图压缩",
+        "SLAM",
+        "三维感知"
+      ],
+      "summary": "从事自动驾驶和机器人视觉研究。代表论文利用二维和三维网格筛选地图点，在定位可用性和地图存储之间做权衡。",
+      "evidence_label": "Efficient Map Sparsification Based on 2D and 3D Discretized Grids",
+      "evidence_url": "https://arxiv.org/abs/2303.10882",
+      "scholar_url": "https://scholar.google.com/citations?user=GUbdeFsAAAAJ",
+      "affiliations": {
+        "xpeng": {
+          "credit": "个人主页列出小鹏机器人研究岗位。",
+          "url": "https://fishmarch.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL386",
+      "title": "Weihua Chen",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://cwhgn.github.io/",
+      "keywords": [
+        "行人重识别",
+        "人物视觉",
+        "自监督学习"
+      ],
+      "summary": "研究行人重识别和人物视觉预训练。SOLIDER 用语义引导的人体表征支持姿态估计、行人重识别等下游任务。",
+      "evidence_label": "SOLIDER",
+      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2023/html/Chen_Beyond_Appearance_A_Semantic_Controllable_Self-Supervised_Learning_Framework_for_Human-Centric_CVPR_2023_paper.html",
+      "scholar_url": "https://scholar.google.com/citations?user=KWVlYaMAAAAJ",
+      "affiliations": {
+        "alibaba-damo": {
+          "credit": "个人履历列出阿里达摩院算法研究经历。",
+          "url": "https://cwhgn.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL387",
+      "title": "王晓刚 Xiaogang Wang",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "keywords": [
+        "目标检测",
+        "计算机视觉",
+        "可变形注意力"
+      ],
+      "summary": "商汤联合创始人，其研究包括视觉识别和目标检测。参与 Deformable DETR，以稀疏采样减轻原始 DETR 的训练收敛与多尺度特征处理难题。",
+      "evidence_label": "Deformable DETR",
+      "evidence_url": "https://arxiv.org/abs/2010.04159",
+      "affiliations": {
+        "sensetime": {
+          "credit": "商汤公司治理页列出联合创始人身份。",
+          "url": "https://www.sensetime.com/en/investor_corp_governance",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL388",
+      "title": "代季峰 Jifeng Dai",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://jifengdai.org/",
+      "keywords": [
+        "目标检测",
+        "可变形注意力",
+        "视觉骨干"
+      ],
+      "summary": "曾领导商汤研究院视觉表征和自动驾驶相关团队。Deformable DETR 在参考点附近学习有限采样位置，可用来理解检测模型中的稀疏注意力。",
+      "evidence_label": "Deformable DETR",
+      "evidence_url": "https://arxiv.org/abs/2010.04159",
+      "scholar_url": "https://scholar.google.com/citations?user=SH_-B_AAAAAJ",
+      "affiliations": {
+        "sensetime": {
+          "credit": "个人履历列出商汤研究院执行研究总监经历。",
+          "url": "https://jifengdai.org/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL389",
+      "title": "Xuewu Lin",
+      "area": "computer-vision",
+      "homepage_kind": "developer",
+      "url": "https://github.com/linxuewu",
+      "keywords": [
+        "自动驾驶感知",
+        "多摄像头三维检测",
+        "时序融合"
+      ],
+      "summary": "Sparse4D 第一作者。该系列工作采用稀疏实例和跨帧特征融合，从车载多视角图像中直接进行三维目标检测。",
+      "evidence_label": "Sparse4D",
+      "evidence_url": "https://arxiv.org/abs/2211.10581",
+      "affiliations": {
+        "horizon": {
+          "credit": "地平线维护 Sparse4D 官方项目并在引用中列出作者。",
+          "url": "https://github.com/HorizonRobotics/Sparse4D",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL390",
+      "title": "姚增伟 Zengwei Yao",
+      "area": "speech-and-audio",
+      "homepage_kind": "developer",
+      "url": "https://github.com/yaozengwei",
+      "keywords": [
+        "自动语音识别",
+        "Zipformer",
+        "语音工具链"
+      ],
+      "summary": "Zipformer 第一作者。其结构用不同时间分辨率的编码器堆栈降低长语音建模的计算和显存成本。",
+      "evidence_label": "Zipformer",
+      "evidence_url": "https://arxiv.org/abs/2310.11230",
+      "affiliations": {
+        "xiaomi-speech": {
+          "credit": "ICLR 论文首页载有小米署名。",
+          "url": "https://arxiv.org/pdf/2310.11230",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL391",
+      "title": "Fangjun Kuang",
+      "area": "speech-and-audio",
+      "homepage_kind": "developer",
+      "url": "https://github.com/csukuangfj",
+      "keywords": [
+        "语音识别",
+        "语音部署",
+        "开源工具"
+      ],
+      "summary": "参与 Zipformer 和开源 ASR 工具，适合结合训练配方和解码代码理解从语音模型到应用的流程。",
+      "evidence_label": "Zipformer",
+      "evidence_url": "https://arxiv.org/abs/2310.11230",
+      "affiliations": {
+        "xiaomi-speech": {
+          "credit": "ICLR 论文首页载有小米署名。",
+          "url": "https://arxiv.org/pdf/2310.11230",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL392",
+      "title": "林达华 Dahua Lin",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/",
+      "keywords": [
+        "目标检测",
+        "视频理解",
+        "开源视觉工具"
+      ],
+      "summary": "参与 MMDetection，把常见检测器拆成可复用组件，方便对照骨干网络、特征融合及训练方案。",
+      "evidence_label": "MMDetection",
+      "evidence_url": "https://arxiv.org/abs/1906.07155",
+      "affiliations": {
+        "sensetime": {
+          "credit": "香港人才服务办公室嘉宾简介列出商汤联合创始人与研发负责人经历。",
+          "url": "https://gts.hkengage.gov.hk/en/gts-speaker/spk-011",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL393",
+      "title": "余刚 Gang Yu",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://www.skicyyu.org/",
+      "keywords": [
+        "图像检测",
+        "视觉表征",
+        "实例分割"
+      ],
+      "summary": "曾在旷视及腾讯从事视觉研究。参与 Light-Head R-CNN，适合阅读轻量两阶段目标检测的特征设计。",
+      "evidence_label": "Light-Head R-CNN",
+      "evidence_url": "https://arxiv.org/abs/1711.07264",
+      "scholar_url": "https://scholar.google.com/citations?user=BJdigYsAAAAJ",
+      "affiliations": {
+        "megvii": {
+          "credit": "个人主页列出旷视与腾讯视觉研发经历。",
+          "url": "https://www.skicyyu.org/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL394",
+      "title": "Tianwei Lin",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://wzmsltw.github.io/",
+      "keywords": [
+        "自动驾驶感知",
+        "多摄像头三维检测",
+        "机器人操作"
+      ],
+      "summary": "参与 Sparse4D，研究如何把多相机观测与历史帧结合，随后转向机器人操作研究。",
+      "evidence_label": "Sparse4D",
+      "evidence_url": "https://arxiv.org/abs/2211.10581",
+      "scholar_url": "https://scholar.google.com/citations?user=9oQiDgsAAAAJ",
+      "affiliations": {
+        "horizon": {
+          "credit": "个人主页列出地平线研究员身份。",
+          "url": "https://wzmsltw.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL395",
+      "title": "康魏 Wei Kang",
+      "area": "speech-and-audio",
+      "homepage_kind": "personal",
+      "url": "https://pkufool.github.io/",
+      "keywords": [
+        "语音识别",
+        "端到端 ASR",
+        "开源语音"
+      ],
+      "summary": "曾参与小米开源语音工具。Zipformer 展示了多时间尺度编码和语音识别工程的结合。",
+      "evidence_label": "Zipformer",
+      "evidence_url": "https://arxiv.org/abs/2310.11230",
+      "scholar_url": "https://scholar.google.com/citations?user=dyIpw7kAAAAJ",
+      "affiliations": {
+        "xiaomi-speech": {
+          "credit": "个人主页与 ICLR 论文均列出小米署名。",
+          "url": "https://arxiv.org/pdf/2310.11230",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL396",
+      "title": "Jiacheng Wei",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://plusmultiply.github.io/",
+      "keywords": [
+        "具身感知",
+        "动作预测",
+        "世界模型"
+      ],
+      "summary": "小鹏机器人研究者。参与 XPACE，用来源不同的轨迹建模环境动态与动作，用于机器人学习。",
+      "evidence_label": "XPACE",
+      "evidence_url": "https://arxiv.org/abs/2609.17372",
+      "scholar_url": "https://scholar.google.com/citations?user=Dnp03EEAAAAJ",
+      "affiliations": {
+        "xpeng": {
+          "credit": "小鹏机器人项目页列出团队和作者。",
+          "url": "https://xpeng-robotics.github.io/xpace/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL397",
+      "title": "程展展 Zhanzhan Cheng",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://chengzhanzhan.github.io/",
+      "keywords": [
+        "场景文字识别",
+        "文档视觉",
+        "OCR"
+      ],
+      "summary": "研究自然场景中的文字识别。Focusing Attention 直接约束序列识别模型的注意力位置，以减少复杂图像里的字符错配。",
+      "evidence_label": "Focusing Attention: Towards Accurate Text Recognition in Natural Images",
+      "evidence_url": "https://arxiv.org/abs/1709.02054",
+      "scholar_url": "https://scholar.google.com/citations?user=YrafmOUAAAAJ",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "hikvision": {
+          "credit": "论文首页记录海康威视研究院署名，个人主页列出萤石算法经历。",
+          "url": "https://arxiv.org/pdf/1709.02054",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL398",
+      "title": "张仕良 Shiliang Zhang",
+      "area": "speech-and-audio",
+      "homepage_kind": "institution",
+      "url": "https://www.ncmmsc.org.cn/2023/qylt/",
+      "keywords": [
+        "语音识别",
+        "声学建模",
+        "FSMN"
+      ],
+      "summary": "研究面向大词汇连续语音识别的声学模型。Deep-FSMN 使用前馈记忆块表示历史与未来帧的上下文。",
+      "evidence_label": "Deep-FSMN for Large Vocabulary Continuous Speech Recognition",
+      "evidence_url": "https://arxiv.org/abs/1803.05030",
+      "affiliations": {
+        "alibaba-damo": {
+          "credit": "全国人机语音通讯学术会议论坛简介记录阿里语音团队和通义实验室经历。",
+          "url": "https://www.ncmmsc.org.cn/2023/qylt/",
+          "industry_areas": [
+            "speech-and-audio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL399",
+      "title": "Chao Peng",
+      "area": "computer-vision",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/85/6436-1.html",
+      "keywords": [
+        "目标检测",
+        "两阶段检测",
+        "语义分割"
+      ],
+      "summary": "Global Convolutional Network 第一作者。该工作用可分解的大卷积核扩大感受野，讨论分割中的类别识别与边界定位。",
+      "evidence_label": "Large Kernel Matters",
+      "evidence_url": "https://arxiv.org/abs/1703.02719",
+      "affiliations": {
+        "megvii": {
+          "credit": "论文及 DBLP 作者记录显示旷视署名。",
+          "url": "https://arxiv.org/pdf/1711.07264",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL400",
+      "title": "鲍宇 Yu Bao",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://baoy-nlp.github.io/",
+      "keywords": [
+        "机器翻译",
+        "非自回归生成",
+        "离散潜变量"
+      ],
+      "summary": "在字节 Seed 研究多语言模型。其 NAACL 工作先学习目标端的离散类别，再利用这些类别约束并行解码，以处理一种源文存在多种译法的问题。",
+      "evidence_label": "Non-Autoregressive Translation by Learning Target Categorical Codes",
+      "evidence_url": "https://aclanthology.org/2021.naacl-main.458/",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列出字节 Seed 研究员身份和曾在字节 AI Lab 从事非自回归翻译的经历。",
+          "url": "https://baoy-nlp.github.io/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL401",
+      "title": "Shanbo Cheng",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://sites.google.com/view/chengshanbo/home",
+      "keywords": [
+        "机器翻译",
+        "平行语料",
+        "数据清洗"
+      ],
+      "summary": "曾负责字节的跨语言应用团队，参与火山翻译。AR 研究如何自动修复回译得到的合成双语数据，减少低质量配对对训练的影响。",
+      "evidence_label": "AR: Auto-Repair the Synthetic Data for Neural Machine Translation",
+      "evidence_url": "https://arxiv.org/abs/2004.02196",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列出字节 Seed 和 VolcTrans 团队经历。",
+          "url": "https://sites.google.com/view/chengshanbo/home",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL402",
+      "title": "Lin Huang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://linhuang17.github.io/",
+      "keywords": [
+        "三维手部姿态",
+        "人物运动",
+        "角色动画"
+      ],
+      "summary": "在网易游戏从事 AI 工程。Neural Voting Field 让图像特征对相机坐标系中的关节位置投票，用于三维手部姿态估计。",
+      "evidence_label": "Neural Voting Field for Camera-Space 3D Hand Pose Estimation",
+      "evidence_url": "https://arxiv.org/abs/2305.04328",
+      "scholar_url": "https://scholar.google.com/citations?user=Kwhor_EAAAAJ",
+      "affiliations": {
+        "netease-games": {
+          "credit": "个人主页列出网易游戏团队经历。",
+          "url": "https://linhuang17.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL403",
+      "title": "Wei Jing",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://weijing.github.io/",
+      "keywords": [
+        "机器人视觉",
+        "人体结构重建",
+        "运动规划"
+      ],
+      "summary": "曾负责网易伏羲家庭机器人研发。参与 EA-RAS，研究端到端恢复人体解剖骨架，可对照普通图像关键点估计和三维骨骼重建的差别。",
+      "evidence_label": "EA-RAS: Towards Efficient and Accurate End-to-End Reconstruction of Anatomical Skeleton",
+      "evidence_url": "https://arxiv.org/abs/2409.01555",
+      "scholar_url": "https://scholar.google.com/citations?user=12L_IZMAAAAJ",
+      "affiliations": {
+        "netease-games": {
+          "credit": "个人履历列出网易伏羲家庭机器人研发负责人经历。",
+          "url": "https://weijing.github.io/",
+          "industry_areas": [
+            "computer-vision"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL404",
+      "title": "Renjie Zheng",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://www.renj.me/",
+      "keywords": [
+        "机器翻译",
+        "同声传译",
+        "质量与时延"
+      ],
+      "summary": "曾在百度研究院从事机器翻译。其自适应同声传译研究讨论依据已读源文决定何时输出译文，从而衡量翻译质量与时延。",
+      "evidence_label": "Data-Driven Adaptive Simultaneous Machine Translation",
+      "evidence_url": "https://arxiv.org/abs/2204.12672",
+      "scholar_url": "https://scholar.google.com/citations?user=W0ZMlqwAAAAJ",
+      "related_areas": [
+        "speech-and-audio"
+      ],
+      "affiliations": {
+        "baidu-research": {
+          "credit": "个人主页列出百度研究院机器翻译经历及后续字节 Seed 工作。",
+          "url": "https://www.renj.me/",
+          "industry_areas": [
+            "natural-language-processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL405",
+      "title": "孙付伟",
+      "area": "recommender-systems",
+      "homepage_kind": "professional",
+      "url": "https://time.geekbang.org/dailylesson/detail/100022913",
+      "keywords": [
+        "知乎",
+        "通用推荐框架",
+        "召回",
+        "工程架构"
+      ],
+      "summary": "曾负责知乎推荐技术团队，公开介绍将相对独立的推荐场景接入通用架构的过程，包括召回、两级排序和多路结果融合。",
+      "evidence_label": "知乎推荐系统的 Go 重构实践",
+      "evidence_url": "https://developer.cloud.tencent.com/article/1421007",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "zhihu-recsys": {
+          "credit": "极客时间公开演讲资料列为知乎推荐技术团队负责人。",
+          "url": "https://time.geekbang.org/dailylesson/detail/100022913",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL406",
+      "title": "张瑞",
+      "area": "recommender-systems",
+      "homepage_kind": "professional",
+      "url": "https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664",
+      "keywords": [
+        "知乎",
+        "首页信息流",
+        "推荐策略",
+        "机器学习"
+      ],
+      "summary": "曾在知乎负责首页信息流产品的技术研发。公开分享了知乎首页从按时间展示逐步转向机器学习排序的过程，涉及内容质量、互动目标与长期体验。",
+      "evidence_label": "知乎首页信息流系统与推荐策略（2018 AI 开发者大会）",
+      "evidence_url": "https://cloud.tencent.com/developer/article/1373398",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "zhihu-recsys": {
+          "credit": "2018 AI 开发者大会讲者资料列为知乎首页业务总监。",
+          "url": "https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL407",
+      "title": "杨强 Qiang Yang",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://home.cse.ust.hk/~qyang/",
+      "keywords": [
+        "联邦学习",
+        "迁移学习",
+        "隐私保护",
+        "数据挖掘"
+      ],
+      "summary": "研究跨机构联合建模。与合作者梳理横向、纵向和迁移式联邦学习，并讨论各类数据划分下的训练方法。",
+      "evidence_label": "Federated Machine Learning: Concept and Applications",
+      "evidence_url": "https://arxiv.org/abs/1902.04885",
+      "scholar_url": "https://scholar.google.com/citations?user=1LxWZLQAAAAJ",
+      "affiliations": {
+        "webank": {
+          "credit": "个人主页记载 2018–2025 年任微众银行首席人工智能官。",
+          "url": "https://home.cse.ust.hk/~qyang/",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        },
+        "hkust-cse": {
+          "credit": "个人主页列为香港科技大学计算机科学与工程学系荣休教授。",
+          "url": "https://home.cse.ust.hk/~qyang/"
+        }
+      }
+    },
+    {
+      "id": "PPL408",
+      "title": "刘洋 Yang (Veronica) Liu",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://sites.google.com/site/yangliuveronica/home",
+      "keywords": [
+        "隐私计算",
+        "联邦学习",
+        "可信机器学习"
+      ],
+      "summary": "与合作者研究不同机构在训练样本或特征交叠下的联合建模，参与工业联邦学习项目 FATE。",
+      "evidence_label": "Federated Machine Learning: Concept and Applications",
+      "evidence_url": "https://arxiv.org/abs/1902.04885",
+      "scholar_url": "https://scholar.google.com/citations?user=JEieoFsAAAAJ",
+      "affiliations": {
+        "webank": {
+          "credit": "论文载有微众银行署名，个人主页记录 2018–2021 年的研究负责人经历。",
+          "url": "https://arxiv.org/pdf/1902.04885",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        },
+        "tsinghua-air": {
+          "credit": "清华大学智能产业研究院人物页介绍其联邦学习和可信人工智能研究。",
+          "url": "https://air.tsinghua.edu.cn/en/info/1046/1197.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL409",
+      "title": "陈天健 Tianjian Chen",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/32/6550.html",
+      "keywords": [
+        "联邦学习",
+        "协作建模",
+        "联邦视觉",
+        "数据保护"
+      ],
+      "summary": "参与 FATE 联邦学习项目及其视觉应用。联邦学习综述讨论企业间数据划分、协同训练与部署。",
+      "evidence_label": "Federated Machine Learning: Concept and Applications",
+      "evidence_url": "https://arxiv.org/abs/1902.04885",
+      "affiliations": {
+        "webank": {
+          "credit": "联邦学习综述和 FATE 技术委员会记录列为微众银行作者和项目维护者。",
+          "url": "https://github.com/FederatedAI/FATE-Community/blob/master/TSC%20MAINTAINERS.md",
+          "industry_areas": [
+            "graph-learning-and-mining"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PPL410",
+      "title": "赵鑫 Wayne Xin Zhao",
+      "area": "recommender-systems",
+      "homepage_kind": "institution",
+      "url": "https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/XinZhao/index.htm",
+      "keywords": [
+        "推荐系统",
+        "评测框架",
+        "预训练"
+      ],
+      "summary": "参与建设 RecBole，将推荐数据、模型训练和评估流程统一起来，便于在同一实验条件下比较模型。",
+      "evidence_label": "RecBole: Towards a Unified, Comprehensive and Efficient Framework for Recommendation Algorithms",
+      "evidence_url": "https://arxiv.org/abs/2011.01731",
+      "scholar_url": "https://scholar.google.com/citations?user=JNhNacoAAAAJ",
+      "related_areas": [
+        "information-retrieval",
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "ruc-ir": {
+          "credit": "中国人民大学高瓴人工智能学院师资页列为教师。",
+          "url": "https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/XinZhao/index.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL411",
+      "title": "吴书 Shu Wu",
+      "area": "recommender-systems",
+      "homepage_kind": "institution",
+      "url": "https://people.ucas.edu.cn/~shuwu",
+      "keywords": [
+        "会话推荐",
+        "图神经网络",
+        "用户行为"
+      ],
+      "summary": "提出 SR-GNN，将当前会话中的点击及转移关系组织成图，在长历史不可用时预测下一项。",
+      "evidence_label": "Session-Based Recommendation with Graph Neural Networks",
+      "evidence_url": "https://arxiv.org/abs/1811.00855",
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "affiliations": {
+        "casia": {
+          "credit": "中国科学院大学主页列明中国科学院自动化研究所工作及招生方向。",
+          "url": "https://people.ucas.edu.cn/~shuwu"
+        }
+      }
+    },
+    {
+      "id": "PPL412",
+      "title": "石川 Chuan Shi",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://shichuan.org/",
+      "keywords": [
+        "异质图",
+        "元路径",
+        "网络表示"
+      ],
+      "summary": "与合作者提出异质图注意力网络，分别学习邻居节点和不同语义关系的重要性。",
+      "evidence_label": "Heterogeneous Graph Attention Network",
+      "evidence_url": "https://arxiv.org/abs/1903.07293",
+      "scholar_url": "https://scholar.google.com/citations?user=tUq_v90AAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "bupt-ai": {
+          "credit": "北京邮电大学教师主页与学术论文的北邮署名可核对。",
+          "url": "https://teacher.bupt.edu.cn/shichuan/zh_CN/index.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL413",
+      "title": "郑嘉琦 Jiaqi Zheng",
+      "area": "computational-advertising",
+      "homepage_kind": "institution",
+      "url": "https://cs.nju.edu.cn/cs_en/98/a3/c55071a628899/page.htm",
+      "keywords": [
+        "在线实验",
+        "方差缩减",
+        "增长指标"
+      ],
+      "summary": "参与提出 STATE，应对互联网平台在线实验里支付金额等指标的长尾分布，以更稳定地估计平均处理效应。",
+      "evidence_label": "STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments",
+      "evidence_url": "https://arxiv.org/abs/2407.16337",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "nju-cs": {
+          "credit": "南京大学计算机学院师资页和 KDD 论文署名均可核对。",
+          "url": "https://arxiv.org/pdf/2407.16337"
+        }
+      }
+    },
+    {
+      "id": "PPL414",
+      "title": "张敏 Min Zhang",
+      "area": "information-retrieval",
+      "homepage_kind": "institution",
+      "url": "https://www.thuir.cn/group/mzhang/",
+      "keywords": [
+        "信息检索",
+        "搜索评估",
+        "用户行为"
+      ],
+      "summary": "研究用户如何使用搜索系统。这项工作将查询改写纳入网页搜索评估，帮助解释为何用户重复或调整查询。",
+      "evidence_label": "Incorporating Query Reformulating Behavior into Web Search Evaluation",
+      "evidence_url": "https://doi.org/10.1145/3459637.3482438",
+      "scholar_url": "https://scholar.google.com/citations?user=0HtCYQEAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "thuir": {
+          "credit": "清华大学计算机系和 THUIR 公布教师及课题主页。",
+          "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4397.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL415",
+      "title": "张铭 Ming Zhang",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://pkudlib.github.io/mzhang/",
+      "keywords": [
+        "图表示",
+        "网络嵌入",
+        "数据挖掘"
+      ],
+      "summary": "参与 LINE，将大规模网络嵌入到低维向量空间，分别保留直接连接与邻接结构信息。",
+      "evidence_label": "LINE: Large-scale Information Network Embedding",
+      "evidence_url": "https://arxiv.org/abs/1503.03578",
+      "scholar_url": "https://scholar.google.com/citations?user=LbzoQBsAAAAJ",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "pku-cs": {
+          "credit": "北京大学人工智能研究院官网列为计算机学院教授。",
+          "url": "https://www.ai.pku.edu.cn/en/info/1459/2077.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL416",
+      "title": "庄福振 Fuzhen Zhuang",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://fuzhenzhuang.github.io/",
+      "keywords": [
+        "跨域推荐",
+        "迁移学习",
+        "表示对齐"
+      ],
+      "summary": "研究跨场景迁移与用户表示；这项工作通过低维表示对齐，把源域信息用于目标域的推荐。",
+      "evidence_label": "Low-dimensional Alignment for Cross-Domain Recommendation",
+      "evidence_url": "https://doi.org/10.1145/3459637.3482137",
+      "scholar_url": "https://scholar.google.com/citations?user=klJBYrAAAAAJ",
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "affiliations": {
+        "buaa-ai": {
+          "credit": "北航人工智能研究院任职信息见个人主页，CIKM 论文署名也列出北航。",
+          "url": "https://fuzhenzhuang.github.io/"
+        }
+      }
+    },
+    {
+      "id": "PPL417",
+      "title": "刘淇 Qi Liu",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "institution",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm",
+      "keywords": [
+        "知识追踪",
+        "教育数据挖掘",
+        "序列建模"
+      ],
+      "summary": "结合学习者答题历史与题目表示预测后续答题表现，是个性化题目推荐的上游建模问题。",
+      "evidence_label": "EKT: Exercise-aware Knowledge Tracing for Student Performance Prediction",
+      "evidence_url": "https://dm.ustc.edu.cn/paper_pdf/2021/Qi%20Liu-TKDE.pdf",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "affiliations": {
+        "ustc": {
+          "credit": "中国科学技术大学计算机科学与技术学院师资主页。",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL418",
+      "title": "刘宏志 Hongzhi Liu",
+      "area": "recommender-systems",
+      "homepage_kind": "institution",
+      "url": "https://ss.pku.edu.cn/sztd/gcglsssz/3797396d7e7e4ece91563bcc2cac7291.htm",
+      "keywords": [
+        "序列推荐",
+        "下一项预测",
+        "集成学习"
+      ],
+      "summary": "研究如何用集成学习结合多类序列信号，预测用户下一步会交互的物品。",
+      "evidence_label": "Sequential ensemble learning for next item recommendation",
+      "evidence_url": "https://ir.pku.edu.cn/handle/20.500.11897/690840",
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "affiliations": {
+        "pku-cs": {
+          "credit": "北京大学软件与微电子学院导师页和北大学术成果库记录。",
+          "url": "https://ss.pku.edu.cn/sztd/gcglsssz/3797396d7e7e4ece91563bcc2cac7291.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL419",
+      "title": "文继荣 Ji-Rong Wen",
+      "area": "information-retrieval",
+      "homepage_kind": "institution",
+      "url": "https://ai.ruc.edu.cn/szdw/zrjs/wjr/index.htm",
+      "keywords": [
+        "网页搜索",
+        "查询聚类",
+        "用户日志"
+      ],
+      "summary": "在搜索研究中将查询内容与点击文档结合，用于识别表达不同、意图相近的查询。",
+      "evidence_label": "Clustering User Queries of a Search Engine",
+      "evidence_url": "https://archives.iw3c2.org/www10/cdrom/papers/368/index.html",
+      "scholar_url": "https://scholar.google.com/citations?user=tbxCHJgAAAAJ",
+      "related_areas": [
+        "recommender-systems",
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "ruc-ir": {
+          "credit": "中国人民大学高瓴人工智能学院师资主页。",
+          "url": "https://ai.ruc.edu.cn/szdw/zrjs/wjr/index.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL420",
+      "title": "王灿 Can Wang",
+      "area": "recommender-systems",
+      "homepage_kind": "institution",
+      "url": "https://person.zju.edu.cn/en/wangcan",
+      "keywords": [
+        "序列推荐",
+        "协同信号",
+        "图表示"
+      ],
+      "summary": "参与研究怎么将用户之间的协同行为编码进图表示，并将信号引入语言模型进行下一项推荐。",
+      "evidence_label": "Making Collaborative Signals Count: Graph-Aware Large Language Models for Sequential Recommendation",
+      "evidence_url": "https://arxiv.org/abs/2608.12184",
+      "scholar_url": "https://scholar.google.com/citations?user=C63q3HoAAAAJ",
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "affiliations": {
+        "zju-cs": {
+          "credit": "浙江大学教师主页及预印本的浙江大学署名。",
+          "url": "https://person.zju.edu.cn/en/wangcan"
+        }
+      }
+    },
+    {
+      "id": "PPL421",
+      "title": "马少平 Shaoping Ma",
+      "area": "information-retrieval",
+      "homepage_kind": "institution",
+      "url": "https://ai.thuir.cn/members/0_prof_0_mashaoping.html",
+      "keywords": [
+        "网页搜索",
+        "查询改写",
+        "交互分析"
+      ],
+      "summary": "长期研究信息检索和搜索行为。此项研究分析搜索过程中用户为何以及如何改写查询。",
+      "evidence_label": "Towards a Better Understanding of Query Reformulation Behavior in Web Search",
+      "evidence_url": "https://dblp.org/rec/conf/www/ChenM0Z0M21.html",
+      "affiliations": {
+        "thuir": {
+          "credit": "清华 THUIR 教师页与论文作者可核对。",
+          "url": "https://ai.thuir.cn/members/0_prof_0_mashaoping.html"
+        }
+      }
+    },
+    {
+      "id": "PPL422",
+      "title": "刘挺 Ting Liu",
+      "area": "natural-language-processing",
+      "homepage_kind": "institution",
+      "url": "https://homepage.hit.edu.cn/liuting",
+      "keywords": [
+        "中文信息处理",
+        "语言技术平台",
+        "句法分析"
+      ],
+      "summary": "参与建设哈工大语言技术平台 LTP，将分词、词性标注和句法分析等中文处理环节接入同一套工具。",
+      "evidence_label": "LTP: A Chinese Language Technology Platform",
+      "evidence_url": "https://aclanthology.org/C10-3004/",
+      "affiliations": {
+        "hit-scir": {
+          "credit": "哈工大教师主页列出长期开展中文自然语言处理研究。",
+          "url": "https://homepage.hit.edu.cn/liuting"
+        }
+      }
+    },
+    {
+      "id": "PPL423",
+      "title": "黄书剑 Shujian Huang",
+      "area": "natural-language-processing",
+      "homepage_kind": "institution",
+      "url": "https://cs.nju.edu.cn/cs_en/97/2f/c55070a628527/page.htm",
+      "keywords": [
+        "神经机器翻译",
+        "非自回归生成",
+        "多语言 NLP"
+      ],
+      "summary": "研究机器翻译中的生成与解码。合作论文学习目标端离散类别，用它约束并行翻译时的输出选择。",
+      "evidence_label": "Non-Autoregressive Translation by Learning Target Categorical Codes",
+      "evidence_url": "https://aclanthology.org/2021.naacl-main.458/",
+      "affiliations": {
+        "nju-nlp": {
+          "credit": "南京大学计算机学院教师页。",
+          "url": "https://cs.nju.edu.cn/cs_en/97/2f/c55070a628527/page.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL424",
+      "title": "程明明 Ming-Ming Cheng",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://mmcheng.net/cmm/",
+      "keywords": [
+        "显著性检测",
+        "图像分割",
+        "区域对比"
+      ],
+      "summary": "研究显著目标检测。Global Contrast Based Salient Region Detection 用全局颜色差异和空间位置估计哪些区域最容易吸引注意。",
+      "evidence_label": "Global Contrast Based Salient Region Detection",
+      "evidence_url": "https://mmcheng.net/salobj/",
+      "scholar_url": "https://scholar.google.com/citations?user=huWpVyEAAAAJ",
+      "affiliations": {
+        "nankai-vision": {
+          "credit": "南开大学计算机学院教师页。",
+          "url": "https://cc.nankai.edu.cn/2022/0602/c13526a455839/page.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL425",
+      "title": "林宙辰 Zhouchen Lin",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://zhouchenlin.github.io/",
+      "keywords": [
+        "低秩表示",
+        "鲁棒 PCA",
+        "数值优化"
+      ],
+      "summary": "从优化角度研究视觉数据中的低秩结构。代表论文用增广拉格朗日法分离低秩矩阵与稀疏误差，可用于理解遮挡和背景建模。",
+      "evidence_label": "The Augmented Lagrange Multiplier Method for Exact Recovery of Corrupted Low-Rank Matrices",
+      "evidence_url": "https://arxiv.org/abs/1009.5055",
+      "scholar_url": "https://scholar.google.com/citations?user=TanjFwoAAAAJ",
+      "affiliations": {
+        "pku-ai": {
+          "credit": "北京大学人工智能研究院教师页。",
+          "url": "https://www.ai.pku.edu.cn/en/info/1409/1828.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL426",
+      "title": "钱彦旻 Yanmin Qian",
+      "area": "speech-and-audio",
+      "homepage_kind": "institution",
+      "url": "https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian",
+      "keywords": [
+        "语音分离",
+        "鲁棒识别",
+        "远场语音"
+      ],
+      "summary": "研究噪声环境下的语音识别和分析。多人语音实验用排列不变训练处理输出说话人次序的歧义。",
+      "evidence_label": "Single-Channel Multi-talker Speech Recognition with Permutation Invariant Training",
+      "evidence_url": "https://arxiv.org/abs/1707.06527",
+      "scholar_url": "https://scholar.google.com/citations?user=guG9lxgAAAAJ",
+      "affiliations": {
+        "sjtu": {
+          "credit": "上海交大人工智能学院和 AudioCC 实验室教师页。",
+          "url": "https://sai.sjtu.edu.cn/cn/show/360"
+        }
+      }
+    },
+    {
+      "id": "PPL427",
+      "title": "谢磊 Lei Xie",
+      "area": "speech-and-audio",
+      "homepage_kind": "personal",
+      "url": "https://lxie.npu-aslp.org/",
+      "keywords": [
+        "流式语音识别",
+        "语音合成",
+        "端到端模型"
+      ],
+      "summary": "从事语音识别与合成。参与 WeNet，工具支持流式和非流式识别，可结合代码阅读训练、解码和部署如何衔接。",
+      "evidence_label": "WeNet",
+      "evidence_url": "https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html",
+      "scholar_url": "https://scholar.google.com/citations?user=Qddov9wAAAAJ",
+      "affiliations": {
+        "nwpu-aslp": {
+          "credit": "西北工业大学音频语音与语言处理研究组。",
+          "url": "https://www.npu-aslp.org/"
+        }
+      }
+    },
+    {
+      "id": "PPL428",
+      "title": "黄萱菁 Xuanjing Huang",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://xuanjing-huang.github.io/",
+      "keywords": [
+        "中文分词",
+        "预训练语言模型",
+        "表示学习"
+      ],
+      "summary": "长期研究中文自然语言处理。参与对抗式多标准中文分词，训练模型共享不同标注标准的信息，同时保留各标准的边界规则。",
+      "evidence_label": "Adversarial Multi-Criteria Learning for Chinese Word Segmentation",
+      "evidence_url": "https://aclanthology.org/P17-1110/",
+      "scholar_url": "https://scholar.google.com/citations?user=RGsMgZA4H78C",
+      "affiliations": {
+        "fudan-nlp": {
+          "credit": "复旦大学教师页及自然语言处理实验室简介。",
+          "url": "https://faculty.fudan.edu.cn/xjhuang/zh_CN/index.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL429",
+      "title": "左旺孟 Wangmeng Zuo",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=en",
+      "keywords": [
+        "图像复原",
+        "图像去噪",
+        "低层视觉"
+      ],
+      "summary": "参与 FFDNet，用噪声水平图作为额外输入，同一模型可适配不同强度和空间分布的噪声。",
+      "evidence_label": "FFDNet",
+      "evidence_url": "https://arxiv.org/abs/1710.04026",
+      "affiliations": {
+        "hit-vision": {
+          "credit": "哈工大教师主页。",
+          "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=en"
+        }
+      }
+    },
+    {
+      "id": "PPL430",
+      "title": "姜育刚 Yu-Gang Jiang",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://software.fudan.edu.cn/b5/d5/c29336a308693/page.htm",
+      "keywords": [
+        "视频理解",
+        "时序动作定位",
+        "动作识别"
+      ],
+      "summary": "参与 THUMOS 视频动作识别基准建设。该挑战把现实视频中的动作分类和时间区间定位放进同一评测。",
+      "evidence_label": "The THUMOS Challenge on Action Recognition for Videos “in the Wild”",
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S1077314216301710",
+      "affiliations": {
+        "fudan-vision": {
+          "credit": "复旦大学教师页。",
+          "url": "https://software.fudan.edu.cn/b5/d5/c29336a308693/page.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL431",
+      "title": "赵海 Hai Zhao",
+      "area": "natural-language-processing",
+      "homepage_kind": "institution",
+      "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/zhaohai.html",
+      "keywords": [
+        "中文分词",
+        "条件随机场",
+        "计算语言学"
+      ],
+      "summary": "研究中文分词及结构预测。早期代表工作把分词建模为字符级标注任务，便于理解统计 NLP 的特征模板与解码。",
+      "evidence_label": "An Improved Chinese Word Segmentation System with Conditional Random Field",
+      "evidence_url": "https://aclanthology.org/W06-0127/",
+      "affiliations": {
+        "sjtu": {
+          "credit": "上海交通大学计算机学院教师页。",
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/zhaohai.html"
+        }
+      }
+    },
+    {
+      "id": "PPL432",
+      "title": "刘洋 Yang Liu",
+      "area": "natural-language-processing",
+      "homepage_kind": "institution",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4390.htm",
+      "keywords": [
+        "统计机器翻译",
+        "句法结构",
+        "树到串翻译"
+      ],
+      "summary": "研究统计及神经机器翻译。早期工作用源语言语法树与目标串组成对齐模版，解决跨度较长的重排序问题。",
+      "evidence_label": "Tree-to-String Alignment Template for Statistical Machine Translation",
+      "evidence_url": "https://aclanthology.org/P06-1077/",
+      "affiliations": {
+        "tsinghua-nlp": {
+          "credit": "清华大学计算机系教师个人简介。",
+          "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4390.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL433",
+      "title": "俞凯 Kai Yu",
+      "area": "speech-and-audio",
+      "homepage_kind": "personal",
+      "url": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+      "keywords": [
+        "智能语音",
+        "任务型对话",
+        "对话状态跟踪"
+      ],
+      "summary": "主持上海交大 X-LANCE 实验室，研究语音交互和任务型对话。OPAL 把领域本体纳入预训练，支持对话状态跟踪与回复生成。",
+      "evidence_label": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+      "evidence_url": "https://aclanthology.org/2023.tacl-1.5/",
+      "scholar_url": "https://scholar.google.com/citations?user=APssqUMAAAAJ",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "sjtu": {
+          "credit": "上海交通大学计算机学院及实验室教师主页。",
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html"
+        }
+      }
+    },
+    {
+      "id": "PPL434",
+      "title": "程鸿 Hong Cheng",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://www1.se.cuhk.edu.hk/~hcheng/",
+      "keywords": [
+        "数据挖掘",
+        "频繁模式",
+        "图挖掘",
+        "分类"
+      ],
+      "summary": "香港中文大学教授，长期研究数据挖掘和信息系统。与合作者研究如何从事务和序列中选择有判别力的频繁模式，再把这些模式用作分类特征。",
+      "evidence_label": "Discriminative Frequent Pattern Analysis for Effective Classification",
+      "evidence_url": "https://doi.org/10.1109/ICDE.2007.367917",
+      "scholar_url": "https://scholar.google.com/citations?user=s3lQL7YAAAAJ",
+      "related_areas": [
+        "classic-machine-learning"
+      ],
+      "affiliations": {
+        "cuhk-se": {
+          "credit": "港中大研究门户列为系统工程与工程管理学系教授及系主任。",
+          "url": "https://research.cuhk.edu.hk/en/persons/hong-cheng/"
+        }
+      }
+    },
+    {
+      "id": "PPL435",
+      "title": "于旭 Jeffrey Xu Yu",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "institution",
+      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/",
+      "keywords": [
+        "图查询",
+        "可达性索引",
+        "图模式匹配",
+        "数据库"
+      ],
+      "summary": "香港中文大学荣休教授，研究大图查询和数据库检索。与合作者提出面向图可达性查询的双标签方法，用索引减少在线遍历开销。",
+      "evidence_label": "Dual Labeling: Answering Graph Reachability Queries in Constant Time",
+      "evidence_url": "https://research.ibm.com/publications/dual-labeling-answering-graph-reachability-queries-in-constant-time",
+      "scholar_url": "https://scholar.google.com/citations?user=iHevumsAAAAJ",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "cuhk-se": {
+          "credit": "港中大系统工程与工程管理学系公开列为荣休教授。",
+          "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/"
+        }
+      }
+    },
+    {
+      "id": "PPL436",
+      "title": "陈雷 Lei Chen",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "personal",
+      "url": "https://personal.hkust-gz.edu.cn/Chenlei/",
+      "keywords": [
+        "图数据管理",
+        "图上相似性搜索",
+        "数据库",
+        "查询优化"
+      ],
+      "summary": "香港科技大学（广州）讲席教授，研究数据库和图数据管理。与合作者将图上的对象关系用于集合相似性检索，研究如何在大规模图中高效执行查询。",
+      "evidence_label": "Efficient Similarity Search for Sets over Graphs",
+      "evidence_url": "https://researchportal.hkust.edu.hk/en/publications/efficient-similarity-search-for-sets-over-graphs/",
+      "scholar_url": "https://scholar.google.com/citations?user=gtglwgYAAAAJ",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "affiliations": {
+        "hkust-gz-data": {
+          "credit": "港科大（广州）官方师资页列为讲席教授。",
+          "url": "https://www.hkust-gz.edu.cn/people/lei-chen/"
+        }
+      }
+    },
+    {
+      "id": "PPL437",
+      "title": "肖仰华 Yanghua Xiao",
+      "area": "graph-learning-and-mining",
+      "homepage_kind": "institution",
+      "url": "https://kw.fudan.edu.cn/people/xiaoyanghua/",
+      "keywords": [
+        "知识图谱",
+        "CN-DBpedia",
+        "知识抽取",
+        "知识库更新"
+      ],
+      "summary": "复旦大学教授、知识工场实验室负责人。参与建设中文百科知识图谱 CN-DBpedia，研究从中文百科自动抽取、校验和持续更新结构化知识。",
+      "evidence_label": "CN-DBpedia：中文百科知识图谱",
+      "evidence_url": "https://kw.fudan.edu.cn/cndbpedia/download/",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "fudan-kw": {
+          "credit": "复旦大学知识工场公开列为计算机学院教授、实验室负责人。",
+          "url": "https://kw.fudan.edu.cn/people/xiaoyanghua/"
+        }
+      }
+    },
+    {
+      "id": "PPL438",
+      "title": "王利民 Limin Wang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://wanglimin.github.io/",
+      "keywords": [
+        "视频理解",
+        "动作识别",
+        "时序建模",
+        "TSN"
+      ],
+      "summary": "南京大学教授，研究视频表示和动作识别。与合作者提出 Temporal Segment Networks，将视频按时间划分并聚合不同片段的预测，让模型覆盖更长的动作过程。",
+      "evidence_label": "Temporal Segment Networks for Action Recognition in Videos",
+      "evidence_url": "https://arxiv.org/abs/1705.02953",
+      "scholar_url": "https://scholar.google.com/citations?user=HEuN8PcAAAAJ",
+      "affiliations": {
+        "nju-cs": {
+          "credit": "南京大学计算机学院师资页列为教授。",
+          "url": "https://cs.nju.edu.cn/cs_en/94/dc/c55069a627932/page.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL439",
+      "title": "王兴刚 Xinggang Wang",
+      "area": "computer-vision",
+      "homepage_kind": "personal",
+      "url": "https://xwcv.github.io/",
+      "keywords": [
+        "目标检测",
+        "开放词汇",
+        "YOLO-World",
+        "实例分割"
+      ],
+      "summary": "华中科技大学教授，研究目标检测、多目标跟踪和视觉表征。参与 YOLO-World，将图文对齐训练引入实时检测器，支持通过文本指定检测类别。",
+      "evidence_label": "YOLO-World: Real-Time Open-Vocabulary Object Detection",
+      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Cheng_YOLO-World_Real-Time_Open-Vocabulary_Object_Detection_CVPR_2024_paper.pdf",
+      "scholar_url": "https://scholar.google.com/citations?user=qNCTLV0AAAAJ",
+      "affiliations": {
+        "hust-vision": {
+          "credit": "华中科技大学视觉实验室及个人主页列为教授。",
+          "url": "https://hustvl.github.io/"
+        }
+      }
+    },
+    {
+      "id": "PPL440",
+      "title": "林倞 Liang Lin",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://cse.sysu.edu.cn/teacher/LinLiang",
+      "keywords": [
+        "人体解析",
+        "视觉识别",
+        "细粒度分割",
+        "人机智能"
+      ],
+      "summary": "中山大学教授，长期研究计算机视觉。与合作者利用上下文建模改进人体解析，将人体结构和相邻区域的信息用于细粒度像素分割。",
+      "evidence_label": "Human Parsing with Contextualized Convolutional Neural Network",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26955019/",
+      "scholar_url": "https://scholar.google.com/citations?user=Nav8m8gAAAAJ",
+      "related_areas": [
+        "classic-machine-learning"
+      ],
+      "affiliations": {
+        "sysu-hcp": {
+          "credit": "中山大学计算机学院公开教师主页。",
+          "url": "https://cse.sysu.edu.cn/teacher/LinLiang"
+        }
+      }
+    },
+    {
+      "id": "PPL441",
+      "title": "李厚强 Houqiang Li",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://ustc-slr.github.io/author/houqiang-li/",
+      "keywords": [
+        "视频编码",
+        "手语识别",
+        "自监督学习",
+        "SignBERT+"
+      ],
+      "summary": "中国科学技术大学教授，研究视频编码与理解。参与 SignBERT+，用手部结构先验做自监督预训练，再迁移到手语识别任务。",
+      "evidence_label": "SignBERT+: Hand-Model-Aware Self-Supervised Pre-Training for Sign Language Understanding",
+      "evidence_url": "https://arxiv.org/abs/2305.04868",
+      "scholar_url": "https://scholar.google.com/citations?user=7sFMIKoAAAAJ",
+      "affiliations": {
+        "ustc-ivc": {
+          "credit": "中国科大视觉手语研究组列为教授。",
+          "url": "https://ustc-slr.github.io/author/houqiang-li/"
+        }
+      }
+    },
+    {
+      "id": "PPL442",
+      "title": "卢湖川 Huchuan Lu",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm",
+      "keywords": [
+        "视觉目标跟踪",
+        "显著性检测",
+        "相关滤波",
+        "空间约束"
+      ],
+      "summary": "大连理工大学教授，研究视觉跟踪和图像理解。与合作者将可适应目标和场景的空间约束引入相关滤波器，用于连续帧中的目标定位。",
+      "evidence_label": "Visual Tracking via Adaptive Spatially-Regularized Correlation Filters",
+      "evidence_url": "https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/lwcg/749978/content/267999.htm",
+      "scholar_url": "https://scholar.google.com/citations?user=D3nE0agAAAAJ",
+      "affiliations": {
+        "dlut-vision": {
+          "credit": "大连理工大学教师主页列为教授。",
+          "url": "https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL443",
+      "title": "俞扬 Yang Yu",
+      "area": "classic-machine-learning",
+      "homepage_kind": "professional",
+      "url": "https://hub.baai.ac.cn/users/13802",
+      "keywords": [
+        "强化学习",
+        "离线强化学习",
+        "NeoRL",
+        "决策优化"
+      ],
+      "summary": "南京大学人工智能学院教授，研究强化学习、演化学习和决策优化。参与构建 NeoRL，用更接近实际部署条件的离线数据集比较强化学习方法。",
+      "evidence_label": "NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning",
+      "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9cd828eb8dc81a84fb6bf89a94263e1b-Abstract-Datasets_and_Benchmarks.html",
+      "affiliations": {
+        "nju-ai-rl": {
+          "credit": "南京大学人工智能学院现任领导页列为副院长。",
+          "url": "https://ai.nju.edu.cn/18403/listm.htm"
         }
       }
     }

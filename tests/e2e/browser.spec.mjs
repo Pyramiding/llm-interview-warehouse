@@ -349,6 +349,40 @@ test('people research directions include primary and related profiles', async ({
   await expect(page.getByRole('heading', {name: /Kaiming He/})).toBeVisible();
 });
 
+test('domestic industry filters use the research area of the selected company', async ({page}) => {
+  await ready(page, '/?view=people#library');
+  await page.getByRole('link', {name: '国内公司 · 传统 AI', exact: true}).click();
+  const focus = page.getByRole('combobox', {name: '人物专题'});
+  await expect(focus).toHaveValue('domestic-industry');
+  await filters(page);
+  const area = page.getByRole('combobox', {name: '研究方向'});
+  await area.selectOption('information-retrieval');
+  const team = page.getByRole('combobox', {name: '按公司或实验室'});
+  await team.selectOption('baidu-search');
+  const search = page.getByRole('searchbox', {name: '搜索人物'});
+  await search.fill('殷大伟');
+  const profile = page.getByRole('heading', {name: /Dawei Yin/});
+  await expect(profile).toBeVisible();
+  await team.selectOption('jd');
+  await expect(page.getByRole('heading', {name: '没有找到匹配的资料'})).toBeVisible();
+  await area.selectOption('recommender-systems');
+  await expect(profile).toBeVisible();
+  await page.reload();
+  await expect(focus).toHaveValue('domestic-industry');
+  await expect(team).toHaveValue('jd');
+  await expect(profile).toBeVisible();
+});
+
+test('domestic academic profiles can be filtered by university', async ({page}) => {
+  await ready(page, '/?view=people#library');
+  await page.getByRole('link', {name: '国内高校与科研院所', exact: true}).click();
+  await expect(page.getByRole('combobox', {name: '人物专题'})).toHaveValue('domestic-academia');
+  await page.getByRole('combobox', {name: '按公司或实验室'}).selectOption('hit-scir');
+  await page.getByRole('searchbox', {name: '搜索人物'}).fill('刘挺');
+  await expect(page.getByRole('heading', {name: /Ting Liu/})).toBeVisible();
+  await expect(page.getByRole('link', {name: /刘挺/}).first()).toHaveAttribute('href', /^https:\/\//);
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

@@ -1,8 +1,10 @@
 # 人物目录
 
-[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [按公司或实验室](people-by-team.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)
+[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)
 
-共收录 327 位，其中大模型专题 198 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
+[国内高校与科研院所](people-by-team.md#teams-academic-domestic) · [在网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
+
+共收录 443 位，其中大模型专题 198 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
 
 [大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)
 
@@ -331,6 +333,12 @@
 - <a id="ppl211"></a>**Zoubin Ghahramani**。研究贝叶斯推断、概率编程和机器学习。曾任 Uber 首席科学家，参与将概率机器学习用于真实业务系统。 [个人主页](https://mlg.eng.cam.ac.uk/zoubin/) · [Google Scholar](https://scholar.google.com/citations?user=0uTu7fYAAAAJ) · [Probabilistic Machine Learning and Artificial Intelligence](https://doi.org/10.1038/nature14541)
 - <a id="ppl217"></a>**Min Lin**。《Network in Network》第一作者，提出用微型网络增强局部感受野内的表示。后在 Sea AI Lab 研究持续学习与机器学习系统。 [个人主页](https://linmin.me/) · [Google Scholar](https://scholar.google.com/citations?user=BGONmkIAAAAJ) · [Network in Network](https://arxiv.org/abs/1312.4400)
 - <a id="ppl219"></a>**Koray Kavukcuoglu**。署名 DeepMind 的 Atari 深度强化学习研究，从图像输入学习控制策略。后来负责谷歌 AI 架构相关工作。 [机构人物页](https://blog.google/authors/koray-kavukcuoglu/) · [Human-level Control Through Deep Reinforcement Learning](https://doi.org/10.1038/nature14236)
+- <a id="ppl443"></a>**俞扬 Yang Yu**。南京大学人工智能学院教授，研究强化学习、演化学习和决策优化。参与构建 NeoRL，用更接近实际部署条件的离线数据集比较强化学习方法。 [职业主页](https://hub.baai.ac.cn/users/13802) · [NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/9cd828eb8dc81a84fb6bf89a94263e1b-Abstract-Datasets_and_Benchmarks.html)
+
+**跨领域人物**
+
+- [程鸿 Hong Cheng](#ppl434)
+- [林倞 Liang Lin](#ppl440)
 
 <a id="language-vision-robotics"></a>
 
@@ -369,6 +377,21 @@
 - <a id="ppl316"></a>**郭嘉丰 Jiafeng Guo**。《DRMM》第一作者。用匹配直方图描述查询词与文档词之间的相似度分布，再学习不同查询词对相关性的贡献。 [机构人物页](https://english.ict.cas.cn/people/scien/bln/202303/t20230316_328312.html) · [A Deep Relevance Matching Model for Ad-hoc Retrieval](https://doi.org/10.1145/2983323.2983769)
 - <a id="ppl317"></a>**Chenyan Xiong**。《ANCE》第一作者。训练时从近邻索引中寻找模型容易混淆的负样本，让双编码器学习更有效的文档表示。 [个人主页](https://www.cs.cmu.edu/~cx/) · [Google Scholar](https://scholar.google.com/citations?user=E9BaEBYAAAAJ) · [Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval](https://arxiv.org/abs/2007.00808)
 - <a id="ppl318"></a>**Maarten de Rijke**。研究搜索、推荐与用户行为。与合作者系统梳理搜索点击模型，包括排序位置、浏览过程和相关性如何影响观察到的反馈。 [机构人物页](https://www.uva.nl/en/organisation/professors-and-professorial-appointments/university-professors/maarten-de-rijke) · [Click Models for Web Search](https://link.springer.com/book/10.1007/978-3-031-02294-4)
+- <a id="ppl328"></a>**殷大伟 Dawei Yin**。长期研究大规模搜索排序，参与把预训练语言模型用于百度搜索。主页也记录了他在京东负责推荐工程的经历。 [个人主页](https://www.yindawei.com/) · [Google Scholar](https://scholar.google.com/citations?user=GuQ9bpAAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- <a id="ppl329"></a>**邹立新 Lixin Zou**。以第一作者记录语言模型如何适配百度网页排序。论文可以与其后续对检索和高效语言模型的工作一起读。 [个人主页](https://www.zoulixin.site/) · [Google Scholar](https://scholar.google.com/citations?user=J8tHYjIAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- <a id="ppl330"></a>**Shengqiang Zhang**。参与百度搜索预训练排序研究，论文涵盖相关性模型的训练数据和线上部署。 [学术作者页](https://dblp.org/pid/185/7946.html) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- <a id="ppl339"></a>**Daiting Shi**。参与将预训练模型引入百度搜索排序的研究，用于理解查询与网页的语义相关性。 [学术作者页](https://dblp.org/pid/293/8193.html) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- <a id="ppl340"></a>**Jiongnan Liu**。以第一作者发布 JDsearch，把真实查询和不同类型的用户交互纳入个性化商品搜索评测。 [个人主页](https://rucliujn.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9El3sbQAAAAJ) · [JDsearch: A Personalized Product Search Dataset with Real Queries and Full Interactions](https://arxiv.org/abs/2305.14810)
+- <a id="ppl350"></a>**吴世康 Shikang Wu**。在抖音搜索负责搜索排序和大规模模型。与合作者提出 MSN，用外部记忆和稀疏激活扩充模型容量，控制在线推理开销。 [个人主页](https://shikangwu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RfZaFMcAAAAJ) · [MSN：Memory-based Sparse Activation Scaling](https://arxiv.org/abs/2602.07526)
+- <a id="ppl351"></a>**牟善磊 Shanlei Mu**。在抖音搜索做生成式检索和推荐大模型。与合作者用 Token 化统一多个推荐场景与目标，并参与开源推荐实验框架 RecBole。 [个人主页](https://shanleimu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KZMCwdgAAAAJ) · [MDL：A Unified Multi-Distribution Learner](https://arxiv.org/abs/2602.07520)
+- <a id="ppl356"></a>**Xiaoxue Zang**。与合作者发布 KuaiSAR，把搜索与信息流推荐的行为记录纳入同一数据集，用于研究搜索和推荐之间的切换及兴趣迁移。 [学术作者页](https://dblp.org/pid/202/7370.html) · [KuaiSAR：A Unified Search and Recommendation Dataset](https://arxiv.org/abs/2306.07705)
+- <a id="ppl359"></a>**Yao Hu**。参与小红书搜索和跨场景排序研究。QP-OneModel 用一个生成式模型统一多项查询理解任务，在多任务间复用查询表示，减少独立模型的维护成本。 [学术作者页](https://dblp.org/pid/41/8206-2.html) · [QP-OneModel：Multi-Task Query Understanding in Xiaohongshu Search](https://arxiv.org/abs/2602.09901)
+- <a id="ppl362"></a>**Ke Mei**。负责微信 WeMM-Embedding 项目。与合作者将文本、图像和视频映射到可比较的表示，用两阶段训练同时覆盖跨模态对齐和细粒度检索。 [个人开发主页](https://github.com/Raykoooo) · [WeMM-Embedding：WeChat Multi-Modal Embedding](https://arxiv.org/abs/2608.24053)
+- <a id="ppl365"></a>**Shaosheng Cao**。参与小红书生成式查询理解和排序。与合作者用强化学习训练排序模型，直接优化排序相关性并利用搜索场景的反馈验证效果。 [学术作者页](https://dblp.org/pid/169/1773.html) · [Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search](https://arxiv.org/abs/2512.00968)
+- <a id="ppl368"></a>**HevLfreis**。是哔哩哔哩技术团队召回系统文章的联名作者。文章介绍站内搜索和推荐的多通道召回工程，涉及文本召回、向量索引及在线更新。 [个人开发主页](https://github.com/HevLfreis) · [B 站搜推大规模召回系统工程实践](https://www.bilibili.com/opus/1019556520899117064)
+- <a id="ppl414"></a>**张敏 Min Zhang**。研究用户如何使用搜索系统。这项工作将查询改写纳入网页搜索评估，帮助解释为何用户重复或调整查询。 [机构人物页](https://www.thuir.cn/group/mzhang/) · [Google Scholar](https://scholar.google.com/citations?user=0HtCYQEAAAAJ) · [Incorporating Query Reformulating Behavior into Web Search Evaluation](https://doi.org/10.1145/3459637.3482438)
+- <a id="ppl419"></a>**文继荣 Ji-Rong Wen**。在搜索研究中将查询内容与点击文档结合，用于识别表达不同、意图相近的查询。 [机构人物页](https://ai.ruc.edu.cn/szdw/zrjs/wjr/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=tbxCHJgAAAAJ) · [Clustering User Queries of a Search Engine](https://archives.iw3c2.org/www10/cdrom/papers/368/index.html)
+- <a id="ppl421"></a>**马少平 Shaoping Ma**。长期研究信息检索和搜索行为。此项研究分析搜索过程中用户为何以及如何改写查询。 [机构人物页](https://ai.thuir.cn/members/0_prof_0_mashaoping.html) · [Towards a Better Understanding of Query Reformulation Behavior in Web Search](https://dblp.org/rec/conf/www/ChenM0Z0M21.html)
 
 **跨领域人物**
 
@@ -382,6 +405,18 @@
 - [Xavier Amatriain](#ppl228)
 - [Peitian Zhang](#ppl255)
 - [陈丹琦 Danqi Chen](#ppl323)
+- [Shangyu Chen](#ppl332)
+- [Sulong Xu](#ppl334)
+- [Han Zhu](#ppl338)
+- [Zhuoye Ding](#ppl341)
+- [Xiang Li](#ppl345)
+- [Chi Liu](#ppl357)
+- [田奇 Qi Tian](#ppl374)
+- [孙付伟](#ppl405)
+- [张瑞](#ppl406)
+- [赵鑫 Wayne Xin Zhao](#ppl410)
+- [于旭 Jeffrey Xu Yu](#ppl435)
+- [陈雷 Lei Chen](#ppl436)
 
 <a id="computational-advertising"></a>
 
@@ -398,6 +433,12 @@
 - <a id="ppl319"></a>**Huifeng Guo**。《DeepFM》第一作者。让因子分解机与深层网络共享特征表示，同时学习低阶和高阶的特征交互。 [学术作者页](https://ijcai.org/authors/huifeng-guo/) · [Google Scholar](https://scholar.google.com/citations?user=jlBcPn8AAAAJ) · [DeepFM](https://ijcai.org/Proceedings/2017/239)
 - <a id="ppl320"></a>**Guorui Zhou**。《Deep Interest Network》第一作者。根据待排序物品或广告给历史行为加权，使一个用户在不同候选下拥有不同兴趣表示。 [学术作者页](https://dblp.org/pid/172/0837.html) · [Google Scholar](https://scholar.google.com/citations?user=n_E0Bg4AAAAJ) · [Deep Interest Network for Click-Through Rate Prediction](https://arxiv.org/abs/1706.06978)
 - <a id="ppl327"></a>**Kun Gai**。参与阿里巴巴广告点击预测研究。与合作者提出分片线性模型，用可学习的软划分把样本分配给不同线性模型，兼顾非线性建模与大规模训练。 [学术作者页](https://dblp.uni-trier.de/pid/59/2902.html) · [Learning Piece-wise Linear Models from Large Scale Data for Ad Click Prediction](https://arxiv.org/abs/1704.05194)
+- <a id="ppl337"></a>**Xiao Ma**。以第一作者提出 ESMM，把点击和点击后转化联合起来建模，讨论点击样本选择偏差和转化样本稀疏。 [学术作者页](https://dblp.org/pid/35/573-28.html) · [Entire Space Multi-Task Model](https://arxiv.org/abs/1804.07931)
+- <a id="ppl342"></a>**Qi Pi**。作为第一作者研究如何从很长的历史行为序列中建模用户兴趣，可与后续的 SIM 一起看。 [学术作者页](https://dblp.org/pid/167/0263.html) · [Practice on Long Sequential User Behavior Modeling for Click-Through Rate Prediction](https://arxiv.org/abs/1905.09248)
+- <a id="ppl343"></a>**Xiaoqiang Zhu**。参与阿里展示广告的 DIN 和 SIM，SIM 先从历史行为里筛选与候选广告相关的记录，再估计点击率。 [学术作者页](https://dblp.org/pid/118/5116.html) · [Search-based User Interest Modeling with Lifelong Sequential Behavior Data for Click-Through Rate Prediction](https://arxiv.org/abs/2006.05639)
+- <a id="ppl355"></a>**Junwei Pan**。研究大规模广告排序和推荐。与合作者分析共享特征嵌入造成的表征坍缩和任务耦合，并用能保留更多特征信息的模型做工业广告实验。 [个人主页](https://junwei-pan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=sUaBkFkAAAAJ) · [Ads Recommendation in a Collapsed and Entangled World](https://arxiv.org/abs/2403.00793)
+- <a id="ppl361"></a>**Jie Jiang**。参与腾讯广告大模型 LFM4Ads。把预训练得到的用户、广告及两者交互表征迁移到下游模型，在朋友圈和视频号等场景部署。 [学术作者页](https://dblp.org/pid/32/7018-15.html) · [LFM4Ads：Large Foundation Model for Ads Recommendation](https://arxiv.org/abs/2508.14948)
+- <a id="ppl413"></a>**郑嘉琦 Jiaqi Zheng**。参与提出 STATE，应对互联网平台在线实验里支付金额等指标的长尾分布，以更稳定地估计平均处理效应。 [机构人物页](https://cs.nju.edu.cn/cs_en/98/a3/c55071a628899/page.htm) · [STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments](https://arxiv.org/abs/2407.16337)
 
 **跨领域人物**
 
@@ -405,6 +446,12 @@
 - [Thorsten Joachims](#ppl264)
 - [Lihong Li](#ppl271)
 - [Jiaqi Ma](#ppl321)
+- [Yulong Gu](#ppl333)
+- [胡斌斌 Binbin Hu](#ppl335)
+- [牟善磊 Shanlei Mu](#ppl351)
+- [Yinqi Zhang](#ppl358)
+- [Yao Hu](#ppl359)
+- [Ruiming Tang](#ppl364)
 
 <a id="recommender-systems"></a>
 
@@ -423,6 +470,31 @@
 - <a id="ppl279"></a>**Michael D. Ekstrand**。参与 LensKit 开发，研究怎样在可复用的数据与评测流程中比较推荐算法，也关注曝光、公平性和实验偏差。 [个人主页](https://md.ekstrandom.net/) · [LensKit 研究工具](https://lenskit.org/stable/research/index.html)
 - <a id="ppl321"></a>**Jiaqi Ma**。《MMoE》第一作者。让多个任务共享专家网络，通过各自的门控选择适合该任务的专家，处理目标之间的关系。 [个人主页](https://jiaqima.github.io/about/) · [Modeling Task Relationships with Multi-gate Mixture-of-Experts](https://doi.org/10.1145/3219819.3220007)
 - <a id="ppl322"></a>**Paul Covington**。《Deep Neural Networks for YouTube Recommendations》第一作者。将大规模视频推荐分成候选生成和排序两个阶段，分别学习候选表示与用户观看相关信号。 [学术作者页](https://dblp.org/pid/185/2901.html) · [Deep Neural Networks for YouTube Recommendations](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)
+- <a id="ppl331"></a>**Ruidong Han**。作为 MTGR 第一作者，介绍生成式推荐在美团外卖首页的排序建模和工业落地。 [学术作者页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
+- <a id="ppl332"></a>**Shangyu Chen**。参与美团外卖首页的 MTGR 研究，个人主页还记录了在淘宝搜索排序团队的经历。 [个人主页](https://csyhhu.github.io/) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
+- <a id="ppl333"></a>**Yulong Gu**。参与京东大规模电商推荐中的多目标 Transformer 排序研究，可结合论文看如何共享行为序列信息。 [个人主页](https://guyulongcs.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=_p_9y7wAAAAJ) · [Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems](https://doi.org/10.1145/3340531.3412697)
+- <a id="ppl334"></a>**Sulong Xu**。参与京东电商惊喜推荐框架的研究，从业务实践看用户熟悉的商品兴趣如何与推荐探索结合。 [学术作者页](https://dblp.org/pid/267/9561.html) · [An Industrial Framework for Personalized Serendipitous Recommendation in E-commerce](https://dblp.org/rec/conf/recsys/WangZDHQZMDX23.html)
+- <a id="ppl338"></a>**Han Zhu**。作为 TDM 第一作者研究树结构如何缩小候选集合，使深度兴趣模型能用于大规模召回。 [学术作者页](https://dblp.org/pid/02/1555-1.html) · [Google Scholar](https://scholar.google.com/citations?user=kAT8BcIAAAAJ) · [Learning Tree-based Deep Model for Recommender Systems](https://arxiv.org/abs/1801.02294)
+- <a id="ppl341"></a>**Zhuoye Ding**。参与京东面向多个目标的 Transformer 排序建模，亦发表过电商商品文案和推荐探索的研究。 [学术作者页](https://dblp.org/pid/14/7676.html) · [Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems](https://doi.org/10.1145/3340531.3412697)
+- <a id="ppl345"></a>**Xiang Li**。参与美团搜索与推荐的联合建模，也参与外卖首页的生成式推荐框架研究。 [学术作者页](https://dblp.org/pid/40/1491-67.html) · [Unified Dual-Intent Translation for Joint Modeling of Search and Recommendation](https://arxiv.org/abs/2407.00912)
+- <a id="ppl347"></a>**Bin Yin**。参与美团 MTGR，研究将外卖推荐行为序列和排序目标放进一套生成式框架。 [学术作者页](https://dblp.org/pid/00/9196-4.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
+- <a id="ppl352"></a>**Zhuoran Liu**。担任 Monolith 论文第一作者。系统用支持淘汰的无冲突嵌入表存储动态稀疏特征，并持续把在线用户行为用于模型训练。 [学术作者页](https://dblp.org/pid/137/6081-4.html) · [Monolith：Real Time Recommendation System](https://arxiv.org/abs/2209.07663)
+- <a id="ppl353"></a>**Zhifang Fan**。与合作者把工业推荐中的异构特征组织为 Token，通过混合和逐 Token 变换提高排序模型容量，并评估线上推理成本。 [学术作者页](https://dblp.org/pid/125/6586.html) · [RankMixer：Scaling Up Ranking Models in Industrial Recommenders](https://arxiv.org/abs/2507.15551)
+- <a id="ppl354"></a>**Hongyan Tang**。担任 PLE 论文第一作者。模型把任务专用专家和共享专家分层组织，缓解内容推荐中播放次数、观看时长等目标相互牵制的问题。 [学术作者页](https://dblp.org/pid/72/6851.html) · [PLE：Progressive Layered Extraction](https://doi.org/10.1145/3383313.3412236)
+- <a id="ppl357"></a>**Chi Liu**。担任 KuaiFormer 论文第一作者。模型用 Transformer 预测用户下一步行为，把近期兴趣和多种长期兴趣用于短视频候选召回。 [学术作者页](https://dblp.org/pid/36/1312-3.html) · [KuaiFormer：Transformer-Based Retrieval at Kuaishou](https://arxiv.org/abs/2411.10057)
+- <a id="ppl358"></a>**Yinqi Zhang**。担任 OneModel 论文第一作者。该模型联合使用小红书内容推荐、广告和商家服务的用户行为，在共享的跨场景模型上做多目标排序。 [学术作者页](https://dblp.org/pid/74/2371.html) · [OneModel：A Unified Foundation for Platform-Scale Multi-Scenario Ranking](https://arxiv.org/abs/2608.18606)
+- <a id="ppl360"></a>**Chuanjiang Luo**。参与网易云音乐的音乐推荐研究。与合作者用渐进式残差量化为音乐建立语义编码，并结合多模态信号建模听歌偏好。 [学术作者页](https://dblp.org/pid/64/1835.html) · [Progressive Semantic Residual Quantization for Multimodal-Joint Interest Modeling in Music Recommendation](https://arxiv.org/abs/2508.20359)
+- <a id="ppl363"></a>**刘展宇 Zhanyu Liu**。在快手 OneRec 团队实习期间参与生成式推荐研究。OneRec-Think 把推荐和可读的文本推理放进同一个模型，并用提前推理方案支持线上服务。 [个人主页](https://zhyliu00.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=VAnWz0IAAAAJ) · [OneRec-Think：In-Text Reasoning for Generative Recommendation](https://aclanthology.org/2026.acl-long.123/)
+- <a id="ppl364"></a>**Ruiming Tang**。参与快手推荐系统研究。OneRec-V2 将推荐作为端到端生成任务，研究如何扩展模型并用强化学习进行偏好对齐。 [学术作者页](https://dblp.org/pid/24/10003.html) · [Google Scholar](https://scholar.google.com/citations?user=vXbEJfQAAAAJ) · [OneRec-V2 Technical Report](https://arxiv.org/abs/2508.20900)
+- <a id="ppl366"></a>**梁家浩 Jiahao Liang**。在小红书推荐算法团队实习期间参与 OneModel，也研究推荐图谱分布变化下的表征泛化。 [个人主页](https://jh-aliang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=0jPs70wAAAAJ) · [C-HyPOD：Causal Hyperbolic Representation Learning for Graph Out-of-Distribution Recommendation](https://doi.org/10.1145/3774904.3792553)
+- <a id="ppl367"></a>**Da Guo**。参与网易云音乐推荐代理 Melo 的研究。系统组合音乐目录、检索和用户偏好工具，在工具链失效时根据具体错误放宽或修改请求后重试。 [学术作者页](https://dblp.org/pid/08/4955.html) · [Melo：A Production LLM-Powered Music Recommendation Agent](https://arxiv.org/abs/2607.23718)
+- <a id="ppl405"></a>**孙付伟**。曾负责知乎推荐技术团队，公开介绍将相对独立的推荐场景接入通用架构的过程，包括召回、两级排序和多路结果融合。 [职业主页](https://time.geekbang.org/dailylesson/detail/100022913) · [知乎推荐系统的 Go 重构实践](https://developer.cloud.tencent.com/article/1421007)
+- <a id="ppl406"></a>**张瑞**。曾在知乎负责首页信息流产品的技术研发。公开分享了知乎首页从按时间展示逐步转向机器学习排序的过程，涉及内容质量、互动目标与长期体验。 [职业主页](https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664) · [知乎首页信息流系统与推荐策略（2018 AI 开发者大会）](https://cloud.tencent.com/developer/article/1373398)
+- <a id="ppl410"></a>**赵鑫 Wayne Xin Zhao**。参与建设 RecBole，将推荐数据、模型训练和评估流程统一起来，便于在同一实验条件下比较模型。 [机构人物页](https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/XinZhao/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=JNhNacoAAAAJ) · [RecBole: Towards a Unified, Comprehensive and Efficient Framework for Recommendation Algorithms](https://arxiv.org/abs/2011.01731)
+- <a id="ppl411"></a>**吴书 Shu Wu**。提出 SR-GNN，将当前会话中的点击及转移关系组织成图，在长历史不可用时预测下一项。 [机构人物页](https://people.ucas.edu.cn/~shuwu) · [Session-Based Recommendation with Graph Neural Networks](https://arxiv.org/abs/1811.00855)
+- <a id="ppl416"></a>**庄福振 Fuzhen Zhuang**。研究跨场景迁移与用户表示；这项工作通过低维表示对齐，把源域信息用于目标域的推荐。 [个人主页](https://fuzhenzhuang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=klJBYrAAAAAJ) · [Low-dimensional Alignment for Cross-Domain Recommendation](https://doi.org/10.1145/3459637.3482137)
+- <a id="ppl418"></a>**刘宏志 Hongzhi Liu**。研究如何用集成学习结合多类序列信号，预测用户下一步会交互的物品。 [机构人物页](https://ss.pku.edu.cn/sztd/gcglsssz/3797396d7e7e4ece91563bcc2cac7291.htm) · [Sequential ensemble learning for next item recommendation](https://ir.pku.edu.cn/handle/20.500.11897/690840)
+- <a id="ppl420"></a>**王灿 Can Wang**。参与研究怎么将用户之间的协同行为编码进图表示，并将信号引入语言模型进行下一项推荐。 [机构人物页](https://person.zju.edu.cn/en/wangcan) · [Google Scholar](https://scholar.google.com/citations?user=C63q3HoAAAAJ) · [Making Collaborative Signals Count: Graph-Aware Large Language Models for Sequential Recommendation](https://arxiv.org/abs/2608.12184)
 
 **跨领域人物**
 
@@ -441,6 +513,28 @@
 - [Maarten de Rijke](#ppl318)
 - [Huifeng Guo](#ppl319)
 - [Guorui Zhou](#ppl320)
+- [殷大伟 Dawei Yin](#ppl328)
+- [邹立新 Lixin Zou](#ppl329)
+- [胡斌斌 Binbin Hu](#ppl335)
+- [Xiao Ma](#ppl337)
+- [Jiongnan Liu](#ppl340)
+- [Qi Pi](#ppl342)
+- [Xiaoqiang Zhu](#ppl343)
+- [Chaochao Chen](#ppl344)
+- [邹燕燕 Yanyan Zou](#ppl349)
+- [吴世康 Shikang Wu](#ppl350)
+- [牟善磊 Shanlei Mu](#ppl351)
+- [Junwei Pan](#ppl355)
+- [Xiaoxue Zang](#ppl356)
+- [Yao Hu](#ppl359)
+- [Jie Jiang](#ppl361)
+- [HevLfreis](#ppl368)
+- [石川 Chuan Shi](#ppl412)
+- [郑嘉琦 Jiaqi Zheng](#ppl413)
+- [张敏 Min Zhang](#ppl414)
+- [张铭 Ming Zhang](#ppl415)
+- [刘淇 Qi Liu](#ppl417)
+- [文继荣 Ji-Rong Wen](#ppl419)
 
 <a id="natural-language-processing"></a>
 
@@ -464,6 +558,17 @@
 - <a id="ppl323"></a>**陈丹琦 Danqi Chen**。《Reading Wikipedia to Answer Open-Domain Questions》第一作者。系统先从大规模文档中检索，再用神经阅读理解模型抽取答案。 [个人主页](https://www.cs.princeton.edu/~danqic/) · [Google Scholar](https://scholar.google.com/citations?user=sVR8ktkAAAAJ) · [DrQA 论文](https://aclanthology.org/P17-1171/)
 - <a id="ppl324"></a>**Sebastian Ruder**。与 Jeremy Howard 提出 ULMFiT，将通用语言模型预训练、目标数据微调和任务分类结合，推动小数据文本分类的迁移学习。 [个人主页](https://www.ruder.io/) · [Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1801.06146)
 - <a id="ppl325"></a>**Lifeng Shang**。《Neural Responding Machine》第一作者。研究从大规模短文本对话中训练编码器和解码器，直接根据输入生成开放域回复。 [学术作者页](https://aclanthology.org/people/lifeng-shang/) · [Neural Responding Machine for Short-Text Conversation](https://aclanthology.org/P15-1152/)
+- <a id="ppl349"></a>**邹燕燕 Yanyan Zou**。参与京东商品文案生成系统，论文同时记录了推荐文案和直播写作辅助两类应用。 [个人主页](https://yanyan.page/) · [Automatic product copywriting for e-commerce](https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084)
+- <a id="ppl376"></a>**孟凡东 Fandong Meng**。微信机器翻译研究者。WMT21 的系统论文披露了微信翻译参加多语言方向评测的系统设计与实验设置。 [个人主页](https://fandongmeng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=sA8U4S0AAAAJ) · [WeChat Neural Machine Translation Systems for WMT21](https://aclanthology.org/2021.wmt-1.23/)
+- <a id="ppl377"></a>**涂兆鹏 Zhaopeng Tu**。早期机器翻译工作用覆盖向量记录已处理的源词，帮助减轻漏译和重复翻译。其主页也列出在腾讯混元负责数字人算法的经历。 [个人主页](https://tuzhaopeng.github.io/) · [Modeling Coverage for Neural Machine Translation](https://aclanthology.org/P16-1008/)
+- <a id="ppl400"></a>**鲍宇 Yu Bao**。在字节 Seed 研究多语言模型。其 NAACL 工作先学习目标端的离散类别，再利用这些类别约束并行解码，以处理一种源文存在多种译法的问题。 [个人主页](https://baoy-nlp.github.io/) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
+- <a id="ppl401"></a>**Shanbo Cheng**。曾负责字节的跨语言应用团队，参与火山翻译。AR 研究如何自动修复回译得到的合成双语数据，减少低质量配对对训练的影响。 [个人主页](https://sites.google.com/view/chengshanbo/home) · [AR: Auto-Repair the Synthetic Data for Neural Machine Translation](https://arxiv.org/abs/2004.02196)
+- <a id="ppl404"></a>**Renjie Zheng**。曾在百度研究院从事机器翻译。其自适应同声传译研究讨论依据已读源文决定何时输出译文，从而衡量翻译质量与时延。 [个人主页](https://www.renj.me/) · [Google Scholar](https://scholar.google.com/citations?user=W0ZMlqwAAAAJ) · [Data-Driven Adaptive Simultaneous Machine Translation](https://arxiv.org/abs/2204.12672)
+- <a id="ppl422"></a>**刘挺 Ting Liu**。参与建设哈工大语言技术平台 LTP，将分词、词性标注和句法分析等中文处理环节接入同一套工具。 [机构人物页](https://homepage.hit.edu.cn/liuting) · [LTP: A Chinese Language Technology Platform](https://aclanthology.org/C10-3004/)
+- <a id="ppl423"></a>**黄书剑 Shujian Huang**。研究机器翻译中的生成与解码。合作论文学习目标端离散类别，用它约束并行翻译时的输出选择。 [机构人物页](https://cs.nju.edu.cn/cs_en/97/2f/c55070a628527/page.htm) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
+- <a id="ppl428"></a>**黄萱菁 Xuanjing Huang**。长期研究中文自然语言处理。参与对抗式多标准中文分词，训练模型共享不同标注标准的信息，同时保留各标准的边界规则。 [个人主页](https://xuanjing-huang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RGsMgZA4H78C) · [Adversarial Multi-Criteria Learning for Chinese Word Segmentation](https://aclanthology.org/P17-1110/)
+- <a id="ppl431"></a>**赵海 Hai Zhao**。研究中文分词及结构预测。早期代表工作把分词建模为字符级标注任务，便于理解统计 NLP 的特征模板与解码。 [机构人物页](https://www.cs.sjtu.edu.cn/jiaoshiml/zhaohai.html) · [An Improved Chinese Word Segmentation System with Conditional Random Field](https://aclanthology.org/W06-0127/)
+- <a id="ppl432"></a>**刘洋 Yang Liu**。研究统计及神经机器翻译。早期工作用源语言语法树与目标串组成对齐模版，解决跨度较长的重排序问题。 [机构人物页](https://www.cs.tsinghua.edu.cn/csen/info/1312/4390.htm) · [Tree-to-String Alignment Template for Statistical Machine Translation](https://aclanthology.org/P06-1077/)
 
 **跨领域人物**
 
@@ -486,6 +591,16 @@
 - [Jimmy Lin](#ppl262)
 - [谢幸 Xing Xie](#ppl277)
 - [Alex Graves](#ppl307)
+- [殷大伟 Dawei Yin](#ppl328)
+- [邹立新 Lixin Zou](#ppl329)
+- [Shengqiang Zhang](#ppl330)
+- [Daiting Shi](#ppl339)
+- [Shaosheng Cao](#ppl365)
+- [程展展 Zhanzhan Cheng](#ppl397)
+- [赵鑫 Wayne Xin Zhao](#ppl410)
+- [文继荣 Ji-Rong Wen](#ppl419)
+- [俞凯 Kai Yu](#ppl433)
+- [肖仰华 Yanghua Xiao](#ppl437)
 
 <a id="computer-vision"></a>
 
@@ -507,6 +622,38 @@
 - <a id="ppl304"></a>**邓嘉 Jia Deng**。《ImageNet》数据集论文第一作者。利用语义层级组织大规模标注图像，为系统比较图像识别方法提供数据基础。 [个人主页](https://www.cs.princeton.edu/~jiadeng/) · [Google Scholar](https://scholar.google.com/citations?user=U3Eub-EAAAAJ) · [ImageNet: A Large-Scale Hierarchical Image Database](https://ieeexplore.ieee.org/document/5206848)
 - <a id="ppl305"></a>**Hao-Shu Fang**。《RMPE》第一作者。研究如何用区域级变换和姿态级去重处理多人图像中的重叠与不精确检测框。 [个人主页](https://fang-haoshu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=OT16tRAAAAAJ) · [RMPE: Regional Multi-person Pose Estimation](https://arxiv.org/abs/1612.00137)
 - <a id="ppl306"></a>**Jonathan Long**。《Fully Convolutional Networks》第一作者，将卷积分类器改造成可接受不同尺寸输入的密集预测网络，并融合深浅层特征恢复分割分辨率。 [个人主页](https://jonlong.github.io/) · [Fully Convolutional Networks for Semantic Segmentation](https://arxiv.org/abs/1411.4038)
+- <a id="ppl370"></a>**Zeming Li**。曾负责旷视基础检测团队。Light-Head R-CNN 减少了两阶段检测器在逐候选区域处理上的开销，可和 Faster R-CNN 一起对照。 [个人主页](https://www.zemingli.com/) · [Light-Head R-CNN](https://arxiv.org/abs/1711.07264)
+- <a id="ppl371"></a>**Zheng Ge**。YOLOX 第一作者。论文把无锚框检测、解耦检测头和 SimOTA 标签分配放到同一条工程可复现的基线上。 [个人主页](https://joker316701882.github.io/) · [YOLOX](https://arxiv.org/abs/2107.08430)
+- <a id="ppl372"></a>**王云鹤 Yunhe Wang**。研究手机等端侧环境下的视觉模型效率。AdderNet 用 L1 距离替换传统卷积中的乘加相关运算，比较这类算子对训练和推理的影响。 [个人主页](https://www.wangyunhe.site/) · [Google Scholar](https://scholar.google.com/citations?user=isizOkYAAAAJ) · [AdderNet](https://arxiv.org/abs/1912.13200)
+- <a id="ppl373"></a>**Kai Han**。GhostNet 第一作者。适合从特征图之间的冗余出发，理解轻量网络结构设计与延迟、算力之间的关系。 [个人主页](https://iamhankai.github.io/) · [GhostNet](https://arxiv.org/abs/1911.11907)
+- <a id="ppl374"></a>**田奇 Qi Tian**。长期研究图像检索和计算机视觉。参与 GhostNet，可从特征构造与重复计算的角度理解轻量网络。 [个人主页](https://www.qitian1987.com/index.html) · [Google Scholar](https://scholar.google.com/citations?user=61b6eYkAAAAJ) · [GhostNet](https://arxiv.org/abs/1911.11907)
+- <a id="ppl375"></a>**王井东 Jingdong Wang**。曾任百度计算机视觉首席科学家。HRNet 通过并行的多分辨率分支和反复融合保留高分辨率特征，可用于姿态估计和语义分割。 [个人主页](https://jingdongwang2017.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=z5SPCmgAAAAJ) · [Deep High-Resolution Representation Learning for Visual Recognition](https://arxiv.org/abs/1908.07919)
+- <a id="ppl381"></a>**Bo Li**。负责 vivo 蓝图影像实验室研究。参与构建 EditHF-1M，为图像编辑结果提供细粒度的人类偏好反馈。 [个人主页](https://libraboli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=NVzQ87sAAAAJ) · [EditHF-1M](https://arxiv.org/abs/2603.14916)
+- <a id="ppl382"></a>**Shanyan Guan**。在 vivo 从事 AI 影像研发。参与 BluePixel，研究 4K 图像编辑时如何平衡细节保真和编辑指令遵循。 [个人主页](https://syguan96.github.io/) · [BluePixel](https://arxiv.org/abs/2610.19882)
+- <a id="ppl383"></a>**Qingan Yan**。曾在 OPPO 美国研究中心带队做三维空间理解。参与 ActiveGAMER，可用于学习主动探索与 3D 高斯建图的结合。 [个人主页](https://yanqingan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EBQuyRAAAAAJ) · [ActiveGAMER](https://github.com/oppo-us-research/ActiveGAMER)
+- <a id="ppl384"></a>**高继扬 Jiyang Gao**。参与 Momenta 的感知、规划与定位研发。其在 Waymo 时期发表的 VectorNet 使用向量化地图和交通参与者轨迹做运动预测。 [个人主页](https://jiyanggao.github.io/) · [VectorNet](https://openaccess.thecvf.com/content_CVPR_2020/html/Gao_VectorNet_Encoding_HD_Maps_and_Agent_Dynamics_From_Vectorized_Representation_CVPR_2020_paper.html)
+- <a id="ppl385"></a>**张啸宇 Xiaoyu Zhang**。从事自动驾驶和机器人视觉研究。代表论文利用二维和三维网格筛选地图点，在定位可用性和地图存储之间做权衡。 [个人主页](https://fishmarch.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=GUbdeFsAAAAJ) · [Efficient Map Sparsification Based on 2D and 3D Discretized Grids](https://arxiv.org/abs/2303.10882)
+- <a id="ppl386"></a>**Weihua Chen**。研究行人重识别和人物视觉预训练。SOLIDER 用语义引导的人体表征支持姿态估计、行人重识别等下游任务。 [个人主页](https://cwhgn.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KWVlYaMAAAAJ) · [SOLIDER](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_Beyond_Appearance_A_Semantic_Controllable_Self-Supervised_Learning_Framework_for_Human-Centric_CVPR_2023_paper.html)
+- <a id="ppl387"></a>**王晓刚 Xiaogang Wang**。商汤联合创始人，其研究包括视觉识别和目标检测。参与 Deformable DETR，以稀疏采样减轻原始 DETR 的训练收敛与多尺度特征处理难题。 [机构人物页](https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp) · [Deformable DETR](https://arxiv.org/abs/2010.04159)
+- <a id="ppl388"></a>**代季峰 Jifeng Dai**。曾领导商汤研究院视觉表征和自动驾驶相关团队。Deformable DETR 在参考点附近学习有限采样位置，可用来理解检测模型中的稀疏注意力。 [个人主页](https://jifengdai.org/) · [Google Scholar](https://scholar.google.com/citations?user=SH_-B_AAAAAJ) · [Deformable DETR](https://arxiv.org/abs/2010.04159)
+- <a id="ppl389"></a>**Xuewu Lin**。Sparse4D 第一作者。该系列工作采用稀疏实例和跨帧特征融合，从车载多视角图像中直接进行三维目标检测。 [个人开发主页](https://github.com/linxuewu) · [Sparse4D](https://arxiv.org/abs/2211.10581)
+- <a id="ppl392"></a>**林达华 Dahua Lin**。参与 MMDetection，把常见检测器拆成可复用组件，方便对照骨干网络、特征融合及训练方案。 [机构人物页](https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/) · [MMDetection](https://arxiv.org/abs/1906.07155)
+- <a id="ppl393"></a>**余刚 Gang Yu**。曾在旷视及腾讯从事视觉研究。参与 Light-Head R-CNN，适合阅读轻量两阶段目标检测的特征设计。 [个人主页](https://www.skicyyu.org/) · [Google Scholar](https://scholar.google.com/citations?user=BJdigYsAAAAJ) · [Light-Head R-CNN](https://arxiv.org/abs/1711.07264)
+- <a id="ppl394"></a>**Tianwei Lin**。参与 Sparse4D，研究如何把多相机观测与历史帧结合，随后转向机器人操作研究。 [个人主页](https://wzmsltw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9oQiDgsAAAAJ) · [Sparse4D](https://arxiv.org/abs/2211.10581)
+- <a id="ppl396"></a>**Jiacheng Wei**。小鹏机器人研究者。参与 XPACE，用来源不同的轨迹建模环境动态与动作，用于机器人学习。 [个人主页](https://plusmultiply.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Dnp03EEAAAAJ) · [XPACE](https://arxiv.org/abs/2609.17372)
+- <a id="ppl397"></a>**程展展 Zhanzhan Cheng**。研究自然场景中的文字识别。Focusing Attention 直接约束序列识别模型的注意力位置，以减少复杂图像里的字符错配。 [个人主页](https://chengzhanzhan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=YrafmOUAAAAJ) · [Focusing Attention: Towards Accurate Text Recognition in Natural Images](https://arxiv.org/abs/1709.02054)
+- <a id="ppl399"></a>**Chao Peng**。Global Convolutional Network 第一作者。该工作用可分解的大卷积核扩大感受野，讨论分割中的类别识别与边界定位。 [学术作者页](https://dblp.org/pid/85/6436-1.html) · [Large Kernel Matters](https://arxiv.org/abs/1703.02719)
+- <a id="ppl402"></a>**Lin Huang**。在网易游戏从事 AI 工程。Neural Voting Field 让图像特征对相机坐标系中的关节位置投票，用于三维手部姿态估计。 [个人主页](https://linhuang17.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Kwhor_EAAAAJ) · [Neural Voting Field for Camera-Space 3D Hand Pose Estimation](https://arxiv.org/abs/2305.04328)
+- <a id="ppl403"></a>**Wei Jing**。曾负责网易伏羲家庭机器人研发。参与 EA-RAS，研究端到端恢复人体解剖骨架，可对照普通图像关键点估计和三维骨骼重建的差别。 [个人主页](https://weijing.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=12L_IZMAAAAJ) · [EA-RAS: Towards Efficient and Accurate End-to-End Reconstruction of Anatomical Skeleton](https://arxiv.org/abs/2409.01555)
+- <a id="ppl424"></a>**程明明 Ming-Ming Cheng**。研究显著目标检测。Global Contrast Based Salient Region Detection 用全局颜色差异和空间位置估计哪些区域最容易吸引注意。 [个人主页](https://mmcheng.net/cmm/) · [Google Scholar](https://scholar.google.com/citations?user=huWpVyEAAAAJ) · [Global Contrast Based Salient Region Detection](https://mmcheng.net/salobj/)
+- <a id="ppl425"></a>**林宙辰 Zhouchen Lin**。从优化角度研究视觉数据中的低秩结构。代表论文用增广拉格朗日法分离低秩矩阵与稀疏误差，可用于理解遮挡和背景建模。 [个人主页](https://zhouchenlin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=TanjFwoAAAAJ) · [The Augmented Lagrange Multiplier Method for Exact Recovery of Corrupted Low-Rank Matrices](https://arxiv.org/abs/1009.5055)
+- <a id="ppl429"></a>**左旺孟 Wangmeng Zuo**。参与 FFDNet，用噪声水平图作为额外输入，同一模型可适配不同强度和空间分布的噪声。 [机构人物页](https://homepage.hit.edu.cn/wangmengzuo?lang=en) · [FFDNet](https://arxiv.org/abs/1710.04026)
+- <a id="ppl430"></a>**姜育刚 Yu-Gang Jiang**。参与 THUMOS 视频动作识别基准建设。该挑战把现实视频中的动作分类和时间区间定位放进同一评测。 [机构人物页](https://software.fudan.edu.cn/b5/d5/c29336a308693/page.htm) · [The THUMOS Challenge on Action Recognition for Videos “in the Wild”](https://www.sciencedirect.com/science/article/pii/S1077314216301710)
+- <a id="ppl438"></a>**王利民 Limin Wang**。南京大学教授，研究视频表示和动作识别。与合作者提出 Temporal Segment Networks，将视频按时间划分并聚合不同片段的预测，让模型覆盖更长的动作过程。 [个人主页](https://wanglimin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=HEuN8PcAAAAJ) · [Temporal Segment Networks for Action Recognition in Videos](https://arxiv.org/abs/1705.02953)
+- <a id="ppl439"></a>**王兴刚 Xinggang Wang**。华中科技大学教授，研究目标检测、多目标跟踪和视觉表征。参与 YOLO-World，将图文对齐训练引入实时检测器，支持通过文本指定检测类别。 [个人主页](https://xwcv.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qNCTLV0AAAAJ) · [YOLO-World: Real-Time Open-Vocabulary Object Detection](https://openaccess.thecvf.com/content/CVPR2024/papers/Cheng_YOLO-World_Real-Time_Open-Vocabulary_Object_Detection_CVPR_2024_paper.pdf)
+- <a id="ppl440"></a>**林倞 Liang Lin**。中山大学教授，长期研究计算机视觉。与合作者利用上下文建模改进人体解析，将人体结构和相邻区域的信息用于细粒度像素分割。 [机构人物页](https://cse.sysu.edu.cn/teacher/LinLiang) · [Google Scholar](https://scholar.google.com/citations?user=Nav8m8gAAAAJ) · [Human Parsing with Contextualized Convolutional Neural Network](https://pubmed.ncbi.nlm.nih.gov/26955019/)
+- <a id="ppl441"></a>**李厚强 Houqiang Li**。中国科学技术大学教授，研究视频编码与理解。参与 SignBERT+，用手部结构先验做自监督预训练，再迁移到手语识别任务。 [机构人物页](https://ustc-slr.github.io/author/houqiang-li/) · [Google Scholar](https://scholar.google.com/citations?user=7sFMIKoAAAAJ) · [SignBERT+: Hand-Model-Aware Self-Supervised Pre-Training for Sign Language Understanding](https://arxiv.org/abs/2305.04868)
+- <a id="ppl442"></a>**卢湖川 Huchuan Lu**。大连理工大学教授，研究视觉跟踪和图像理解。与合作者将可适应目标和场景的空间约束引入相关滤波器，用于连续帧中的目标定位。 [机构人物页](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=D3nE0agAAAAJ) · [Visual Tracking via Adaptive Spatially-Regularized Correlation Filters](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/lwcg/749978/content/267999.htm)
 
 **跨领域人物**
 
@@ -539,6 +686,7 @@
 - [Zhe Gan](#ppl245)
 - [Haoran Wei](#ppl254)
 - [Julian McAuley](#ppl275)
+- [Ke Mei](#ppl362)
 
 <a id="speech-and-audio"></a>
 
@@ -551,6 +699,16 @@
 - <a id="ppl309"></a>**Alexei Baevski**。《wav2vec 2.0》第一作者。遮住部分音频表示并用对比目标预测量化特征，再用少量有标注语音进行微调。 [个人开发主页](https://github.com/abaevski) · [wav2vec 2.0](https://arxiv.org/abs/2006.11477)
 - <a id="ppl310"></a>**Daniel Povey**。发起 Kaldi 语音识别工具，推动标准化声学建模、发音词典、解码图与实验配方的开源实现。 [个人主页](https://www.danielpovey.com/) · [Kaldi Speech Recognition Toolkit](https://kaldi-asr.org/doc/)
 - <a id="ppl311"></a>**Shinji Watanabe**。《ESPnet》工具论文第一作者，推动端到端语音识别与语音合成的公共配方、训练流程和可复现实验。 [个人主页](https://sw005320.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=U5xRA6QAAAAJ) · [ESPnet: End-to-End Speech Processing Toolkit](https://arxiv.org/abs/1804.00015)
+- <a id="ppl378"></a>**俞栋 Dong Yu**。研究多人混叠语音识别。排列不变训练在损失计算中处理说话人输出顺序，适合入门单通道语音分离。 [个人主页](https://dongyu888.github.io/) · [Recognizing Multi-Talker Speech With Permutation Invariant Training](https://arxiv.org/abs/1704.01985)
+- <a id="ppl379"></a>**Zhifu Gao**。FunASR 第一作者。该工具把识别、语音活动检测及文本后处理纳入可运行的流程，便于复现实验和部署。 [个人开发主页](https://github.com/LauraGPT) · [FunASR](https://arxiv.org/abs/2305.11013)
+- <a id="ppl380"></a>**杜俊 Jun Du**。与科大讯飞团队参与 CHiME-5 远场语音挑战，适合了解真实家庭噪声下的多麦克风语音识别。 [机构人物页](https://faculty.ustc.edu.cn/dujun/zh_CN/index.htm) · [The USTC-iFlytek Systems for CHiME-5 Challenge](https://www.isca-archive.org/chime_2018/du18_chime.html)
+- <a id="ppl390"></a>**姚增伟 Zengwei Yao**。Zipformer 第一作者。其结构用不同时间分辨率的编码器堆栈降低长语音建模的计算和显存成本。 [个人开发主页](https://github.com/yaozengwei) · [Zipformer](https://arxiv.org/abs/2310.11230)
+- <a id="ppl391"></a>**Fangjun Kuang**。参与 Zipformer 和开源 ASR 工具，适合结合训练配方和解码代码理解从语音模型到应用的流程。 [个人开发主页](https://github.com/csukuangfj) · [Zipformer](https://arxiv.org/abs/2310.11230)
+- <a id="ppl395"></a>**康魏 Wei Kang**。曾参与小米开源语音工具。Zipformer 展示了多时间尺度编码和语音识别工程的结合。 [个人主页](https://pkufool.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dyIpw7kAAAAJ) · [Zipformer](https://arxiv.org/abs/2310.11230)
+- <a id="ppl398"></a>**张仕良 Shiliang Zhang**。研究面向大词汇连续语音识别的声学模型。Deep-FSMN 使用前馈记忆块表示历史与未来帧的上下文。 [机构人物页](https://www.ncmmsc.org.cn/2023/qylt/) · [Deep-FSMN for Large Vocabulary Continuous Speech Recognition](https://arxiv.org/abs/1803.05030)
+- <a id="ppl426"></a>**钱彦旻 Yanmin Qian**。研究噪声环境下的语音识别和分析。多人语音实验用排列不变训练处理输出说话人次序的歧义。 [机构人物页](https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian) · [Google Scholar](https://scholar.google.com/citations?user=guG9lxgAAAAJ) · [Single-Channel Multi-talker Speech Recognition with Permutation Invariant Training](https://arxiv.org/abs/1707.06527)
+- <a id="ppl427"></a>**谢磊 Lei Xie**。从事语音识别与合成。参与 WeNet，工具支持流式和非流式识别，可结合代码阅读训练、解码和部署如何衔接。 [个人主页](https://lxie.npu-aslp.org/) · [Google Scholar](https://scholar.google.com/citations?user=Qddov9wAAAAJ) · [WeNet](https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html)
+- <a id="ppl433"></a>**俞凯 Kai Yu**。主持上海交大 X-LANCE 实验室，研究语音交互和任务型对话。OPAL 把领域本体纳入预训练，支持对话状态跟踪与回复生成。 [个人主页](https://x-lance.sjtu.edu.cn/~kaiyu/) · [Google Scholar](https://scholar.google.com/citations?user=APssqUMAAAAJ) · [OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue](https://aclanthology.org/2023.tacl-1.5/)
 
 **跨领域人物**
 
@@ -558,6 +716,7 @@
 - [Jialong Mai](#ppl153)
 - [刘聪 Cong Liu](#ppl195)
 - [Siyi Zhou](#ppl224)
+- [Renjie Zheng](#ppl404)
 
 <a id="graph-learning-and-mining"></a>
 
@@ -569,10 +728,32 @@
 - <a id="ppl313"></a>**Petar Veličković**。《Graph Attention Networks》第一作者。让图模型为不同邻居学习不同权重，按任务调整消息聚合。 [个人主页](https://petar-v.com/) · [Google Scholar](https://scholar.google.com/citations?user=kcTK_FAAAAAJ) · [Graph Attention Networks](https://arxiv.org/abs/1710.10903)
 - <a id="ppl314"></a>**William L. Hamilton**。《GraphSAGE》第一作者。学习邻居采样与聚合函数，可以为训练时未出现的节点生成表示。 [个人主页](https://www.cs.mcgill.ca/~wlh/) · [Inductive Representation Learning on Large Graphs](https://arxiv.org/abs/1706.02216)
 - <a id="ppl326"></a>**韩家炜 Jiawei Han**。参与提出 FP-Growth，将事务中的频繁项压缩成树结构，递归挖掘频繁模式，为大规模交易和行为分析提供基础方法。 [个人主页](https://hanj.cs.illinois.edu/) · [Google Scholar](https://scholar.google.com/citations?user=Kv9AbjMAAAAJ) · [Mining Frequent Patterns without Candidate Generation](https://doi.org/10.1145/335191.335372)
+- <a id="ppl335"></a>**胡斌斌 Binbin Hu**。研究图机器学习在大规模风控中的用法，这篇论文从带属性的动态图中识别异常交易。 [个人主页](https://librahu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=a70Jt9oAAAAJ) · [Unsupervised Fraud Transaction Detection on Dynamic Attributed Networks](https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf)
+- <a id="ppl336"></a>**Ziqi Liu**。以第一作者研究如何用异构关系建模支付宝恶意账号，还参与了工业图学习和分布式机器学习工作。 [个人主页](https://sites.google.com/site/ziqilau/ziqi-liu) · [Google Scholar](https://scholar.google.com/citations?user=4NYzqlcAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307)
+- <a id="ppl344"></a>**Chaochao Chen**。参与设计用于支付宝恶意账号检测的异构图模型，把设备、账号等多种关系纳入风险表示。 [个人主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307)
+- <a id="ppl346"></a>**Wei Lin**。参与美团推荐与营销研究，覆盖工业生成式排序和把因果建模用于营销决策的两类工作。 [学术作者页](https://dblp.org/pid/99/2649-22.html) · [Decision Focused Causal Learning for Direct Counterfactual Marketing Optimization](https://arxiv.org/abs/2407.13664)
+- <a id="ppl348"></a>**Hao Zhou**。研究如何让用户触达或补贴的效果模型直接服务于预算分配，也发表过在线实验的方差缩减方法。 [学术作者页](https://dblp.org/pid/63/778-16.html) · [STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments](https://arxiv.org/abs/2407.16337)
+- <a id="ppl369"></a>**秦志伟 Zhiwei (Tony) Qin**。研究供需平台上的强化学习和资源分配。领衔发表滴滴派单研究，用历史订单估计状态价值，在司机与乘客匹配时兼顾当前收益和后续接单机会。 [个人主页](https://tonyzqin.wordpress.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=ihrsE0sAAAAJ) · [Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning](https://doi.org/10.1287/inte.2020.1047)
+- <a id="ppl407"></a>**杨强 Qiang Yang**。研究跨机构联合建模。与合作者梳理横向、纵向和迁移式联邦学习，并讨论各类数据划分下的训练方法。 [个人主页](https://home.cse.ust.hk/~qyang/) · [Google Scholar](https://scholar.google.com/citations?user=1LxWZLQAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885)
+- <a id="ppl408"></a>**刘洋 Yang (Veronica) Liu**。与合作者研究不同机构在训练样本或特征交叠下的联合建模，参与工业联邦学习项目 FATE。 [个人主页](https://sites.google.com/site/yangliuveronica/home) · [Google Scholar](https://scholar.google.com/citations?user=JEieoFsAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885)
+- <a id="ppl409"></a>**陈天健 Tianjian Chen**。参与 FATE 联邦学习项目及其视觉应用。联邦学习综述讨论企业间数据划分、协同训练与部署。 [学术作者页](https://dblp.org/pid/32/6550.html) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885)
+- <a id="ppl412"></a>**石川 Chuan Shi**。与合作者提出异质图注意力网络，分别学习邻居节点和不同语义关系的重要性。 [个人主页](https://shichuan.org/) · [Google Scholar](https://scholar.google.com/citations?user=tUq_v90AAAAJ) · [Heterogeneous Graph Attention Network](https://arxiv.org/abs/1903.07293)
+- <a id="ppl415"></a>**张铭 Ming Zhang**。参与 LINE，将大规模网络嵌入到低维向量空间，分别保留直接连接与邻接结构信息。 [个人主页](https://pkudlib.github.io/mzhang/) · [Google Scholar](https://scholar.google.com/citations?user=LbzoQBsAAAAJ) · [LINE: Large-scale Information Network Embedding](https://arxiv.org/abs/1503.03578)
+- <a id="ppl417"></a>**刘淇 Qi Liu**。结合学习者答题历史与题目表示预测后续答题表现，是个性化题目推荐的上游建模问题。 [机构人物页](https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm) · [EKT: Exercise-aware Knowledge Tracing for Student Performance Prediction](https://dm.ustc.edu.cn/paper_pdf/2021/Qi%20Liu-TKDE.pdf)
+- <a id="ppl434"></a>**程鸿 Hong Cheng**。香港中文大学教授，长期研究数据挖掘和信息系统。与合作者研究如何从事务和序列中选择有判别力的频繁模式，再把这些模式用作分类特征。 [个人主页](https://www1.se.cuhk.edu.hk/~hcheng/) · [Google Scholar](https://scholar.google.com/citations?user=s3lQL7YAAAAJ) · [Discriminative Frequent Pattern Analysis for Effective Classification](https://doi.org/10.1109/ICDE.2007.367917)
+- <a id="ppl435"></a>**于旭 Jeffrey Xu Yu**。香港中文大学荣休教授，研究大图查询和数据库检索。与合作者提出面向图可达性查询的双标签方法，用索引减少在线遍历开销。 [机构人物页](https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/) · [Google Scholar](https://scholar.google.com/citations?user=iHevumsAAAAJ) · [Dual Labeling: Answering Graph Reachability Queries in Constant Time](https://research.ibm.com/publications/dual-labeling-answering-graph-reachability-queries-in-constant-time)
+- <a id="ppl436"></a>**陈雷 Lei Chen**。香港科技大学（广州）讲席教授，研究数据库和图数据管理。与合作者将图上的对象关系用于集合相似性检索，研究如何在大规模图中高效执行查询。 [个人主页](https://personal.hkust-gz.edu.cn/Chenlei/) · [Google Scholar](https://scholar.google.com/citations?user=gtglwgYAAAAJ) · [Efficient Similarity Search for Sets over Graphs](https://researchportal.hkust.edu.hk/en/publications/efficient-similarity-search-for-sets-over-graphs/)
+- <a id="ppl437"></a>**肖仰华 Yanghua Xiao**。复旦大学教授、知识工场实验室负责人。参与建设中文百科知识图谱 CN-DBpedia，研究从中文百科自动抽取、校验和持续更新结构化知识。 [机构人物页](https://kw.fudan.edu.cn/people/xiaoyanghua/) · [CN-DBpedia：中文百科知识图谱](https://kw.fudan.edu.cn/cndbpedia/download/)
 
 **跨领域人物**
 
+- [叶杰平 Jieping Ye](#ppl207)
 - [Jure Leskovec](#ppl210)
 - [东昱晓 Yuxiao Dong](#ppl242)
 - [何向南 Xiangnan He](#ppl272)
 - [Rex Ying](#ppl278)
+- [梁家浩 Jiahao Liang](#ppl366)
+- [吴书 Shu Wu](#ppl411)
+- [庄福振 Fuzhen Zhuang](#ppl416)
+- [刘宏志 Hongzhi Liu](#ppl418)
+- [王灿 Can Wang](#ppl420)

@@ -1,8 +1,8 @@
 # 按公司或实验室查人物
 
-[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [领军人物与新一代](people-highlights.md)
+[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md)
 
-[国内 AI 公司与实验室](#teams-domestic) · [海外 AI 公司与实验室](#teams-international)
+[国内 AI 公司与实验室](#teams-domestic) · [国内高校与科研院所](#teams-academic-domestic) · [海外 AI 公司与实验室](#teams-international)
 
 名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。
 
@@ -12,7 +12,7 @@
 
 ## 国内 AI 公司与实验室
 
-[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [上海人工智能实验室](#team-shanghai-ai) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [北京智源人工智能研究院](#team-baai) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [中国人民大学 / 信息检索与数据科学](#team-ruc-ir) · [清华大学 / THUIR](#team-thuir) · [清华大学 / 自然语言处理](#team-tsinghua-nlp) · [中国科学院计算技术研究所](#team-ict-cas) · [上海交通大学 / 人工智能研究](#team-sjtu) · [中国科学技术大学 / 计算机科学](#team-ustc) · [复旦大学 / FudanNLP](#team-fudan-nlp) · [哈尔滨工业大学 / 社会计算与信息检索](#team-hit-scir) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research)
+[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research) · [百度 / 网页搜索](#team-baidu-search) · [百度 / 视觉与机器翻译](#team-baidu-research) · [华为诺亚方舟实验室](#team-huawei-noah) · [美团 / 搜索、推荐与增长](#team-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#team-ant-graph) · [科大讯飞 / 语音与音频](#team-iflytek-speech) · [阿里巴巴达摩院](#team-alibaba-damo) · [腾讯 / 微信 AI](#team-wechat-ai) · [腾讯 AI Lab](#team-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#team-oppo) · [地平线](#team-horizon) · [Momenta](#team-momenta) · [小鹏 / 小鹏机器人](#team-xpeng) · [海康威视](#team-hikvision) · [网易游戏 / 网易伏羲](#team-netease-games) · [知乎 / 推荐技术](#team-zhihu-recsys) · [小米 / 语音与音频](#team-xiaomi-speech) · [微众银行 / FATE](#team-webank) · [字节跳动 / 抖音搜索与推荐](#team-bytedance-recsys) · [腾讯 / 平台与内容事业群](#team-tencent-pcg) · [腾讯广告](#team-tencent-ads) · [快手 / 搜索与推荐](#team-kuaishou-recsys) · [网易云音乐](#team-netease-cloud-music) · [腾讯 / 微信视觉](#team-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#team-bilibili-recsys)
 
 <a id="team-deepseek"></a>
 
@@ -54,7 +54,7 @@
 
 <a id="team-seed"></a>
 
-### 字节跳动 Seed（17 位）
+### 字节跳动 Seed（19 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library) · [团队官网或项目](https://seed.bytedance.com/)
 
@@ -75,6 +75,8 @@
 - **[秦禹嘉 Yujia Qin](people.md#ppl204)** · 公开报道记录其在字节参与办公智能体后训练。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789) · [团队或任职出处](https://www.woshipm.com/ai/6476682.html)
 - **[蒋路 Lu Jiang](people.md#ppl223)** · 个人主页列有字节 Seed 视频生成研究，并署名 Seedance 1.0。 [个人主页](https://www.lujiang.info/) · [Google Scholar](https://scholar.google.com/citations?user=jIKjjSYAAAAJ) · [Seedance 1.0 技术报告](https://arxiv.org/abs/2506.09113)
 - **[Yizhong Wang](people.md#ppl246)** · 个人主页公开其在字节 Seed 的后训练与智能体研究。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
+- **[鲍宇 Yu Bao](people.md#ppl400)** · 个人主页列出字节 Seed 研究员身份和曾在字节 AI Lab 从事非自回归翻译的经历。 [个人主页](https://baoy-nlp.github.io/) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
+- **[Shanbo Cheng](people.md#ppl401)** · 个人主页列出字节 Seed 和 VolcTrans 团队经历。 [个人主页](https://sites.google.com/view/chengshanbo/home) · [AR: Auto-Repair the Synthetic Data for Neural Machine Translation](https://arxiv.org/abs/2004.02196)
 
 <a id="team-hunyuan"></a>
 
@@ -163,21 +165,15 @@
 
 <a id="team-sensetime"></a>
 
-### 商汤科技（2 位）
+### 商汤科技（5 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sensetime#library) · [团队官网或项目](https://www.sensetime.com/)
 
 - **[Kai Chen](people.md#ppl163)** · 个人主页记录在商汤管理计算机视觉研发团队，署名当时的 MMDetection 合作研究。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
 - **[Manyuan Zhang](people.md#ppl165)** · 个人主页记录曾在商汤从事计算机视觉研究。 [个人主页](https://manyuan97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ZYmcm0EAAAAJ) · [LongCat-Flash 技术报告](https://arxiv.org/abs/2509.01322)
-
-<a id="team-shanghai-ai"></a>
-
-### 上海人工智能实验室（2 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=shanghai-ai#library) · [团队官网或项目](https://www.shlab.org.cn/)
-
-- **[Kai Chen](people.md#ppl163)** · 个人主页记载曾在上海人工智能实验室负责大模型中心。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
-- **[Zhe Chen](people.md#ppl164)** · 与上海人工智能实验室等单位合作，署名 InternVL 系列。 [个人主页](https://czczup.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=j1rq_lYAAAAJ) · [InternVL](https://arxiv.org/abs/2312.14238) · [团队或任职出处](https://www.shlab.org.cn/news/5443856)
+- **[王晓刚 Xiaogang Wang](people.md#ppl387)** · 商汤公司治理页列出联合创始人身份。 [机构人物页](https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp) · [Deformable DETR](https://arxiv.org/abs/2010.04159) · [团队或任职出处](https://www.sensetime.com/en/investor_corp_governance)
+- **[代季峰 Jifeng Dai](people.md#ppl388)** · 个人履历列出商汤研究院执行研究总监经历。 [个人主页](https://jifengdai.org/) · [Google Scholar](https://scholar.google.com/citations?user=SH_-B_AAAAAJ) · [Deformable DETR](https://arxiv.org/abs/2010.04159)
+- **[林达华 Dahua Lin](people.md#ppl392)** · 香港人才服务办公室嘉宾简介列出商汤联合创始人与研发负责人经历。 [机构人物页](https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/) · [MMDetection](https://arxiv.org/abs/1906.07155) · [团队或任职出处](https://gts.hkengage.gov.hk/en/gts-speaker/spk-011)
 
 <a id="team-xiaomi"></a>
 
@@ -230,15 +226,6 @@
 
 - **[Jing Chang](people.md#ppl193)** · 本人公开职业档案列有零一万物经历，署名 Yi 技术报告。 [职业主页](https://cn.linkedin.com/in/jing-chang-02250057) · [Yi 技术报告](https://arxiv.org/abs/2403.04652) · [团队或任职出处](https://github.com/01-ai/Yi)
 
-<a id="team-baai"></a>
-
-### 北京智源人工智能研究院（2 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baai#library) · [团队官网或项目](https://github.com/FlagOpen/FlagEmbedding)
-
-- **[Shitao Xiao](people.md#ppl168)** · 参与智源 FlagEmbedding，署名 C-Pack。 [个人开发主页](https://github.com/staoxiao) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
-- **[Peitian Zhang](people.md#ppl255)** · 公开论文列为 C-Pack 共同作者，FlagEmbedding 项目收录该工作。 [学术作者页](https://aclanthology.org/people/peitian-zhang/) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
-
 <a id="team-openbmb"></a>
 
 ### 面壁智能 / OpenBMB（MiniCPM）（2 位）
@@ -258,12 +245,18 @@
 
 <a id="team-jd"></a>
 
-### 京东 / JD AI Research（2 位）
+### 京东 / JD AI Research（8 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd#library) · [团队官网或项目](https://github.com/jd-opensource)
 
 - **[何晓冬 Xiaodong He](people.md#ppl170)** · 在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。 [机构人物页](https://ee.washington.edu/people/xiaodong-he/) · [JoyAI-LLM Flash](https://arxiv.org/abs/2604.03044) · [团队或任职出处](https://www.cuhk.edu.cn/en/event/15524)
 - **[梅涛 Tao Mei](people.md#ppl209)** · 个人主页记载曾负责京东 AI 研究和多媒体研发。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
+- **[殷大伟 Dawei Yin](people.md#ppl328)** · 个人主页记载曾负责京东推荐工程。 [个人主页](https://www.yindawei.com/) · [Google Scholar](https://scholar.google.com/citations?user=GuQ9bpAAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- **[Yulong Gu](people.md#ppl333)** · 个人履历注明 2017–2020 年在京东数据科学实验室从事电商推荐。 [个人主页](https://guyulongcs.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=_p_9y7wAAAAJ) · [Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems](https://doi.org/10.1145/3340531.3412697) · [团队或任职出处](https://guyulongcs.github.io/bio/)
+- **[Sulong Xu](people.md#ppl334)** · AI Magazine 论文作者简介记载曾负责京东搜索推荐平台。 [学术作者页](https://dblp.org/pid/267/9561.html) · [An Industrial Framework for Personalized Serendipitous Recommendation in E-commerce](https://dblp.org/rec/conf/recsys/WangZDHQZMDX23.html) · [团队或任职出处](https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084)
+- **[Jiongnan Liu](people.md#ppl340)** · 个人履历记录 2022–2023 年在京东研究实习，附源项目和 SIGIR 论文。 [个人主页](https://rucliujn.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9El3sbQAAAAJ) · [JDsearch: A Personalized Product Search Dataset with Real Queries and Full Interactions](https://arxiv.org/abs/2305.14810)
+- **[Zhuoye Ding](people.md#ppl341)** · AI Magazine 论文作者简介记载负责京东推荐平台。 [学术作者页](https://dblp.org/pid/14/7676.html) · [Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems](https://doi.org/10.1145/3340531.3412697) · [团队或任职出处](https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084)
+- **[邹燕燕 Yanyan Zou](people.md#ppl349)** · AI Magazine 作者简介记载在京东推荐平台任应用科学家，后任中科院信工所高级工程师。 [个人主页](https://yanyan.page/) · [Automatic product copywriting for e-commerce](https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084)
 
 <a id="team-ant"></a>
 
@@ -283,11 +276,15 @@
 
 <a id="team-rednote"></a>
 
-### 小红书 / RedNote（1 位）
+### 小红书 / RedNote（5 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote#library) · [团队官网或项目](https://github.com/rednote-hilab)
 
 - **[Karl Luo](people.md#ppl205)** · 个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。 [个人主页](https://whitelok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tKJPx-oAAAAJ) · [OneModel 排序模型论文](https://arxiv.org/abs/2608.18606)
+- **[Yinqi Zhang](people.md#ppl358)** · OneModel 论文列为小红书算法团队。 [学术作者页](https://dblp.org/pid/74/2371.html) · [OneModel：A Unified Foundation for Platform-Scale Multi-Scenario Ranking](https://arxiv.org/abs/2608.18606) · [团队或任职出处](https://arxiv.org/html/2608.18606v1)
+- **[Yao Hu](people.md#ppl359)** · QP-OneModel 署名小红书，OneModel 技术报告另列为团队负责人。 [学术作者页](https://dblp.org/pid/41/8206-2.html) · [QP-OneModel：Multi-Task Query Understanding in Xiaohongshu Search](https://arxiv.org/abs/2602.09901) · [团队或任职出处](https://arxiv.org/html/2608.18606v1)
+- **[Shaosheng Cao](people.md#ppl365)** · 论文署名小红书搜索相关研究。 [学术作者页](https://dblp.org/pid/169/1773.html) · [Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search](https://arxiv.org/abs/2512.00968) · [团队或任职出处](https://arxiv.org/html/2512.00968)
+- **[梁家浩 Jiahao Liang](people.md#ppl366)** · 个人主页公开记录在小红书推荐算法团队的实习和 OneModel 署名。 [个人主页](https://jh-aliang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=0jPs70wAAAAJ) · [C-HyPOD：Causal Hyperbolic Representation Learning for Graph Out-of-Distribution Recommendation](https://doi.org/10.1145/3774904.3792553)
 
 <a id="team-bilibili"></a>
 
@@ -295,7 +292,7 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili#library) · [团队官网或项目](https://github.com/index-tts/index-tts)
 
-- **[Siyi Zhou](people.md#ppl224)** · 署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音模型。 [学术作者页](https://dblp.org/pid/329/1118.html) · [IndexTTS2](https://arxiv.org/abs/2506.21619) · [团队或任职出处](https://index-tts.github.io/index-tts2.github.io/)
+- **[Siyi Zhou](people.md#ppl224)** · 署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音合成系统。 [学术作者页](https://dblp.org/pid/329/1118.html) · [IndexTTS2](https://arxiv.org/abs/2506.21619) · [团队或任职出处](https://index-tts.github.io/index-tts2.github.io/)
 
 <a id="team-netease"></a>
 
@@ -307,20 +304,25 @@
 
 <a id="team-didi"></a>
 
-### 滴滴 / DiDi AI Labs（1 位）
+### 滴滴 / DiDi AI Labs（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=didi#library) · [团队官网或项目](https://www.didiglobal.com/)
 
-- **[叶杰平 Jieping Ye](people.md#ppl207)** · 曾任职滴滴 AI Labs，署名滴滴的强化学习调度研究。 [个人主页](https://www.yelabs.net/) · [Large-Scale Order Dispatch](https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a) · [团队或任职出处](https://pubsonline.informs.org/doi/10.1287/inte.2020.1047)
+- **[叶杰平 Jieping Ye](people.md#ppl207)** · 署名滴滴 AI Labs 参与的出行需求多图学习预测研究，并参与在线派单与调度研究。 [个人主页](https://www.yelabs.net/) · [Large-Scale Order Dispatch](https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a) · [团队或任职出处](https://arxiv.org/abs/2011.05602)
+- **[秦志伟 Zhiwei (Tony) Qin](people.md#ppl369)** · 论文发表时署名 DiDi Labs，并担任通讯作者。 [个人主页](https://tonyzqin.wordpress.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=ihrsE0sAAAAJ) · [Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning](https://doi.org/10.1287/inte.2020.1047) · [团队或任职出处](https://pubsonline.informs.org/doi/10.1287/inte.2020.1047)
 
 <a id="team-megvii"></a>
 
-### 旷视科技 / Megvii Research（2 位）
+### 旷视科技 / Megvii Research（6 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=megvii#library) · [团队官网或项目](https://www.megvii.com/)
 
 - **[张祥雨 Xiangyu Zhang](people.md#ppl203)** · 在旷视研究移动端视觉模型，署名 ShuffleNet。 [学术作者页](https://dblp.org/rec/conf/cvpr/ZhangZLS18.html) · [Google Scholar](https://scholar.google.com/citations?user=yuB-cfoAAAAJ) · [ShuffleNet](https://arxiv.org/abs/1707.01083)
-- **[孙剑 Jian Sun](people.md#ppl208)** · 旷视历史公开资料列为首席科学家、研究院院长。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [团队或任职出处](https://static.cninfo.com.cn/finalpage/2021-09-30/1211501466.PDF)
+- **[孙剑 Jian Sun](people.md#ppl208)** · 曾任旷视首席科学家，与团队研究轻量目标检测器 ThunderNet。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [团队或任职出处](https://openaccess.thecvf.com/content_ICCV_2019/html/Qin_ThunderNet_Towards_Real-Time_Generic_Object_Detection_on_Mobile_Devices_ICCV_2019_paper.html)
+- **[Zeming Li](people.md#ppl370)** · 个人履历列出曾任旷视研究院基础检测团队负责人。 [个人主页](https://www.zemingli.com/) · [Light-Head R-CNN](https://arxiv.org/abs/1711.07264)
+- **[Zheng Ge](people.md#ppl371)** · 个人主页列出旷视经历及 YOLOX 团队工作。 [个人主页](https://joker316701882.github.io/) · [YOLOX](https://arxiv.org/abs/2107.08430)
+- **[余刚 Gang Yu](people.md#ppl393)** · 个人主页列出旷视与腾讯视觉研发经历。 [个人主页](https://www.skicyyu.org/) · [Google Scholar](https://scholar.google.com/citations?user=BJdigYsAAAAJ) · [Light-Head R-CNN](https://arxiv.org/abs/1711.07264)
+- **[Chao Peng](people.md#ppl399)** · 论文及 DBLP 作者记录显示旷视署名。 [学术作者页](https://dblp.org/pid/85/6436-1.html) · [Large Kernel Matters](https://arxiv.org/abs/1703.02719) · [团队或任职出处](https://arxiv.org/pdf/1711.07264)
 
 <a id="team-hidream"></a>
 
@@ -365,11 +367,13 @@
 
 <a id="team-vivo"></a>
 
-### vivo AI Lab / 蓝心（1 位）
+### vivo AI Lab / 蓝心（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=vivo#library) · [团队官网或项目](https://github.com/vivo-ai-lab/BlueLM)
 
 - **[Xudong Lu](people.md#ppl235)** · 署名 vivo 与合作机构的 BlueLM-V-3B 研究，列为第一作者。 [个人主页](https://lucky-lance.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=G9jWIggAAAAJ) · [BlueLM-V-3B](https://arxiv.org/abs/2411.10640) · [团队或任职出处](https://github.com/vivo-ai-lab/BlueLM)
+- **[Bo Li](people.md#ppl381)** · 个人主页列出 vivo 影像研究经历及此前腾讯优图经历。 [个人主页](https://libraboli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=NVzQ87sAAAAJ) · [EditHF-1M](https://arxiv.org/abs/2603.14916)
+- **[Shanyan Guan](people.md#ppl382)** · vivo 技术官网项目页列出作者及影像团队。 [个人主页](https://syguan96.github.io/) · [BluePixel](https://arxiv.org/abs/2610.19882) · [团队或任职出处](https://tech.vivo.com/BluePixel/)
 
 <a id="team-lepton"></a>
 
@@ -387,30 +391,314 @@
 
 - **[胡渊鸣 Yuanming Hu](people.md#ppl238)** · 清华校友访谈记载其研究 Taichi 及创办相关图形计算团队。 [个人主页](https://yuanming.taichi.graphics/) · [Google Scholar](https://scholar.google.com/citations?user=MEHV_tIAAAAJ) · [Taichi 论文](https://doi.org/10.1145/3355089.3356506) · [团队或任职出处](https://iiis.tsinghua.edu.cn/info/1148/4451.htm)
 
+<a id="team-alibaba-research"></a>
+
+### 阿里巴巴 / 搜索、广告与推荐（7 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-research#library) · [团队官网或项目](https://damo.alibaba.com/)
+
+- **[Guorui Zhou](people.md#ppl320)** · 在阿里巴巴署名 DIN 与 DIEN 等广告点击预测研究。 [学术作者页](https://dblp.org/pid/172/0837.html) · [Google Scholar](https://scholar.google.com/citations?user=n_E0Bg4AAAAJ) · [Deep Interest Network for Click-Through Rate Prediction](https://arxiv.org/abs/1706.06978)
+- **[Kun Gai](people.md#ppl327)** · 署名阿里巴巴的 CTR 与用户行为建模研究。 [学术作者页](https://dblp.uni-trier.de/pid/59/2902.html) · [Learning Piece-wise Linear Models from Large Scale Data for Ad Click Prediction](https://arxiv.org/abs/1704.05194)
+- **[Xiao Ma](people.md#ppl337)** · SIGIR 论文署名单位为阿里巴巴。 [学术作者页](https://dblp.org/pid/35/573-28.html) · [Entire Space Multi-Task Model](https://arxiv.org/abs/1804.07931) · [团队或任职出处](https://arxiv.org/pdf/1804.07931)
+- **[Han Zhu](people.md#ppl338)** · KDD 论文署名单位为阿里巴巴，研究使用淘宝推荐数据。 [学术作者页](https://dblp.org/pid/02/1555-1.html) · [Google Scholar](https://scholar.google.com/citations?user=kAT8BcIAAAAJ) · [Learning Tree-based Deep Model for Recommender Systems](https://arxiv.org/abs/1801.02294) · [团队或任职出处](https://arxiv.org/pdf/1801.02294)
+- **[Qi Pi](people.md#ppl342)** · KDD 论文署名单位为阿里巴巴，论文记录电商广告生产实践。 [学术作者页](https://dblp.org/pid/167/0263.html) · [Practice on Long Sequential User Behavior Modeling for Click-Through Rate Prediction](https://arxiv.org/abs/1905.09248) · [团队或任职出处](https://arxiv.org/pdf/1905.09248)
+- **[Xiaoqiang Zhu](people.md#ppl343)** · CIKM 论文署名单位为阿里巴巴。 [学术作者页](https://dblp.org/pid/118/5116.html) · [Search-based User Interest Modeling with Lifelong Sequential Behavior Data for Click-Through Rate Prediction](https://arxiv.org/abs/2006.05639) · [团队或任职出处](https://arxiv.org/pdf/2006.05639)
+- **[牟善磊 Shanlei Mu](people.md#ppl351)** · 个人主页记载曾在阿里妈妈做广告算法。 [个人主页](https://shanleimu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KZMCwdgAAAAJ) · [MDL：A Unified Multi-Distribution Learner](https://arxiv.org/abs/2602.07520)
+
+<a id="team-baidu-search"></a>
+
+### 百度 / 网页搜索（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-search#library) · [团队官网或项目](https://www.baidu.com/)
+
+- **[殷大伟 Dawei Yin](people.md#ppl328)** · 个人主页注明担任百度 Search Science 工程高级总监，曾负责京东推荐工程。 [个人主页](https://www.yindawei.com/) · [Google Scholar](https://scholar.google.com/citations?user=GuQ9bpAAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- **[邹立新 Lixin Zou](people.md#ppl329)** · 个人履历注明 2020–2022 年在百度任算法工程师，后任武汉大学教师。 [个人主页](https://www.zoulixin.site/) · [Google Scholar](https://scholar.google.com/citations?user=J8tHYjIAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
+- **[Shengqiang Zhang](people.md#ppl330)** · 论文署名记录百度搜索相关研究。 [学术作者页](https://dblp.org/pid/185/7946.html) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108) · [团队或任职出处](https://arxiv.org/pdf/2105.11108)
+- **[Daiting Shi](people.md#ppl339)** · KDD 论文署名记录百度搜索相关研究。 [学术作者页](https://dblp.org/pid/293/8193.html) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108) · [团队或任职出处](https://arxiv.org/pdf/2105.11108)
+
+<a id="team-baidu-research"></a>
+
+### 百度 / 视觉与机器翻译（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-research#library) · [团队官网或项目](https://research.baidu.com/)
+
+- **[吴华 Hua Wu](people.md#ppl160)** · 署名百度的 WMT19 神经机器翻译系统报告。 [个人主页](https://wuhuanlp.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9X2ThuAAAAAJ) · [ERNIE 3.0](https://arxiv.org/abs/2107.02137) · [团队或任职出处](https://aclanthology.org/W19-5341/)
+- **[王海峰 Haifeng Wang](people.md#ppl161)** · 署名百度的 WMT19 神经机器翻译系统报告。 [个人主页](https://haifengwang.net/) · [Google Scholar](https://scholar.google.com/citations?user=jgy4jCAAAAAJ) · [ERNIE 3.0](https://arxiv.org/abs/2107.02137) · [团队或任职出处](https://aclanthology.org/W19-5341/)
+- **[王井东 Jingdong Wang](people.md#ppl375)** · 个人履历列出曾任百度计算机视觉首席科学家。 [个人主页](https://jingdongwang2017.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=z5SPCmgAAAAJ) · [Deep High-Resolution Representation Learning for Visual Recognition](https://arxiv.org/abs/1908.07919)
+- **[Renjie Zheng](people.md#ppl404)** · 个人主页列出百度研究院机器翻译经历及后续字节 Seed 工作。 [个人主页](https://www.renj.me/) · [Google Scholar](https://scholar.google.com/citations?user=W0ZMlqwAAAAJ) · [Data-Driven Adaptive Simultaneous Machine Translation](https://arxiv.org/abs/2204.12672)
+
+<a id="team-huawei-noah"></a>
+
+### 华为诺亚方舟实验室（6 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huawei-noah#library) · [团队官网或项目](https://www.noahlab.com.hk/)
+
+- **[朱杰明 Jieming Zhu](people.md#ppl269)** · 公开主页列有华为诺亚方舟实验室的推荐与广告研究。 [个人主页](https://jiemingzhu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=oNKerP8AAAAJ) · [FuxiCTR](https://github.com/reczoo/FuxiCTR)
+- **[Huifeng Guo](people.md#ppl319)** · 署名华为诺亚方舟实验室等团队的 DeepFM 研究。 [学术作者页](https://ijcai.org/authors/huifeng-guo/) · [Google Scholar](https://scholar.google.com/citations?user=jlBcPn8AAAAJ) · [DeepFM](https://ijcai.org/Proceedings/2017/239)
+- **[Ruiming Tang](people.md#ppl364)** · 署名华为诺亚方舟实验室等团队的 DeepFM，研究 CTR 预测和特征交互。 [学术作者页](https://dblp.org/pid/24/10003.html) · [Google Scholar](https://scholar.google.com/citations?user=vXbEJfQAAAAJ) · [OneRec-V2 Technical Report](https://arxiv.org/abs/2508.20900) · [团队或任职出处](https://ijcai.org/Proceedings/2017/239)
+- **[王云鹤 Yunhe Wang](people.md#ppl372)** · 个人主页列出华为应用 AI 实验室和诺亚方舟实验室经历。 [个人主页](https://www.wangyunhe.site/) · [Google Scholar](https://scholar.google.com/citations?user=isizOkYAAAAJ) · [AdderNet](https://arxiv.org/abs/1912.13200)
+- **[Kai Han](people.md#ppl373)** · GhostNet 论文首页载有华为诺亚方舟实验室署名。 [个人主页](https://iamhankai.github.io/) · [GhostNet](https://arxiv.org/abs/1911.11907) · [团队或任职出处](https://openaccess.thecvf.com/content_CVPR_2020/papers/Han_GhostNet_More_Features_From_Cheap_Operations_CVPR_2020_paper.pdf)
+- **[田奇 Qi Tian](people.md#ppl374)** · 个人主页列出华为消费者业务和华为诺亚方舟实验室经历。 [个人主页](https://www.qitian1987.com/index.html) · [Google Scholar](https://scholar.google.com/citations?user=61b6eYkAAAAJ) · [GhostNet](https://arxiv.org/abs/1911.11907)
+
+<a id="team-meituan-search-recsys"></a>
+
+### 美团 / 搜索、推荐与增长（6 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-search-recsys#library) · [团队官网或项目](https://tech.meituan.com/)
+
+- **[Ruidong Han](people.md#ppl331)** · 美团外卖推荐团队署名论文，技术博客说明业务场景。 [学术作者页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [团队或任职出处](https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html)
+- **[Shangyu Chen](people.md#ppl332)** · 个人履历注明曾任美团外卖首页推荐和淘宝搜索排序算法工程师。 [个人主页](https://csyhhu.github.io/) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
+- **[Xiang Li](people.md#ppl345)** · 美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/40/1491-67.html) · [Unified Dual-Intent Translation for Joint Modeling of Search and Recommendation](https://arxiv.org/abs/2407.00912) · [团队或任职出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
+- **[Wei Lin](people.md#ppl346)** · 美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/99/2649-22.html) · [Decision Focused Causal Learning for Direct Counterfactual Marketing Optimization](https://arxiv.org/abs/2407.13664) · [团队或任职出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
+- **[Bin Yin](people.md#ppl347)** · CIKM 论文署名单位为美团。 [学术作者页](https://dblp.org/pid/00/9196-4.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [团队或任职出处](https://arxiv.org/pdf/2505.18654)
+- **[Hao Zhou](people.md#ppl348)** · 美团官方 KDD 论文解读列为美团共同第一作者。 [学术作者页](https://dblp.org/pid/63/778-16.html) · [STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments](https://arxiv.org/abs/2407.16337) · [团队或任职出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
+
+<a id="team-ant-graph"></a>
+
+### 蚂蚁集团 / 图学习与风控（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ant-graph#library) · [团队官网或项目](https://www.antgroup.com/)
+
+- **[胡斌斌 Binbin Hu](people.md#ppl335)** · 个人主页注明自 2019 年起在蚂蚁集团开展图机器学习研究。 [个人主页](https://librahu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=a70Jt9oAAAAJ) · [Unsupervised Fraud Transaction Detection on Dynamic Attributed Networks](https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf)
+- **[Ziqi Liu](people.md#ppl336)** · 个人主页注明自 2017 年起在蚂蚁集团工作，主页列出 CIKM 论文。 [个人主页](https://sites.google.com/site/ziqilau/ziqi-liu) · [Google Scholar](https://scholar.google.com/citations?user=4NYzqlcAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307)
+- **[Chaochao Chen](people.md#ppl344)** · 论文署名记录蚂蚁金服经历，后任浙江大学教师。 [个人主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307) · [团队或任职出处](https://arxiv.org/pdf/2002.12307)
+
+<a id="team-iflytek-speech"></a>
+
+### 科大讯飞 / 语音与音频（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=iflytek-speech#library) · [团队官网或项目](https://www.iflytek.com/)
+
+- **[刘聪 Cong Liu](people.md#ppl195)** · 代表科大讯飞研究院介绍语音交互等相关应用。 [机构人物页](https://www.ccf.org.cn/c/2019-01-21/660119.shtml) · [基于韵律特征辅助的端到端语音识别方法](https://www.joca.cn/CN/abstract/abstract25434.shtml) · [团队或任职出处](https://www.cie.org.cn/list_42/13406.html)
+- **[杜俊 Jun Du](people.md#ppl380)** · 论文记录中科大与科大讯飞联合参赛。 [机构人物页](https://faculty.ustc.edu.cn/dujun/zh_CN/index.htm) · [The USTC-iFlytek Systems for CHiME-5 Challenge](https://www.isca-archive.org/chime_2018/du18_chime.html)
+
+<a id="team-alibaba-damo"></a>
+
+### 阿里巴巴达摩院（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-damo#library) · [团队官网或项目](https://damo.alibaba.com/)
+
+- **[Zhifu Gao](people.md#ppl379)** · Interspeech 论文首页列出阿里巴巴达摩院署名。 [个人开发主页](https://github.com/LauraGPT) · [FunASR](https://arxiv.org/abs/2305.11013) · [团队或任职出处](https://www.isca-archive.org/interspeech_2023/gao23g_interspeech.pdf)
+- **[Weihua Chen](people.md#ppl386)** · 个人履历列出阿里达摩院算法研究经历。 [个人主页](https://cwhgn.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KWVlYaMAAAAJ) · [SOLIDER](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_Beyond_Appearance_A_Semantic_Controllable_Self-Supervised_Learning_Framework_for_Human-Centric_CVPR_2023_paper.html)
+- **[张仕良 Shiliang Zhang](people.md#ppl398)** · 全国人机语音通讯学术会议论坛简介记录阿里语音团队和通义实验室经历。 [机构人物页](https://www.ncmmsc.org.cn/2023/qylt/) · [Deep-FSMN for Large Vocabulary Continuous Speech Recognition](https://arxiv.org/abs/1803.05030)
+
+<a id="team-wechat-ai"></a>
+
+### 腾讯 / 微信 AI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=wechat-ai#library) · [团队官网或项目](https://ai.weixin.qq.com/)
+
+- **[孟凡东 Fandong Meng](people.md#ppl376)** · 个人主页列出腾讯微信首席研究员及团队负责人经历。 [个人主页](https://fandongmeng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=sA8U4S0AAAAJ) · [WeChat Neural Machine Translation Systems for WMT21](https://aclanthology.org/2021.wmt-1.23/)
+
+<a id="team-tencent-ai-lab"></a>
+
+### 腾讯 AI Lab（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-ai-lab#library) · [团队官网或项目](https://ailab.tencent.com/)
+
+- **[涂兆鹏 Zhaopeng Tu](people.md#ppl377)** · 署名腾讯 AI Lab 的 WMT20 对话机器翻译系统。 [个人主页](https://tuzhaopeng.github.io/) · [Modeling Coverage for Neural Machine Translation](https://aclanthology.org/P16-1008/) · [团队或任职出处](https://aclanthology.org/2020.wmt-1.60/)
+- **[俞栋 Dong Yu](people.md#ppl378)** · 个人主页列出腾讯 AI Lab 杰出科学家及副总经理的历史经历。 [个人主页](https://dongyu888.github.io/) · [Recognizing Multi-Talker Speech With Permutation Invariant Training](https://arxiv.org/abs/1704.01985)
+
+<a id="team-oppo"></a>
+
+### OPPO 研究院 / OPPO US Research（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=oppo#library) · [团队官网或项目](https://oppo-us-research.github.io/OPPO_US_Research_Center_XR_Team/)
+
+- **[Qingan Yan](people.md#ppl383)** · 个人主页记录在 OPPO 美国研究中心负责三维空间理解研究。 [个人主页](https://yanqingan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EBQuyRAAAAAJ) · [ActiveGAMER](https://github.com/oppo-us-research/ActiveGAMER)
+
+<a id="team-horizon"></a>
+
+### 地平线（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=horizon#library) · [团队官网或项目](https://www.horizon.auto/)
+
+- **[Xuewu Lin](people.md#ppl389)** · 地平线维护 Sparse4D 官方项目并在引用中列出作者。 [个人开发主页](https://github.com/linxuewu) · [Sparse4D](https://arxiv.org/abs/2211.10581) · [团队或任职出处](https://github.com/HorizonRobotics/Sparse4D)
+- **[Tianwei Lin](people.md#ppl394)** · 个人主页列出地平线研究员身份。 [个人主页](https://wzmsltw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9oQiDgsAAAAJ) · [Sparse4D](https://arxiv.org/abs/2211.10581)
+
+<a id="team-momenta"></a>
+
+### Momenta（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=momenta#library) · [团队官网或项目](https://www.momenta.ai/)
+
+- **[高继扬 Jiyang Gao](people.md#ppl384)** · 个人主页列出在 Momenta 负责自动驾驶相关团队工作。 [个人主页](https://jiyanggao.github.io/) · [VectorNet](https://openaccess.thecvf.com/content_CVPR_2020/html/Gao_VectorNet_Encoding_HD_Maps_and_Agent_Dynamics_From_Vectorized_Representation_CVPR_2020_paper.html)
+
+<a id="team-xpeng"></a>
+
+### 小鹏 / 小鹏机器人（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xpeng#library) · [团队官网或项目](https://xpeng-robotics.github.io/)
+
+- **[张啸宇 Xiaoyu Zhang](people.md#ppl385)** · 个人主页列出小鹏机器人研究岗位。 [个人主页](https://fishmarch.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=GUbdeFsAAAAJ) · [Efficient Map Sparsification Based on 2D and 3D Discretized Grids](https://arxiv.org/abs/2303.10882)
+- **[Jiacheng Wei](people.md#ppl396)** · 小鹏机器人项目页列出团队和作者。 [个人主页](https://plusmultiply.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Dnp03EEAAAAJ) · [XPACE](https://arxiv.org/abs/2609.17372) · [团队或任职出处](https://xpeng-robotics.github.io/xpace/)
+
+<a id="team-hikvision"></a>
+
+### 海康威视（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hikvision#library) · [团队官网或项目](https://www.hikvision.com/cn/)
+
+- **[程展展 Zhanzhan Cheng](people.md#ppl397)** · 论文首页记录海康威视研究院署名，个人主页列出萤石算法经历。 [个人主页](https://chengzhanzhan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=YrafmOUAAAAJ) · [Focusing Attention: Towards Accurate Text Recognition in Natural Images](https://arxiv.org/abs/1709.02054) · [团队或任职出处](https://arxiv.org/pdf/1709.02054)
+
+<a id="team-netease-games"></a>
+
+### 网易游戏 / 网易伏羲（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-games#library) · [团队官网或项目](https://fuxi.163.com/)
+
+- **[Lin Huang](people.md#ppl402)** · 个人主页列出网易游戏团队经历。 [个人主页](https://linhuang17.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Kwhor_EAAAAJ) · [Neural Voting Field for Camera-Space 3D Hand Pose Estimation](https://arxiv.org/abs/2305.04328)
+- **[Wei Jing](people.md#ppl403)** · 个人履历列出网易伏羲家庭机器人研发负责人经历。 [个人主页](https://weijing.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=12L_IZMAAAAJ) · [EA-RAS: Towards Efficient and Accurate End-to-End Reconstruction of Anatomical Skeleton](https://arxiv.org/abs/2409.01555)
+
+<a id="team-zhihu-recsys"></a>
+
+### 知乎 / 推荐技术（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zhihu-recsys#library) · [团队官网或项目](https://www.zhihu.com/)
+
+- **[孙付伟](people.md#ppl405)** · 极客时间公开演讲资料列为知乎推荐技术团队负责人。 [职业主页](https://time.geekbang.org/dailylesson/detail/100022913) · [知乎推荐系统的 Go 重构实践](https://developer.cloud.tencent.com/article/1421007)
+- **[张瑞](people.md#ppl406)** · 2018 AI 开发者大会讲者资料列为知乎首页业务总监。 [职业主页](https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664) · [知乎首页信息流系统与推荐策略（2018 AI 开发者大会）](https://cloud.tencent.com/developer/article/1373398)
+
+<a id="team-xiaomi-speech"></a>
+
+### 小米 / 语音与音频（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-speech#library) · [团队官网或项目](https://github.com/k2-fsa)
+
+- **[Daniel Povey](people.md#ppl310)** · ICLR 2024 的 Zipformer 语音识别论文列为小米研发团队共同作者。 [个人主页](https://www.danielpovey.com/) · [Kaldi Speech Recognition Toolkit](https://kaldi-asr.org/doc/) · [团队或任职出处](https://arxiv.org/pdf/2310.11230)
+- **[姚增伟 Zengwei Yao](people.md#ppl390)** · ICLR 论文首页载有小米署名。 [个人开发主页](https://github.com/yaozengwei) · [Zipformer](https://arxiv.org/abs/2310.11230) · [团队或任职出处](https://arxiv.org/pdf/2310.11230)
+- **[Fangjun Kuang](people.md#ppl391)** · ICLR 论文首页载有小米署名。 [个人开发主页](https://github.com/csukuangfj) · [Zipformer](https://arxiv.org/abs/2310.11230) · [团队或任职出处](https://arxiv.org/pdf/2310.11230)
+- **[康魏 Wei Kang](people.md#ppl395)** · 个人主页与 ICLR 论文均列出小米署名。 [个人主页](https://pkufool.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dyIpw7kAAAAJ) · [Zipformer](https://arxiv.org/abs/2310.11230) · [团队或任职出处](https://arxiv.org/pdf/2310.11230)
+
+<a id="team-webank"></a>
+
+### 微众银行 / FATE（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=webank#library) · [团队官网或项目](https://www.webank.com/)
+
+- **[杨强 Qiang Yang](people.md#ppl407)** · 个人主页记载 2018–2025 年任微众银行首席人工智能官。 [个人主页](https://home.cse.ust.hk/~qyang/) · [Google Scholar](https://scholar.google.com/citations?user=1LxWZLQAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885)
+- **[刘洋 Yang (Veronica) Liu](people.md#ppl408)** · 论文载有微众银行署名，个人主页记录 2018–2021 年的研究负责人经历。 [个人主页](https://sites.google.com/site/yangliuveronica/home) · [Google Scholar](https://scholar.google.com/citations?user=JEieoFsAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885) · [团队或任职出处](https://arxiv.org/pdf/1902.04885)
+- **[陈天健 Tianjian Chen](people.md#ppl409)** · 联邦学习综述和 FATE 技术委员会记录列为微众银行作者和项目维护者。 [学术作者页](https://dblp.org/pid/32/6550.html) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885) · [团队或任职出处](https://github.com/FederatedAI/FATE-Community/blob/master/TSC%20MAINTAINERS.md)
+
+<a id="team-bytedance-recsys"></a>
+
+### 字节跳动 / 抖音搜索与推荐（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-recsys#library) · [团队官网或项目](https://github.com/bytedance/monolith)
+
+- **[吴世康 Shikang Wu](people.md#ppl350)** · 个人主页列为抖音搜索排序技术负责人。 [个人主页](https://shikangwu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RfZaFMcAAAAJ) · [MSN：Memory-based Sparse Activation Scaling](https://arxiv.org/abs/2602.07526)
+- **[牟善磊 Shanlei Mu](people.md#ppl351)** · 个人主页列为抖音搜索工程师，参与 MDL 多场景学习研究。 [个人主页](https://shanleimu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KZMCwdgAAAAJ) · [MDL：A Unified Multi-Distribution Learner](https://arxiv.org/abs/2602.07520)
+- **[Zhuoran Liu](people.md#ppl352)** · Monolith 论文署名字节跳动，框架用于 BytePlus Recommend。 [学术作者页](https://dblp.org/pid/137/6081-4.html) · [Monolith：Real Time Recommendation System](https://arxiv.org/abs/2209.07663) · [团队或任职出处](https://arxiv.org/html/2209.07663)
+- **[Zhifang Fan](people.md#ppl353)** · RankMixer 论文以字节跳动署名，列为共同贡献作者。 [学术作者页](https://dblp.org/pid/125/6586.html) · [RankMixer：Scaling Up Ranking Models in Industrial Recommenders](https://arxiv.org/abs/2507.15551) · [团队或任职出处](https://arxiv.org/html/2507.15551v1)
+
+<a id="team-tencent-pcg"></a>
+
+### 腾讯 / 平台与内容事业群（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-pcg#library) · [团队官网或项目](https://v.qq.com/)
+
+- **[Hongyan Tang](people.md#ppl354)** · ACM RecSys 作者简介列为腾讯平台与内容事业群（PCG），论文在腾讯视频推荐验证。 [学术作者页](https://dblp.org/pid/72/6851.html) · [PLE：Progressive Layered Extraction](https://doi.org/10.1145/3383313.3412236) · [团队或任职出处](https://recsys.acm.org/recsys20/session-4/)
+
+<a id="team-tencent-ads"></a>
+
+### 腾讯广告（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-ads#library) · [团队官网或项目](https://e.qq.com/ads/)
+
+- **[Junwei Pan](people.md#ppl355)** · 个人主页列为腾讯研究科学家，研究计算广告与推荐系统。 [个人主页](https://junwei-pan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=sUaBkFkAAAAJ) · [Ads Recommendation in a Collapsed and Entangled World](https://arxiv.org/abs/2403.00793)
+- **[Jie Jiang](people.md#ppl361)** · LFM4Ads 最新公开版本以腾讯署名，列为共同贡献作者。 [学术作者页](https://dblp.org/pid/32/7018-15.html) · [LFM4Ads：Large Foundation Model for Ads Recommendation](https://arxiv.org/abs/2508.14948) · [团队或任职出处](https://arxiv.org/html/2508.14948)
+
+<a id="team-kuaishou-recsys"></a>
+
+### 快手 / 搜索与推荐（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-recsys#library) · [团队官网或项目](https://kuaisar.github.io/)
+
+- **[Xiaoxue Zang](people.md#ppl356)** · KuaiSAR 发表时署名快手，数据来自快手 App。 [学术作者页](https://dblp.org/pid/202/7370.html) · [KuaiSAR：A Unified Search and Recommendation Dataset](https://arxiv.org/abs/2306.07705) · [团队或任职出处](https://arxiv.org/html/2306.07705)
+- **[Chi Liu](people.md#ppl357)** · KuaiFormer 论文署名快手，报告在快手短视频推荐部署。 [学术作者页](https://dblp.org/pid/36/1312-3.html) · [KuaiFormer：Transformer-Based Retrieval at Kuaishou](https://arxiv.org/abs/2411.10057) · [团队或任职出处](https://arxiv.org/html/2411.10057v1)
+- **[刘展宇 Zhanyu Liu](people.md#ppl363)** · 个人主页列为快手 OneRec 团队算法实习，论文列为共同第一作者。 [个人主页](https://zhyliu00.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=VAnWz0IAAAAJ) · [OneRec-Think：In-Text Reasoning for Generative Recommendation](https://aclanthology.org/2026.acl-long.123/)
+- **[Ruiming Tang](people.md#ppl364)** · 搜推研讨会公开议程列为快手高级总监。 [学术作者页](https://dblp.org/pid/24/10003.html) · [Google Scholar](https://scholar.google.com/citations?user=vXbEJfQAAAAJ) · [OneRec-V2 Technical Report](https://arxiv.org/abs/2508.20900) · [团队或任职出处](https://shopify.github.io/gensr/)
+
+<a id="team-netease-cloud-music"></a>
+
+### 网易云音乐（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-cloud-music#library) · [团队官网或项目](https://music.163.com/)
+
+- **[Chuanjiang Luo](people.md#ppl360)** · 论文作者署名网易云音乐。 [学术作者页](https://dblp.org/pid/64/1835.html) · [Progressive Semantic Residual Quantization for Multimodal-Joint Interest Modeling in Music Recommendation](https://arxiv.org/abs/2508.20359) · [团队或任职出处](https://arxiv.org/html/2508.20359v1)
+- **[Da Guo](people.md#ppl367)** · Melo 论文署名网易云音乐。 [学术作者页](https://dblp.org/pid/08/4955.html) · [Melo：A Production LLM-Powered Music Recommendation Agent](https://arxiv.org/abs/2607.23718) · [团队或任职出处](https://arxiv.org/html/2607.23718v1)
+
+<a id="team-wechat-vision"></a>
+
+### 腾讯 / 微信视觉（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=wechat-vision#library) · [团队官网或项目](https://tencent.github.io/WeMM-Embedding/)
+
+- **[Ke Mei](people.md#ppl362)** · 微信视觉项目主页列为核心贡献者和项目负责人。 [个人开发主页](https://github.com/Raykoooo) · [WeMM-Embedding：WeChat Multi-Modal Embedding](https://arxiv.org/abs/2608.24053) · [团队或任职出处](https://tencent.github.io/WeMM-Embedding/)
+
+<a id="team-bilibili-recsys"></a>
+
+### 哔哩哔哩 / 搜索与推荐（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili-recsys#library) · [团队官网或项目](https://www.bilibili.com/opus/1019556520899117064)
+
+- **[HevLfreis](people.md#ppl368)** · 哔哩哔哩技术发布全文，按文章公开署名收录。 [个人开发主页](https://github.com/HevLfreis) · [B 站搜推大规模召回系统工程实践](https://www.bilibili.com/opus/1019556520899117064)
+
+<a id="teams-academic-domestic"></a>
+
+## 国内高校与科研院所
+
+[上海人工智能实验室](#team-shanghai-ai) · [北京智源人工智能研究院](#team-baai) · [中国人民大学 / 信息检索与数据科学](#team-ruc-ir) · [清华大学 / THUIR](#team-thuir) · [清华大学 / 自然语言处理](#team-tsinghua-nlp) · [中国科学院计算技术研究所](#team-ict-cas) · [上海交通大学 / 人工智能研究](#team-sjtu) · [中国科学技术大学 / 计算机科学](#team-ustc) · [复旦大学 / FudanNLP](#team-fudan-nlp) · [哈尔滨工业大学 / 社会计算与信息检索](#team-hit-scir) · [中国科学院自动化研究所](#team-casia) · [北京邮电大学 / 人工智能学院](#team-bupt-ai) · [南京大学 / 计算机学院](#team-nju-cs) · [香港科技大学 / 计算机科学与工程学系](#team-hkust-cse) · [清华大学 / 智能产业研究院](#team-tsinghua-air) · [北京大学 / 计算机相关院系](#team-pku-cs) · [北京航空航天大学 / 人工智能学院](#team-buaa-ai) · [浙江大学 / 计算机学院](#team-zju-cs) · [南京大学 / 自然语言处理组](#team-nju-nlp) · [南开大学 / 计算机视觉](#team-nankai-vision) · [北京大学 / 人工智能研究院](#team-pku-ai) · [西北工业大学 / 音频语音与语言处理](#team-nwpu-aslp) · [哈尔滨工业大学 / 计算机视觉](#team-hit-vision) · [复旦大学 / 视觉与学习](#team-fudan-vision) · [香港中文大学 / 系统工程与工程管理学系](#team-cuhk-se) · [香港科技大学（广州） / 数据科学与分析](#team-hkust-gz-data) · [复旦大学 / 知识工场实验室](#team-fudan-kw) · [华中科技大学 / 视觉实验室](#team-hust-vision) · [中山大学 / 人机智能融合实验室](#team-sysu-hcp) · [中国科学技术大学 / 视觉手语研究组](#team-ustc-ivc) · [大连理工大学 / 计算机视觉](#team-dlut-vision) · [南京大学 / LAMDA 强化学习实验室](#team-nju-ai-rl)
+
+[在网页版筛选国内高校与科研院所](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
+
+<a id="team-shanghai-ai"></a>
+
+### 上海人工智能实验室（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=shanghai-ai#library) · [团队官网或项目](https://www.shlab.org.cn/)
+
+- **[Kai Chen](people.md#ppl163)** · 个人主页记载曾在上海人工智能实验室负责大模型中心。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
+- **[Zhe Chen](people.md#ppl164)** · 与上海人工智能实验室等单位合作，署名 InternVL 系列。 [个人主页](https://czczup.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=j1rq_lYAAAAJ) · [InternVL](https://arxiv.org/abs/2312.14238) · [团队或任职出处](https://www.shlab.org.cn/news/5443856)
+
+<a id="team-baai"></a>
+
+### 北京智源人工智能研究院（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baai#library) · [团队官网或项目](https://github.com/FlagOpen/FlagEmbedding)
+
+- **[Shitao Xiao](people.md#ppl168)** · 参与智源 FlagEmbedding，署名 C-Pack。 [个人开发主页](https://github.com/staoxiao) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
+- **[Peitian Zhang](people.md#ppl255)** · 公开论文列为 C-Pack 共同作者，FlagEmbedding 项目收录该工作。 [学术作者页](https://aclanthology.org/people/peitian-zhang/) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
+
 <a id="team-ruc-ir"></a>
 
-### 中国人民大学 / 信息检索与数据科学（2 位）
+### 中国人民大学 / 信息检索与数据科学（4 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ruc-ir#library) · [团队官网或项目](https://ai.ruc.edu.cn/)
 
 - **[徐君 Jun Xu](people.md#ppl259)** · 中国人民大学信息检索研究组，研究排序学习和智能检索。 [机构人物页](https://ai.ruc.edu.cn/szdw/zrjs/xj/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=su14mcEAAAAJ) · [AdaRank: A Boosting Algorithm for Information Retrieval](https://doi.org/10.1145/1277741.1277809) · [团队或任职出处](https://ruc-iir-lab.github.io/team/junxu)
 - **[窦志成 Zhicheng Dou](people.md#ppl315)** · 中国人民大学学术主页记录搜索与信息检索研究。 [个人主页](https://playbigdata.ruc.edu.cn/dou/default.aspx) · [Google Scholar](https://scholar.google.com/citations?user=ChCjAAwAAAAJ) · [A Large-scale Evaluation and Analysis of Personalized Search Strategies](https://www.microsoft.com/en-us/research/publication/a-large-scale-evaluation-and-analysis-of-personalized-search-strategies/)
+- **[赵鑫 Wayne Xin Zhao](people.md#ppl410)** · 中国人民大学高瓴人工智能学院师资页列为教师。 [机构人物页](https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/XinZhao/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=JNhNacoAAAAJ) · [RecBole: Towards a Unified, Comprehensive and Efficient Framework for Recommendation Algorithms](https://arxiv.org/abs/2011.01731)
+- **[文继荣 Ji-Rong Wen](people.md#ppl419)** · 中国人民大学高瓴人工智能学院师资主页。 [机构人物页](https://ai.ruc.edu.cn/szdw/zrjs/wjr/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=tbxCHJgAAAAJ) · [Clustering User Queries of a Search Engine](https://archives.iw3c2.org/www10/cdrom/papers/368/index.html)
 
 <a id="team-thuir"></a>
 
-### 清华大学 / THUIR（1 位）
+### 清华大学 / THUIR（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=thuir#library) · [团队官网或项目](https://ai.thuir.cn/)
 
 - **[刘奕群 Yiqun Liu](people.md#ppl260)** · 清华 THUIR 人物页记录其搜索与用户行为研究。 [机构人物页](https://ai.thuir.cn/members/0_prof_2_liuyiqun.html) · [Google Scholar](https://scholar.google.com/citations?user=NJOnxh4AAAAJ) · [搜索引擎点击模型综述](https://tis.hrbeu.edu.cn/oa/DArticle.aspx?id=20160601&type=view)
+- **[张敏 Min Zhang](people.md#ppl414)** · 清华大学计算机系和 THUIR 公布教师及课题主页。 [机构人物页](https://www.thuir.cn/group/mzhang/) · [Google Scholar](https://scholar.google.com/citations?user=0HtCYQEAAAAJ) · [Incorporating Query Reformulating Behavior into Web Search Evaluation](https://doi.org/10.1145/3459637.3482438) · [团队或任职出处](https://www.cs.tsinghua.edu.cn/csen/info/1312/4397.htm)
+- **[马少平 Shaoping Ma](people.md#ppl421)** · 清华 THUIR 教师页与论文作者可核对。 [机构人物页](https://ai.thuir.cn/members/0_prof_0_mashaoping.html) · [Towards a Better Understanding of Query Reformulation Behavior in Web Search](https://dblp.org/rec/conf/www/ChenM0Z0M21.html)
 
 <a id="team-tsinghua-nlp"></a>
 
-### 清华大学 / 自然语言处理（1 位）
+### 清华大学 / 自然语言处理（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tsinghua-nlp#library) · [团队官网或项目](https://thunlp.github.io/)
 
 - **[黄民烈 Minlie Huang](people.md#ppl291)** · 清华大学对话人工智能研究团队，研究对话生成与评测。 [个人主页](https://coai.cs.tsinghua.edu.cn/hml/) · [Google Scholar](https://scholar.google.com/citations?user=P1jPSzMAAAAJ) · [Emotional Chatting Machine](https://arxiv.org/abs/1704.01074)
+- **[刘洋 Yang Liu](people.md#ppl432)** · 清华大学计算机系教师个人简介。 [机构人物页](https://www.cs.tsinghua.edu.cn/csen/info/1312/4390.htm) · [Tree-to-String Alignment Template for Statistical Machine Translation](https://aclanthology.org/P06-1077/)
 
 <a id="team-ict-cas"></a>
 
@@ -422,45 +710,221 @@
 
 <a id="team-sjtu"></a>
 
-### 上海交通大学 / 人工智能研究（2 位）
+### 上海交通大学 / 人工智能研究（5 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sjtu#library) · [团队官网或项目](https://www.cs.sjtu.edu.cn/)
 
 - **[张伟楠 Weinan Zhang](people.md#ppl267)** · 上海交通大学个人主页记录广告竞价、强化学习和推荐研究。 [个人主页](https://wnzhang.net/) · [Google Scholar](https://scholar.google.com/citations?user=Qzss0GEAAAAJ) · [Real-Time Bidding Benchmarking with iPinYou Dataset](https://arxiv.org/abs/1407.7073)
 - **[Hao-Shu Fang](people.md#ppl305)** · 上海交通大学研究团队的多人姿态估计工作，署名 RMPE。 [个人主页](https://fang-haoshu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=OT16tRAAAAAJ) · [RMPE: Regional Multi-person Pose Estimation](https://arxiv.org/abs/1612.00137)
+- **[钱彦旻 Yanmin Qian](people.md#ppl426)** · 上海交大人工智能学院和 AudioCC 实验室教师页。 [机构人物页](https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian) · [Google Scholar](https://scholar.google.com/citations?user=guG9lxgAAAAJ) · [Single-Channel Multi-talker Speech Recognition with Permutation Invariant Training](https://arxiv.org/abs/1707.06527) · [团队或任职出处](https://sai.sjtu.edu.cn/cn/show/360)
+- **[赵海 Hai Zhao](people.md#ppl431)** · 上海交通大学计算机学院教师页。 [机构人物页](https://www.cs.sjtu.edu.cn/jiaoshiml/zhaohai.html) · [An Improved Chinese Word Segmentation System with Conditional Random Field](https://aclanthology.org/W06-0127/)
+- **[俞凯 Kai Yu](people.md#ppl433)** · 上海交通大学计算机学院及实验室教师主页。 [个人主页](https://x-lance.sjtu.edu.cn/~kaiyu/) · [Google Scholar](https://scholar.google.com/citations?user=APssqUMAAAAJ) · [OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue](https://aclanthology.org/2023.tacl-1.5/) · [团队或任职出处](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)
 
 <a id="team-ustc"></a>
 
-### 中国科学技术大学 / 计算机科学（1 位）
+### 中国科学技术大学 / 计算机科学（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ustc#library) · [团队官网或项目](https://cs.ustc.edu.cn/)
 
 - **[何向南 Xiangnan He](people.md#ppl272)** · 中国科学技术大学主页介绍其图推荐、信息检索与数据挖掘研究。 [个人主页](https://hexiangnan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X45Go24AAAAJ) · [LightGCN](https://arxiv.org/abs/2002.02126)
+- **[刘淇 Qi Liu](people.md#ppl417)** · 中国科学技术大学计算机科学与技术学院师资主页。 [机构人物页](https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm) · [EKT: Exercise-aware Knowledge Tracing for Student Performance Prediction](https://dm.ustc.edu.cn/paper_pdf/2021/Qi%20Liu-TKDE.pdf)
 
 <a id="team-fudan-nlp"></a>
 
-### 复旦大学 / FudanNLP（1 位）
+### 复旦大学 / FudanNLP（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-nlp#library) · [团队官网或项目](https://nlp.fudan.edu.cn/)
 
 - **[邱锡鹏 Xipeng Qiu](people.md#ppl292)** · 复旦大学个人主页列有中文语言处理与预训练研究。 [个人主页](https://xpqiu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ) · [Pre-trained Models for Natural Language Processing: A Survey](https://arxiv.org/abs/2003.08271)
+- **[黄萱菁 Xuanjing Huang](people.md#ppl428)** · 复旦大学教师页及自然语言处理实验室简介。 [个人主页](https://xuanjing-huang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RGsMgZA4H78C) · [Adversarial Multi-Criteria Learning for Chinese Word Segmentation](https://aclanthology.org/P17-1110/) · [团队或任职出处](https://faculty.fudan.edu.cn/xjhuang/zh_CN/index.htm)
 
 <a id="team-hit-scir"></a>
 
-### 哈尔滨工业大学 / 社会计算与信息检索（1 位）
+### 哈尔滨工业大学 / 社会计算与信息检索（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hit-scir#library) · [团队官网或项目](https://ir.hit.edu.cn/)
 
 - **[车万翔 Wanxiang Che](people.md#ppl290)** · 哈尔滨工业大学主页列有中文语言技术平台研究。 [个人主页](https://chewanxiang.com/zh/) · [Google Scholar](https://scholar.google.com/citations?user=SVlQ6IEAAAAJ) · [N-LTP: An Open-source Neural Language Technology Platform for Chinese](https://arxiv.org/abs/2009.11616) · [团队或任职出处](https://homepage.hit.edu.cn/wanxiang?lang=zh)
+- **[刘挺 Ting Liu](people.md#ppl422)** · 哈工大教师主页列出长期开展中文自然语言处理研究。 [机构人物页](https://homepage.hit.edu.cn/liuting) · [LTP: A Chinese Language Technology Platform](https://aclanthology.org/C10-3004/)
 
-<a id="team-alibaba-research"></a>
+<a id="team-casia"></a>
 
-### 阿里巴巴 / 搜索、广告与推荐（2 位）
+### 中国科学院自动化研究所（1 位）
 
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-research#library) · [团队官网或项目](https://damo.alibaba.com/)
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=casia#library) · [团队官网或项目](https://www.ia.cas.cn/)
 
-- **[Guorui Zhou](people.md#ppl320)** · 在阿里巴巴署名 DIN 与 DIEN 等广告点击预测研究。 [学术作者页](https://dblp.org/pid/172/0837.html) · [Google Scholar](https://scholar.google.com/citations?user=n_E0Bg4AAAAJ) · [Deep Interest Network for Click-Through Rate Prediction](https://arxiv.org/abs/1706.06978)
-- **[Kun Gai](people.md#ppl327)** · 署名阿里巴巴的 CTR 与用户行为建模研究。 [学术作者页](https://dblp.uni-trier.de/pid/59/2902.html) · [Learning Piece-wise Linear Models from Large Scale Data for Ad Click Prediction](https://arxiv.org/abs/1704.05194)
+- **[吴书 Shu Wu](people.md#ppl411)** · 中国科学院大学主页列明中国科学院自动化研究所工作及招生方向。 [机构人物页](https://people.ucas.edu.cn/~shuwu) · [Session-Based Recommendation with Graph Neural Networks](https://arxiv.org/abs/1811.00855)
+
+<a id="team-bupt-ai"></a>
+
+### 北京邮电大学 / 人工智能学院（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bupt-ai#library) · [团队官网或项目](https://ai.bupt.edu.cn/)
+
+- **[石川 Chuan Shi](people.md#ppl412)** · 北京邮电大学教师主页与学术论文的北邮署名可核对。 [个人主页](https://shichuan.org/) · [Google Scholar](https://scholar.google.com/citations?user=tUq_v90AAAAJ) · [Heterogeneous Graph Attention Network](https://arxiv.org/abs/1903.07293) · [团队或任职出处](https://teacher.bupt.edu.cn/shichuan/zh_CN/index.htm)
+
+<a id="team-nju-cs"></a>
+
+### 南京大学 / 计算机学院（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nju-cs#library) · [团队官网或项目](https://cs.nju.edu.cn/)
+
+- **[郑嘉琦 Jiaqi Zheng](people.md#ppl413)** · 南京大学计算机学院师资页和 KDD 论文署名均可核对。 [机构人物页](https://cs.nju.edu.cn/cs_en/98/a3/c55071a628899/page.htm) · [STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments](https://arxiv.org/abs/2407.16337) · [团队或任职出处](https://arxiv.org/pdf/2407.16337)
+- **[王利民 Limin Wang](people.md#ppl438)** · 南京大学计算机学院师资页列为教授。 [个人主页](https://wanglimin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=HEuN8PcAAAAJ) · [Temporal Segment Networks for Action Recognition in Videos](https://arxiv.org/abs/1705.02953) · [团队或任职出处](https://cs.nju.edu.cn/cs_en/94/dc/c55069a627932/page.htm)
+
+<a id="team-hkust-cse"></a>
+
+### 香港科技大学 / 计算机科学与工程学系（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hkust-cse#library) · [团队官网或项目](https://cse.hkust.edu.hk/)
+
+- **[杨强 Qiang Yang](people.md#ppl407)** · 个人主页列为香港科技大学计算机科学与工程学系荣休教授。 [个人主页](https://home.cse.ust.hk/~qyang/) · [Google Scholar](https://scholar.google.com/citations?user=1LxWZLQAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885)
+
+<a id="team-tsinghua-air"></a>
+
+### 清华大学 / 智能产业研究院（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tsinghua-air#library) · [团队官网或项目](https://air.tsinghua.edu.cn/)
+
+- **[刘洋 Yang (Veronica) Liu](people.md#ppl408)** · 清华大学智能产业研究院人物页介绍其联邦学习和可信人工智能研究。 [个人主页](https://sites.google.com/site/yangliuveronica/home) · [Google Scholar](https://scholar.google.com/citations?user=JEieoFsAAAAJ) · [Federated Machine Learning: Concept and Applications](https://arxiv.org/abs/1902.04885) · [团队或任职出处](https://air.tsinghua.edu.cn/en/info/1046/1197.htm)
+
+<a id="team-pku-cs"></a>
+
+### 北京大学 / 计算机相关院系（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pku-cs#library) · [团队官网或项目](https://cs.pku.edu.cn/)
+
+- **[张铭 Ming Zhang](people.md#ppl415)** · 北京大学人工智能研究院官网列为计算机学院教授。 [个人主页](https://pkudlib.github.io/mzhang/) · [Google Scholar](https://scholar.google.com/citations?user=LbzoQBsAAAAJ) · [LINE: Large-scale Information Network Embedding](https://arxiv.org/abs/1503.03578) · [团队或任职出处](https://www.ai.pku.edu.cn/en/info/1459/2077.htm)
+- **[刘宏志 Hongzhi Liu](people.md#ppl418)** · 北京大学软件与微电子学院导师页和北大学术成果库记录。 [机构人物页](https://ss.pku.edu.cn/sztd/gcglsssz/3797396d7e7e4ece91563bcc2cac7291.htm) · [Sequential ensemble learning for next item recommendation](https://ir.pku.edu.cn/handle/20.500.11897/690840)
+
+<a id="team-buaa-ai"></a>
+
+### 北京航空航天大学 / 人工智能学院（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=buaa-ai#library) · [团队官网或项目](https://iai.buaa.edu.cn/)
+
+- **[庄福振 Fuzhen Zhuang](people.md#ppl416)** · 北航人工智能研究院任职信息见个人主页，CIKM 论文署名也列出北航。 [个人主页](https://fuzhenzhuang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=klJBYrAAAAAJ) · [Low-dimensional Alignment for Cross-Domain Recommendation](https://doi.org/10.1145/3459637.3482137)
+
+<a id="team-zju-cs"></a>
+
+### 浙江大学 / 计算机学院（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zju-cs#library) · [团队官网或项目](https://www.cs.zju.edu.cn/)
+
+- **[王灿 Can Wang](people.md#ppl420)** · 浙江大学教师主页及预印本的浙江大学署名。 [机构人物页](https://person.zju.edu.cn/en/wangcan) · [Google Scholar](https://scholar.google.com/citations?user=C63q3HoAAAAJ) · [Making Collaborative Signals Count: Graph-Aware Large Language Models for Sequential Recommendation](https://arxiv.org/abs/2608.12184)
+
+<a id="team-nju-nlp"></a>
+
+### 南京大学 / 自然语言处理组（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nju-nlp#library) · [团队官网或项目](https://nlp.nju.edu.cn/)
+
+- **[黄书剑 Shujian Huang](people.md#ppl423)** · 南京大学计算机学院教师页。 [机构人物页](https://cs.nju.edu.cn/cs_en/97/2f/c55070a628527/page.htm) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
+
+<a id="team-nankai-vision"></a>
+
+### 南开大学 / 计算机视觉（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nankai-vision#library) · [团队官网或项目](https://cc.nankai.edu.cn/)
+
+- **[程明明 Ming-Ming Cheng](people.md#ppl424)** · 南开大学计算机学院教师页。 [个人主页](https://mmcheng.net/cmm/) · [Google Scholar](https://scholar.google.com/citations?user=huWpVyEAAAAJ) · [Global Contrast Based Salient Region Detection](https://mmcheng.net/salobj/) · [团队或任职出处](https://cc.nankai.edu.cn/2022/0602/c13526a455839/page.htm)
+
+<a id="team-pku-ai"></a>
+
+### 北京大学 / 人工智能研究院（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pku-ai#library) · [团队官网或项目](https://www.ai.pku.edu.cn/)
+
+- **[林宙辰 Zhouchen Lin](people.md#ppl425)** · 北京大学人工智能研究院教师页。 [个人主页](https://zhouchenlin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=TanjFwoAAAAJ) · [The Augmented Lagrange Multiplier Method for Exact Recovery of Corrupted Low-Rank Matrices](https://arxiv.org/abs/1009.5055) · [团队或任职出处](https://www.ai.pku.edu.cn/en/info/1409/1828.htm)
+
+<a id="team-nwpu-aslp"></a>
+
+### 西北工业大学 / 音频语音与语言处理（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nwpu-aslp#library) · [团队官网或项目](https://www.npu-aslp.org/)
+
+- **[谢磊 Lei Xie](people.md#ppl427)** · 西北工业大学音频语音与语言处理研究组。 [个人主页](https://lxie.npu-aslp.org/) · [Google Scholar](https://scholar.google.com/citations?user=Qddov9wAAAAJ) · [WeNet](https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html) · [团队或任职出处](https://www.npu-aslp.org/)
+
+<a id="team-hit-vision"></a>
+
+### 哈尔滨工业大学 / 计算机视觉（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hit-vision#library) · [团队官网或项目](https://cs.hit.edu.cn/)
+
+- **[左旺孟 Wangmeng Zuo](people.md#ppl429)** · 哈工大教师主页。 [机构人物页](https://homepage.hit.edu.cn/wangmengzuo?lang=en) · [FFDNet](https://arxiv.org/abs/1710.04026)
+
+<a id="team-fudan-vision"></a>
+
+### 复旦大学 / 视觉与学习（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-vision#library) · [团队官网或项目](https://cs.fudan.edu.cn/)
+
+- **[姜育刚 Yu-Gang Jiang](people.md#ppl430)** · 复旦大学教师页。 [机构人物页](https://software.fudan.edu.cn/b5/d5/c29336a308693/page.htm) · [The THUMOS Challenge on Action Recognition for Videos “in the Wild”](https://www.sciencedirect.com/science/article/pii/S1077314216301710)
+
+<a id="team-cuhk-se"></a>
+
+### 香港中文大学 / 系统工程与工程管理学系（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cuhk-se#library) · [团队官网或项目](https://www.se.cuhk.edu.hk/)
+
+- **[程鸿 Hong Cheng](people.md#ppl434)** · 港中大研究门户列为系统工程与工程管理学系教授及系主任。 [个人主页](https://www1.se.cuhk.edu.hk/~hcheng/) · [Google Scholar](https://scholar.google.com/citations?user=s3lQL7YAAAAJ) · [Discriminative Frequent Pattern Analysis for Effective Classification](https://doi.org/10.1109/ICDE.2007.367917) · [团队或任职出处](https://research.cuhk.edu.hk/en/persons/hong-cheng/)
+- **[于旭 Jeffrey Xu Yu](people.md#ppl435)** · 港中大系统工程与工程管理学系公开列为荣休教授。 [机构人物页](https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/) · [Google Scholar](https://scholar.google.com/citations?user=iHevumsAAAAJ) · [Dual Labeling: Answering Graph Reachability Queries in Constant Time](https://research.ibm.com/publications/dual-labeling-answering-graph-reachability-queries-in-constant-time)
+
+<a id="team-hkust-gz-data"></a>
+
+### 香港科技大学（广州） / 数据科学与分析（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hkust-gz-data#library) · [团队官网或项目](https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/data-science-and-analytics/)
+
+- **[陈雷 Lei Chen](people.md#ppl436)** · 港科大（广州）官方师资页列为讲席教授。 [个人主页](https://personal.hkust-gz.edu.cn/Chenlei/) · [Google Scholar](https://scholar.google.com/citations?user=gtglwgYAAAAJ) · [Efficient Similarity Search for Sets over Graphs](https://researchportal.hkust.edu.hk/en/publications/efficient-similarity-search-for-sets-over-graphs/) · [团队或任职出处](https://www.hkust-gz.edu.cn/people/lei-chen/)
+
+<a id="team-fudan-kw"></a>
+
+### 复旦大学 / 知识工场实验室（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-kw#library) · [团队官网或项目](https://kw.fudan.edu.cn/)
+
+- **[肖仰华 Yanghua Xiao](people.md#ppl437)** · 复旦大学知识工场公开列为计算机学院教授、实验室负责人。 [机构人物页](https://kw.fudan.edu.cn/people/xiaoyanghua/) · [CN-DBpedia：中文百科知识图谱](https://kw.fudan.edu.cn/cndbpedia/download/)
+
+<a id="team-hust-vision"></a>
+
+### 华中科技大学 / 视觉实验室（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hust-vision#library) · [团队官网或项目](https://hustvl.github.io/)
+
+- **[王兴刚 Xinggang Wang](people.md#ppl439)** · 华中科技大学视觉实验室及个人主页列为教授。 [个人主页](https://xwcv.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qNCTLV0AAAAJ) · [YOLO-World: Real-Time Open-Vocabulary Object Detection](https://openaccess.thecvf.com/content/CVPR2024/papers/Cheng_YOLO-World_Real-Time_Open-Vocabulary_Object_Detection_CVPR_2024_paper.pdf) · [团队或任职出处](https://hustvl.github.io/)
+
+<a id="team-sysu-hcp"></a>
+
+### 中山大学 / 人机智能融合实验室（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sysu-hcp#library) · [团队官网或项目](https://cse.sysu.edu.cn/hcp/)
+
+- **[林倞 Liang Lin](people.md#ppl440)** · 中山大学计算机学院公开教师主页。 [机构人物页](https://cse.sysu.edu.cn/teacher/LinLiang) · [Google Scholar](https://scholar.google.com/citations?user=Nav8m8gAAAAJ) · [Human Parsing with Contextualized Convolutional Neural Network](https://pubmed.ncbi.nlm.nih.gov/26955019/)
+
+<a id="team-ustc-ivc"></a>
+
+### 中国科学技术大学 / 视觉手语研究组（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ustc-ivc#library) · [团队官网或项目](https://ustc-slr.github.io/)
+
+- **[李厚强 Houqiang Li](people.md#ppl441)** · 中国科大视觉手语研究组列为教授。 [机构人物页](https://ustc-slr.github.io/author/houqiang-li/) · [Google Scholar](https://scholar.google.com/citations?user=7sFMIKoAAAAJ) · [SignBERT+: Hand-Model-Aware Self-Supervised Pre-Training for Sign Language Understanding](https://arxiv.org/abs/2305.04868)
+
+<a id="team-dlut-vision"></a>
+
+### 大连理工大学 / 计算机视觉（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=dlut-vision#library) · [团队官网或项目](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm)
+
+- **[卢湖川 Huchuan Lu](people.md#ppl442)** · 大连理工大学教师主页列为教授。 [机构人物页](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=D3nE0agAAAAJ) · [Visual Tracking via Adaptive Spatially-Regularized Correlation Filters](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/lwcg/749978/content/267999.htm)
+
+<a id="team-nju-ai-rl"></a>
+
+### 南京大学 / LAMDA 强化学习实验室（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nju-ai-rl#library) · [团队官网或项目](https://lamda-rl.nju.edu.cn/)
+
+- **[俞扬 Yang Yu](people.md#ppl443)** · 南京大学人工智能学院现任领导页列为副院长。 [职业主页](https://hub.baai.ac.cn/users/13802) · [NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/9cd828eb8dc81a84fb6bf89a94263e1b-Abstract-Datasets_and_Benchmarks.html) · [团队或任职出处](https://ai.nju.edu.cn/18403/listm.htm)
 
 <a id="teams-international"></a>
 

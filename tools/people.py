@@ -11,15 +11,24 @@ SECTION_LABELS = {
     'llm': '大模型人物',
     'foundations': '计算机、人工智能与机器学习',
 }
+ACADEMIC_TEAM_GROUP = 'academic-domestic'
 TEAM_GROUPS = {
     'domestic': '国内 AI 公司与实验室',
+    ACADEMIC_TEAM_GROUP: '国内高校与科研院所',
     'international': '海外 AI 公司与实验室',
 }
-FOCUS_LABELS = {
+HIGHLIGHT_LABELS = {
     'new-generation': '新一代大模型人物',
     'nineties': '90 后（出生年份已核实）',
     'leaders': 'AI 领军人物',
 }
+INDUSTRY_FOCUS = 'domestic-industry'
+ACADEMIC_FOCUS = 'domestic-academia'
+FOCUS_LABELS = {**HIGHLIGHT_LABELS, INDUSTRY_FOCUS: '国内公司 · 传统 AI', ACADEMIC_FOCUS: TEAM_GROUPS[ACADEMIC_TEAM_GROUP]}
+INDUSTRY_AREAS = (
+    'information-retrieval', 'computational-advertising', 'recommender-systems',
+    'natural-language-processing', 'computer-vision', 'speech-and-audio', 'graph-learning-and-mining',
+)
 HOMEPAGE_LABELS = {
     'personal': '个人主页',
     'institution': '机构人物页',
@@ -69,6 +78,13 @@ def load_people():
             assert team in teams and affiliation['credit'].strip(), f'Invalid team credit: {key}, {team}'
             if 'url' in affiliation:
                 assert is_https(affiliation['url']), f'Invalid team credit link: {key}, {team}'
+            if 'industry_areas' in affiliation:
+                fields = affiliation['industry_areas']
+                allowed = set(INDUSTRY_AREAS) & {person['area'], *related}
+                assert teams[team]['group'] == 'domestic' and is_https(affiliation['url']), f'Missing domestic company source: {key}, {team}'
+                assert isinstance(fields, list) and fields and set(fields) <= allowed and len(fields) == len(set(fields)), (
+                    f'Invalid industry areas: {key}, {team}'
+                )
         ids.add(key)
         names.add(name.casefold())
         urls.add(url)
@@ -77,12 +93,21 @@ def load_people():
     return data
 
 
-def person_focuses(person):
-    return [
+def domestic_academic_teams(person, teams):
+    return [key for key in person.get('affiliations', {}) if teams[key]['group'] == ACADEMIC_TEAM_GROUP]
+
+
+def person_focuses(person, teams):
+    focuses = [
         focus for focus, field in (
             ('new-generation', 'new_generation'), ('nineties', 'born_1990s'), ('leaders', 'leadership'),
         ) if person.get(field)
     ]
+    if any(affiliation.get('industry_areas') for affiliation in person.get('affiliations', {}).values()):
+        focuses.append(INDUSTRY_FOCUS)
+    if domestic_academic_teams(person, teams):
+        focuses.append(ACADEMIC_FOCUS)
+    return focuses
 
 
 def people_url(area='', *, team='', focus=''):
@@ -108,7 +133,7 @@ def person_links(person):
 def build_team_index(teams, people):
     lines = [
         '# 按公司或实验室查人物', '',
-        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [领军人物与新一代](people-highlights.md)', '',
+        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md)', '',
         ' · '.join(f'[{label}](#teams-{group})' for group, label in TEAM_GROUPS.items()
                    if any(team['group'] == group for team in teams.values())), '',
         '名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。', '',
@@ -120,6 +145,8 @@ def build_team_index(teams, people):
             continue
         lines.extend([f'<a id="teams-{group}"></a>', '', f'## {label}', '',
                       ' · '.join(f'[{team["label"]}](#team-{key})' for key, team in members), ''])
+        if group == ACADEMIC_TEAM_GROUP:
+            lines.extend([f'[在网页版筛选国内高校与科研院所]({people_url(focus=ACADEMIC_FOCUS)})', ''])
         for key, team in members:
             rows = [(person, person['affiliations'][key]) for person in people if key in person.get('affiliations', {})]
             lines.extend([f'<a id="team-{key}"></a>', '', f'### {team["label"]}（{len(rows)} 位）', '',
@@ -137,11 +164,11 @@ def build_people_highlights(teams, people):
     lines = [
         '# AI 领军人物与新一代大模型人物', '',
         '[人物目录](people.md) · [按公司或实验室](people-by-team.md)', '',
-        ' · '.join(f'[{label}](#{focus})' for focus, label in FOCUS_LABELS.items()), '',
+        ' · '.join(f'[{label}](#{focus})' for focus, label in HIGHLIGHT_LABELS.items()), '',
         '新一代人物按公开项目贡献收录。90 后入口按公开资料明确写出的 1990—1999 年出生年份整理。领军人物附已公开的技术职责、研究领导经历或创业出处。', '',
     ]
-    for focus, label in FOCUS_LABELS.items():
-        selected = [person for person in people if focus in person_focuses(person)]
+    for focus, label in HIGHLIGHT_LABELS.items():
+        selected = [person for person in people if focus in person_focuses(person, teams)]
         lines.extend([f'<a id="{focus}"></a>', '', f'## {label}（{len(selected)} 位）', '',
                       f'[在网页筛选]({people_url(focus=focus)})', ''])
         for person in selected:
@@ -162,13 +189,43 @@ def build_people_highlights(teams, people):
     (ROOT / 'docs/people-highlights.md').write_text('\n'.join(lines).rstrip() + '\n')
 
 
+def build_industry_index(areas, teams, people):
+    by_team = {}
+    for person in people:
+        for key, affiliation in person.get('affiliations', {}).items():
+            if affiliation.get('industry_areas'):
+                by_team.setdefault(key, []).append((person, affiliation))
+    members = {person['id'] for rows in by_team.values() for person, _ in rows}
+    lines = [
+        '# 国内公司传统 AI 人物', '',
+        f'[打开网页版]({people_url(focus=INDUSTRY_FOCUS)}) · [人物总目录](people.md) · [全部公司和实验室](people-by-team.md)', '',
+        f'收录 {len(members)} 位研究者，涵盖 {len(by_team)} 个公司或团队。按论文署名或公开项目记录列出各人在对应团队的方向，含历史贡献。', '',
+        ' · '.join(f'[{areas[key]["label"]}]({people_url(key, focus=INDUSTRY_FOCUS)})' for key in INDUSTRY_AREAS), '',
+        ' · '.join(f'[{team["label"]}](#industry-{key})' for key, team in teams.items() if key in by_team), '',
+    ]
+    for key, team in teams.items():
+        if key not in by_team:
+            continue
+        lines.extend([f'<a id="industry-{key}"></a>', '', f'## {team["label"]}', '',
+                      f'[在网页筛选]({people_url(team=key, focus=INDUSTRY_FOCUS)})', ''])
+        for person, affiliation in by_team[key]:
+            name = f'[{person["title"]}](people.md#{person["id"].lower()})'
+            labels = '、'.join(areas[area]['label'] for area in affiliation['industry_areas'])
+            source = affiliation['url']
+            proof = f' · [公司或项目出处]({source})' if source not in {person['url'], person['evidence_url']} else ''
+            lines.append(f'- **{name}**（{labels}）。{affiliation["credit"]} {person_links(person)}{proof}')
+        lines.append('')
+    (ROOT / 'docs/people-domestic-industry.md').write_text('\n'.join(lines).rstrip() + '\n')
+
+
 def build_people_index():
     data = load_people()
     areas, people = data['areas'], data['people']
     llm_count = sum(areas[person['area']]['section'] == 'llm' for person in people)
     lines = [
         '# 人物目录', '',
-        f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
+        f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
+        f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',
     ]
@@ -194,3 +251,4 @@ def build_people_index():
     (ROOT / 'docs/people.md').write_text('\n'.join(lines).rstrip() + '\n')
     build_team_index(data.get('teams', {}), people)
     build_people_highlights(data.get('teams', {}), people)
+    build_industry_index(areas, data.get('teams', {}), people)

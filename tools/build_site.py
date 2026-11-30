@@ -14,7 +14,7 @@ from discussions import VERIFICATION_LABELS as DISCUSSION_ACCESS_LABELS, load_di
 from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
 from people import (FOCUS_LABELS, HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS,
-                    TEAM_GROUPS, load_people, person_focuses)
+                    TEAM_GROUPS, domestic_academic_teams, load_people, person_focuses)
 from recruiting import STATUS_LABELS, VERIFICATION_LABELS, load_recruiting
 
 SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
@@ -154,7 +154,8 @@ def build(output=ROOT / '_site'):
              people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']],
              related_area_labels=[people_areas[key]['label'] for key in person.get('related_areas', [])],
              team_names=[people_teams[key]['label'] for key in person.get('affiliations', {})],
-             focuses=person_focuses(person))
+             domestic_academic_teams=domestic_academic_teams(person, people_teams),
+             focuses=person_focuses(person, people_teams))
         for order, person in enumerate(people_data['people'])
     ]
     counts = Counter(topic for item in questions for topic in item['topic_ids'])

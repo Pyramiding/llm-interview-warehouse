@@ -78,8 +78,16 @@ export function filterRecords(records, state, saved = new Set()) {
     if (state.saved && !saved.has(record.id)) return false;
     if (isPeople) {
       const area = state.people_area;
+      if (state.people_focus === 'domestic-industry') {
+        return Object.entries(record.affiliations ?? {}).some(([team, affiliation]) =>
+          (!state.people_team || state.people_team === team) &&
+          affiliation.industry_areas?.length &&
+          (!area || area === 'foundations' || affiliation.industry_areas.includes(area))) && matchesQuery(record);
+      }
       if (state.people_team && !Object.hasOwn(record.affiliations ?? {}, state.people_team)) return false;
       if (state.people_focus && !record.focuses?.includes(state.people_focus)) return false;
+      if (state.people_focus === 'domestic-academia' && state.people_team &&
+          !record.domestic_academic_teams?.includes(state.people_team)) return false;
       return (!area || record.area === area || record.people_section === area ||
         record.related_areas?.includes(area)) && matchesQuery(record);
     }
