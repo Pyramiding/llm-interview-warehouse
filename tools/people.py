@@ -45,6 +45,10 @@ def load_people():
         assert re.fullmatch(r'PPL\d{3,4}', key) and key not in ids, f'Invalid or duplicate ID: {key}'
         assert name and name.casefold() not in names, f'Missing or duplicate name: {key}'
         assert person['area'] in areas and person['homepage_kind'] in HOMEPAGE_LABELS, f'Invalid section or homepage type: {key}'
+        related = person.get('related_areas', [])
+        assert isinstance(related, list) and all(
+            isinstance(area, str) and area in areas and area != person['area'] for area in related
+        ) and len(related) == len(set(related)), f'Invalid related research areas: {key}'
         assert is_https(url) and url not in urls, f'Invalid or duplicate homepage: {key}'
         assert person['summary'].strip() and person['keywords'] and all(word.strip() for word in person['keywords']), f'Missing profile text: {key}'
         assert person['evidence_label'].strip() and is_https(person['evidence_url']), f'Missing work or biography link: {key}'
@@ -174,12 +178,18 @@ def build_people_index():
                       ' · '.join(f'[{label}](#{key})' for key, label in section_areas), ''])
         for key, label in section_areas:
             lines.extend([f'<a id="{key}"></a>', '', f'### {label}', ''])
+            lines.extend([f'[在网页筛选此方向]({people_url(key)})', ''])
             for person in people:
                 if person['area'] != key:
                     continue
                 lines.append(
                     f'- <a id="{person["id"].lower()}"></a>**{person["title"]}**。{person["summary"]} {person_links(person)}'
                 )
+            related = [person for person in people if key in person.get('related_areas', [])]
+            if related:
+                lines.extend(['', '**跨领域人物**', ''])
+                for person in related:
+                    lines.append(f'- [{person["title"]}](#{person["id"].lower()})')
             lines.append('')
     (ROOT / 'docs/people.md').write_text('\n'.join(lines).rstrip() + '\n')
     build_team_index(data.get('teams', {}), people)

@@ -152,6 +152,7 @@ def build(output=ROOT / '_site'):
     people = [
         dict(person, kind='people', order=order, area_label=people_areas[person['area']]['label'],
              people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']],
+             related_area_labels=[people_areas[key]['label'] for key in person.get('related_areas', [])],
              team_names=[people_teams[key]['label'] for key in person.get('affiliations', {})],
              focuses=person_focuses(person))
         for order, person in enumerate(people_data['people'])

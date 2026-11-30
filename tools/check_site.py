@@ -86,6 +86,7 @@ def main():
     for source, published in zip(people_data['people'], catalog['people']):
         assert all(published[key] == value for key, value in source.items()), source['id']
         assert published['people_section'] == people_data['areas'][source['area']]['section']
+        assert published['related_area_labels'] == [catalog['people_areas'][key]['label'] for key in source.get('related_areas', [])]
         assert published['team_names'] == [catalog['people_teams'][key]['label'] for key in source.get('affiliations', {})]
         assert published['focuses'] == person_focuses(source)
     page = (output / 'index.html').read_text()

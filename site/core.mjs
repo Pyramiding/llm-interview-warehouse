@@ -45,7 +45,7 @@ export function normalize(value) {
 export function searchableText(record) {
   const profile = record.kind === 'people'
     ? [record.area_label, record.evidence_label, record.leadership?.credit,
-      ...(record.aliases ?? []), ...record.keywords, ...(record.team_names ?? [])]
+      ...(record.related_area_labels ?? []), ...(record.aliases ?? []), ...record.keywords, ...(record.team_names ?? [])]
     : [];
   return normalize([record.id, record.title, record.role, record.summary, record.reading_tip, record.note, record.body, record.chapter, record.platform,
     record.team, record.direction_label, record.job_type, record.category_label, record.post_type, record.angle,
@@ -80,7 +80,8 @@ export function filterRecords(records, state, saved = new Set()) {
       const area = state.people_area;
       if (state.people_team && !Object.hasOwn(record.affiliations ?? {}, state.people_team)) return false;
       if (state.people_focus && !record.focuses?.includes(state.people_focus)) return false;
-      return (!area || record.area === area || record.people_section === area) && matchesQuery(record);
+      return (!area || record.area === area || record.people_section === area ||
+        record.related_areas?.includes(area)) && matchesQuery(record);
     }
     if (hasStudyFilters && state.topic && !(record.topic_ids || []).includes(state.topic)) return false;
     if (hasStudyFilters && state.collection && !(record.collections || []).includes(state.collection)) return false;

@@ -334,6 +334,21 @@ test('people directory combines the sourced birth-year section with team filteri
   await expect(page.getByRole('combobox', {name: '按公司或实验室'})).toHaveValue('hunyuan');
 });
 
+test('people research directions include primary and related profiles', async ({page}) => {
+  await ready(page, '/?view=people&people_area=recommender-systems&q=PinSage#library');
+  await expect(page.getByRole('heading', {name: 'Jure Leskovec'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Rex Ying'})).toBeVisible();
+  await filters(page);
+  const area = page.getByRole('combobox', {name: '研究方向'});
+  await expect(area).toHaveValue('recommender-systems');
+  await area.selectOption('computer-vision');
+  await page.getByRole('searchbox', {name: '搜索人物'}).fill('Kaiming He');
+  await expect(page.getByRole('heading', {name: /Kaiming He/})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Rex Ying'})).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole('heading', {name: /Kaiming He/})).toBeVisible();
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });
