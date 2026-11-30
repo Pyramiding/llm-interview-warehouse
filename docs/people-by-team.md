@@ -1,6 +1,6 @@
 # 按公司或实验室查人物
 
-[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md)
+[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [领军人物与新一代](people-highlights.md)
 
 [国内 AI 公司与实验室](#teams-domestic) · [海外 AI 公司与实验室](#teams-international)
 
@@ -12,11 +12,11 @@
 
 ## 国内 AI 公司与实验室
 
-[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [上海人工智能实验室](#team-shanghai-ai) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [北京智源人工智能研究院](#team-baai) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek)
+[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [上海人工智能实验室](#team-shanghai-ai) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [北京智源人工智能研究院](#team-baai) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi)
 
 <a id="team-deepseek"></a>
 
-### DeepSeek（9 位）
+### DeepSeek（12 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=deepseek#library) · [团队官网或项目](https://github.com/deepseek-ai)
 
@@ -29,30 +29,36 @@
 - **[Peiyi Wang](people.md#ppl115)** · 署名 DeepSeekMath 和 DeepSeek-R1。 [个人开发主页](https://github.com/Wangpeiyi9979) · [DeepSeekMath](https://arxiv.org/abs/2402.03300)
 - **[Junxiao Song](people.md#ppl116)** · 署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。 [个人开发主页](https://github.com/junxiaosong) · [Google Scholar](https://scholar.google.com/citations?user=J95hmyQAAAAJ) · [DeepSeek-Prover-V2](https://arxiv.org/abs/2504.21801)
 - **[罗福莉 Fuli Luo](people.md#ppl191)** · 署名 DeepSeek-V2 与 DeepSeek-V3 技术报告。 [学术作者页](https://aclanthology.org/people/fuli-luo/) · [MiMo-V2-Flash 技术报告](https://arxiv.org/abs/2601.02780) · [团队或任职出处](https://arxiv.org/abs/2412.19437)
+- **[代达劢 Damai Dai](people.md#ppl222)** · 署名 DeepSeekMoE 与 DeepSeek-V3，前者列为第一作者。 [学术作者页](https://aclanthology.org/people/damai-dai/) · [DeepSeekMoE](https://aclanthology.org/2024.acl-long.70/) · [团队或任职出处](https://arxiv.org/abs/2412.19437)
+- **[胡绳定 Shengding Hu](people.md#ppl239)** · 个人学术主页公开在 DeepSeek 做持续学习研究。 [个人主页](https://shengdinghu.github.io/profile/index.html) · [Google Scholar](https://scholar.google.com/citations?user=ZfehPhAAAAAJ) · [MiniCPM](https://arxiv.org/abs/2404.06395)
+- **[Haoran Wei](people.md#ppl254)** · 署名 DeepSeek-OCR，与团队研究长文档的视觉编码。 [个人开发主页](https://huggingface.co/HaoranWei) · [DeepSeek-OCR](https://arxiv.org/abs/2510.18234) · [团队或任职出处](https://huggingface.co/deepseek-ai/DeepSeek-OCR)
 
 <a id="team-qwen"></a>
 
-### 阿里巴巴 / 通义千问（10 位）
+### 阿里巴巴 / 通义千问（12 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=qwen#library) · [团队官网或项目](https://qwen.ai/)
 
 - **[林俊旸 Junyang Lin](people.md#ppl054)** · 个人主页记载曾负责通义千问团队，署名 Qwen 等模型报告。 [个人主页](https://justinlin610.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qp6IwtgAAAAJ) · [Qwen 官方项目](https://github.com/QwenLM/Qwen)
 - **[周靖人 Jingren Zhou](people.md#ppl055)** · 署名 Qwen3 技术报告，参与阿里云和通义模型研发。 [个人主页](https://www.cs.columbia.edu/~jrzhou/) · [Qwen3 技术报告](https://arxiv.org/abs/2505.09388)
 - **[白帅 Shuai Bai](people.md#ppl117)** · Qwen-VL 与视觉智能方向负责人，署名 Qwen-VL、Qwen2.5-VL 和 Qwen3-VL。 [个人主页](https://shuaibai623.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ylhI1JsAAAAJ) · [Qwen3-VL 技术报告](https://arxiv.org/abs/2511.21631)
-- **[Dayiheng Liu](people.md#ppl118)** · 署名 Qwen2、Qwen2.5 和 Qwen3 等报告。 [个人主页](https://liudayiheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pPLQrX4AAAAJ) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
+- **[刘大一恒 Dayiheng Liu](people.md#ppl118)** · 2026 年公开报道列为 Qwen 大语言模型项目负责人，署名 Qwen2、Qwen2.5 与 Qwen3。 [个人主页](https://liudayiheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pPLQrX4AAAAJ) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671) · [团队或任职出处](https://www.jiemian.com/article/15162915.html)
 - **[郑楚杰 Chujie Zheng](people.md#ppl119)** · 署名 Qwen3。个人主页列有 Qwen 后训练阶段的同策略蒸馏分工。 [个人主页](https://chujiezheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=55zBNgUAAAAJ) · [Qwen3 技术报告](https://arxiv.org/abs/2505.09388)
 - **[Kaixin Li](people.md#ppl120)** · 曾在 Qwen 研究实习，参与 Qwen3-VL 和 Qwen-Coder 等项目。 [个人主页](https://likaixin2000.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=crl_1igAAAAJ) · [Qwen3-VL 技术报告](https://arxiv.org/abs/2511.21631)
 - **[唐天一 Tianyi Tang](people.md#ppl121)** · 署名 Qwen2.5 和 Qwen3，个人主页列有 QwQ 研发经历。 [个人主页](https://steventang1998.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=t1mRUvQAAAAJ) · [Qwen3 技术报告](https://arxiv.org/abs/2505.09388)
 - **[Jialong Tang](people.md#ppl122)** · 署名 Qwen3，个人主页列有 Qwen3.5-Omni 和 Qwen3.5-LiveTranslate 项目经历。 [个人主页](https://tangjialong.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=J57FNKcAAAAJ) · [Qwen3 技术报告](https://arxiv.org/abs/2505.09388)
 - **[An Yang](people.md#ppl123)** · 署名 Qwen、Qwen2、Qwen2.5 和 Qwen3 技术报告。 [学术作者页](https://aclanthology.org/people/an-yang/) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
 - **[Binyuan Hui](people.md#ppl154)** · 个人主页介绍在 Qwen 的代码模型研发，署名 Qwen2.5-Coder。 [个人主页](https://huybery.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RBb3ItMAAAAJ) · [Qwen2.5-Coder 技术报告](https://arxiv.org/abs/2409.12186)
+- **[周畅 Chang Zhou](people.md#ppl202)** · 曾参与阿里 M6 与通义千问模型研发，署名 M6 论文。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
+- **[郁博文 Bowen Yu](people.md#ppl241)** · 个人主页记录在阿里通义千问的研发工作。 [个人主页](https://yubowen-ph.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=oHoEp34AAAAJ) · [Qwen2.5 技术报告](https://arxiv.org/abs/2412.15115)
 
 <a id="team-seed"></a>
 
-### 字节跳动 Seed（11 位）
+### 字节跳动 Seed（17 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library) · [团队官网或项目](https://seed.bytedance.com/)
 
+- **[郭达雅 Daya Guo](people.md#ppl056)** · 《财经》2026 年报道核对其加入字节 Seed，从事智能体研究。 [个人主页](https://guoday.github.io/index.html) · [Google Scholar](https://scholar.google.com/citations?user=gCG4cPYAAAAJ) · [DeepSeek-R1 论文](https://www.nature.com/articles/s41586-025-09422-z) · [团队或任职出处](https://yuanchuang.caijing.com.cn/2026/0508/5158438.shtml)
 - **[Huajian Xin](people.md#ppl114)** · 参与 Seed-Prover，研究大模型与 Lean 结合的定理证明。 [个人主页](https://xinhuajian.wordpress.com/) · [Google Scholar](https://scholar.google.com/citations?user=E5M9x8wAAAAJ) · [DeepSeek-Prover-V2](https://arxiv.org/abs/2504.21801) · [团队或任职出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
 - **[吴永辉 Yonghui Wu](people.md#ppl124)** · 2025 年公开报道记载其加入字节负责基础研究，后署名 Seed-Prover。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=bMWMlk4AAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144) · [团队或任职出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
 - **[冯佳时 Jiashi Feng](people.md#ppl125)** · 2025 年公开讲座列为字节视觉研究负责人，署名 Seed1.5-VL。 [个人主页](https://www.jiashifeng.com/) · [Google Scholar](https://scholar.google.com/citations?user=Q8iay0gAAAAJ) · [Seed1.5-VL 技术报告](https://arxiv.org/abs/2505.07062) · [团队或任职出处](https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/)
@@ -64,13 +70,19 @@
 - **[Ziwei Chai](people.md#ppl147)** · 个人主页记录 2023 年 11 月至 2025 年 2 月在字节 Seed 参与多智能体研究。 [个人主页](https://zwchai.com/) · [Google Scholar](https://scholar.google.com/citations?user=m9a1Uu0AAAAJ) · [GLM-5 技术报告](https://arxiv.org/abs/2602.15763)
 - **[Aili Chen](people.md#ppl152)** · 署名 Seed 的 Enigmata 项目，研究具有可验证奖励的逻辑推理。 [个人主页](https://sheep333c.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=FAJzMAQAAAAJ) · [MiniMax-M1 技术报告](https://arxiv.org/abs/2506.13585) · [团队或任职出处](https://seed-enigmata.github.io/)
 - **[Yuanxin Liu](people.md#ppl159)** · 个人主页列出 2024 年 7 月至 2025 年 3 月在字节 Seed 的研究实习。 [个人主页](https://llyx97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pLOm4rYAAAAJ) · [Kimi K2.5 技术报告](https://arxiv.org/abs/2602.02276)
+- **[曾妍 Yan Zeng](people.md#ppl201)** · 署名 PixelDance；2026 年报道记载其负责 Seedance 2.0 预训练管线。 [个人开发主页](https://github.com/zengyan-97) · [Make Pixels Dance](https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Make_Pixels_Dance_High-Dynamic_Video_Generation_CVPR_2024_paper.html) · [团队或任职出处](https://www.thepaper.cn/newsDetail_forward_34539428)
+- **[周畅 Chang Zhou](people.md#ppl202)** · 曾负责 Seed 的视觉生成方向，公开报道列有 Seedream 和 Seedance。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823) · [团队或任职出处](https://www.36kr.com/p/4053264494171008)
+- **[秦禹嘉 Yujia Qin](people.md#ppl204)** · 公开报道记录其在字节参与办公智能体后训练。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789) · [团队或任职出处](https://www.woshipm.com/ai/6476682.html)
+- **[蒋路 Lu Jiang](people.md#ppl223)** · 个人主页列有字节 Seed 视频生成研究，并署名 Seedance 1.0。 [个人主页](https://www.lujiang.info/) · [Google Scholar](https://scholar.google.com/citations?user=jIKjjSYAAAAJ) · [Seedance 1.0 技术报告](https://arxiv.org/abs/2506.09113)
+- **[Yizhong Wang](people.md#ppl246)** · 个人主页公开其在字节 Seed 的后训练与智能体研究。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
 
 <a id="team-hunyuan"></a>
 
-### 腾讯混元（7 位）
+### 腾讯混元（8 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hunyuan#library) · [团队官网或项目](https://hunyuan.tencent.com/)
 
+- **[姚顺雨 Shunyu Yao](people.md#ppl032)** · 2025 年加入腾讯。2026 年 7 月腾讯成立混元基础模型部，由首席 AI 科学家姚顺雨管理。 [个人主页](https://ysymyth.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qJBXk9cAAAAJ) · [ReAct 论文](https://arxiv.org/abs/2210.03629) · [团队或任职出处](https://static.nfnews.com/content/202607/24/c12658059.html)
 - **[Zibo Zhao](people.md#ppl131)** · 署名 Hunyuan3D 2.0，个人主页列有部分混元 3D 模型的研发负责人经历。 [个人主页](https://maikouuu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=x3EgqesAAAAJ) · [Hunyuan3D 2.0](https://arxiv.org/abs/2501.12202)
 - **[Zeqiang Lai](people.md#ppl132)** · 个人主页公开混元 3D 系列研发经历，署名 Hunyuan3D 2.0。 [个人主页](https://zeqiang-lai.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=WUMu1KkAAAAJ) · [Hunyuan3D 2.0](https://arxiv.org/abs/2501.12202)
 - **[陈卓 Zhuo Chen](people.md#ppl133)** · 署名 Hunyuan3D 2.0，个人主页列有负责三维流水线研究团队的经历。 [个人主页](https://chenzhuooooo.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qTIpn-8AAAAJ) · [Hunyuan3D 2.0](https://arxiv.org/abs/2501.12202)
@@ -81,7 +93,7 @@
 
 <a id="team-kimi"></a>
 
-### 月之暗面 / Kimi（10 位）
+### 月之暗面 / Kimi（11 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kimi#library) · [团队官网或项目](https://github.com/MoonshotAI)
 
@@ -95,10 +107,11 @@
 - **[Chenjun Xiao](people.md#ppl156)** · 个人主页公开在月之暗面的研究经历，署名 Kimi k1.5、Kimi K2。 [个人主页](https://chenjun-x.github.io/) · [Kimi k1.5](https://arxiv.org/abs/2501.12599)
 - **[Yuanxin Liu](people.md#ppl159)** · 个人主页记录 2025 年 3 月至 12 月在月之暗面的研究实习。 [个人主页](https://llyx97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pLOm4rYAAAAJ) · [Kimi K2.5 技术报告](https://arxiv.org/abs/2602.02276)
 - **[Yuxin Wu](people.md#ppl192)** · 个人主页记录在月之暗面参与基础模型研发。 [个人主页](https://ppwwyyxx.com/) · [Google Scholar](https://scholar.google.com/citations?user=mJQI-gUAAAAJ) · [Group Normalization](https://arxiv.org/abs/1803.08494)
+- **[吴昊宁 Haoning Wu](people.md#ppl240)** · 个人主页列有 Kimi-VL 团队的多模态研发经历。 [个人主页](https://wuhaoning.com/) · [Kimi-VL 技术报告](https://arxiv.org/abs/2504.07491)
 
 <a id="team-glm"></a>
 
-### 智谱（Z.ai / GLM）（10 位）
+### 智谱（Z.ai / GLM）（11 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=glm#library) · [团队官网或项目](https://github.com/zai-org)
 
@@ -112,10 +125,11 @@
 - **[Ziwei Chai](people.md#ppl147)** · 个人主页列有 2025 年 2 月至 2026 年 2 月在智谱的研究经历。 [个人主页](https://zwchai.com/) · [Google Scholar](https://scholar.google.com/citations?user=m9a1Uu0AAAAJ) · [GLM-5 技术报告](https://arxiv.org/abs/2602.15763)
 - **[Xiao Liu](people.md#ppl157)** · 参与 GLM 系列研究，署名 WebGLM 和 GLM-4.5V。 [个人开发主页](https://github.com/xiao9905) · [Google Scholar](https://scholar.google.com/citations?user=VKI8EhUAAAAJ) · [WebGLM](https://arxiv.org/abs/2306.07906) · [团队或任职出处](https://arxiv.org/abs/2507.01006)
 - **[Zhuoyi Yang](people.md#ppl158)** · 署名清华与智谱合作的 CogVideoX 和 CogVLM 项目。 [个人主页](https://yzy-thu.github.io/zhuoyiyang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tgAt-gEAAAAJ) · [CogVideoX](https://arxiv.org/abs/2408.06072) · [团队或任职出处](https://arxiv.org/abs/2311.03079)
+- **[东昱晓 Yuxiao Dong](people.md#ppl242)** · 署名 GLM 与后续清华、智谱相关模型研究。 [个人主页](https://ericdongyx.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dZJy8_8AAAAJ) · [GLM: General Language Model Pretraining](https://aclanthology.org/2022.acl-long.26/) · [团队或任职出处](https://arxiv.org/abs/2602.15763)
 
 <a id="team-minimax"></a>
 
-### MiniMax（6 位）
+### MiniMax（7 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=minimax#library) · [团队官网或项目](https://www.minimax.io/)
 
@@ -125,6 +139,7 @@
 - **[Junteng Liu](people.md#ppl151)** · 曾参与 MiniMax 的逻辑推理和搜索智能体强化学习，署名 MiniMax-M1。 [个人主页](https://vicent0205.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tbK9jl4AAAAJ) · [MiniMax-M1 技术报告](https://arxiv.org/abs/2506.13585)
 - **[Aili Chen](people.md#ppl152)** · 个人主页记载曾在 MiniMax 研究实习并署名 MiniMax-M1。 [个人主页](https://sheep333c.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=FAJzMAQAAAAJ) · [MiniMax-M1 技术报告](https://arxiv.org/abs/2506.13585)
 - **[Jialong Mai](people.md#ppl153)** · 署名 MiniMax-Speech 技术报告。 [学术作者页](https://dblp.uni-trier.de/pid/405/2352.html) · [MiniMax-Speech](https://arxiv.org/abs/2505.07916)
+- **[Junxian He](people.md#ppl243)** · 作为合作研究者署名 MiniMax-M1。 [个人主页](https://jxhe.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=BIFGeoUAAAAJ) · [MiniMax-M1 技术报告](https://arxiv.org/abs/2506.13585)
 
 <a id="team-baidu"></a>
 
@@ -169,16 +184,17 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi#library) · [团队官网或项目](https://github.com/XiaomiMiMo)
 
 - **[Yuanxin Liu](people.md#ppl159)** · 个人主页记载在小米 MiMo 的多模态和智能体研究。 [个人主页](https://llyx97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pLOm4rYAAAAJ) · [Kimi K2.5 技术报告](https://arxiv.org/abs/2602.02276)
-- **[罗福莉 Fuli Luo](people.md#ppl191)** · 列在小米 MiMo-V2-Flash 技术报告的核心团队名单。 [学术作者页](https://aclanthology.org/people/fuli-luo/) · [MiMo-V2-Flash 技术报告](https://arxiv.org/abs/2601.02780)
+- **[罗福莉 Fuli Luo](people.md#ppl191)** · 小米 2025 年生态大会日程列为 MiMo 负责人；署名 MiMo-V2-Flash，并列入报告核心团队。 [学术作者页](https://aclanthology.org/people/fuli-luo/) · [MiMo-V2-Flash 技术报告](https://arxiv.org/abs/2601.02780) · [团队或任职出处](https://www.nbd.com.cn/articles/2025-11-19/4149981.html)
 
 <a id="team-stepfun"></a>
 
-### 阶跃星辰（2 位）
+### 阶跃星辰（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=stepfun#library) · [团队官网或项目](https://www.stepfun.com/)
 
 - **[姜大昕 Daxin Jiang](people.md#ppl171)** · 阶跃星辰联合创始人，参与 Step 系列模型研究。 [学术作者页](https://dblp.org/pid/77/5094.html) · [Step-3 技术报告](https://arxiv.org/abs/2507.19427) · [团队或任职出处](https://www.scmp.com/tech/tech-trends/article/3269507/chinese-ai-can-benefit-bigger-models-more-data-says-start-founder)
 - **[Zili Wang](people.md#ppl172)** · 个人主页记载在 Step-3 的预训练分工。 [个人主页](https://commencement.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E9zWgmwAAAAJ) · [Step-3 技术报告](https://arxiv.org/abs/2507.19427)
+- **[张祥雨 Xiangyu Zhang](people.md#ppl203)** · 署名 Step-3，并参与阶跃星辰模型研发。 [学术作者页](https://dblp.org/rec/conf/cvpr/ZhangZLS18.html) · [Google Scholar](https://scholar.google.com/citations?user=yuB-cfoAAAAJ) · [ShuffleNet](https://arxiv.org/abs/1707.01083) · [团队或任职出处](https://arxiv.org/abs/2507.19427)
 
 <a id="team-meituan"></a>
 
@@ -214,19 +230,21 @@
 
 <a id="team-baai"></a>
 
-### 北京智源人工智能研究院（1 位）
+### 北京智源人工智能研究院（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baai#library) · [团队官网或项目](https://github.com/FlagOpen/FlagEmbedding)
 
 - **[Shitao Xiao](people.md#ppl168)** · 参与智源 FlagEmbedding，署名 C-Pack。 [个人开发主页](https://github.com/staoxiao) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
+- **[Peitian Zhang](people.md#ppl255)** · 公开论文列为 C-Pack 共同作者，FlagEmbedding 项目收录该工作。 [学术作者页](https://aclanthology.org/people/peitian-zhang/) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [团队或任职出处](https://github.com/FlagOpen/FlagEmbedding)
 
 <a id="team-openbmb"></a>
 
-### 面壁智能 / OpenBMB（MiniCPM）（1 位）
+### 面壁智能 / OpenBMB（MiniCPM）（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=openbmb#library) · [团队官网或项目](https://github.com/OpenBMB/MiniCPM)
 
 - **[刘知远 Zhiyuan Liu](people.md#ppl052)** · 署名 MiniCPM，并参加清华与面壁智能的 OpenBMB 研究合作。 [个人主页](https://nlp.csai.tsinghua.edu.cn/~lzy/) · [Google Scholar](https://scholar.google.com/citations?user=dT0v5u0AAAAJ) · [MiniCPM 论文](https://arxiv.org/abs/2404.06395)
+- **[胡绳定 Shengding Hu](people.md#ppl239)** · 署名 OpenBMB 的 MiniCPM 研究。 [个人主页](https://shengdinghu.github.io/profile/index.html) · [Google Scholar](https://scholar.google.com/citations?user=ZfehPhAAAAAJ) · [MiniCPM](https://arxiv.org/abs/2404.06395)
 
 <a id="team-shengshu"></a>
 
@@ -238,11 +256,12 @@
 
 <a id="team-jd"></a>
 
-### 京东 / JD AI Research（1 位）
+### 京东 / JD AI Research（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd#library) · [团队官网或项目](https://github.com/jd-opensource)
 
 - **[何晓冬 Xiaodong He](people.md#ppl170)** · 在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。 [机构人物页](https://ee.washington.edu/people/xiaodong-he/) · [JoyAI-LLM Flash](https://arxiv.org/abs/2604.03044) · [团队或任职出处](https://www.cuhk.edu.cn/en/event/15524)
+- **[梅涛 Tao Mei](people.md#ppl209)** · 个人主页记载曾负责京东 AI 研究和多媒体研发。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
 
 <a id="team-ant"></a>
 
@@ -260,15 +279,121 @@
 
 - **[刘聪 Cong Liu](people.md#ppl195)** · 中国电子学会报告资料列为科大讯飞研究院院长，介绍讯飞星火在具身智能和语音交互中的应用。 [机构人物页](https://www.ccf.org.cn/c/2019-01-21/660119.shtml) · [基于韵律特征辅助的端到端语音识别方法](https://www.joca.cn/CN/abstract/abstract25434.shtml) · [团队或任职出处](https://www.cie.org.cn/list_42/13406.html)
 
+<a id="team-rednote"></a>
+
+### 小红书 / RedNote（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote#library) · [团队官网或项目](https://github.com/rednote-hilab)
+
+- **[Karl Luo](people.md#ppl205)** · 个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。 [个人主页](https://whitelok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tKJPx-oAAAAJ) · [OneModel 排序模型论文](https://arxiv.org/abs/2608.18606)
+
+<a id="team-bilibili"></a>
+
+### 哔哩哔哩 / IndexTeam（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili#library) · [团队官网或项目](https://github.com/index-tts/index-tts)
+
+- **[Siyi Zhou](people.md#ppl224)** · 署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音模型。 [学术作者页](https://dblp.org/pid/329/1118.html) · [IndexTTS2](https://arxiv.org/abs/2506.21619) · [团队或任职出处](https://index-tts.github.io/index-tts2.github.io/)
+
+<a id="team-netease"></a>
+
+### 网易有道 / 子曰（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease#library) · [团队官网或项目](https://www.youdao.com/)
+
+- **[段亦涛 Yitao Duan](people.md#ppl206)** · 清华讲座介绍其负责有道技术创新，并带队研发「子曰」。 [学术作者页](https://dblp.org/pid/38/4164.html) · [有道 AIGC 技术报告](https://qzc.tsinghua.edu.cn/info/1075/6833.htm)
+
+<a id="team-didi"></a>
+
+### 滴滴 / DiDi AI Labs（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=didi#library) · [团队官网或项目](https://www.didiglobal.com/)
+
+- **[叶杰平 Jieping Ye](people.md#ppl207)** · 曾任职滴滴 AI Labs，署名滴滴的强化学习调度研究。 [个人主页](https://www.yelabs.net/) · [Large-Scale Order Dispatch](https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a) · [团队或任职出处](https://pubsonline.informs.org/doi/10.1287/inte.2020.1047)
+
+<a id="team-megvii"></a>
+
+### 旷视科技 / Megvii Research（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=megvii#library) · [团队官网或项目](https://www.megvii.com/)
+
+- **[张祥雨 Xiangyu Zhang](people.md#ppl203)** · 在旷视研究移动端视觉模型，署名 ShuffleNet。 [学术作者页](https://dblp.org/rec/conf/cvpr/ZhangZLS18.html) · [Google Scholar](https://scholar.google.com/citations?user=yuB-cfoAAAAJ) · [ShuffleNet](https://arxiv.org/abs/1707.01083)
+- **[孙剑 Jian Sun](people.md#ppl208)** · 旷视历史公开资料列为首席科学家、研究院院长。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [团队或任职出处](https://static.cninfo.com.cn/finalpage/2021-09-30/1211501466.PDF)
+
+<a id="team-hidream"></a>
+
+### 智象未来 / HiDream.ai（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hidream#library) · [团队官网或项目](https://www.hidream.ai/)
+
+- **[梅涛 Tao Mei](people.md#ppl209)** · 个人主页列为 HiDream.ai 创始人，记录其视觉与多媒体研究。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
+
+<a id="team-manus"></a>
+
+### Manus / Butterfly Effect（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=manus#library) · [团队官网或项目](https://manus.im/)
+
+- **[季逸超 Yichao Ji](people.md#ppl225)** · 公开资料列为 Manus 母公司联合创始人、首席科学家，并在官方技术博客介绍智能体架构。 [个人主页](https://peakji.com/) · [Context Engineering for AI Agents](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus) · [团队或任职出处](https://www.thepaper.cn/newsDetail_forward_30352650)
+- **[肖弘 Hong Xiao](people.md#ppl226)** · 联合创立蝴蝶效应团队，旗下有 Monica 和 Manus。 [机构人物页](https://qiming.hust.edu.cn/info/1417/3016.htm) · [Manus 智能体工程案例](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus) · [团队或任职出处](https://www.thepaper.cn/newsDetail_forward_30352650)
+
+<a id="team-dingtalk"></a>
+
+### 阿里巴巴 / 钉钉与千问办公（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=dingtalk#library) · [团队官网或项目](https://www.dingtalk.com/)
+
+- **[陈宇森 Yusen Chen](people.md#ppl227)** · 2026 年云栖大会公开亮相时任千问办公 CEO。 [机构人物页](https://www.youtube.com/watch?v=fR6OD3TlpOw) · [千问办公公开访谈](https://app.myzaker.com/news/article.php?pk=6a7541a48e9f0921e24f045e) · [团队或任职出处](https://www.jiemian.com/article/15162915.html)
+
+<a id="team-agibot"></a>
+
+### 智元机器人 / AgiBot（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=agibot#library) · [团队官网或项目](https://www.agibot.com/)
+
+- **[彭志辉 Zhihui Peng](people.md#ppl234)** · 公开人物报道介绍其在智元机器人参与创业和具身智能研发。 [个人开发主页](https://github.com/peng-zhihui) · [AgiBot World Colosseo](https://arxiv.org/abs/2503.06669) · [团队或任职出处](https://news.china.com.cn/2026-05/04/content_118475904.shtml)
+
+<a id="team-unitree"></a>
+
+### 宇树科技 / Unitree（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=unitree#library) · [团队官网或项目](https://www.unitree.com/)
+
+- **[王兴兴 Xingxing Wang](people.md#ppl236)** · 宇树科技创始人，上市公告书披露其创立与管理经历。 [机构人物页](https://www.unitree.com/about) · [Unitree RL Gym](https://github.com/unitreerobotics/unitree_rl_gym) · [团队或任职出处](https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF)
+
+<a id="team-vivo"></a>
+
+### vivo AI Lab / 蓝心（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=vivo#library) · [团队官网或项目](https://github.com/vivo-ai-lab/BlueLM)
+
+- **[Xudong Lu](people.md#ppl235)** · 署名 vivo 与合作机构的 BlueLM-V-3B 研究，列为第一作者。 [个人主页](https://lucky-lance.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=G9jWIggAAAAJ) · [BlueLM-V-3B](https://arxiv.org/abs/2411.10640) · [团队或任职出处](https://github.com/vivo-ai-lab/BlueLM)
+
+<a id="team-lepton"></a>
+
+### Lepton AI / DGX Cloud Lepton（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lepton#library) · [团队官网或项目](https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/)
+
+- **[贾扬清 Yangqing Jia](people.md#ppl237)** · 公开履历记录其共同创立 Lepton AI，从事云端模型部署和推理。 [个人开发主页](https://github.com/jiayq) · [Caffe 论文](https://arxiv.org/abs/1408.5093) · [团队或任职出处](https://daggerfs.com/)
+
+<a id="team-taichi"></a>
+
+### 太极图形 / Taichi Graphics（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=taichi#library) · [团队官网或项目](https://www.taichi-lang.org/)
+
+- **[胡渊鸣 Yuanming Hu](people.md#ppl238)** · 清华校友访谈记载其研究 Taichi 及创办相关图形计算团队。 [个人主页](https://yuanming.taichi.graphics/) · [Google Scholar](https://scholar.google.com/citations?user=MEHV_tIAAAAJ) · [Taichi 论文](https://doi.org/10.1145/3355089.3356506) · [团队或任职出处](https://iiis.tsinghua.edu.cn/info/1148/4451.htm)
+
 <a id="teams-international"></a>
 
 ## 海外 AI 公司与实验室
 
-[Google Research / Google DeepMind](#team-google) · [OpenAI](#team-openai) · [Anthropic](#team-anthropic) · [Meta AI / FAIR](#team-meta) · [Microsoft Research](#team-microsoft) · [NVIDIA Research](#team-nvidia) · [Apple Machine Learning Research](#team-apple) · [Amazon / AWS AI](#team-amazon) · [xAI](#team-xai) · [Mistral AI](#team-mistral) · [Cohere / Cohere For AI](#team-cohere) · [Perplexity](#team-perplexity) · [Hugging Face](#team-huggingface) · [Databricks / MosaicML](#team-databricks) · [Allen Institute for AI（Ai2）](#team-allenai) · [Sakana AI](#team-sakana) · [Safe Superintelligence](#team-ssi) · [Thinking Machines Lab](#team-thinking-machines) · [Physical Intelligence](#team-physical-intelligence) · [Black Forest Labs](#team-bfl) · [Stability AI](#team-stability) · [Runway](#team-runway) · [AI21 Labs](#team-ai21) · [Salesforce AI Research](#team-salesforce) · [IBM Research](#team-ibm) · [Adobe Research](#team-adobe) · [Together AI](#team-together) · [NAVER Cloud / HyperCLOVA X](#team-naver) · [LG AI Research / EXAONE](#team-lg) · [Technology Innovation Institute / Falcon](#team-tii) · [Reka AI](#team-reka) · [Waymo Research](#team-waymo) · [Skild AI](#team-skild) · [斯坦福大学 CRFM](#team-crfm) · [UC Berkeley Sky Computing Lab](#team-berkeley-sky) · [MIT HAN Lab](#team-mit-han) · [Mila — 魁北克人工智能研究院](#team-mila) · [Alberta Machine Intelligence Institute（Amii）](#team-amii)
+[Google Research / Google DeepMind](#team-google) · [OpenAI](#team-openai) · [Anthropic](#team-anthropic) · [Meta AI / FAIR](#team-meta) · [Microsoft Research](#team-microsoft) · [NVIDIA Research](#team-nvidia) · [Apple Machine Learning Research](#team-apple) · [Amazon / AWS AI](#team-amazon) · [xAI](#team-xai) · [Mistral AI](#team-mistral) · [Cohere / Cohere For AI](#team-cohere) · [Perplexity](#team-perplexity) · [Hugging Face](#team-huggingface) · [Databricks / MosaicML](#team-databricks) · [Allen Institute for AI（Ai2）](#team-allenai) · [Sakana AI](#team-sakana) · [Safe Superintelligence](#team-ssi) · [Thinking Machines Lab](#team-thinking-machines) · [Physical Intelligence](#team-physical-intelligence) · [Black Forest Labs](#team-bfl) · [Stability AI](#team-stability) · [Runway](#team-runway) · [AI21 Labs](#team-ai21) · [Salesforce AI Research](#team-salesforce) · [IBM Research](#team-ibm) · [Adobe Research](#team-adobe) · [Together AI](#team-together) · [NAVER Cloud / HyperCLOVA X](#team-naver) · [LG AI Research / EXAONE](#team-lg) · [Technology Innovation Institute / Falcon](#team-tii) · [Reka AI](#team-reka) · [Waymo Research](#team-waymo) · [Skild AI](#team-skild) · [斯坦福大学 CRFM](#team-crfm) · [UC Berkeley Sky Computing Lab](#team-berkeley-sky) · [MIT HAN Lab](#team-mit-han) · [Mila — 魁北克人工智能研究院](#team-mila) · [Alberta Machine Intelligence Institute（Amii）](#team-amii) · [LinkedIn AI](#team-linkedin) · [Uber AI](#team-uber) · [Airbnb Engineering](#team-airbnb) · [Pinterest Engineering](#team-pinterest) · [Spotify Research](#team-spotify) · [Snap Research](#team-snap) · [Netflix Research](#team-netflix) · [ServiceNow Research](#team-servicenow) · [Sea AI Lab（Sea / Shopee）](#team-sea) · [Scale AI](#team-scale) · [Anysphere / Cursor](#team-cursor) · [Inflection AI](#team-inflection) · [Kakao / Kanana](#team-kakao) · [Rakuten AI](#team-rakuten) · [普林斯顿大学](#team-princeton)
 
 <a id="team-google"></a>
 
-### Google Research / Google DeepMind（27 位）
+### Google Research / Google DeepMind（31 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=google#library) · [团队官网或项目](https://deepmind.google/)
 
@@ -299,10 +424,14 @@
 - **[Denny Zhou](people.md#ppl190)** · 参与 Google Research 的大模型推理研究，署名 Least-to-Most。 [个人主页](https://dennyzhou.github.io/) · [Least-to-Most Prompting](https://arxiv.org/abs/2205.10625) · [团队或任职出处](https://research.google/pubs/least-to-most-prompting-enables-complex-reasoning-in-large-language-models/)
 - **[Yuxin Wu](people.md#ppl192)** · 个人主页记录曾在 Google Brain 开展基础模型研究。 [个人主页](https://ppwwyyxx.com/) · [Google Scholar](https://scholar.google.com/citations?user=mJQI-gUAAAAJ) · [Group Normalization](https://arxiv.org/abs/1803.08494)
 - **[Yi Tay](people.md#ppl196)** · 曾在 Google Brain 署名 Flan，并公开在 Google DeepMind 的 Gemini 研发经历。 [个人主页](https://www.yitay.net/about) · [Google Scholar](https://scholar.google.com/citations?user=VBclY_cAAAAJ) · [Reka Core、Flash 与 Edge](https://arxiv.org/abs/2404.12387)
+- **[Zoubin Ghahramani](people.md#ppl211)** · Google Research 人物页列有其概率机器学习研究。 [个人主页](https://mlg.eng.cam.ac.uk/zoubin/) · [Google Scholar](https://scholar.google.com/citations?user=0uTu7fYAAAAJ) · [Probabilistic Machine Learning and Artificial Intelligence](https://doi.org/10.1038/nature14541) · [团队或任职出处](https://research.google/people/107923/)
+- **[Koray Kavukcuoglu](people.md#ppl219)** · Google 官方人物页列为首席 AI 架构师，并介绍其 DeepMind 研究领导经历。 [机构人物页](https://blog.google/authors/koray-kavukcuoglu/) · [Human-level Control Through Deep Reinforcement Learning](https://doi.org/10.1038/nature14236)
+- **[Xavier Amatriain](people.md#ppl228)** · 个人主页记载在 Google 负责把核心 AI 技术应用到产品。 [个人主页](https://amatria.in/) · [Google Scholar](https://scholar.google.com/citations?user=YYUK51oAAAAJ) · [Netflix Recommendations: Beyond the 5 Stars](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5)
+- **[Karén Simonyan](people.md#ppl229)** · 此前在 DeepMind 从事深度强化学习，参与 AlphaZero。 [个人主页](https://www.robots.ox.ac.uk/~karen/) · [Google Scholar](https://scholar.google.com/citations?user=L7lMQkQAAAAJ) · [VGG 论文](https://arxiv.org/abs/1409.1556) · [团队或任职出处](https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/)
 
 <a id="team-openai"></a>
 
-### OpenAI（13 位）
+### OpenAI（15 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=openai#library) · [团队官网或项目](https://openai.com/research/)
 
@@ -316,13 +445,15 @@
 - **[Paul Christiano](people.md#ppl025)** · 署名 OpenAI 与 DeepMind 联合进行的人类偏好强化学习研究。 [个人主页](https://paulfchristiano.com/) · [Google Scholar](https://scholar.google.com/citations?user=B7oP0bIAAAAJ) · [Learning from Human Preferences](https://openai.com/index/learning-from-human-preferences/)
 - **[Jason Wei](people.md#ppl027)** · 个人主页记录在 OpenAI 参与 o1 系列研究。 [个人主页](https://www.jasonwei.net/) · [Google Scholar](https://scholar.google.com/citations?user=wA5TK_0AAAAJ) · [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903)
 - **[Long Ouyang](people.md#ppl108)** · 署名 InstructGPT 原始论文，文章公开基于人类反馈的训练流程。 [学术作者页](https://dblp.uni-trier.de/pid/173/9522.html) · [InstructGPT 论文](https://arxiv.org/abs/2203.02155)
+- **[姚顺雨 Shunyu Yao](people.md#ppl032)** · 此前在 OpenAI 研究智能体，个人主页列有 Computer-Using Agent 和 Deep Research 项目。 [个人主页](https://ysymyth.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=qJBXk9cAAAAJ) · [ReAct 论文](https://arxiv.org/abs/2210.03629)
 - **[Andrej Karpathy](people.md#ppl045)** · 个人履历记载其早期在 OpenAI 的研究经历。 [个人主页](https://karpathy.ai/) · [Google Scholar](https://scholar.google.com/citations?user=l8WuQJgAAAAJ) · [nanoGPT](https://github.com/karpathy/nanoGPT)
 - **[Tim Brooks](people.md#ppl188)** · 在 OpenAI 署名 Sora 的技术介绍。 [个人主页](https://timothybrooks.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=l9iNFaMAAAAJ) · [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/)
 - **[Yang Song](people.md#ppl189)** · 署名 OpenAI 的 GPT-4 技术报告。 [个人主页](https://yang-song.net/) · [Google Scholar](https://scholar.google.com/citations?user=o_J2CroAAAAJ) · [Score-Based Generative Modeling through SDEs](https://arxiv.org/abs/2011.13456) · [团队或任职出处](https://arxiv.org/abs/2303.08774)
+- **[Mark Chen](people.md#ppl218)** · OpenAI 2025 年公告任命其为首席研究官。 [机构人物页](https://openai.com/index/leadership-updates-march-2025/) · [Codex / HumanEval 论文](https://arxiv.org/abs/2107.03374)
 
 <a id="team-anthropic"></a>
 
-### Anthropic（6 位）
+### Anthropic（7 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=anthropic#library) · [团队官网或项目](https://www.anthropic.com/research)
 
@@ -332,10 +463,11 @@
 - **[Amanda Askell](people.md#ppl021)** · 署名早期通用助手对齐研究，个人主页介绍在 Anthropic 的研究。 [个人主页](https://askell.io/) · [Google Scholar](https://scholar.google.com/citations?user=NYOJzM4AAAAJ) · [A General Language Assistant as a Laboratory for Alignment](https://arxiv.org/abs/2112.00861)
 - **[Chris Olah](people.md#ppl022)** · 署名 Transformer Circuits 等可解释性研究。 [个人主页](https://colah.github.io/) · [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html) · [团队或任职出处](https://www.anthropic.com/company/leadership)
 - **[Jan Leike](people.md#ppl024)** · 公开研究主页列有在 Anthropic 的对齐研究经历。 [个人主页](https://jan.leike.name/) · [Google Scholar](https://scholar.google.com/citations?user=beiWcokAAAAJ) · [Deep Reinforcement Learning from Human Preferences](https://arxiv.org/abs/1706.03741)
+- **[Boris Cherny](people.md#ppl231)** · Anthropic 官方线上活动将其介绍为 Claude Code 的创建者。 [个人开发主页](https://github.com/bcherny) · [Claude Code Best Practices](https://www.anthropic.com/research/claude-code-best-practices) · [团队或任职出处](https://resources.anthropic.com/webinar/claude-code-live)
 
 <a id="team-meta"></a>
 
-### Meta AI / FAIR（6 位）
+### Meta AI / FAIR（9 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meta#library) · [团队官网或项目](https://ai.meta.com/)
 
@@ -345,10 +477,13 @@
 - **[杨立昆 Yann LeCun](people.md#ppl089)** · 创立 FAIR，院校人物页公开记录其在 Meta 的研究经历。 [机构人物页](https://engineering.nyu.edu/faculty/yann-lecun) · [Gradient-Based Learning Applied to Document Recognition](https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf)
 - **[何恺明 Kaiming He](people.md#ppl101)** · 在 FAIR 期间署名 Mask R-CNN 和 Masked Autoencoders。 [个人主页](https://people.csail.mit.edu/kaiming/) · [Google Scholar](https://scholar.google.com/citations?user=DhtAFkwAAAAJ) · [ResNet 论文](https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html) · [团队或任职出处](https://arxiv.org/abs/2111.06377)
 - **[Yuxin Wu](people.md#ppl192)** · 早期在 FAIR 从事视觉系统研究，参与 Detectron2。 [个人主页](https://ppwwyyxx.com/) · [Google Scholar](https://scholar.google.com/citations?user=mJQI-gUAAAAJ) · [Group Normalization](https://arxiv.org/abs/1803.08494)
+- **[Alexandr Wang](people.md#ppl220)** · Meta 官方人物页列为首席 AI 官，负责 Meta Superintelligence Labs。 [机构人物页](https://www.meta.com/about/leadership/alexandr-wang/) · [Scale AI 模型评测与 SEAL 项目](https://scale.com/research)
+- **[Chunting Zhou](people.md#ppl247)** · 在 Meta 参与 LIMA 的指令对齐研究。 [学术作者页](https://aclanthology.org/people/chunting-zhou/) · [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206)
+- **[Yixin Nie](people.md#ppl248)** · 个人主页公开在 Meta AI 的模型研究经历与代表工作。 [个人主页](https://easonnie.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=g5QpITUAAAAJ) · [Adversarial NLI](https://arxiv.org/abs/1910.14599)
 
 <a id="team-microsoft"></a>
 
-### Microsoft Research（5 位）
+### Microsoft Research（10 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=microsoft#library) · [团队官网或项目](https://www.microsoft.com/en-us/research/)
 
@@ -357,6 +492,11 @@
 - **[何恺明 Kaiming He](people.md#ppl101)** · 署名在 Microsoft Research 进行的 ResNet 原始研究。 [个人主页](https://people.csail.mit.edu/kaiming/) · [Google Scholar](https://scholar.google.com/citations?user=DhtAFkwAAAAJ) · [ResNet 论文](https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html)
 - **[徐灿 Can Xu](people.md#ppl155)** · 个人主页记载在 Microsoft AI 负责过 WizardLM 家族研发。 [个人主页](https://nlpxucan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=5aiE_NcAAAAJ) · [Hunyuan-A13B 技术报告](https://arxiv.org/abs/2609.27284)
 - **[Sébastien Bubeck](people.md#ppl174)** · 署名 Microsoft Research 的早期 GPT-4 能力评估研究。 [机构人物页](https://simons.berkeley.edu/people/sebastien-bubeck) · [Google Scholar](https://scholar.google.com/citations?user=V2Y1L4sAAAAJ) · [Sparks of Artificial General Intelligence](https://arxiv.org/abs/2303.12712)
+- **[孙剑 Jian Sun](people.md#ppl208)** · 在微软亚洲研究院期间署名 ResNet。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+- **[梅涛 Tao Mei](people.md#ppl209)** · 个人主页记录此前在 Microsoft Research 担任资深研究经理，参与多媒体和计算机视觉研究。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
+- **[Karén Simonyan](people.md#ppl229)** · 微软 2024 年官方公告列为 Microsoft AI 首席科学家。 [个人主页](https://www.robots.ox.ac.uk/~karen/) · [Google Scholar](https://scholar.google.com/citations?user=L7lMQkQAAAAJ) · [VGG 论文](https://arxiv.org/abs/1409.1556) · [团队或任职出处](https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/)
+- **[Zhe Gan](people.md#ppl245)** · 个人主页记载早期在 Microsoft Azure AI 研究模型与多模态项目。 [个人主页](https://zhegan27.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E64XWyMAAAAJ) · [MM1 技术报告](https://arxiv.org/abs/2403.09611)
+- **[Yutao Sun](people.md#ppl253)** · 个人主页记录在微软亚洲研究院的模型研究实习，署名 RetNet。 [个人主页](https://sunyt32.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=apGDooYAAAAJ) · [Retentive Network](https://arxiv.org/abs/2307.08621)
 
 <a id="team-nvidia"></a>
 
@@ -369,11 +509,12 @@
 
 <a id="team-apple"></a>
 
-### Apple Machine Learning Research（1 位）
+### Apple Machine Learning Research（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=apple#library) · [团队官网或项目](https://machinelearning.apple.com/)
 
 - **[Brandon McKinzie](people.md#ppl175)** · 署名 Apple Machine Learning Research 的 MM1 技术报告。 [个人开发主页](https://github.com/mckinziebrandon) · [MM1 技术报告](https://machinelearning.apple.com/research/mm1-methods-analysis-insights)
+- **[Zhe Gan](people.md#ppl245)** · 个人主页列为 Apple AI/ML 研究科学家，负责多模态研究。 [个人主页](https://zhegan27.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E64XWyMAAAAJ) · [MM1 技术报告](https://arxiv.org/abs/2403.09611)
 
 <a id="team-amazon"></a>
 
@@ -393,11 +534,12 @@
 
 <a id="team-mistral"></a>
 
-### Mistral AI（1 位）
+### Mistral AI（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mistral#library) · [团队官网或项目](https://mistral.ai/)
 
 - **[Arthur Mensch](people.md#ppl016)** · Mistral AI 联合创始人，署名 Mistral 7B。 [机构人物页](https://mistral.ai/about/) · [Mistral 7B 论文](https://arxiv.org/abs/2310.06825)
+- **[Guillaume Lample](people.md#ppl221)** · Mistral 官方公司介绍列有共同创始人与科学职责。 [个人开发主页](https://github.com/glample) · [Cross-lingual Language Model Pretraining](https://arxiv.org/abs/1901.07291) · [团队或任职出处](https://mistral.ai/about/)
 
 <a id="team-cohere"></a>
 
@@ -417,11 +559,13 @@
 
 <a id="team-huggingface"></a>
 
-### Hugging Face（1 位）
+### Hugging Face（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huggingface#library) · [团队官网或项目](https://huggingface.co/)
 
 - **[Thomas Wolf](people.md#ppl044)** · Hugging Face 联合创始人，署名 Transformers 工具论文。 [个人主页](https://thomwolf.io/) · [Transformers 工具论文](https://aclanthology.org/2020.emnlp-demos.6/) · [团队或任职出处](https://huggingface.co/thomwolf)
+- **[Harm de Vries](people.md#ppl216)** · 参与 ServiceNow Research 与 Hugging Face 联合组织的 BigCode 项目，署名 StarCoder2。 [个人主页](https://www.harmdevries.com/) · [Google Scholar](https://scholar.google.com/citations?user=LWrdpCsAAAAJ) · [StarCoder2 与 The Stack v2](https://arxiv.org/abs/2402.19173)
+- **[Loubna Ben Allal](people.md#ppl244)** · 个人主页列有 Hugging Face 开放基础模型研究，署名 SmolLM2。 [个人主页](https://loubnabnl.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=reU1i-sAAAAJ) · [SmolLM2](https://arxiv.org/abs/2502.02737)
 
 <a id="team-databricks"></a>
 
@@ -433,11 +577,12 @@
 
 <a id="team-allenai"></a>
 
-### Allen Institute for AI（Ai2）（1 位）
+### Allen Institute for AI（Ai2）（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=allenai#library) · [团队官网或项目](https://allenai.org/)
 
 - **[Noah A. Smith](people.md#ppl180)** · 署名 Ai2 的 OLMo 论文，机构简介记录其与 Ai2 的研究经历。 [机构人物页](https://www.cs.washington.edu/people/faculty/noah-smith/) · [OLMo](https://arxiv.org/abs/2402.00838)
+- **[Yizhong Wang](people.md#ppl246)** · 参与 Ai2 的 Tülu 开放后训练研究，署名 Tülu 3。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
 
 <a id="team-sakana"></a>
 
@@ -628,3 +773,128 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=amii#library) · [团队官网或项目](https://www.amii.ca/)
 
 - **[理查德·萨顿 Richard S. Sutton](people.md#ppl095)** · Amii 人物页公开其强化学习研究与合作经历。 [机构人物页](https://www.amii.ca/people/richard-s-sutton) · [Google Scholar](https://scholar.google.com/citations?user=6m4wv6gAAAAJ) · [Reinforcement Learning: An Introduction](https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2)
+
+<a id="team-linkedin"></a>
+
+### LinkedIn AI（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=linkedin#library) · [团队官网或项目](https://www.linkedin.com/)
+
+- **[Deepak Agarwal](people.md#ppl215)** · LinkedIn 2025 年公告列其为首席 AI 官，负责 AI 团队。 [机构人物页](https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer) · [Statistical Methods for Recommender Systems](https://doi.org/10.1017/CBO9781139178707)
+- **[Xavier Amatriain](people.md#ppl228)** · 个人主页记录在 LinkedIn 负责生成式 AI 项目。 [个人主页](https://amatria.in/) · [Google Scholar](https://scholar.google.com/citations?user=YYUK51oAAAAJ) · [Netflix Recommendations: Beyond the 5 Stars](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5)
+
+<a id="team-uber"></a>
+
+### Uber AI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uber#library) · [团队官网或项目](https://www.uber.com/blog/engineering/)
+
+- **[Zoubin Ghahramani](people.md#ppl211)** · 个人学术主页记载其曾任 Uber Chief Scientist。 [个人主页](https://mlg.eng.cam.ac.uk/zoubin/) · [Google Scholar](https://scholar.google.com/citations?user=0uTu7fYAAAAJ) · [Probabilistic Machine Learning and Artificial Intelligence](https://doi.org/10.1038/nature14541)
+
+<a id="team-airbnb"></a>
+
+### Airbnb Engineering（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=airbnb#library) · [团队官网或项目](https://airbnb.tech/)
+
+- **[Mihajlo Grbovic](people.md#ppl212)** · 在 Airbnb 从事机器学习，署名其搜索排序论文。 [职业主页](https://www.linkedin.com/in/mihajlo-grbovic-a531b230) · [Real-time Personalization using Embeddings for Search Ranking at Airbnb](https://www.kdd.org/kdd2018/accepted-papers/view/real-time-personalization-using-embeddings-for-search-ranking-at-airbnb) · [团队或任职出处](https://www.deeplearning.ai/blog/working-ai-at-the-office-with-principal-data-scientist-mihajlo-grbovic)
+
+<a id="team-pinterest"></a>
+
+### Pinterest Engineering（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pinterest#library) · [团队官网或项目](https://medium.com/pinterest-engineering)
+
+- **[Jure Leskovec](people.md#ppl210)** · 与 Pinterest 合作完成 PinSage 推荐模型。 [个人主页](https://cs.stanford.edu/people/jure/) · [PinSage 论文](https://arxiv.org/abs/1806.01973)
+- **[Deepak Agarwal](people.md#ppl215)** · 曾担任 Pinterest 首席 AI 官与消费者、信任工程副总裁。 [机构人物页](https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer) · [Statistical Methods for Recommender Systems](https://doi.org/10.1017/CBO9781139178707)
+
+<a id="team-spotify"></a>
+
+### Spotify Research（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=spotify#library) · [团队官网或项目](https://research.atspotify.com/)
+
+- **[Rishabh Mehrotra](people.md#ppl213)** · 在 Spotify 的推荐研究见其个人出版列表与公司研究页。 [个人主页](https://rishabhmehrotra.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X9BKWWoAAAAJ) · [Recommendations in a Marketplace](https://research.atspotify.com/publications/recommendations-in-a-marketplace)
+
+<a id="team-snap"></a>
+
+### Snap Research（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=snap#library) · [团队官网或项目](https://research.snap.com/)
+
+- **[Sergey Tulyakov](people.md#ppl214)** · 个人主页公开领导 Snap Research 生成式视觉研究的经历。 [个人主页](https://stulyakov.com/) · [Google Scholar](https://scholar.google.com/citations?user=mgzXR0sAAAAJ) · [SnapFusion](https://arxiv.org/abs/2306.00980)
+
+<a id="team-netflix"></a>
+
+### Netflix Research（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netflix#library) · [团队官网或项目](https://research.netflix.com/)
+
+- **[Xavier Amatriain](people.md#ppl228)** · 个人主页记录曾负责 Netflix 算法团队，之后在 LinkedIn 推动生成式 AI。 [个人主页](https://amatria.in/) · [Google Scholar](https://scholar.google.com/citations?user=YYUK51oAAAAJ) · [Netflix Recommendations: Beyond the 5 Stars](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5)
+
+<a id="team-servicenow"></a>
+
+### ServiceNow Research（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=servicenow#library) · [团队官网或项目](https://www.servicenow.com/research/)
+
+- **[Harm de Vries](people.md#ppl216)** · 个人主页记录其负责 ServiceNow Research 的大模型研究团队。 [个人主页](https://www.harmdevries.com/) · [Google Scholar](https://scholar.google.com/citations?user=LWrdpCsAAAAJ) · [StarCoder2 与 The Stack v2](https://arxiv.org/abs/2402.19173)
+
+<a id="team-sea"></a>
+
+### Sea AI Lab（Sea / Shopee）（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sea#library) · [团队官网或项目](https://sail.sea.com/)
+
+- **[Min Lin](people.md#ppl217)** · 个人主页列为 Sea AI Lab 研究负责人。 [个人主页](https://linmin.me/) · [Google Scholar](https://scholar.google.com/citations?user=BGONmkIAAAAJ) · [Network in Network](https://arxiv.org/abs/1312.4400)
+
+<a id="team-scale"></a>
+
+### Scale AI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=scale#library) · [团队官网或项目](https://scale.com/)
+
+- **[Alexandr Wang](people.md#ppl220)** · Scale AI 公开资料记录其创始人身份。 [机构人物页](https://www.meta.com/about/leadership/alexandr-wang/) · [Scale AI 模型评测与 SEAL 项目](https://scale.com/research) · [团队或任职出处](https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution)
+
+<a id="team-cursor"></a>
+
+### Anysphere / Cursor（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cursor#library) · [团队官网或项目](https://cursor.com/research)
+
+- **[Michael Truell](people.md#ppl230)** · 公开资料列为 Anysphere 联合创始人、CEO。 [机构人物页](https://www.forbes.com/profile/michael-truell/) · [Cursor Composer 技术报告](https://cursor.com/blog/composer)
+
+<a id="team-inflection"></a>
+
+### Inflection AI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=inflection#library) · [团队官网或项目](https://inflection.ai/)
+
+- **[Karén Simonyan](people.md#ppl229)** · Inflection 联合创始人、首席科学家，2024 年转入微软 AI。 [个人主页](https://www.robots.ox.ac.uk/~karen/) · [Google Scholar](https://scholar.google.com/citations?user=L7lMQkQAAAAJ) · [VGG 论文](https://arxiv.org/abs/1409.1556) · [团队或任职出处](https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/)
+
+<a id="team-kakao"></a>
+
+### Kakao / Kanana（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kakao#library) · [团队官网或项目](https://github.com/kakao/kanana)
+
+- **[Nayeon Kim](people.md#ppl232)** · 署名 Kakao Kanana 开源模型技术报告。 [个人开发主页](https://github.com/ny1031) · [Google Scholar](https://scholar.google.com/citations?user=gucouBYAAAAJ) · [Kanana 技术报告](https://arxiv.org/abs/2502.18934)
+
+<a id="team-rakuten"></a>
+
+### Rakuten AI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rakuten#library) · [团队官网或项目](https://ai.rakuten.com/large-language-model/)
+
+- **[Aaron Levine](people.md#ppl233)** · 署名 Rakuten Group 的 RakutenAI-7B 技术报告。 [职业主页](https://www.linkedin.com/in/alevine0) · [RakutenAI-7B](https://arxiv.org/abs/2403.15484) · [团队或任职出处](https://ai.rakuten.com/large-language-model/)
+
+<a id="team-princeton"></a>
+
+### 普林斯顿大学（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=princeton#library) · [团队官网或项目](https://www.cs.princeton.edu/)
+
+- **[John Yang](people.md#ppl249)** · 以普林斯顿大学研究合作署名 SWE-agent。 [个人主页](https://john-b-yang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=71G11ksAAAAJ) · [SWE-agent](https://arxiv.org/abs/2405.15793)
+- **[Ofir Press](people.md#ppl250)** · 个人主页列有在普林斯顿参与 SWE-bench 的研究。 [个人主页](https://ofir.io/about/) · [Google Scholar](https://scholar.google.com/citations?user=LeHa8psAAAAJ) · [SWE-bench](https://arxiv.org/abs/2310.06770)
+- **[Kilian Lieret](people.md#ppl251)** · 参与普林斯顿大学研究团队的 SWE-agent 项目。 [个人主页](https://www.lieret.net/) · [Google Scholar](https://scholar.google.com/citations?user=byA9yI0AAAAJ) · [SWE-agent](https://arxiv.org/abs/2405.15793) · [团队或任职出处](https://www.lieret.net/research/)
+- **[蔡天乐 Tianle Cai](people.md#ppl252)** · 个人主页列有普林斯顿大学的高效推理研究，署名 Medusa。 [个人主页](https://ctlllll.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CvwLRSMAAAAJ) · [Medusa](https://arxiv.org/abs/2401.10774)

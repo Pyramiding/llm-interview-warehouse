@@ -316,6 +316,24 @@ test('people directory filters by team and opens verified author and paper links
   await expect(detail.getByRole('heading', {name: /Shuai Bai/})).toBeVisible();
 });
 
+test('people directory combines the sourced birth-year section with team filtering', async ({page}) => {
+  await ready(page, '/?view=people&people_team=hunyuan&people_focus=nineties#library');
+  const focus = page.getByRole('combobox', {name: '人物专题'});
+  await expect(focus).toHaveValue('nineties');
+  await expect(page.getByRole('heading', {name: /Shunyu Yao/})).toBeVisible();
+  await expect(page.getByRole('heading', {name: /Xingwu Sun/})).toHaveCount(0);
+  await page.getByRole('heading', {name: /Shunyu Yao/}).getByRole('button').click();
+  const detail = page.getByRole('dialog');
+  await expect(detail.getByText(/1998 年/)).toBeVisible();
+  await expect(detail.getByRole('link', {name: '出生年份出处'})).toHaveAttribute('href', /^https:\/\//);
+  await detail.getByRole('button', {name: '关闭详情'}).click();
+  await focus.selectOption('leaders');
+  await expect(page).toHaveURL(/people_focus=leaders/);
+  await page.reload();
+  await expect(focus).toHaveValue('leaders');
+  await expect(page.getByRole('combobox', {name: '按公司或实验室'})).toHaveValue('hunyuan');
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

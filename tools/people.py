@@ -15,6 +15,11 @@ TEAM_GROUPS = {
     'domestic': '国内 AI 公司与实验室',
     'international': '海外 AI 公司与实验室',
 }
+FOCUS_LABELS = {
+    'new-generation': '新一代大模型人物',
+    'nineties': '90 后（出生年份已核实）',
+    'leaders': 'AI 领军人物',
+}
 HOMEPAGE_LABELS = {
     'personal': '个人主页',
     'institution': '机构人物页',
@@ -48,6 +53,14 @@ def load_people():
             assert re.fullmatch(r'https://scholar\.google\.com/citations\?user=[A-Za-z0-9_-]+', scholar), f'Invalid Scholar profile: {key}'
             assert scholar not in scholars, f'Duplicate Scholar profile: {key}'
             scholars.add(scholar)
+        if 'leadership' in person:
+            role = person['leadership']
+            assert role['credit'].strip() and is_https(role['url']), f'Missing leadership source: {key}'
+        if 'born_1990s' in person:
+            birth = person['born_1990s']
+            assert type(birth['year']) is int and 1990 <= birth['year'] <= 1999, f'Invalid birth year: {key}'
+            assert is_https(birth['url']), f'Missing birth year source: {key}'
+        assert isinstance(person.get('new_generation', False), bool), f'Invalid spotlight flag: {key}'
         for team, affiliation in person.get('affiliations', {}).items():
             assert team in teams and affiliation['credit'].strip(), f'Invalid team credit: {key}, {team}'
             if 'url' in affiliation:
@@ -60,12 +73,22 @@ def load_people():
     return data
 
 
-def people_url(area='', *, team=''):
+def person_focuses(person):
+    return [
+        focus for focus, field in (
+            ('new-generation', 'new_generation'), ('nineties', 'born_1990s'), ('leaders', 'leadership'),
+        ) if person.get(field)
+    ]
+
+
+def people_url(area='', *, team='', focus=''):
     filters = {'view': 'people'}
     if area:
         filters['people_area'] = area
     if team:
         filters['people_team'] = team
+    if focus:
+        filters['people_focus'] = focus
     return f'{SITE_URL}?{urlencode(filters)}#library'
 
 
@@ -81,7 +104,7 @@ def person_links(person):
 def build_team_index(teams, people):
     lines = [
         '# 按公司或实验室查人物', '',
-        f'[打开网页版]({people_url()}) · [按研究方向](people.md)', '',
+        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [领军人物与新一代](people-highlights.md)', '',
         ' · '.join(f'[{label}](#teams-{group})' for group, label in TEAM_GROUPS.items()
                    if any(team['group'] == group for team in teams.values())), '',
         '名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。', '',
@@ -106,13 +129,42 @@ def build_team_index(teams, people):
     (ROOT / 'docs/people-by-team.md').write_text('\n'.join(lines).rstrip() + '\n')
 
 
+def build_people_highlights(teams, people):
+    lines = [
+        '# AI 领军人物与新一代大模型人物', '',
+        '[人物目录](people.md) · [按公司或实验室](people-by-team.md)', '',
+        ' · '.join(f'[{label}](#{focus})' for focus, label in FOCUS_LABELS.items()), '',
+        '新一代人物按公开项目贡献收录。90 后入口按公开资料明确写出的 1990—1999 年出生年份整理。领军人物附已公开的技术职责、研究领导经历或创业出处。', '',
+    ]
+    for focus, label in FOCUS_LABELS.items():
+        selected = [person for person in people if focus in person_focuses(person)]
+        lines.extend([f'<a id="{focus}"></a>', '', f'## {label}（{len(selected)} 位）', '',
+                      f'[在网页筛选]({people_url(focus=focus)})', ''])
+        for person in selected:
+            name = f'[{person["title"]}](people.md#{person["id"].lower()})'
+            links = person_links(person)
+            summary = person['summary']
+            if focus == 'leaders':
+                role = person['leadership']
+                summary = role['credit']
+                links += f' · [角色出处]({role["url"]})'
+            if focus == 'nineties':
+                birth = person['born_1990s']
+                links += f' · [{birth["year"]} 年出生]({birth["url"]})'
+            team_links = ' / '.join(f'[{teams[key]["label"]}](people-by-team.md#team-{key})'
+                                    for key in person.get('affiliations', {}))
+            lines.append(f'- **{name}**。{summary} {links}' + (f' · {team_links}' if team_links else ''))
+        lines.append('')
+    (ROOT / 'docs/people-highlights.md').write_text('\n'.join(lines).rstrip() + '\n')
+
+
 def build_people_index():
     data = load_people()
     areas, people = data['areas'], data['people']
     llm_count = sum(areas[person['area']]['section'] == 'llm' for person in people)
     lines = [
         '# 人物目录', '',
-        f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [回到仓库首页](../README.md)', '',
+        f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',
     ]
@@ -131,3 +183,4 @@ def build_people_index():
             lines.append('')
     (ROOT / 'docs/people.md').write_text('\n'.join(lines).rstrip() + '\n')
     build_team_index(data.get('teams', {}), people)
+    build_people_highlights(data.get('teams', {}), people)

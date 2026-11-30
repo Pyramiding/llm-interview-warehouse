@@ -296,6 +296,9 @@ function setupPeopleModule() {
       return options ? '<optgroup label="' + esc(label) + '">' + options + '</optgroup>' : '';
     }).join('');
   }
+  const focusSelect = $('#people-focus-filter');
+  if (focusSelect) focusSelect.innerHTML = option('', '全部人物') +
+    Object.entries(catalog.people_focus_labels ?? {}).map(([id, label]) => option(id, label)).join('');
 }
 
 function filterLabel(key, value) {
@@ -311,6 +314,7 @@ function filterLabel(key, value) {
   if (key === 'layoff_status') return catalog.layoff_status_labels?.[value] || value;
   if (key === 'people_area') return catalog.people_areas?.[value]?.label || catalog.people_section_labels?.[value] || value;
   if (key === 'people_team') return catalog.people_teams?.[value]?.label || value;
+  if (key === 'people_focus') return catalog.people_focus_labels?.[value] || value;
   return value;
 }
 
@@ -346,7 +350,7 @@ function syncControls() {
   if ($('#discovery-rail')) $('#discovery-rail').hidden = separate;
   for (const link of $$('[data-library-view], .jobs-entry')) {
     const target = readState(link.search);
-    if (state.view === target.view && (!target.people_area || (state.people_area === target.people_area && !state.people_team))) link.setAttribute('aria-current', 'page');
+    if (state.view === target.view && (!target.people_area || (state.people_area === target.people_area && !state.people_team && !state.people_focus))) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
   for (const field of $$('[data-filter]')) field.value = state[field.dataset.filter];
@@ -375,7 +379,7 @@ function syncControls() {
   }
   if ($('.contribute-link')) $('.contribute-link').hidden = separate;
   const filterKeys = jobs ? ['q', 'direction', 'company', 'city', 'job_type', 'job_status', 'platform', 'saved'] :
-    people ? ['q', 'people_area', 'people_team', 'saved'] :
+    people ? ['q', 'people_area', 'people_team', 'people_focus', 'saved'] :
     layoffs ? ['q', 'company', 'layoff_status', 'platform', 'saved'] :
     discussions ? ['q', 'discussion_category', 'platform', 'saved'] : question ? ['q', 'collection', 'topic', 'saved'] : ['q', 'collection', 'company', 'topic', 'specialty', 'domain', 'year', 'platform', 'saved'];
   const active = filterKeys.filter(key => state[key]);
@@ -675,6 +679,10 @@ function showRecord(record) {
   else if (layoffs) content += layoffDetails(record);
   else if (people) {
     content += section('研究简介', '<p>' + esc(record.summary) + '</p>');
+    if (record.leadership) content += section('公开技术职责',
+      '<p>' + esc(record.leadership.credit) + ' · ' + externalLink(record.leadership.url, '角色出处') + '</p>');
+    if (record.born_1990s) content += section('出生年份',
+      '<p>' + esc(record.born_1990s.year) + ' 年 · ' + externalLink(record.born_1990s.url, '出生年份出处') + '</p>');
     const affiliationItems = Object.entries(record.affiliations ?? {}).map(([key, affiliation]) => {
       const query = stateQuery({...DEFAULT_STATE, view: 'people', people_team: key});
       const team = catalog.people_teams[key].label;
@@ -790,7 +798,7 @@ function bindEvents() {
     if (!catalog || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const target = readState(link.search);
-    navigate(link.closest('#people-shortcuts') ? {people_area: target.people_area, people_team: ''} : target);
+    navigate(link.closest('#people-shortcuts') ? {people_area: target.people_area, people_team: '', people_focus: ''} : target);
     $('#library').scrollIntoView({block: 'start'});
   });
   for (const tab of $$('.library-tab')) tab.addEventListener('click', () => {

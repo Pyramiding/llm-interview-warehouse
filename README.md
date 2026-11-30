@@ -18,6 +18,8 @@
 
 [按公司或实验室查人物](docs/people-by-team.md) · 从 DeepSeek、通义千问、字节 Seed、腾讯混元到 OpenAI、Google DeepMind、Anthropic、Meta AI 和 NVIDIA Research，附公开项目署名与论文。
 
+[领军人物与新一代大模型人物](docs/people-highlights.md) · [网页版专题](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=new-generation#library) · [查有出生年份出处的 90 后](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=nineties#library)
+
 ## 找岗位
 
 [打开岗位列表](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [在 GitHub 按公司、方向查岗位](docs/recruiting/README.md)。

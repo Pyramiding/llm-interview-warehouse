@@ -161,6 +161,71 @@
       "group": "domestic",
       "url": "https://xinghuo.xfyun.cn/"
     },
+    "rednote": {
+      "label": "小红书 / RedNote",
+      "group": "domestic",
+      "url": "https://github.com/rednote-hilab"
+    },
+    "bilibili": {
+      "label": "哔哩哔哩 / IndexTeam",
+      "group": "domestic",
+      "url": "https://github.com/index-tts/index-tts"
+    },
+    "netease": {
+      "label": "网易有道 / 子曰",
+      "group": "domestic",
+      "url": "https://www.youdao.com/"
+    },
+    "didi": {
+      "label": "滴滴 / DiDi AI Labs",
+      "group": "domestic",
+      "url": "https://www.didiglobal.com/"
+    },
+    "megvii": {
+      "label": "旷视科技 / Megvii Research",
+      "group": "domestic",
+      "url": "https://www.megvii.com/"
+    },
+    "hidream": {
+      "label": "智象未来 / HiDream.ai",
+      "group": "domestic",
+      "url": "https://www.hidream.ai/"
+    },
+    "manus": {
+      "label": "Manus / Butterfly Effect",
+      "group": "domestic",
+      "url": "https://manus.im/"
+    },
+    "dingtalk": {
+      "label": "阿里巴巴 / 钉钉与千问办公",
+      "group": "domestic",
+      "url": "https://www.dingtalk.com/"
+    },
+    "agibot": {
+      "label": "智元机器人 / AgiBot",
+      "group": "domestic",
+      "url": "https://www.agibot.com/"
+    },
+    "unitree": {
+      "label": "宇树科技 / Unitree",
+      "group": "domestic",
+      "url": "https://www.unitree.com/"
+    },
+    "vivo": {
+      "label": "vivo AI Lab / 蓝心",
+      "group": "domestic",
+      "url": "https://github.com/vivo-ai-lab/BlueLM"
+    },
+    "lepton": {
+      "label": "Lepton AI / DGX Cloud Lepton",
+      "group": "domestic",
+      "url": "https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/"
+    },
+    "taichi": {
+      "label": "太极图形 / Taichi Graphics",
+      "group": "domestic",
+      "url": "https://www.taichi-lang.org/"
+    },
     "google": {
       "label": "Google Research / Google DeepMind",
       "group": "international",
@@ -350,6 +415,81 @@
       "label": "Alberta Machine Intelligence Institute（Amii）",
       "group": "international",
       "url": "https://www.amii.ca/"
+    },
+    "linkedin": {
+      "label": "LinkedIn AI",
+      "group": "international",
+      "url": "https://www.linkedin.com/"
+    },
+    "uber": {
+      "label": "Uber AI",
+      "group": "international",
+      "url": "https://www.uber.com/blog/engineering/"
+    },
+    "airbnb": {
+      "label": "Airbnb Engineering",
+      "group": "international",
+      "url": "https://airbnb.tech/"
+    },
+    "pinterest": {
+      "label": "Pinterest Engineering",
+      "group": "international",
+      "url": "https://medium.com/pinterest-engineering"
+    },
+    "spotify": {
+      "label": "Spotify Research",
+      "group": "international",
+      "url": "https://research.atspotify.com/"
+    },
+    "snap": {
+      "label": "Snap Research",
+      "group": "international",
+      "url": "https://research.snap.com/"
+    },
+    "netflix": {
+      "label": "Netflix Research",
+      "group": "international",
+      "url": "https://research.netflix.com/"
+    },
+    "servicenow": {
+      "label": "ServiceNow Research",
+      "group": "international",
+      "url": "https://www.servicenow.com/research/"
+    },
+    "sea": {
+      "label": "Sea AI Lab（Sea / Shopee）",
+      "group": "international",
+      "url": "https://sail.sea.com/"
+    },
+    "scale": {
+      "label": "Scale AI",
+      "group": "international",
+      "url": "https://scale.com/"
+    },
+    "cursor": {
+      "label": "Anysphere / Cursor",
+      "group": "international",
+      "url": "https://cursor.com/research"
+    },
+    "inflection": {
+      "label": "Inflection AI",
+      "group": "international",
+      "url": "https://inflection.ai/"
+    },
+    "kakao": {
+      "label": "Kakao / Kanana",
+      "group": "international",
+      "url": "https://github.com/kakao/kanana"
+    },
+    "rakuten": {
+      "label": "Rakuten AI",
+      "group": "international",
+      "url": "https://ai.rakuten.com/large-language-model/"
+    },
+    "princeton": {
+      "label": "普林斯顿大学",
+      "group": "international",
+      "url": "https://www.cs.princeton.edu/"
     }
   },
   "people": [
@@ -488,7 +628,12 @@
           "credit": "Cohere 联合创始人。",
           "url": "https://cohere.com/about"
         }
-      }
+      },
+      "leadership": {
+        "credit": "Cohere 联合创始人，曾参与 Transformer。",
+        "url": "https://commission.aiforgood.itu.int/commissioners/aidan-gomez/"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL007",
@@ -566,7 +711,11 @@
           "url": "https://ssi.inc/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=x04W_mMAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=x04W_mMAAAAJ",
+      "leadership": {
+        "credit": "OpenAI 早期联合创始人，后参与创办 Safe Superintelligence。",
+        "url": "https://ssi.inc/"
+      }
     },
     {
       "id": "PPL010",
@@ -725,7 +874,16 @@
           "credit": "Mistral AI 联合创始人，署名 Mistral 7B。",
           "url": "https://mistral.ai/about/"
         }
-      }
+      },
+      "leadership": {
+        "credit": "Mistral AI 联合创始人，署名 Mistral 7B。",
+        "url": "https://mistral.ai/about/"
+      },
+      "born_1990s": {
+        "year": 1992,
+        "url": "https://israelvalley.com/2026/11/10/au-tableau-dhonneur-disraelvalley-arthur-mensch-est-un-chercheur-en-apprentissage-automatique-et-un-entrepreneur-francais-ne-en-1992/"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL017",
@@ -810,7 +968,11 @@
           "url": "https://www.anthropic.com/company/leadership"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=6-e-ZBEAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=6-e-ZBEAAAAJ",
+      "leadership": {
+        "credit": "Anthropic 联合创始人、CEO，从事过语言模型扩展定律及模型安全研究。",
+        "url": "https://www.anthropic.com/company/leadership"
+      }
     },
     {
       "id": "PPL021",
@@ -852,6 +1014,10 @@
           "credit": "署名 Transformer Circuits 等可解释性研究。",
           "url": "https://www.anthropic.com/company/leadership"
         }
+      },
+      "leadership": {
+        "credit": "Anthropic 联合创始人，参与组织多项 Transformer 可解释性研究。",
+        "url": "https://www.anthropic.com/company/leadership"
       }
     },
     {
@@ -939,7 +1105,8 @@
       "summary": "与合作者提出 DPO，将成对偏好直接写成策略优化损失，省去单独拟合奖励模型和在线策略优化的步骤。",
       "evidence_label": "Direct Preference Optimization",
       "evidence_url": "https://arxiv.org/abs/2305.18290",
-      "scholar_url": "https://scholar.google.com/citations?user=TwABcRgAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=TwABcRgAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL027",
@@ -1097,14 +1264,35 @@
       "homepage_kind": "personal",
       "url": "https://ysymyth.github.io/",
       "keywords": [
+        "腾讯混元",
+        "OpenAI",
         "ReAct",
         "Tree of Thoughts",
-        "Agent"
+        "智能体"
       ],
-      "summary": "ReAct 和 Tree of Thoughts 论文第一作者。前者交替生成推理与行动，后者让模型对多个中间思路进行搜索和评估。",
-      "evidence_label": "ReAct 项目",
-      "evidence_url": "https://react-lm.github.io/",
-      "scholar_url": "https://scholar.google.com/citations?user=qJBXk9cAAAAJ"
+      "summary": "ReAct 与 Tree of Thoughts 论文第一作者，研究智能体如何推理、使用工具和搜索行动路径。曾在 OpenAI 参与 Operator、Deep Research，2025 年加入腾讯，2026 年起负责混元基础模型部。",
+      "evidence_label": "ReAct 论文",
+      "evidence_url": "https://arxiv.org/abs/2210.03629",
+      "scholar_url": "https://scholar.google.com/citations?user=qJBXk9cAAAAJ",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "2025 年加入腾讯。2026 年 7 月腾讯成立混元基础模型部，由首席 AI 科学家姚顺雨管理。",
+          "url": "https://static.nfnews.com/content/202607/24/c12658059.html"
+        },
+        "openai": {
+          "credit": "此前在 OpenAI 研究智能体，个人主页列有 Computer-Using Agent 和 Deep Research 项目。",
+          "url": "https://ysymyth.github.io/"
+        }
+      },
+      "leadership": {
+        "credit": "腾讯 2025 年聘任其为首席 AI 科学家。2026 年 7 月腾讯将大语言模型和多模态团队并入混元基础模型部，由其管理。",
+        "url": "https://static.nfnews.com/content/202607/24/c12658059.html"
+      },
+      "born_1990s": {
+        "year": 1998,
+        "url": "https://news.sciencenet.cn/htmlnews/2025/12/557483.shtm"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL033",
@@ -1128,6 +1316,10 @@
           "credit": "参与 NVIDIA 的具身智能与通用智能体研究，署名 Voyager。",
           "url": "https://research.nvidia.com/person/linxi-jim-fan"
         }
+      },
+      "leadership": {
+        "credit": "NVIDIA 人物页介绍其与合作者发起具身智能 GEAR 研究组。",
+        "url": "https://research.nvidia.com/person/linxi-jim-fan"
       }
     },
     {
@@ -1150,7 +1342,11 @@
           "url": "https://crfm.stanford.edu/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=pouyVyUAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=pouyVyUAAAAJ",
+      "leadership": {
+        "credit": "带领斯坦福 CRFM 的基础模型研究与评测，署名 HELM。",
+        "url": "https://crfm.stanford.edu/"
+      }
     },
     {
       "id": "PPL035",
@@ -1223,7 +1419,8 @@
           "url": "https://www.together.ai/about"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=NQRw0bQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=NQRw0bQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL039",
@@ -1245,7 +1442,8 @@
           "url": "https://sky.cs.berkeley.edu/project/vllm/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=_AT3eUcAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=_AT3eUcAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL040",
@@ -1266,7 +1464,8 @@
           "credit": "署名 SGLang 研究，实验室项目页收录该工作。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=_7Q8uIYAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=_7Q8uIYAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL041",
@@ -1288,7 +1487,11 @@
           "url": "https://hanlab.mit.edu/songhan"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=E0iCaa4AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=E0iCaa4AAAAJ",
+      "leadership": {
+        "credit": "领导 MIT HAN Lab，研究低比特推理、模型压缩和边缘计算。",
+        "url": "https://hanlab.mit.edu/songhan"
+      }
     },
     {
       "id": "PPL042",
@@ -1303,7 +1506,8 @@
       ],
       "summary": "QLoRA 第一作者。该方法冻结量化到 4 位的底座权重，以低秩适配器完成微调，在保持效果的同时降低显存需求。",
       "evidence_label": "QLoRA 论文",
-      "evidence_url": "https://arxiv.org/abs/2305.14314"
+      "evidence_url": "https://arxiv.org/abs/2305.14314",
+      "new_generation": true
     },
     {
       "id": "PPL043",
@@ -1345,6 +1549,10 @@
           "credit": "Hugging Face 联合创始人，署名 Transformers 工具论文。",
           "url": "https://huggingface.co/thomwolf"
         }
+      },
+      "leadership": {
+        "credit": "Hugging Face 联合创始人，署名 Transformers 工具论文。",
+        "url": "https://huggingface.co/thomwolf"
       }
     },
     {
@@ -1406,7 +1614,8 @@
       "summary": "LLaVA 共同第一作者。项目把视觉编码器接到语言模型上，并使用视觉指令数据训练可进行图文对话的模型。",
       "evidence_label": "Visual Instruction Tuning",
       "evidence_url": "https://arxiv.org/abs/2304.08485",
-      "scholar_url": "https://scholar.google.com/citations?user=Xo6wfnQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=Xo6wfnQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL047",
@@ -1486,6 +1695,10 @@
           "credit": "署名 GLM、GLM-130B 和 GLM-5 等清华与智谱相关工作。",
           "url": "https://arxiv.org/abs/2602.15763"
         }
+      },
+      "leadership": {
+        "credit": "参与创立智谱，负责清华 KEG 研究团队中的知识工程和大模型研究，署名 GLM 系列工作。",
+        "url": "https://keg.cs.tsinghua.edu.cn/jietang/"
       }
     },
     {
@@ -1552,7 +1765,16 @@
           "url": "https://arxiv.org/abs/2507.20534"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=7qXxyJkAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=7qXxyJkAAAAJ",
+      "leadership": {
+        "credit": "共同创立月之暗面，署名 Kimi 系列技术报告。",
+        "url": "https://finance.sina.com.cn/roll/2026-09-18/doc-inisfiii0296638.shtml"
+      },
+      "born_1990s": {
+        "year": 1992,
+        "url": "https://finance.sina.com.cn/roll/2026-09-18/doc-inisfiii0296638.shtml"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL054",
@@ -1577,7 +1799,16 @@
           "url": "https://justinlin610.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=qp6IwtgAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=qp6IwtgAAAAJ",
+      "leadership": {
+        "credit": "个人主页记载曾负责通义千问模型研发和开源发布。",
+        "url": "https://justinlin610.github.io/"
+      },
+      "born_1990s": {
+        "year": 1993,
+        "url": "https://tech.ifeng.com/c/8q2tTw6THPl"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL055",
@@ -1611,15 +1842,28 @@
         "强化学习",
         "代码模型"
       ],
-      "summary": "DeepSeek-R1 署名第一作者。也参与 DeepSeek-Coder、DeepSeekMath 等项目。R1 论文研究如何使用强化学习训练语言模型的推理能力。",
+      "summary": "DeepSeek-R1、DeepSeek-Coder 和 DeepSeekMath 的核心作者之一，研究如何用强化学习提高代码与多步推理能力。2026 年公开报道记载其加入字节 Seed 研究智能体。",
       "evidence_label": "DeepSeek-R1 论文",
       "evidence_url": "https://www.nature.com/articles/s41586-025-09422-z",
       "affiliations": {
         "deepseek": {
           "credit": "署名 DeepSeekMath、DeepSeek-Coder 与 DeepSeek-R1，R1 的 Nature 论文列为共同贡献作者。"
+        },
+        "seed": {
+          "credit": "《财经》2026 年报道核对其加入字节 Seed，从事智能体研究。",
+          "url": "https://yuanchuang.caijing.com.cn/2026/0508/5158438.shtml"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=gCG4cPYAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=gCG4cPYAAAAJ",
+      "leadership": {
+        "credit": "DeepSeek-R1、DeepSeek-Coder 核心作者。2026 年《财经》通过公开资料核对其加入字节 Seed 负责智能体研究的经历。",
+        "url": "https://yuanchuang.caijing.com.cn/2026/0508/5158438.shtml"
+      },
+      "born_1990s": {
+        "year": 1994,
+        "url": "https://www.chnfund.com/article/AR1d1b3cbc-d7cf-46bb-ac02-3a20a8d517e2"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL057",
@@ -1640,6 +1884,10 @@
           "credit": "DeepSeek 创始人，署名 DeepSeek-V3 技术报告。",
           "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=52646"
         }
+      },
+      "leadership": {
+        "credit": "DeepSeek 创始人，署名 DeepSeek-V3 技术报告。",
+        "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=52646"
       }
     },
     {
@@ -2195,6 +2443,10 @@
         "meta": {
           "credit": "创立 FAIR，院校人物页公开记录其在 Meta 的研究经历。"
         }
+      },
+      "leadership": {
+        "credit": "曾创立 Meta FAIR，带领基础人工智能研究。",
+        "url": "https://engineering.nyu.edu/faculty/yann-lecun"
       }
     },
     {
@@ -2387,6 +2639,10 @@
           "credit": "DeepMind 联合创始人，署名 AlphaFold 的结构预测研究。",
           "url": "https://deepmind.google/about/"
         }
+      },
+      "leadership": {
+        "credit": "共同创立 DeepMind，公开研究包括 AlphaGo 和 AlphaFold。",
+        "url": "https://deepmind.google/about/"
       }
     },
     {
@@ -2553,7 +2809,8 @@
           "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=PZy4HEIAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=PZy4HEIAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL112",
@@ -2574,7 +2831,8 @@
           "credit": "署名 DeepSeek-R1、DeepSeekMath 等报告，个人主页列有 DeepSeek V 系列项目。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=dRp21l4AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=dRp21l4AAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL113",
@@ -2595,7 +2853,8 @@
           "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=TZUn02oAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=TZUn02oAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL114",
@@ -2621,7 +2880,8 @@
           "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=E5M9x8wAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=E5M9x8wAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL115",
@@ -2641,7 +2901,8 @@
         "deepseek": {
           "credit": "署名 DeepSeekMath 和 DeepSeek-R1。"
         }
-      }
+      },
+      "new_generation": true
     },
     {
       "id": "PPL116",
@@ -2662,7 +2923,8 @@
           "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=J95hmyQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=J95hmyQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL117",
@@ -2684,28 +2946,44 @@
           "url": "https://shuaibai623.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=ylhI1JsAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=ylhI1JsAAAAJ",
+      "leadership": {
+        "credit": "个人主页列为 Qwen-VL 与视觉智能研发负责人。",
+        "url": "https://shuaibai623.github.io/"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL118",
-      "title": "Dayiheng Liu",
+      "title": "刘大一恒 Dayiheng Liu",
       "area": "model-architecture",
       "homepage_kind": "personal",
       "url": "https://liudayiheng.github.io/",
       "keywords": [
-        "Qwen",
+        "通义千问",
         "PolyLM",
-        "多语种预训练"
+        "预训练",
+        "多语种"
       ],
-      "summary": "研究多语种语言建模与大模型训练，个人主页列有 Qwen 与 PolyLM 等开放项目。Qwen2 报告讨论不同规模的稠密和 MoE 模型。",
+      "summary": "研究多语种语言模型及大规模预训练，署名 PolyLM、Qwen2 与 Qwen3。2026 年阿里公开报道列为 Qwen 大语言模型项目负责人。",
       "evidence_label": "Qwen2 技术报告",
       "evidence_url": "https://arxiv.org/abs/2407.10671",
       "affiliations": {
         "qwen": {
-          "credit": "署名 Qwen2、Qwen2.5 和 Qwen3 等报告。"
+          "credit": "2026 年公开报道列为 Qwen 大语言模型项目负责人，署名 Qwen2、Qwen2.5 与 Qwen3。",
+          "url": "https://www.jiemian.com/article/15162915.html"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=pPLQrX4AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=pPLQrX4AAAAJ",
+      "leadership": {
+        "credit": "2026 年 9 月出任阿里 Qwen 大语言模型项目负责人，公开资料记载此前参与 Qwen 基座预训练。",
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "born_1990s": {
+        "year": 1993,
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL119",
@@ -2727,7 +3005,8 @@
           "url": "https://chujiezheng.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=55zBNgUAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=55zBNgUAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL120",
@@ -2770,7 +3049,8 @@
           "credit": "署名 Qwen2.5 和 Qwen3，个人主页列有 QwQ 研发经历。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=t1mRUvQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=t1mRUvQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL122",
@@ -2838,7 +3118,11 @@
           "url": "https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=bMWMlk4AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=bMWMlk4AAAAJ",
+      "leadership": {
+        "credit": "2025 年公开报道记载加入字节负责基础研究，后署名 Seed-Prover。",
+        "url": "https://www.scmp.com/tech/big-tech/article/3299146/veteran-google-ai-researcher-joins-tiktok-owner-bytedance-lead-foundational-research"
+      }
     },
     {
       "id": "PPL125",
@@ -2860,7 +3144,11 @@
           "url": "https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=Q8iay0gAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=Q8iay0gAAAAJ",
+      "leadership": {
+        "credit": "2025 年香港理工大学公开讲座列为字节视觉研究负责人。",
+        "url": "https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/"
+      }
     },
     {
       "id": "PPL126",
@@ -2924,7 +3212,8 @@
           "url": "https://invictus717.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=KuYlJCIAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=KuYlJCIAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL129",
@@ -2946,7 +3235,8 @@
           "url": "https://zhwang4ai.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=I0D-EgQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=I0D-EgQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL130",
@@ -2968,7 +3258,8 @@
           "url": "https://seed.bytedance.com/en/public_papers/seed3d-2-0-advancing-high-fidelity-simulation-ready-3d-content-generation"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=SvaU2GMAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=SvaU2GMAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL131",
@@ -2990,7 +3281,8 @@
           "url": "https://maikouuu.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=x3EgqesAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=x3EgqesAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL132",
@@ -3117,7 +3409,8 @@
           "url": "https://coobiw.site/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=m8ttvBkAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=m8ttvBkAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL138",
@@ -3138,7 +3431,8 @@
           "credit": "署名 Kimi K2 与 Kimi Linear。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=7oUXmjYAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=7oUXmjYAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL139",
@@ -3199,7 +3493,8 @@
           "credit": "参与 Kimi Linear 合作研究，论文署名列于 Kimi Team 之后。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=1chlis0AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=1chlis0AAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL142",
@@ -3241,7 +3536,8 @@
           "credit": "署名 GLM-4.5V、CogVLM 与 CogVideoX，列为 GLM 视觉推理论文首位实名作者。"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=JSEzrlwAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=JSEzrlwAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL144",
@@ -3261,7 +3557,8 @@
         "glm": {
           "credit": "署名 GLM-130B 和 CogVideoX，后者为智谱与清华研究项目。"
         }
-      }
+      },
+      "new_generation": true
     },
     {
       "id": "PPL145",
@@ -3283,7 +3580,8 @@
           "url": "https://yitianlian.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=emzHNrIAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=emzHNrIAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL146",
@@ -3305,7 +3603,8 @@
           "url": "https://qijimrc.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=vv6bZjMAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=vv6bZjMAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL147",
@@ -3352,6 +3651,10 @@
           "credit": "投资者关系页列为创始人、CEO 和 CTO，负责人工智能研发战略。",
           "url": "https://ir.minimax.io/corporate-information/management"
         }
+      },
+      "leadership": {
+        "credit": "MiniMax 投资者关系页列为创始人、CEO 兼 CTO，负责人工智能研发战略。",
+        "url": "https://ir.minimax.io/corporate-information/management"
       }
     },
     {
@@ -3396,7 +3699,8 @@
           "url": "https://arxiv.org/abs/2501.08313"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=HGQ7pdkAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=HGQ7pdkAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL151",
@@ -3418,7 +3722,8 @@
           "url": "https://vicent0205.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=tbK9jl4AAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=tbK9jl4AAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL152",
@@ -3444,7 +3749,8 @@
           "url": "https://seed-enigmata.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=FAJzMAQAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=FAJzMAQAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL153",
@@ -3486,7 +3792,8 @@
           "url": "https://huybery.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=RBb3ItMAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=RBb3ItMAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL155",
@@ -3581,7 +3888,8 @@
           "url": "https://arxiv.org/abs/2311.03079"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=tgAt-gEAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=tgAt-gEAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL159",
@@ -3611,7 +3919,8 @@
           "url": "https://llyx97.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=pLOm4rYAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=pLOm4rYAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL160",
@@ -3655,7 +3964,11 @@
           "url": "https://haifengwang.net/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=jgy4jCAAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=jgy4jCAAAAAJ",
+      "leadership": {
+        "credit": "曾任百度首席技术官并参与文心预训练路线，署名 ERNIE 3.0。",
+        "url": "https://haifengwang.net/"
+      }
     },
     {
       "id": "PPL162",
@@ -3701,7 +4014,11 @@
           "url": "https://chenkai.site/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=eGD0b7IAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=eGD0b7IAAAAJ",
+      "leadership": {
+        "credit": "个人主页记载曾负责上海人工智能实验室的大模型中心，并在商汤带领视觉研发。",
+        "url": "https://chenkai.site/"
+      }
     },
     {
       "id": "PPL164",
@@ -3723,7 +4040,8 @@
           "url": "https://www.shlab.org.cn/news/5443856"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=j1rq_lYAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=j1rq_lYAAAAJ",
+      "new_generation": true
     },
     {
       "id": "PPL165",
@@ -3876,6 +4194,10 @@
           "credit": "阶跃星辰联合创始人，参与 Step 系列模型研究。",
           "url": "https://www.scmp.com/tech/tech-trends/article/3269507/chinese-ai-can-benefit-bigger-models-more-data-says-start-founder"
         }
+      },
+      "leadership": {
+        "credit": "阶跃星辰联合创始人，署名 Step-3 和 Step-Audio 技术报告。",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3269507/chinese-ai-can-benefit-bigger-models-more-data-says-start-founder"
       }
     },
     {
@@ -4025,7 +4347,12 @@
           "credit": "伯克利工程学院的采访记录其在 Perplexity 探索生成式搜索的工作。",
           "url": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/"
         }
-      }
+      },
+      "leadership": {
+        "credit": "Perplexity 联合创始人，推动带来源引用的生成式搜索。",
+        "url": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL179",
@@ -4047,7 +4374,11 @@
           "url": "https://www.databricks.com/dataaisummit/speaker/jonathan-frankle"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=MlLJapIAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=MlLJapIAAAAJ",
+      "leadership": {
+        "credit": "Databricks 公开人物页列为神经网络首席科学家，并记载其参与 MosaicML 创立。",
+        "url": "https://www.databricks.com/dataaisummit/speaker/jonathan-frankle"
+      }
     },
     {
       "id": "PPL180",
@@ -4092,6 +4423,10 @@
           "credit": "在早期 Stable Diffusion 中将潜空间扩散用于开放图像模型，项目由 CompVis、Stability AI 和 Runway 合作。",
           "url": "https://github.com/CompVis/stable-diffusion"
         }
+      },
+      "leadership": {
+        "credit": "Black Forest Labs 联合创始人，推动 FLUX 及早期潜空间扩散模型研究。",
+        "url": "https://bfl.ai/blog/24-08-01-bfl"
       }
     },
     {
@@ -4160,7 +4495,11 @@
           "url": "https://rpand002.github.io/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=_ySuu6gAAAAJ"
+      "scholar_url": "https://scholar.google.com/citations?user=_ySuu6gAAAAJ",
+      "leadership": {
+        "credit": "IBM Research Granite 研究团队负责人，从事开放基础模型和长上下文研究。",
+        "url": "https://rpand002.github.io/"
+      }
     },
     {
       "id": "PPL185",
@@ -4299,22 +4638,33 @@
       "homepage_kind": "bibliography",
       "url": "https://aclanthology.org/people/fuli-luo/",
       "keywords": [
-        "MiMo",
-        "稀疏模型",
-        "预训练"
+        "小米 MiMo",
+        "DeepSeek",
+        "混合注意力",
+        "模型预训练"
       ],
-      "summary": "参与 DeepSeek-V3 与小米 MiMo 系列。MiMo-V2-Flash 报告介绍混合注意力和多专家架构在推理与智能体任务上的设计。",
+      "summary": "小米 MiMo 大模型负责人。曾署名 DeepSeek-V2 和 V3，后参与 MiMo-V2-Flash 等工作，研究混合注意力、专家模型与推理效率。2026 年小米公开发布 MiMo-V2.6 系列。",
       "evidence_label": "MiMo-V2-Flash 技术报告",
       "evidence_url": "https://arxiv.org/abs/2601.02780",
       "affiliations": {
         "xiaomi": {
-          "credit": "列在小米 MiMo-V2-Flash 技术报告的核心团队名单。"
+          "credit": "小米 2025 年生态大会日程列为 MiMo 负责人；署名 MiMo-V2-Flash，并列入报告核心团队。",
+          "url": "https://www.nbd.com.cn/articles/2025-11-19/4149981.html"
         },
         "deepseek": {
           "credit": "署名 DeepSeek-V2 与 DeepSeek-V3 技术报告。",
           "url": "https://arxiv.org/abs/2412.19437"
         }
-      }
+      },
+      "leadership": {
+        "credit": "小米 2025 年生态大会日程列为 MiMo 大模型负责人。MiMo-V2-Flash 报告将其列入核心团队。",
+        "url": "https://www.nbd.com.cn/articles/2025-11-19/4149981.html"
+      },
+      "born_1990s": {
+        "year": 1995,
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "new_generation": true
     },
     {
       "id": "PPL192",
@@ -4519,6 +4869,1431 @@
           "url": "https://arxiv.org/abs/2609.27284"
         }
       }
+    },
+    {
+      "id": "PPL201",
+      "title": "曾妍 Yan Zeng",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/zengyan-97",
+      "keywords": [
+        "Seedance",
+        "PixelDance",
+        "视频生成"
+      ],
+      "summary": "《Make Pixels Dance》第一作者。研究图文预训练与视频生成，用文本和首尾图像引导动态视频。2026 年公开报道记录其在 Seedance 2.0 预训练中的分工。",
+      "evidence_label": "Make Pixels Dance",
+      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Make_Pixels_Dance_High-Dynamic_Video_Generation_CVPR_2024_paper.html",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 PixelDance；2026 年报道记载其负责 Seedance 2.0 预训练管线。",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34539428"
+        }
+      },
+      "leadership": {
+        "credit": "2026 年公开报道记录其负责字节 Seedance 2.0 预训练，早期署名 PixelDance。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34539428"
+      },
+      "born_1990s": {
+        "year": 1997,
+        "url": "https://www.thepaper.cn/newsDetail_forward_34539428"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL202",
+      "title": "周畅 Chang Zhou",
+      "area": "multimodal-models",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/chang-zhou/",
+      "keywords": [
+        "M6",
+        "通义千问",
+        "Seedance",
+        "Seedream"
+      ],
+      "summary": "从阿里 M6 多模态模型到通义千问，再参与字节 Seed 的生成式视觉研发。M6 论文讨论用文本和图像共同预训练，实现理解与生成任务。",
+      "evidence_label": "M6 多模态预训练论文",
+      "evidence_url": "https://arxiv.org/abs/2103.00823",
+      "affiliations": {
+        "seed": {
+          "credit": "曾负责 Seed 的视觉生成方向，公开报道列有 Seedream 和 Seedance。",
+          "url": "https://www.36kr.com/p/4053264494171008"
+        },
+        "qwen": {
+          "credit": "曾参与阿里 M6 与通义千问模型研发，署名 M6 论文。",
+          "url": "https://arxiv.org/abs/2103.00823"
+        }
+      },
+      "leadership": {
+        "credit": "曾在阿里负责通义千问，并在字节 Seed 负责视觉生成方向。",
+        "url": "https://www.36kr.com/p/4053264494171008"
+      },
+      "born_1990s": {
+        "year": 1990,
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL203",
+      "title": "张祥雨 Xiangyu Zhang",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/rec/conf/cvpr/ZhangZLS18.html",
+      "keywords": [
+        "ShuffleNet",
+        "ResNet",
+        "Step-3"
+      ],
+      "summary": "ShuffleNet 第一作者、ResNet 共同作者。前者用分组卷积与通道重排控制移动端视觉模型开销，后来署名阶跃星辰 Step-3 技术报告。",
+      "evidence_label": "ShuffleNet",
+      "evidence_url": "https://arxiv.org/abs/1707.01083",
+      "affiliations": {
+        "stepfun": {
+          "credit": "署名 Step-3，并参与阶跃星辰模型研发。",
+          "url": "https://arxiv.org/abs/2507.19427"
+        },
+        "megvii": {
+          "credit": "在旷视研究移动端视觉模型，署名 ShuffleNet。",
+          "url": "https://arxiv.org/abs/1707.01083"
+        }
+      },
+      "leadership": {
+        "credit": "公开报道列为阶跃星辰首席科学家，署名 Step-3。",
+        "url": "https://tech.ifeng.com/c/8q2tTw6THPl"
+      },
+      "born_1990s": {
+        "year": 1990,
+        "url": "https://tech.ifeng.com/c/8q2tTw6THPl"
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=yuB-cfoAAAAJ"
+    },
+    {
+      "id": "PPL204",
+      "title": "秦禹嘉 Yujia Qin",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://yujia-qin.github.io/",
+      "keywords": [
+        "ToolLLM",
+        "工具调用",
+        "智能体"
+      ],
+      "summary": "《ToolLLM》第一作者。研究怎样构建工具使用训练数据、检索 API 并在多步任务中组织工具调用。",
+      "evidence_label": "ToolLLM",
+      "evidence_url": "https://arxiv.org/abs/2307.16789",
+      "affiliations": {
+        "seed": {
+          "credit": "公开报道记录其在字节参与办公智能体后训练。",
+          "url": "https://www.woshipm.com/ai/6476682.html"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=njm-G8wAAAAJ"
+    },
+    {
+      "id": "PPL205",
+      "title": "Karl Luo",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://whitelok.github.io/",
+      "keywords": [
+        "搜广推",
+        "机器学习系统",
+        "OneModel"
+      ],
+      "summary": "带领小红书机器学习基础设施团队，服务搜索、广告和推荐。署名 OneModel，研究在一个排序模型里服务多个平台场景。",
+      "evidence_label": "OneModel 排序模型论文",
+      "evidence_url": "https://arxiv.org/abs/2608.18606",
+      "affiliations": {
+        "rednote": {
+          "credit": "个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。",
+          "url": "https://whitelok.github.io/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页列为小红书机器学习系统负责人，负责搜索、广告与推荐共用的训练和推理基础设施。",
+        "url": "https://whitelok.github.io/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=tKJPx-oAAAAJ"
+    },
+    {
+      "id": "PPL206",
+      "title": "段亦涛 Yitao Duan",
+      "area": "chinese-models",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/38/4164.html",
+      "keywords": [
+        "子曰",
+        "神经机器翻译",
+        "教育大模型"
+      ],
+      "summary": "清华讲座资料列为网易有道首席科学家。曾负责神经机器翻译研发，后带队研发教育大模型「子曰」，公开讲座介绍了教育应用中的建模与评估。",
+      "evidence_label": "有道 AIGC 技术报告",
+      "evidence_url": "https://qzc.tsinghua.edu.cn/info/1075/6833.htm",
+      "affiliations": {
+        "netease": {
+          "credit": "清华讲座介绍其负责有道技术创新，并带队研发「子曰」。",
+          "url": "https://qzc.tsinghua.edu.cn/info/1075/6833.htm"
+        }
+      },
+      "leadership": {
+        "credit": "清华公开讲座列为网易有道首席科学家，介绍其带队研发教育大模型「子曰」。",
+        "url": "https://qzc.tsinghua.edu.cn/info/1075/6833.htm"
+      }
+    },
+    {
+      "id": "PPL207",
+      "title": "叶杰平 Jieping Ye",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://www.yelabs.net/",
+      "keywords": [
+        "出行调度",
+        "强化学习",
+        "机器学习"
+      ],
+      "summary": "研究机器学习与出行智能。参与滴滴订单派发论文，以历史订单学习匹配后的长期价值，并将预测与全局匹配结合。",
+      "evidence_label": "Large-Scale Order Dispatch",
+      "evidence_url": "https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a",
+      "affiliations": {
+        "didi": {
+          "credit": "曾任职滴滴 AI Labs，署名滴滴的强化学习调度研究。",
+          "url": "https://pubsonline.informs.org/doi/10.1287/inte.2020.1047"
+        }
+      },
+      "leadership": {
+        "credit": "曾参与滴滴 AI Labs 的研究领导工作，并署名结合强化学习和组合优化的派单研究。",
+        "url": "https://sites.google.com/site/hkustdidilab/home/directors"
+      }
+    },
+    {
+      "id": "PPL208",
+      "title": "孙剑 Jian Sun",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://www.jiansun.org/",
+      "keywords": [
+        "ResNet",
+        "计算机视觉",
+        "Face++"
+      ],
+      "summary": "ResNet 共同作者。曾在微软亚洲研究院从事计算机视觉研究，后来担任旷视首席科学家和研究院院长，带领视觉研究。",
+      "evidence_label": "Deep Residual Learning for Image Recognition",
+      "evidence_url": "https://arxiv.org/abs/1512.03385",
+      "affiliations": {
+        "megvii": {
+          "credit": "旷视历史公开资料列为首席科学家、研究院院长。",
+          "url": "https://static.cninfo.com.cn/finalpage/2021-09-30/1211501466.PDF"
+        },
+        "microsoft": {
+          "credit": "在微软亚洲研究院期间署名 ResNet。",
+          "url": "https://arxiv.org/abs/1512.03385"
+        }
+      },
+      "leadership": {
+        "credit": "曾任旷视首席科学家及研究院院长，参与 ResNet 等视觉骨干模型研发。",
+        "url": "https://static.cninfo.com.cn/finalpage/2021-09-30/1211501466.PDF"
+      }
+    },
+    {
+      "id": "PPL209",
+      "title": "梅涛 Tao Mei",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://taomei.me/",
+      "keywords": [
+        "HiDream",
+        "图像生成",
+        "多媒体"
+      ],
+      "summary": "创立智象未来并研究多模态生成。HiDream-I1 项目公开文本到图像模型，讨论高分辨率图像生成。",
+      "evidence_label": "HiDream-I1 项目",
+      "evidence_url": "https://github.com/HiDream-ai/HiDream-I1",
+      "affiliations": {
+        "hidream": {
+          "credit": "个人主页列为 HiDream.ai 创始人，记录其视觉与多媒体研究。",
+          "url": "https://taomei.me/"
+        },
+        "jd": {
+          "credit": "个人主页记载曾负责京东 AI 研究和多媒体研发。",
+          "url": "https://taomei.me/"
+        },
+        "microsoft": {
+          "credit": "个人主页记录此前在 Microsoft Research 担任资深研究经理，参与多媒体和计算机视觉研究。",
+          "url": "https://taomei.me/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页列为智象未来创始人、CEO，此前曾负责京东多媒体研究。",
+        "url": "https://taomei.me/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=7Yq4wf4AAAAJ"
+    },
+    {
+      "id": "PPL210",
+      "title": "Jure Leskovec",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://cs.stanford.edu/people/jure/",
+      "keywords": [
+        "PinSage",
+        "图学习",
+        "推荐"
+      ],
+      "summary": "参与 PinSage，为 Pinterest 的十亿级推荐图采样邻居并训练图卷积网络。研究还涉及图表示、社交网络和生物网络。",
+      "evidence_label": "PinSage 论文",
+      "evidence_url": "https://arxiv.org/abs/1806.01973",
+      "affiliations": {
+        "pinterest": {
+          "credit": "与 Pinterest 合作完成 PinSage 推荐模型。",
+          "url": "https://arxiv.org/abs/1806.01973"
+        }
+      }
+    },
+    {
+      "id": "PPL211",
+      "title": "Zoubin Ghahramani",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://mlg.eng.cam.ac.uk/zoubin/",
+      "keywords": [
+        "概率机器学习",
+        "贝叶斯建模",
+        "Uber AI"
+      ],
+      "summary": "研究贝叶斯推断、概率编程和机器学习。曾任 Uber 首席科学家，参与将概率机器学习用于真实业务系统。",
+      "evidence_label": "Probabilistic Machine Learning and Artificial Intelligence",
+      "evidence_url": "https://doi.org/10.1038/nature14541",
+      "affiliations": {
+        "uber": {
+          "credit": "个人学术主页记载其曾任 Uber Chief Scientist。",
+          "url": "https://mlg.eng.cam.ac.uk/zoubin/"
+        },
+        "google": {
+          "credit": "Google Research 人物页列有其概率机器学习研究。",
+          "url": "https://research.google/people/107923/"
+        }
+      },
+      "leadership": {
+        "credit": "个人学术主页记载曾任 Uber 首席科学家，后在 Google 从事机器学习研究。",
+        "url": "https://mlg.eng.cam.ac.uk/zoubin/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=0uTu7fYAAAAJ"
+    },
+    {
+      "id": "PPL212",
+      "title": "Mihajlo Grbovic",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "professional",
+      "url": "https://www.linkedin.com/in/mihajlo-grbovic-a531b230",
+      "keywords": [
+        "搜索排序",
+        "向量表示",
+        "个性化"
+      ],
+      "summary": "参与 Airbnb 搜索排序和相似房源推荐。KDD 论文讨论用会话和预订记录学习房源向量，并利用近期行为做个性化。",
+      "evidence_label": "Real-time Personalization using Embeddings for Search Ranking at Airbnb",
+      "evidence_url": "https://www.kdd.org/kdd2018/accepted-papers/view/real-time-personalization-using-embeddings-for-search-ranking-at-airbnb",
+      "affiliations": {
+        "airbnb": {
+          "credit": "在 Airbnb 从事机器学习，署名其搜索排序论文。",
+          "url": "https://www.deeplearning.ai/blog/working-ai-at-the-office-with-principal-data-scientist-mihajlo-grbovic"
+        }
+      }
+    },
+    {
+      "id": "PPL213",
+      "title": "Rishabh Mehrotra",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://rishabhmehrotra.github.io/",
+      "keywords": [
+        "推荐系统",
+        "上下文老虎机",
+        "多目标排序"
+      ],
+      "summary": "在 Spotify 研究推荐系统如何兼顾听众、创作者和内容多样性。代表研究用多目标上下文老虎机调整推荐。",
+      "evidence_label": "Recommendations in a Marketplace",
+      "evidence_url": "https://research.atspotify.com/publications/recommendations-in-a-marketplace",
+      "affiliations": {
+        "spotify": {
+          "credit": "在 Spotify 的推荐研究见其个人出版列表与公司研究页。",
+          "url": "https://research.atspotify.com/publications/recommendations-in-a-marketplace"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=X9BKWWoAAAAJ"
+    },
+    {
+      "id": "PPL214",
+      "title": "Sergey Tulyakov",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://stulyakov.com/",
+      "keywords": [
+        "SnapFusion",
+        "扩散模型",
+        "端侧生成"
+      ],
+      "summary": "署名 SnapFusion，为手机端文生图设计高效扩散网络，并用蒸馏缩短采样过程。个人主页列有视频生成和生成式视觉研究。",
+      "evidence_label": "SnapFusion",
+      "evidence_url": "https://arxiv.org/abs/2306.00980",
+      "affiliations": {
+        "snap": {
+          "credit": "个人主页公开领导 Snap Research 生成式视觉研究的经历。",
+          "url": "https://stulyakov.com/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页记载领导过 Snap 的生成式视觉研究，署名多个高效生成模型。",
+        "url": "https://stulyakov.com/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=mgzXR0sAAAAJ"
+    },
+    {
+      "id": "PPL215",
+      "title": "Deepak Agarwal",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer",
+      "keywords": [
+        "个性化",
+        "推荐",
+        "机器学习平台"
+      ],
+      "summary": "研究大规模推荐、探索与利用，并与 Bee-Chung Chen 合著统计推荐方法教材。曾负责 Pinterest 的 AI，2025 年 LinkedIn 公告列为首席 AI 官。",
+      "evidence_label": "Statistical Methods for Recommender Systems",
+      "evidence_url": "https://doi.org/10.1017/CBO9781139178707",
+      "affiliations": {
+        "linkedin": {
+          "credit": "LinkedIn 2025 年公告列其为首席 AI 官，负责 AI 团队。",
+          "url": "https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer"
+        },
+        "pinterest": {
+          "credit": "曾担任 Pinterest 首席 AI 官与消费者、信任工程副总裁。",
+          "url": "https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer"
+        }
+      },
+      "leadership": {
+        "credit": "LinkedIn 2025 年公告任命其为首席 AI 官。此前在 Pinterest 负责 AI、消费者与信任工程。",
+        "url": "https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer"
+      }
+    },
+    {
+      "id": "PPL216",
+      "title": "Harm de Vries",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://www.harmdevries.com/",
+      "keywords": [
+        "StarCoder",
+        "代码模型",
+        "BigCode"
+      ],
+      "summary": "参与 BigCode 的 StarCoder 与 StarCoder2。研究开放代码模型、训练数据集与跨编程语言评测。",
+      "evidence_label": "StarCoder2 与 The Stack v2",
+      "evidence_url": "https://arxiv.org/abs/2402.19173",
+      "affiliations": {
+        "servicenow": {
+          "credit": "个人主页记录其负责 ServiceNow Research 的大模型研究团队。",
+          "url": "https://www.harmdevries.com/"
+        },
+        "huggingface": {
+          "credit": "参与 ServiceNow Research 与 Hugging Face 联合组织的 BigCode 项目，署名 StarCoder2。",
+          "url": "https://arxiv.org/abs/2402.19173"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页列有 ServiceNow Research 大语言模型实验室负责人经历。",
+        "url": "https://www.harmdevries.com/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=LWrdpCsAAAAJ"
+    },
+    {
+      "id": "PPL217",
+      "title": "Min Lin",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://linmin.me/",
+      "keywords": [
+        "Network in Network",
+        "持续学习",
+        "机器学习系统"
+      ],
+      "summary": "《Network in Network》第一作者，提出用微型网络增强局部感受野内的表示。后在 Sea AI Lab 研究持续学习与机器学习系统。",
+      "evidence_label": "Network in Network",
+      "evidence_url": "https://arxiv.org/abs/1312.4400",
+      "affiliations": {
+        "sea": {
+          "credit": "个人主页列为 Sea AI Lab 研究负责人。",
+          "url": "https://linmin.me/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页列为 Sea AI Lab 研究负责人，从事持续学习和学习系统研究。",
+        "url": "https://linmin.me/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=BGONmkIAAAAJ"
+    },
+    {
+      "id": "PPL218",
+      "title": "Mark Chen",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://openai.com/index/leadership-updates-march-2025/",
+      "keywords": [
+        "Codex",
+        "HumanEval",
+        "代码模型"
+      ],
+      "summary": "《Evaluating Large Language Models Trained on Code》第一作者。论文发布 HumanEval，用可执行测试评估语言模型生成 Python 函数的质量。",
+      "evidence_label": "Codex / HumanEval 论文",
+      "evidence_url": "https://arxiv.org/abs/2107.03374",
+      "affiliations": {
+        "openai": {
+          "credit": "OpenAI 2025 年公告任命其为首席研究官。",
+          "url": "https://openai.com/index/leadership-updates-march-2025/"
+        }
+      },
+      "leadership": {
+        "credit": "OpenAI 2025 年公告任命其为首席研究官，职责包括研究与产品衔接。",
+        "url": "https://openai.com/index/leadership-updates-march-2025/"
+      }
+    },
+    {
+      "id": "PPL219",
+      "title": "Koray Kavukcuoglu",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://blog.google/authors/koray-kavukcuoglu/",
+      "keywords": [
+        "深度强化学习",
+        "DQN",
+        "Gemini"
+      ],
+      "summary": "署名 DeepMind 的 Atari 深度强化学习研究，从图像输入学习控制策略。后来负责谷歌 AI 架构相关工作。",
+      "evidence_label": "Human-level Control Through Deep Reinforcement Learning",
+      "evidence_url": "https://doi.org/10.1038/nature14236",
+      "affiliations": {
+        "google": {
+          "credit": "Google 官方人物页列为首席 AI 架构师，并介绍其 DeepMind 研究领导经历。",
+          "url": "https://blog.google/authors/koray-kavukcuoglu/"
+        }
+      },
+      "leadership": {
+        "credit": "Google 官方人物页列为首席 AI 架构师，参与 DeepMind 强化学习和 Gemini 研究。",
+        "url": "https://blog.google/authors/koray-kavukcuoglu/"
+      }
+    },
+    {
+      "id": "PPL220",
+      "title": "Alexandr Wang",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://www.meta.com/about/leadership/alexandr-wang/",
+      "keywords": [
+        "Scale AI",
+        "训练数据",
+        "模型评测"
+      ],
+      "summary": "共同创立 Scale AI，推动训练数据标注和模型评测服务。2025 年加入 Meta，负责其超级智能实验室。",
+      "evidence_label": "Scale AI 模型评测与 SEAL 项目",
+      "evidence_url": "https://scale.com/research",
+      "affiliations": {
+        "scale": {
+          "credit": "Scale AI 公开资料记录其创始人身份。",
+          "url": "https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution"
+        },
+        "meta": {
+          "credit": "Meta 官方人物页列为首席 AI 官，负责 Meta Superintelligence Labs。",
+          "url": "https://www.meta.com/about/leadership/alexandr-wang/"
+        }
+      },
+      "leadership": {
+        "credit": "Scale AI 联合创始人，Meta 2025 年公告列为首席 AI 官及超级智能实验室负责人。",
+        "url": "https://www.meta.com/about/leadership/alexandr-wang/"
+      },
+      "born_1990s": {
+        "year": 1997,
+        "url": "https://brandequity.economictimes.indiatimes.com/news/digital/scale-ais-alexandr-wang-joins-meta-amid-14-3-billion-investment/121929165"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL221",
+      "title": "Guillaume Lample",
+      "area": "model-architecture",
+      "homepage_kind": "developer",
+      "url": "https://github.com/glample",
+      "keywords": [
+        "Mistral",
+        "跨语言预训练",
+        "机器翻译"
+      ],
+      "summary": "共同创立 Mistral AI。早期共同提出跨语言语言模型预训练方法，通过翻译语言模型目标利用双语平行语料。",
+      "evidence_label": "Cross-lingual Language Model Pretraining",
+      "evidence_url": "https://arxiv.org/abs/1901.07291",
+      "affiliations": {
+        "mistral": {
+          "credit": "Mistral 官方公司介绍列有共同创始人与科学职责。",
+          "url": "https://mistral.ai/about/"
+        }
+      },
+      "leadership": {
+        "credit": "Mistral AI 联合创始人，研究跨语言模型和开源基础模型。",
+        "url": "https://mistral.ai/about/"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL222",
+      "title": "代达劢 Damai Dai",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/damai-dai/",
+      "keywords": [
+        "DeepSeekMoE",
+        "专家细分",
+        "基座模型"
+      ],
+      "summary": "《DeepSeekMoE》第一作者。论文研究细粒度专家划分和共享专家隔离，帮助专家学习不同能力。",
+      "evidence_label": "DeepSeekMoE",
+      "evidence_url": "https://aclanthology.org/2024.acl-long.70/",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMoE 与 DeepSeek-V3，前者列为第一作者。",
+          "url": "https://arxiv.org/abs/2412.19437"
+        }
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL223",
+      "title": "蒋路 Lu Jiang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://www.lujiang.info/",
+      "keywords": [
+        "Seedance",
+        "VideoPoet",
+        "视频生成"
+      ],
+      "summary": "研究生成式视频模型和多模态表征。署名 VideoPoet 与 Seedance 1.0，前者使用自回归语言模型处理多种视频生成和编辑任务。",
+      "evidence_label": "Seedance 1.0 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2506.09113",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列有字节 Seed 视频生成研究，并署名 Seedance 1.0。",
+          "url": "https://www.lujiang.info/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=jIKjjSYAAAAJ"
+    },
+    {
+      "id": "PPL224",
+      "title": "Siyi Zhou",
+      "area": "multimodal-models",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/329/1118.html",
+      "keywords": [
+        "IndexTTS2",
+        "语音生成",
+        "时长控制"
+      ],
+      "summary": "《IndexTTS2》第一作者。报告探索在自回归语音合成中控制输出时长和情绪，同时保留说话人音色。",
+      "evidence_label": "IndexTTS2",
+      "evidence_url": "https://arxiv.org/abs/2506.21619",
+      "affiliations": {
+        "bilibili": {
+          "credit": "署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音模型。",
+          "url": "https://index-tts.github.io/index-tts2.github.io/"
+        }
+      }
+    },
+    {
+      "id": "PPL225",
+      "title": "季逸超 Yichao Ji",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://peakji.com/",
+      "keywords": [
+        "Manus",
+        "上下文工程",
+        "智能体"
+      ],
+      "summary": "Manus 联合创始团队成员。公开文章以真实系统为例，讨论上下文缓存命中、工具状态管理及将文件系统作为外部记忆。",
+      "evidence_label": "Context Engineering for AI Agents",
+      "evidence_url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "affiliations": {
+        "manus": {
+          "credit": "公开资料列为 Manus 母公司联合创始人、首席科学家，并在官方技术博客介绍智能体架构。",
+          "url": "https://www.thepaper.cn/newsDetail_forward_30352650"
+        }
+      },
+      "leadership": {
+        "credit": "公开报道列为 Manus 团队联合创始人、首席科学家，官网技术文介绍其智能体工程实践。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_30352650"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL226",
+      "title": "肖弘 Hong Xiao",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://qiming.hust.edu.cn/info/1417/3016.htm",
+      "keywords": [
+        "Manus",
+        "Monica",
+        "通用智能体"
+      ],
+      "summary": "Manus 创始团队成员，先推出 AI 助手 Monica，后推动能执行多步任务的通用智能体 Manus。",
+      "evidence_label": "Manus 智能体工程案例",
+      "evidence_url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "affiliations": {
+        "manus": {
+          "credit": "联合创立蝴蝶效应团队，旗下有 Monica 和 Manus。",
+          "url": "https://www.thepaper.cn/newsDetail_forward_30352650"
+        }
+      },
+      "leadership": {
+        "credit": "共同创立蝴蝶效应团队，推动 Monica 和 Manus 两项智能体产品。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_30352650"
+      },
+      "born_1990s": {
+        "year": 1992,
+        "url": "https://www.thepaper.cn/newsDetail_forward_30352650"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL227",
+      "title": "陈宇森 Yusen Chen",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://www.youtube.com/watch?v=fR6OD3TlpOw",
+      "keywords": [
+        "钉钉",
+        "千问办公",
+        "智能体"
+      ],
+      "summary": "2026 年公开报道介绍其出任钉钉及千问办公负责人，工作涉及办公智能体和企业软件中的 AI 应用。",
+      "evidence_label": "千问办公公开访谈",
+      "evidence_url": "https://app.myzaker.com/news/article.php?pk=6a7541a48e9f0921e24f045e",
+      "affiliations": {
+        "dingtalk": {
+          "credit": "2026 年云栖大会公开亮相时任千问办公 CEO。",
+          "url": "https://www.jiemian.com/article/15162915.html"
+        }
+      },
+      "leadership": {
+        "credit": "2026 年云栖大会公开身份为阿里集团副总裁、千问办公 CEO，此前曾任钉钉 CEO。",
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "born_1990s": {
+        "year": 1992,
+        "url": "https://www.jiemian.com/article/15162915.html"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL228",
+      "title": "Xavier Amatriain",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://amatria.in/",
+      "keywords": [
+        "Netflix",
+        "搜索",
+        "个性化推荐"
+      ],
+      "summary": "创立并领导 Netflix 的推荐、个性化与搜索算法团队。与同事公开介绍如何结合用户行为和内容信息来组织首页推荐。",
+      "evidence_label": "Netflix Recommendations: Beyond the 5 Stars",
+      "evidence_url": "https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5",
+      "affiliations": {
+        "netflix": {
+          "credit": "个人主页记录曾负责 Netflix 算法团队，之后在 LinkedIn 推动生成式 AI。",
+          "url": "https://amatria.in/"
+        },
+        "linkedin": {
+          "credit": "个人主页记录在 LinkedIn 负责生成式 AI 项目。",
+          "url": "https://amatria.in/"
+        },
+        "google": {
+          "credit": "个人主页记载在 Google 负责把核心 AI 技术应用到产品。",
+          "url": "https://amatria.in/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页记录创建并领导 Netflix 推荐、个性化和搜索算法团队，后来参与 LinkedIn 的生成式 AI 产品研发。",
+        "url": "https://amatria.in/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=YYUK51oAAAAJ"
+    },
+    {
+      "id": "PPL229",
+      "title": "Karén Simonyan",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://www.robots.ox.ac.uk/~karen/",
+      "keywords": [
+        "VGG",
+        "AlphaZero",
+        "Inflection AI"
+      ],
+      "summary": "《Very Deep Convolutional Networks》第一作者，系统比较了更深的卷积结构。后在 DeepMind 参与强化学习研究并共同创立 Inflection。",
+      "evidence_label": "VGG 论文",
+      "evidence_url": "https://arxiv.org/abs/1409.1556",
+      "affiliations": {
+        "inflection": {
+          "credit": "Inflection 联合创始人、首席科学家，2024 年转入微软 AI。",
+          "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+        },
+        "microsoft": {
+          "credit": "微软 2024 年官方公告列为 Microsoft AI 首席科学家。",
+          "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+        },
+        "google": {
+          "credit": "此前在 DeepMind 从事深度强化学习，参与 AlphaZero。",
+          "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+        }
+      },
+      "leadership": {
+        "credit": "共同创立 Inflection AI；微软 2024 年公告列为 Microsoft AI 首席科学家。",
+        "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=L7lMQkQAAAAJ"
+    },
+    {
+      "id": "PPL230",
+      "title": "Michael Truell",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://www.forbes.com/profile/michael-truell/",
+      "keywords": [
+        "Cursor",
+        "Composer",
+        "代码智能体"
+      ],
+      "summary": "共同创立 Anysphere，产品 Cursor 把代码生成和多步智能体引入编辑器。公司技术报告介绍 Composer 模型的强化学习训练与推理速度。",
+      "evidence_label": "Cursor Composer 技术报告",
+      "evidence_url": "https://cursor.com/blog/composer",
+      "affiliations": {
+        "cursor": {
+          "credit": "公开资料列为 Anysphere 联合创始人、CEO。",
+          "url": "https://www.forbes.com/profile/michael-truell/"
+        }
+      },
+      "leadership": {
+        "credit": "Anysphere 联合创始人、CEO，团队开发 Cursor 和 Composer。",
+        "url": "https://www.forbes.com/profile/michael-truell/"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL231",
+      "title": "Boris Cherny",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "developer",
+      "url": "https://github.com/bcherny",
+      "keywords": [
+        "Claude Code",
+        "代码智能体",
+        "开发工具"
+      ],
+      "summary": "Claude Code 创建者。Anthropic 的公开技术材料介绍为代码智能体配置项目规则、按任务使用工具及验证代码改动。",
+      "evidence_label": "Claude Code Best Practices",
+      "evidence_url": "https://www.anthropic.com/research/claude-code-best-practices",
+      "affiliations": {
+        "anthropic": {
+          "credit": "Anthropic 官方线上活动将其介绍为 Claude Code 的创建者。",
+          "url": "https://resources.anthropic.com/webinar/claude-code-live"
+        }
+      },
+      "leadership": {
+        "credit": "Anthropic 公开活动介绍为 Claude Code 创建者，负责代码智能体工程。",
+        "url": "https://resources.anthropic.com/webinar/claude-code-live"
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL232",
+      "title": "Nayeon Kim",
+      "area": "model-architecture",
+      "homepage_kind": "developer",
+      "url": "https://github.com/ny1031",
+      "keywords": [
+        "Kanana",
+        "韩英双语",
+        "语言模型"
+      ],
+      "summary": "署名 Kakao 的 Kanana 报告，模型在韩语和英语上开展数据配比、预训练和指令微调实验。",
+      "evidence_label": "Kanana 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2502.18934",
+      "affiliations": {
+        "kakao": {
+          "credit": "署名 Kakao Kanana 开源模型技术报告。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=gucouBYAAAAJ"
+    },
+    {
+      "id": "PPL233",
+      "title": "Aaron Levine",
+      "area": "model-architecture",
+      "homepage_kind": "professional",
+      "url": "https://www.linkedin.com/in/alevine0",
+      "keywords": [
+        "RakutenAI-7B",
+        "多语言模型",
+        "日语"
+      ],
+      "summary": "署名 RakutenAI-7B。报告讨论扩展日语词表和在日语语料上继续预训练，并公开模型评测结果。",
+      "evidence_label": "RakutenAI-7B",
+      "evidence_url": "https://arxiv.org/abs/2403.15484",
+      "affiliations": {
+        "rakuten": {
+          "credit": "署名 Rakuten Group 的 RakutenAI-7B 技术报告。",
+          "url": "https://ai.rakuten.com/large-language-model/"
+        }
+      }
+    },
+    {
+      "id": "PPL234",
+      "title": "彭志辉 Zhihui Peng",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/peng-zhihui",
+      "keywords": [
+        "智元机器人",
+        "具身智能",
+        "机器人系统"
+      ],
+      "summary": "智元机器人联合创始团队成员，长期公开机器人软硬件工程项目。智元的 AgiBot World 工作展示了面向机器人操作的规模化数据采集平台。",
+      "evidence_label": "AgiBot World Colosseo",
+      "evidence_url": "https://arxiv.org/abs/2503.06669",
+      "affiliations": {
+        "agibot": {
+          "credit": "公开人物报道介绍其在智元机器人参与创业和具身智能研发。",
+          "url": "https://news.china.com.cn/2026-05/04/content_118475904.shtml"
+        }
+      },
+      "leadership": {
+        "credit": "智元机器人联合创始团队成员，参与人形机器人和具身智能研发。",
+        "url": "https://news.china.com.cn/2026-05/04/content_118475904.shtml"
+      },
+      "born_1990s": {
+        "year": 1993,
+        "url": "https://news.china.com.cn/2026-05/04/content_118475904.shtml"
+      }
+    },
+    {
+      "id": "PPL235",
+      "title": "Xudong Lu",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://lucky-lance.github.io/",
+      "keywords": [
+        "BlueLM",
+        "端侧多模态",
+        "系统设计"
+      ],
+      "summary": "《BlueLM-V-3B》第一作者。把视觉语言模型与移动端运行时一起优化，以较小模型在设备上处理图像输入。",
+      "evidence_label": "BlueLM-V-3B",
+      "evidence_url": "https://arxiv.org/abs/2411.10640",
+      "affiliations": {
+        "vivo": {
+          "credit": "署名 vivo 与合作机构的 BlueLM-V-3B 研究，列为第一作者。",
+          "url": "https://github.com/vivo-ai-lab/BlueLM"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=G9jWIggAAAAJ"
+    },
+    {
+      "id": "PPL236",
+      "title": "王兴兴 Xingxing Wang",
+      "area": "multimodal-models",
+      "homepage_kind": "institution",
+      "url": "https://www.unitree.com/about",
+      "keywords": [
+        "宇树科技",
+        "机器人系统",
+        "具身智能"
+      ],
+      "summary": "创立宇树科技，推动四足和人形机器人研发。宇树开源的 Unitree RL Gym 提供在仿真中训练机器人控制策略的工具。",
+      "evidence_label": "Unitree RL Gym",
+      "evidence_url": "https://github.com/unitreerobotics/unitree_rl_gym",
+      "affiliations": {
+        "unitree": {
+          "credit": "宇树科技创始人，上市公告书披露其创立与管理经历。",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF"
+        }
+      },
+      "leadership": {
+        "credit": "宇树科技创始人，推动四足和人形机器人研发及产业化。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF"
+      },
+      "born_1990s": {
+        "year": 1990,
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF"
+      }
+    },
+    {
+      "id": "PPL237",
+      "title": "贾扬清 Yangqing Jia",
+      "area": "inference-systems",
+      "homepage_kind": "developer",
+      "url": "https://github.com/jiayq",
+      "keywords": [
+        "Caffe",
+        "推理服务",
+        "Lepton AI"
+      ],
+      "summary": "《Caffe》第一作者。Caffe 将深度网络组件与训练实现模块化。后共同创立 Lepton AI，推动 GPU 资源调度和模型推理服务。",
+      "evidence_label": "Caffe 论文",
+      "evidence_url": "https://arxiv.org/abs/1408.5093",
+      "affiliations": {
+        "lepton": {
+          "credit": "公开履历记录其共同创立 Lepton AI，从事云端模型部署和推理。",
+          "url": "https://daggerfs.com/"
+        }
+      },
+      "leadership": {
+        "credit": "从 Caffe 到模型部署与推理系统，参与创立 Lepton AI。",
+        "url": "https://daggerfs.com/"
+      }
+    },
+    {
+      "id": "PPL238",
+      "title": "胡渊鸣 Yuanming Hu",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://yuanming.taichi.graphics/",
+      "keywords": [
+        "Taichi",
+        "图形编程",
+        "可微仿真"
+      ],
+      "summary": "《Taichi》第一作者。论文提出面向稀疏计算的高性能编程语言，应用于图形学和物理仿真。",
+      "evidence_label": "Taichi 论文",
+      "evidence_url": "https://doi.org/10.1145/3355089.3356506",
+      "affiliations": {
+        "taichi": {
+          "credit": "清华校友访谈记载其研究 Taichi 及创办相关图形计算团队。",
+          "url": "https://iiis.tsinghua.edu.cn/info/1148/4451.htm"
+        }
+      },
+      "leadership": {
+        "credit": "发起 Taichi 图形语言项目，创建太极图形相关研发团队。",
+        "url": "https://iiis.tsinghua.edu.cn/info/1148/4451.htm"
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=MEHV_tIAAAAJ"
+    },
+    {
+      "id": "PPL239",
+      "title": "胡绳定 Shengding Hu",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://shengdinghu.github.io/profile/index.html",
+      "keywords": [
+        "MiniCPM",
+        "小模型预训练",
+        "持续学习"
+      ],
+      "summary": "《MiniCPM》第一作者，研究训练数据规模、超参数和训练策略如何影响小型语言模型。个人主页也列有在 DeepSeek 的持续学习研究。",
+      "evidence_label": "MiniCPM",
+      "evidence_url": "https://arxiv.org/abs/2404.06395",
+      "affiliations": {
+        "openbmb": {
+          "credit": "署名 OpenBMB 的 MiniCPM 研究。",
+          "url": "https://arxiv.org/abs/2404.06395"
+        },
+        "deepseek": {
+          "credit": "个人学术主页公开在 DeepSeek 做持续学习研究。",
+          "url": "https://shengdinghu.github.io/profile/index.html"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=ZfehPhAAAAAJ"
+    },
+    {
+      "id": "PPL240",
+      "title": "吴昊宁 Haoning Wu",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://wuhaoning.com/",
+      "keywords": [
+        "Kimi-VL",
+        "视频理解",
+        "视觉预训练"
+      ],
+      "summary": "在月之暗面的个人主页列出视觉语言模型研发，研究细粒度视觉感知、视频推理和长上下文处理。",
+      "evidence_label": "Kimi-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2504.07491",
+      "affiliations": {
+        "kimi": {
+          "credit": "个人主页列有 Kimi-VL 团队的多模态研发经历。",
+          "url": "https://wuhaoning.com/"
+        }
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL241",
+      "title": "郁博文 Bowen Yu",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://yubowen-ph.github.io/",
+      "keywords": [
+        "Qwen",
+        "语言模型预训练",
+        "开放权重"
+      ],
+      "summary": "个人主页列有通义千问团队的研究经历。参与 Qwen2.5 研发，报告介绍不同规模的基础模型、指令训练和应用评测。",
+      "evidence_label": "Qwen2.5 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2412.15115",
+      "affiliations": {
+        "qwen": {
+          "credit": "个人主页记录在阿里通义千问的研发工作。",
+          "url": "https://yubowen-ph.github.io/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=oHoEp34AAAAJ"
+    },
+    {
+      "id": "PPL242",
+      "title": "东昱晓 Yuxiao Dong",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://ericdongyx.github.io/",
+      "keywords": [
+        "GLM",
+        "预训练框架",
+        "语言与图学习"
+      ],
+      "summary": "署名 GLM 原始论文，研究怎样用自回归填空将语言理解和生成请求纳入同一种预训练目标。也从事图表示学习。",
+      "evidence_label": "GLM: General Language Model Pretraining",
+      "evidence_url": "https://aclanthology.org/2022.acl-long.26/",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 GLM 与后续清华、智谱相关模型研究。",
+          "url": "https://arxiv.org/abs/2602.15763"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=dZJy8_8AAAAJ"
+    },
+    {
+      "id": "PPL243",
+      "title": "Junxian He",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://jxhe.github.io/",
+      "keywords": [
+        "MiniMax-M1",
+        "长程推理",
+        "强化学习"
+      ],
+      "summary": "研究大模型的长程规划和推理，参与 MiniMax-M1 合作研究。技术报告探索在长推理链和工具任务上应用强化学习。",
+      "evidence_label": "MiniMax-M1 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2506.13585",
+      "affiliations": {
+        "minimax": {
+          "credit": "作为合作研究者署名 MiniMax-M1。",
+          "url": "https://arxiv.org/abs/2506.13585"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=BIFGeoUAAAAJ"
+    },
+    {
+      "id": "PPL244",
+      "title": "Loubna Ben Allal",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://loubnabnl.github.io/",
+      "keywords": [
+        "SmolLM2",
+        "训练数据",
+        "代码模型"
+      ],
+      "summary": "《SmolLM2》第一作者。研究如何为小参数语言模型选择高质量的预训练数据和训练配方，也参与开放代码模型开发。",
+      "evidence_label": "SmolLM2",
+      "evidence_url": "https://arxiv.org/abs/2502.02737",
+      "affiliations": {
+        "huggingface": {
+          "credit": "个人主页列有 Hugging Face 开放基础模型研究，署名 SmolLM2。",
+          "url": "https://loubnabnl.github.io/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=reU1i-sAAAAJ"
+    },
+    {
+      "id": "PPL245",
+      "title": "Zhe Gan",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://zhegan27.github.io/",
+      "keywords": [
+        "MM1",
+        "视觉语言预训练",
+        "多模态"
+      ],
+      "summary": "署名 Apple 的 MM1 多模态预训练研究。个人主页公开在 Apple Foundation Models 负责多模态研究与模型落地。",
+      "evidence_label": "MM1 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2403.09611",
+      "affiliations": {
+        "apple": {
+          "credit": "个人主页列为 Apple AI/ML 研究科学家，负责多模态研究。",
+          "url": "https://zhegan27.github.io/"
+        },
+        "microsoft": {
+          "credit": "个人主页记载早期在 Microsoft Azure AI 研究模型与多模态项目。",
+          "url": "https://zhegan27.github.io/"
+        }
+      },
+      "leadership": {
+        "credit": "个人主页公开在 Apple Foundation Models 带领多模态研究与产品研发工作。",
+        "url": "https://zhegan27.github.io/"
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=E64XWyMAAAAJ"
+    },
+    {
+      "id": "PPL246",
+      "title": "Yizhong Wang",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://yizhongw.github.io/",
+      "keywords": [
+        "Tülu",
+        "后训练",
+        "智能体"
+      ],
+      "summary": "研究可复现的语言模型后训练。参与 Tülu 开放指令微调、偏好优化及强化学习配方，并在字节 Seed 研究通用智能体。",
+      "evidence_label": "Tülu 3",
+      "evidence_url": "https://arxiv.org/abs/2411.15124",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页公开其在字节 Seed 的后训练与智能体研究。",
+          "url": "https://yizhongw.github.io/"
+        },
+        "allenai": {
+          "credit": "参与 Ai2 的 Tülu 开放后训练研究，署名 Tülu 3。",
+          "url": "https://arxiv.org/abs/2411.15124"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=y5zpqdAAAAAJ"
+    },
+    {
+      "id": "PPL247",
+      "title": "Chunting Zhou",
+      "area": "training-alignment",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/chunting-zhou/",
+      "keywords": [
+        "LIMA",
+        "对齐",
+        "指令数据"
+      ],
+      "summary": "《LIMA》第一作者。研究在预训练后使用少量高质量指令样本，模型能否获得有用的对话行为。",
+      "evidence_label": "LIMA: Less Is More for Alignment",
+      "evidence_url": "https://arxiv.org/abs/2305.11206",
+      "affiliations": {
+        "meta": {
+          "credit": "在 Meta 参与 LIMA 的指令对齐研究。",
+          "url": "https://arxiv.org/abs/2305.11206"
+        }
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL248",
+      "title": "Yixin Nie",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://easonnie.github.io/",
+      "keywords": [
+        "Llama",
+        "后训练",
+        "对抗评测"
+      ],
+      "summary": "参与 Llama 系列研究，并通过对抗式采集研究自然语言推断模型在难例上的泛化。",
+      "evidence_label": "Adversarial NLI",
+      "evidence_url": "https://arxiv.org/abs/1910.14599",
+      "affiliations": {
+        "meta": {
+          "credit": "个人主页公开在 Meta AI 的模型研究经历与代表工作。",
+          "url": "https://easonnie.github.io/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=g5QpITUAAAAJ"
+    },
+    {
+      "id": "PPL249",
+      "title": "John Yang",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://john-b-yang.github.io/",
+      "keywords": [
+        "SWE-agent",
+        "工具接口",
+        "代码修复"
+      ],
+      "summary": "《SWE-agent》共同第一作者。研究如何设计文件浏览、编辑和命令工具，让模型处理实际代码仓库中的缺陷。",
+      "evidence_label": "SWE-agent",
+      "evidence_url": "https://arxiv.org/abs/2405.15793",
+      "affiliations": {
+        "princeton": {
+          "credit": "以普林斯顿大学研究合作署名 SWE-agent。",
+          "url": "https://arxiv.org/abs/2405.15793"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=71G11ksAAAAJ"
+    },
+    {
+      "id": "PPL250",
+      "title": "Ofir Press",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://ofir.io/about/",
+      "keywords": [
+        "SWE-bench",
+        "代码评测",
+        "自我提问"
+      ],
+      "summary": "参与 SWE-bench 和 SWE-agent，研究怎样用真实软件仓库和问题单评估模型的补丁生成能力。",
+      "evidence_label": "SWE-bench",
+      "evidence_url": "https://arxiv.org/abs/2310.06770",
+      "affiliations": {
+        "princeton": {
+          "credit": "个人主页列有在普林斯顿参与 SWE-bench 的研究。",
+          "url": "https://ofir.io/about/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=LeHa8psAAAAJ"
+    },
+    {
+      "id": "PPL251",
+      "title": "Kilian Lieret",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://www.lieret.net/",
+      "keywords": [
+        "SWE-agent",
+        "工具编排",
+        "代码智能体"
+      ],
+      "summary": "参与 SWE-agent，并在个人项目页记录代码智能体工具和真实软件工程评测。",
+      "evidence_label": "SWE-agent",
+      "evidence_url": "https://arxiv.org/abs/2405.15793",
+      "affiliations": {
+        "princeton": {
+          "credit": "参与普林斯顿大学研究团队的 SWE-agent 项目。",
+          "url": "https://www.lieret.net/research/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=byA9yI0AAAAJ"
+    },
+    {
+      "id": "PPL252",
+      "title": "蔡天乐 Tianle Cai",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://ctlllll.github.io/",
+      "keywords": [
+        "Medusa",
+        "投机解码",
+        "加速推理"
+      ],
+      "summary": "《Medusa》共同第一作者。通过多个解码头提出后续 Token，再批量验证候选序列，以减少自回归推理的串行开销。",
+      "evidence_label": "Medusa",
+      "evidence_url": "https://arxiv.org/abs/2401.10774",
+      "affiliations": {
+        "princeton": {
+          "credit": "个人主页列有普林斯顿大学的高效推理研究，署名 Medusa。",
+          "url": "https://ctlllll.github.io/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=CvwLRSMAAAAJ"
+    },
+    {
+      "id": "PPL253",
+      "title": "Yutao Sun",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://sunyt32.github.io/",
+      "keywords": [
+        "RetNet",
+        "长上下文",
+        "序列建模"
+      ],
+      "summary": "《RetNet》第一作者，研究把训练时的并行计算与推理时的递归状态结合，用不同实现形式减少解码开销。",
+      "evidence_label": "Retentive Network",
+      "evidence_url": "https://arxiv.org/abs/2307.08621",
+      "affiliations": {
+        "microsoft": {
+          "credit": "个人主页记录在微软亚洲研究院的模型研究实习，署名 RetNet。",
+          "url": "https://sunyt32.github.io/"
+        }
+      },
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=apGDooYAAAAJ"
+    },
+    {
+      "id": "PPL254",
+      "title": "Haoran Wei",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://huggingface.co/HaoranWei",
+      "keywords": [
+        "DeepSeek-OCR",
+        "文档理解",
+        "光学压缩"
+      ],
+      "summary": "《DeepSeek-OCR》第一作者，研究把长文本渲染为图像后如何用更少的视觉 Token 编码，以比较压缩率与识别效果。",
+      "evidence_label": "DeepSeek-OCR",
+      "evidence_url": "https://arxiv.org/abs/2510.18234",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeek-OCR，与团队研究长文档的视觉编码。",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR"
+        }
+      },
+      "new_generation": true
+    },
+    {
+      "id": "PPL255",
+      "title": "Peitian Zhang",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/peitian-zhang/",
+      "keywords": [
+        "BGE",
+        "中文向量",
+        "信息检索"
+      ],
+      "summary": "参与智源 FlagEmbedding，署名 C-Pack，研究通用中文语义向量和可复现的检索基准。",
+      "evidence_label": "C-Pack / BGE",
+      "evidence_url": "https://arxiv.org/abs/2309.07597",
+      "affiliations": {
+        "baai": {
+          "credit": "公开论文列为 C-Pack 共同作者，FlagEmbedding 项目收录该工作。",
+          "url": "https://github.com/FlagOpen/FlagEmbedding"
+        }
+      },
+      "new_generation": true
     }
   ]
 }
