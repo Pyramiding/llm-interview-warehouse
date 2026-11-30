@@ -3,15 +3,16 @@ import {DEFAULT_STATE, PAGE_SIZE, readState, stateQuery, filterRecords, paginate
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const icon = name => '<svg class="icon" aria-hidden="true"><use href="#i-' + name + '"></use></svg>';
-const VIEW_NAMES = {interviews: '面经', questions: '题解与练习', resources: '参考资料', jobs: '招聘岗位', discussions: '话题', layoffs: '裁员动态'};
-const VIEW_HEADINGS = {interviews: '面经原帖', questions: '专题题解与练习', resources: '参考资料', jobs: '大模型与算法岗位', discussions: '算法圈话题', layoffs: '裁员动态'};
-const VIEW_UNITS = {interviews: '篇', questions: '道', resources: '份', jobs: '个', discussions: '条', layoffs: '条'};
-const VIEW_ICONS = {interviews: 'doc', questions: 'code', resources: 'layers', jobs: 'briefcase', discussions: 'chat', layoffs: 'list'};
-const SEPARATE_VIEWS = new Set(['jobs', 'discussions', 'layoffs']);
+const VIEW_NAMES = {interviews: '面经', questions: '题解与练习', resources: '参考资料', jobs: '招聘岗位', discussions: '话题', layoffs: '裁员动态', people: '人物'};
+const VIEW_HEADINGS = {interviews: '面经原帖', questions: '专题题解与练习', resources: '参考资料', jobs: '大模型与算法岗位', discussions: '算法圈话题', layoffs: '裁员动态', people: '人物目录'};
+const VIEW_UNITS = {interviews: '篇', questions: '道', resources: '份', jobs: '个', discussions: '条', layoffs: '条', people: '位'};
+const VIEW_ICONS = {interviews: 'doc', questions: 'code', resources: 'layers', jobs: 'briefcase', discussions: 'chat', layoffs: 'list', people: 'nodes'};
+const SEPARATE_VIEWS = new Set(['jobs', 'discussions', 'layoffs', 'people']);
 const COLLECTION_NAMES = {infra: 'LLM Infra', rag: 'RAG', agent: 'Agent', search: '搜广推', speech: '语音与客服'};
 const STORE_KEY = 'llm-interview-warehouse:saved:v1';
 const THEME_KEY = 'llm-interview-warehouse:theme';
 const version = $('meta[name="site-version"]').content;
+const baseTitle = document.title;
 let state = pageState();
 let catalog, questions, questionsPromise, renderRevision = 0, currentRecord;
 let toastTimer, searchTimer;
@@ -185,7 +186,7 @@ function renderCommand() {
   commandHits = matches.slice(0, 8);
   commandIndex = 0;
   $('#command-status').textContent = (terms.length ? '找到 ' + matches.length + ' 条资料' + (matches.length > 8 ? '，显示前8条' : '') : '最近收录 · 输入关键词搜索全部资料') + (commandQuestionsUnavailable && !questions ? '；题解暂未载入' : '');
-  $('#command-results').innerHTML = commandHits.length ? commandHits.map((record, index) => '<button role="option" tabindex="-1" id="command-hit-' + index + '" class="command-hit" aria-selected="' + (index === 0) + '" data-command-index="' + index + '" data-command-record="' + esc(record.id) + '"><span class="command-kind kind-' + record.kind + '">' + icon(VIEW_ICONS[record.kind]) + '</span><span class="command-hit-copy"><strong>' + esc(record.title) + '</strong><small>' + esc(record.id + ' · ' + VIEW_NAMES[record.kind] + ' · ' + (record.chapter || record.companies?.slice(0, 2).join(' / ') || record.platform)) + '</small></span>' + icon('chevron') + '</button>').join('') : '<p class="command-empty">没有找到匹配的资料，试试公司名、编号或技术词。</p>';
+  $('#command-results').innerHTML = commandHits.length ? commandHits.map((record, index) => '<button role="option" tabindex="-1" id="command-hit-' + index + '" class="command-hit" aria-selected="' + (index === 0) + '" data-command-index="' + index + '" data-command-record="' + esc(record.id) + '"><span class="command-kind kind-' + record.kind + '">' + icon(VIEW_ICONS[record.kind]) + '</span><span class="command-hit-copy"><strong>' + esc(record.title) + '</strong><small>' + esc(record.id + ' · ' + VIEW_NAMES[record.kind] + ' · ' + (record.area_label || record.chapter || record.companies?.slice(0, 2).join(' / ') || record.platform)) + '</small></span>' + icon('chevron') + '</button>').join('') : '<p class="command-empty">换个姓名、公司名或技术词再试。</p>';
   syncCommandSelection();
 }
 
@@ -216,6 +217,7 @@ function option(value, label) {
 }
 
 function fillFilters() {
+  if (state.view === 'people') return;
   const discussions = state.view === 'discussions';
   const layoffs = state.view === 'layoffs';
   const rows = state.view === 'questions' ? catalog.interviews : catalog[state.view];
@@ -275,6 +277,17 @@ function setupJobModule() {
     '<li>' + externalLink(channel.url, channel.name) + '<p>' + esc(channel.guide) + '</p></li>').join('');
 }
 
+function setupPeopleModule() {
+  const select = $('#people-area-filter');
+  if (!select) return;
+  const areas = Object.entries(catalog.people_areas ?? {});
+  const groups = Object.entries(catalog.people_section_labels ?? {});
+  select.innerHTML = option('', '全部方向') + groups.map(([section, label]) =>
+    '<optgroup label="' + esc(label) + '">' + option(section, '全部 · ' + label) +
+    areas.filter(([, area]) => area.section === section).map(([id, area]) => option(id, area.label)).join('') +
+    '</optgroup>').join('');
+}
+
 function filterLabel(key, value) {
   if (key === 'q') return '搜索：' + value;
   if (key === 'saved') return '我的收藏';
@@ -286,6 +299,7 @@ function filterLabel(key, value) {
   if (key === 'job_status') return catalog.job_status_labels?.[value] || value;
   if (key === 'discussion_category') return catalog.discussion_categories?.[value] || value;
   if (key === 'layoff_status') return catalog.layoff_status_labels?.[value] || value;
+  if (key === 'people_area') return catalog.people_areas?.[value]?.label || catalog.people_section_labels?.[value] || value;
   return value;
 }
 
@@ -293,10 +307,14 @@ function syncControls() {
   const jobs = state.view === 'jobs';
   const discussions = state.view === 'discussions';
   const layoffs = state.view === 'layoffs';
+  const people = state.view === 'people';
   const question = state.view === 'questions';
   const separate = SEPARATE_VIEWS.has(state.view);
   const dated = discussions || layoffs;
+  const ordered = question || people;
   fillFilters();
+  const title = people ? VIEW_HEADINGS.people + ' · ' + baseTitle : baseTitle;
+  if (document.title !== title) document.title = title;
   if ($('#library-title')) {
     $('#library-title').textContent = VIEW_HEADINGS[state.view];
     $('#library').dataset.view = state.view;
@@ -307,15 +325,17 @@ function syncControls() {
     tab.setAttribute('aria-selected', String(active));
     tab.tabIndex = active ? 0 : -1;
   }
-  $$('.source-filter').forEach(field => { field.hidden = question; });
+  $$('.source-filter').forEach(field => { field.hidden = question || people; });
   $$('.study-filter').forEach(field => { field.hidden = separate || (question && field.classList.contains('source-filter')); });
-  $('#company-filter').closest('.filter-field').hidden = question || discussions;
+  $('#company-filter').closest('.filter-field').hidden = question || discussions || people;
   for (const id of ['jobs-intro', 'job-filters']) if ($('#' + id)) $('#' + id).hidden = !jobs;
   for (const id of ['discussion-caption', 'discussion-filters']) if ($('#' + id)) $('#' + id).hidden = !discussions;
   for (const id of ['layoff-caption', 'layoff-filters']) if ($('#' + id)) $('#' + id).hidden = !layoffs;
+  for (const id of ['people-shortcuts', 'people-filters']) if ($('#' + id)) $('#' + id).hidden = !people;
   if ($('#discovery-rail')) $('#discovery-rail').hidden = separate;
   for (const link of $$('[data-library-view], .jobs-entry')) {
-    if (state.view === (link.dataset.libraryView || 'jobs')) link.setAttribute('aria-current', 'page');
+    const target = readState(link.search);
+    if (state.view === target.view && (!target.people_area || state.people_area === target.people_area)) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
   for (const field of $$('[data-filter]')) field.value = state[field.dataset.filter];
@@ -325,23 +345,26 @@ function syncControls() {
     chip.setAttribute('aria-pressed', String(active));
   }
   if ($('#search-input').value !== state.q) $('#search-input').value = state.q;
-  $('#search-input').placeholder = layoffs ? '搜公司、业务或地区' : jobs ? '搜公司、岗位或技能' : discussions ? '搜模型、工具或讨论内容' : question ? '搜题目或作答要点' : '搜公司、技术词或项目';
-  $('#sort-select').innerHTML = option('recent', layoffs ? '最新披露' : jobs ? '最近核验' : discussions ? '最新发帖' : question ? '专题顺序' : '最近收录') +
-    (question || dated ? '' : option('published', '发布时间')) + option('title', jobs ? '岗位名称' : '标题顺序');
-  if ((question || dated) && state.sort === 'published') state.sort = 'recent';
+  const searchLabel = $('label[for="search-input"]');
+  if (searchLabel) searchLabel.textContent = people ? '搜索人物' : '搜索资料';
+  $('#search-input').placeholder = people ? '搜姓名、研究方向或代表作' : layoffs ? '搜公司、业务或地区' : jobs ? '搜公司、岗位或技能' : discussions ? '搜模型、工具或讨论内容' : question ? '搜题目或作答要点' : '搜公司、技术词或项目';
+  $('#sort-select').innerHTML = option('recent', people ? '研究方向顺序' : layoffs ? '最新披露' : jobs ? '最近核验' : discussions ? '最新发帖' : question ? '专题顺序' : '最近收录') +
+    (ordered || dated ? '' : option('published', '发布时间')) + option('title', people ? '姓名顺序' : jobs ? '岗位名称' : '标题顺序');
+  if ((ordered || dated) && state.sort === 'published') state.sort = 'recent';
   $('#sort-select').value = state.sort;
   $('#saved-toggle').setAttribute('aria-pressed', String(state.saved));
   $('#saved-toggle').setAttribute('aria-label', '只看我的收藏，共' + saved.size + '项');
   $('#saved-count').textContent = saved.size;
   for (const chip of $$('#company-quick [data-company]')) chip.setAttribute('aria-pressed', String(state.view === 'interviews' && state.company === chip.dataset.company));
-  $('.sidebar-note-title').textContent = layoffs ? '怎么看人数' : jobs ? '关于投递状态' : discussions ? '原帖与评论' : question ? '按知识点复习' : '读面经，也看上下文';
-  $('.sidebar-note p').textContent = layoffs ? '人数按来源的业务、地区和时间口径记录。暂无收录的公司仍保留在筛选清单里。' : jobs ? '状态以条目所列核验日期为准。招聘方可随时关闭或调整岗位。' : discussions ? '原帖保留作者和上下文。部分平台在 App 里才能查看完整内容或评论。' : question ? '题解按公开论文与文档编写，参考链接随题保留。具体企业问了什么，可以回面经原帖查看。' : '公司、岗位和过程沿用原作者描述。日期疑问、付费截断等情况见条目备注。';
+  $('.sidebar-note-title').textContent = people ? '主页类型' : layoffs ? '怎么看人数' : jobs ? '关于投递状态' : discussions ? '原帖与评论' : question ? '按知识点复习' : '读面经，也看上下文';
+  $('.sidebar-note p').textContent = people ? '卡片上的链接标明个人主页、机构人物页、历史档案或学术作者页。详情里可以打开代表作。' : layoffs ? '人数按来源的业务、地区和时间口径记录。暂无收录的公司仍保留在筛选清单里。' : jobs ? '状态以条目所列核验日期为准。招聘方可随时关闭或调整岗位。' : discussions ? '原帖保留作者和上下文。部分平台在 App 里才能查看完整内容或评论。' : question ? '题解按公开论文与文档编写，参考链接随题保留。具体企业问了什么，可以回面经原帖查看。' : '公司、岗位和过程沿用原作者描述。日期疑问、付费截断等情况见条目备注。';
   if ($('.sidebar-note a')) {
-    $('.sidebar-note a').href = catalog.repo_url + (layoffs ? '/blob/main/docs/layoffs.md' : jobs ? '/blob/main/docs/recruiting/README.md' : discussions ? '/blob/main/docs/discussions.md' : '/blob/main/docs/methodology.md');
-    $('.sidebar-note a span')?.replaceChildren(layoffs ? '在 GitHub 读时间线' : discussions ? '在 GitHub 读话题' : '来源说明');
+    $('.sidebar-note a').href = catalog.repo_url + (people ? '/blob/main/docs/people.md' : layoffs ? '/blob/main/docs/layoffs.md' : jobs ? '/blob/main/docs/recruiting/README.md' : discussions ? '/blob/main/docs/discussions.md' : '/blob/main/docs/methodology.md');
+    $('.sidebar-note a span')?.replaceChildren(people ? '在 GitHub 读目录' : layoffs ? '在 GitHub 读时间线' : discussions ? '在 GitHub 读话题' : '来源说明');
   }
   if ($('.contribute-link')) $('.contribute-link').hidden = separate;
   const filterKeys = jobs ? ['q', 'direction', 'company', 'city', 'job_type', 'job_status', 'platform', 'saved'] :
+    people ? ['q', 'people_area', 'saved'] :
     layoffs ? ['q', 'company', 'layoff_status', 'platform', 'saved'] :
     discussions ? ['q', 'discussion_category', 'platform', 'saved'] : question ? ['q', 'collection', 'topic', 'saved'] : ['q', 'collection', 'company', 'topic', 'specialty', 'domain', 'year', 'platform', 'saved'];
   const active = filterKeys.filter(key => state[key]);
@@ -454,10 +477,27 @@ function layoffCard(record) {
   </article>`;
 }
 
+function personCard(person) {
+  const tone = person.people_section === 'llm' ? 'violet' : 'cyan';
+  return `<article class="record-card person-card" data-tone="${tone}" data-record="${esc(person.id)}">
+    <div class="record-eyebrow"><span class="record-company">${esc(person.area_label)}</span>${bookmarkButton(person)}</div>
+    <h3><button class="record-title" data-open="${esc(person.id)}">${esc(person.title)}</button></h3>
+    <p class="record-excerpt">${esc(person.summary)}</p>
+    <div class="record-bottom">
+      <div class="record-tags">${person.keywords.map(word => '<span class="record-tag">' + esc(word) + '</span>').join('')}</div>
+      <div class="record-actions">
+        ${externalLink(person.url, person.homepage_label, 'read-source', person.title)}
+        <button type="button" class="read-detail" data-open="${esc(person.id)}">代表作<span class="sr-only">：${esc(person.title)}</span>${icon('chevron')}</button>
+      </div>
+    </div>
+  </article>`;
+}
+
 function card(record) {
   if (record.kind === 'jobs') return jobCard(record);
   if (record.kind === 'discussions') return discussionCard(record);
   if (record.kind === 'layoffs') return layoffCard(record);
+  if (record.kind === 'people') return personCard(record);
   const question = state.view === 'questions';
   const company = record.companies?.length ? record.companies.slice(0, 2).join(' / ') + (record.companies.length > 2 ? ' 等' : '') : (record.company_keys?.[0] || '通用资料');
   const tags = question ? [record.chapter, record.difficulty] : (record.topic_names.length ? record.topic_names.slice(0, 2) : [record.source_label]);
@@ -607,9 +647,10 @@ function showRecord(record) {
   const jobs = record.kind === 'jobs';
   const discussions = record.kind === 'discussions';
   const layoffs = record.kind === 'layoffs';
-  $('#detail-kicker').textContent = question ? '专题题解 / ' + record.chapter : VIEW_NAMES[record.kind] + ' / ' + record.platform;
+  const people = record.kind === 'people';
+  $('#detail-kicker').textContent = question ? '专题题解 / ' + record.chapter : VIEW_NAMES[record.kind] + ' / ' + (record.area_label || record.platform);
   let content = '<span class="detail-id">' + esc(record.id) + '</span><h2 id="detail-title" tabindex="-1">' + esc(record.title) + '</h2>';
-  const sourceLabel = jobs ? (record.verification === 'reprint' ? '查看公开转载' : '查看招聘原页') :
+  const sourceLabel = people ? record.homepage_label : jobs ? (record.verification === 'reprint' ? '查看公开转载' : '查看招聘原页') :
     layoffs ? '查看原始来源' : question ? '在GitHub读本专题' : record.kind === 'resources' ? '打开资料' : '阅读原帖';
   content += '<div class="detail-links">' + externalLink(record.url, sourceLabel, 'primary-button');
   if (record.evidence_url) content += externalLink(record.evidence_url, record.evidence_label || (jobs ? '查看公开摘要' : '其他阅读入口'), 'secondary-button');
@@ -618,6 +659,8 @@ function showRecord(record) {
   else if (jobs) content += jobDetails(record);
   else if (discussions) content += discussionDetails(record);
   else if (layoffs) content += layoffDetails(record);
+  else if (people) content += section('研究简介', '<p>' + esc(record.summary) + '</p>') +
+    section('关键词', '<p>' + esc(record.keywords.join(' · ')) + '</p>');
   else {
     content += '<dl class="detail-metadata">' + metadataRow('公司', record.companies?.length ? record.companies : '未明确') + metadataRow('岗位 / 内容', record.role) + metadataRow('面试时间', record.event_date) + metadataRow(record.published_at ? '发布时间' : '页面日期', displayTime(record.published_at || record.published)) + metadataRow('编辑时间', record.updated_at !== record.published_at ? displayTime(record.updated_at) : '') + metadataRow('查阅日期', record.accessed) + metadataRow('作者', record.author) + metadataRow('阅读情况', record.access_label) + metadataRow('资料类型', record.source_label) + '</dl>';
     content += section('主要内容', record.summary ? '<p>' + esc(record.summary) + '</p>' : '');
@@ -722,7 +765,8 @@ function bindEvents() {
   for (const link of $$('[data-library-view], .jobs-entry')) link.addEventListener('click', event => {
     if (!catalog || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    navigate({...DEFAULT_STATE, view: link.dataset.libraryView || 'jobs'});
+    const target = readState(link.search);
+    navigate(link.closest('#people-shortcuts') ? {people_area: target.people_area} : target);
     $('#library').scrollIntoView({block: 'start'});
   });
   for (const tab of $$('.library-tab')) tab.addEventListener('click', () => {
@@ -827,7 +871,9 @@ async function initialize() {
     catalog.jobs = prepare(catalog.jobs ?? []);
     catalog.discussions = prepare(catalog.discussions ?? []);
     catalog.layoffs = prepare(catalog.layoffs ?? []);
+    catalog.people = prepare(catalog.people ?? []);
     setupJobModule();
+    setupPeopleModule();
     renderDiscoveries();
     const commandOpen = $('#command-open');
     if (commandOpen) commandOpen.disabled = false;

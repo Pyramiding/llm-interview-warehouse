@@ -192,7 +192,15 @@ select:hover { border-color: var(--blue); }option,optgroup { background: var(--s
 .library-heading[data-view="jobs"] { --heading-accent: var(--amber); }
 .library-heading[data-view="questions"] { --heading-accent: var(--violet); }
 .library-heading[data-view="resources"] { --heading-accent: var(--blue); }
+.library-heading[data-view="people"] { --heading-accent: var(--violet); }
 .library-heading h2 { border-inline-start: .2rem solid var(--heading-accent); padding-inline-start: .65rem; font-size: clamp(1.4rem, 1.18rem + .75vw, 1.9rem); }
+.people-shortcuts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .65rem; }
+.people-shortcuts .topic-link { display: inline-flex; align-items: center; }
+.people-shortcuts [aria-current="page"] { color: var(--fg); border-color: var(--violet); }
+@media (pointer: coarse) {
+  .people-shortcuts .topic-link, #people-area-filter { min-block-size: 3rem; }
+  #people-area-filter { font-size: 1rem; }
+}
 .discovery-rail { display: flex; align-items: center; gap: 12px; margin: 10px 0 13px; min-width: 0; }.rail-switch { display: flex; gap: 2px; flex: none; padding: 3px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }.rail-switch button { padding: 3px 7px; color: var(--subtle); background: none; font-size: 10px; border-radius: 4px; }.rail-switch button[aria-pressed="true"] { color: var(--fg); background: var(--surface-raised); }
 .company-quick { display: flex; gap: 7px; min-width: 0; overflow-x: auto; scrollbar-width: thin; padding: 3px 1px; }.company-chip { display: inline-flex; align-items: center; gap: 7px; flex: none; font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; background: var(--panel); }.company-chip span { font: 10px ui-monospace, monospace; color: var(--subtle); }.company-chip:hover, .company-chip[aria-pressed="true"] { border-color: var(--blue); color: var(--blue); background: color-mix(in srgb, var(--blue) 9%, var(--panel)); }
 .result-tools { display: flex; align-items: center; gap: 13px; }.layout-switch { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 6px; }.layout-switch button { display: flex; align-items: center; justify-content: center; width: 27px; height: 25px; background: none; color: var(--subtle); border-radius: 4px; }.layout-switch button[aria-pressed="true"] { background: var(--surface-raised); color: var(--blue); }.layout-switch .icon { width: 13px; height: 13px; }

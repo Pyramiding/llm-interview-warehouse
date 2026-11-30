@@ -1,0 +1,1787 @@
+{
+  "areas": {
+    "model-architecture": {
+      "section": "llm",
+      "label": "架构与预训练"
+    },
+    "training-alignment": {
+      "section": "llm",
+      "label": "指令微调、对齐与推理"
+    },
+    "retrieval-agents-evaluation": {
+      "section": "llm",
+      "label": "RAG、智能体与评测"
+    },
+    "inference-systems": {
+      "section": "llm",
+      "label": "推理系统与模型工程"
+    },
+    "multimodal-models": {
+      "section": "llm",
+      "label": "多模态与具身模型"
+    },
+    "chinese-models": {
+      "section": "llm",
+      "label": "中文模型与国内研发"
+    },
+    "theory-and-algorithms": {
+      "section": "foundations",
+      "label": "计算理论与算法"
+    },
+    "systems-and-programming": {
+      "section": "foundations",
+      "label": "系统、编程语言与体系结构"
+    },
+    "ai-foundations": {
+      "section": "foundations",
+      "label": "人工智能、知识表示与因果"
+    },
+    "classic-machine-learning": {
+      "section": "foundations",
+      "label": "机器学习、深度学习与强化学习"
+    },
+    "language-vision-robotics": {
+      "section": "foundations",
+      "label": "语言、视觉与机器人"
+    }
+  },
+  "people": [
+    {
+      "id": "PPL001",
+      "title": "Ashish Vaswani",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/26/9012.html",
+      "keywords": [
+        "Transformer",
+        "注意力机制",
+        "机器翻译"
+      ],
+      "summary": "《Attention Is All You Need》的八位共同作者之一。与团队设计并实现 Transformer，以自注意力替代序列建模中的循环结构。",
+      "evidence_label": "Attention Is All You Need",
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "id": "PPL002",
+      "title": "Noam Shazeer",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://www.noamshazeer.com/",
+      "keywords": [
+        "Transformer",
+        "MoE",
+        "稀疏计算"
+      ],
+      "summary": "Transformer 共同作者。率先与合作者系统研究可训练的稀疏 MoE 层，每个样本只激活部分专家，在控制计算量的同时扩大模型容量。",
+      "evidence_label": "稀疏门控 MoE 论文",
+      "evidence_url": "https://arxiv.org/abs/1701.06538"
+    },
+    {
+      "id": "PPL003",
+      "title": "Niki Parmar",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/202/2051.html",
+      "keywords": [
+        "Transformer",
+        "Image Transformer",
+        "生成建模"
+      ],
+      "summary": "Transformer 共同作者，参与模型变体的实现和评估。随后与合作者提出 Image Transformer，将局部自注意力用于自回归图像生成。",
+      "evidence_label": "Image Transformer",
+      "evidence_url": "https://proceedings.mlr.press/v80/parmar18a.html"
+    },
+    {
+      "id": "PPL004",
+      "title": "Jakob Uszkoreit",
+      "area": "model-architecture",
+      "homepage_kind": "archive",
+      "url": "https://research.google.com/intl/en/pubs/author37567.html",
+      "keywords": [
+        "Transformer",
+        "自注意力",
+        "序列建模"
+      ],
+      "summary": "Transformer 共同作者。在早期团队中探索用自注意力建立序列模型，这条思路最初通过机器翻译实验得到验证。",
+      "evidence_label": "Attention Is All You Need",
+      "evidence_url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "PPL005",
+      "title": "Llion Jones",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://sakana.ai/company-info/",
+      "keywords": [
+        "Transformer",
+        "序列建模",
+        "Sakana AI"
+      ],
+      "summary": "Transformer 共同作者之一，参与早期模型的实验和实现。后来共同创立 Sakana AI，继续从事模型研究。",
+      "evidence_label": "Attention Is All You Need",
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "id": "PPL006",
+      "title": "Aidan N. Gomez",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://gom.ai/",
+      "keywords": [
+        "Transformer",
+        "Cohere",
+        "语言模型"
+      ],
+      "summary": "Transformer 共同作者之一，参与早期模型和代码。后来共同创立 Cohere，推动大模型用于企业检索与生成场景。",
+      "evidence_label": "Attention Is All You Need",
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
+      "aliases": [
+        "Aidan Gomez"
+      ]
+    },
+    {
+      "id": "PPL007",
+      "title": "Łukasz Kaiser",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/39/1762.html",
+      "keywords": [
+        "Transformer",
+        "Reformer",
+        "长序列"
+      ],
+      "summary": "Transformer 共同作者之一。后来参与提出 Reformer，探索用局部敏感哈希注意力与可逆层降低长序列建模开销。",
+      "evidence_label": "Reformer",
+      "evidence_url": "https://arxiv.org/abs/2001.04451",
+      "aliases": [
+        "Lukasz Kaiser"
+      ]
+    },
+    {
+      "id": "PPL008",
+      "title": "Illia Polosukhin",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://ilblackdragon.com/",
+      "keywords": [
+        "Transformer",
+        "自注意力",
+        "NEAR"
+      ],
+      "summary": "Transformer 共同作者之一，参与早期模型实现和实验。后来共同创立 NEAR。",
+      "evidence_label": "Attention Is All You Need",
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
+      "aliases": [
+        "Ilia Polosukhin"
+      ]
+    },
+    {
+      "id": "PPL009",
+      "title": "Ilya Sutskever",
+      "area": "model-architecture",
+      "homepage_kind": "archive",
+      "url": "https://www.cs.toronto.edu/~ilya/",
+      "keywords": [
+        "Seq2Seq",
+        "GPT",
+        "深度学习"
+      ],
+      "summary": "与合作者提出用编码器与解码器把一个序列映射到另一个序列。后来参与 GPT-2 等大规模语言模型工作。",
+      "evidence_label": "Sequence to Sequence Learning with Neural Networks",
+      "evidence_url": "https://arxiv.org/abs/1409.3215",
+      "aliases": [
+        "伊利亚·苏茨克维"
+      ]
+    },
+    {
+      "id": "PPL010",
+      "title": "Alec Radford",
+      "area": "model-architecture",
+      "homepage_kind": "developer",
+      "url": "https://github.com/Newmu",
+      "keywords": [
+        "GPT",
+        "CLIP",
+        "Whisper"
+      ],
+      "summary": "GPT 和 GPT-2 的第一作者。其公开作品还包括 CLIP 和 Whisper，分别把网络规模的监督信号用于图文表示和语音识别。",
+      "evidence_label": "GPT-2 项目",
+      "evidence_url": "https://github.com/openai/gpt-2"
+    },
+    {
+      "id": "PPL011",
+      "title": "Jacob Devlin",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/116/0575.html",
+      "keywords": [
+        "BERT",
+        "掩码语言模型",
+        "预训练"
+      ],
+      "summary": "BERT 的第一作者。论文通过掩码语言建模训练双向 Transformer 编码器，并用微调把同一底座迁移到问答和文本分类。",
+      "evidence_label": "BERT 论文",
+      "evidence_url": "https://aclanthology.org/N19-1423/"
+    },
+    {
+      "id": "PPL012",
+      "title": "Colin Raffel",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://colinraffel.com/",
+      "keywords": [
+        "T5",
+        "迁移学习",
+        "文本到文本"
+      ],
+      "summary": "T5 论文第一作者。该工作把多类 NLP 任务统一成文本到文本，系统比较预训练目标、数据和迁移设置。",
+      "evidence_label": "T5 论文",
+      "evidence_url": "https://jmlr.org/papers/v21/20-074.html"
+    },
+    {
+      "id": "PPL013",
+      "title": "Tom B. Brown",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://www.anthropic.com/company/leadership",
+      "keywords": [
+        "GPT-3",
+        "上下文学习",
+        "少样本学习"
+      ],
+      "summary": "GPT-3 论文第一作者，曾负责该模型的工程工作。论文研究如何在无需更新模型参数的情况下用提示和少量示例完成新任务。",
+      "evidence_label": "GPT-3 论文",
+      "evidence_url": "https://arxiv.org/abs/2005.14165",
+      "aliases": [
+        "Tom Brown"
+      ]
+    },
+    {
+      "id": "PPL014",
+      "title": "Jared Kaplan",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://physics-astronomy.jhu.edu/directory/jared-kaplan/",
+      "keywords": [
+        "Scaling Laws",
+        "训练预算",
+        "预训练"
+      ],
+      "summary": "与合作者实证研究了语言模型损失随模型规模、数据量和训练计算量变化的规律。",
+      "evidence_label": "Scaling Laws for Neural Language Models",
+      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/"
+    },
+    {
+      "id": "PPL015",
+      "title": "Jordan Hoffmann",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://jhoffmann.org/",
+      "keywords": [
+        "Chinchilla",
+        "算力最优",
+        "数据配比"
+      ],
+      "summary": "Chinchilla 研究的第一作者。与团队比较固定训练算力下参数规模和训练数据量的分配，展示许多大型模型训练数据不足。",
+      "evidence_label": "Chinchilla 原始研究",
+      "evidence_url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training/"
+    },
+    {
+      "id": "PPL016",
+      "title": "Arthur Mensch",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://mistral.ai/about/",
+      "keywords": [
+        "Chinchilla",
+        "Mistral",
+        "开放权重"
+      ],
+      "summary": "参与 Chinchilla 的算力最优训练研究。后来共同创立 Mistral AI，参与推出 Mistral 系列开放权重模型。",
+      "evidence_label": "Mistral 7B 论文",
+      "evidence_url": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "id": "PPL017",
+      "title": "Hugo Touvron",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://ai.meta.com/people/810001457639122/hugo-touvron/",
+      "keywords": [
+        "LLaMA",
+        "Llama 2",
+        "开放权重"
+      ],
+      "summary": "LLaMA 与 Llama 2 论文的第一作者。LLaMA 研究比较不同模型规模，并验证在较多训练数据上训练较小模型的效果。",
+      "evidence_label": "LLaMA 论文",
+      "evidence_url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "id": "PPL018",
+      "title": "Aakanksha Chowdhery",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://achowdhery.github.io/achowdhery-website/",
+      "keywords": [
+        "PaLM",
+        "Pathways",
+        "大规模预训练"
+      ],
+      "summary": "PaLM 论文第一作者。团队使用 Pathways 训练大规模稠密模型，并系统评估其在语言、推理和代码任务上的表现。",
+      "evidence_label": "PaLM 论文",
+      "evidence_url": "https://www.jmlr.org/papers/v24/22-1144.html"
+    },
+    {
+      "id": "PPL019",
+      "title": "William Fedus",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/207/8423.html",
+      "keywords": [
+        "Switch Transformer",
+        "MoE",
+        "模型并行"
+      ],
+      "summary": "Switch Transformer 第一作者。该工作以单专家路由简化稀疏 MoE 的通信和实现，研究如何把模型扩展到万亿参数规模。",
+      "evidence_label": "Switch Transformer 论文",
+      "evidence_url": "https://www.jmlr.org/papers/v23/21-0998.html"
+    },
+    {
+      "id": "PPL020",
+      "title": "Dario Amodei",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://darioamodei.com/",
+      "keywords": [
+        "Scaling Laws",
+        "Claude",
+        "AI 安全"
+      ],
+      "summary": "Anthropic 共同创始人。参与早期语言模型 Scaling Laws 研究，也与合作者研究模型在训练中的风险与人类反馈。",
+      "evidence_label": "Scaling Laws for Neural Language Models",
+      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/"
+    },
+    {
+      "id": "PPL021",
+      "title": "Amanda Askell",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://askell.io/",
+      "keywords": [
+        "后训练",
+        "模型行为",
+        "AI 对齐"
+      ],
+      "summary": "研究怎样通过微调塑造助手的行为，并将有帮助、诚实和无害等目标转成可训练、可评估的要求。",
+      "evidence_label": "A General Language Assistant as a Laboratory for Alignment",
+      "evidence_url": "https://arxiv.org/abs/2112.00861"
+    },
+    {
+      "id": "PPL022",
+      "title": "Chris Olah",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://colah.github.io/",
+      "keywords": [
+        "机制可解释性",
+        "Transformer Circuits",
+        "特征"
+      ],
+      "summary": "与合作者用电路分析的方法研究神经网络。Transformer Circuits 系列尝试把注意力头、特征与模型行为联系起来。",
+      "evidence_label": "A Mathematical Framework for Transformer Circuits",
+      "evidence_url": "https://transformer-circuits.pub/2021/framework/index.html"
+    },
+    {
+      "id": "PPL023",
+      "title": "John Schulman",
+      "area": "training-alignment",
+      "homepage_kind": "institution",
+      "url": "https://cdss.berkeley.edu/news/chatgpt-architect-berkeley-alum-john-schulman-his-journey-ai",
+      "keywords": [
+        "PPO",
+        "强化学习",
+        "RLHF"
+      ],
+      "summary": "PPO 论文第一作者。PPO 的裁剪目标限制策略更新幅度，后来被一些早期的语言模型 RLHF 方案采用。",
+      "evidence_label": "Proximal Policy Optimization Algorithms",
+      "evidence_url": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "PPL024",
+      "title": "Jan Leike",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://jan.leike.name/",
+      "keywords": [
+        "人类反馈",
+        "可扩展监督",
+        "AI 对齐"
+      ],
+      "summary": "参与 InstructGPT 和早期人类反馈强化学习研究。后续工作关注当模型能力超过监督者时，怎样获得仍然可靠的反馈。",
+      "evidence_label": "Deep Reinforcement Learning from Human Preferences",
+      "evidence_url": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "PPL025",
+      "title": "Paul Christiano",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://paulfchristiano.com/",
+      "keywords": [
+        "偏好学习",
+        "奖励模型",
+        "RLHF"
+      ],
+      "summary": "与合作者研究从人类对轨迹片段的比较中学习奖励模型，再用奖励训练策略。这为后来的语言模型偏好学习提供了方法。",
+      "evidence_label": "Learning from Human Preferences",
+      "evidence_url": "https://openai.com/index/learning-from-human-preferences/"
+    },
+    {
+      "id": "PPL026",
+      "title": "Rafael Rafailov",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://rmrafailov.github.io/",
+      "keywords": [
+        "DPO",
+        "偏好优化",
+        "强化学习"
+      ],
+      "summary": "与合作者提出 DPO，将成对偏好直接写成策略优化损失，省去单独拟合奖励模型和在线策略优化的步骤。",
+      "evidence_label": "Direct Preference Optimization",
+      "evidence_url": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "PPL027",
+      "title": "Jason Wei",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://www.jasonwei.net/",
+      "keywords": [
+        "Chain-of-Thought",
+        "CoT",
+        "指令微调"
+      ],
+      "summary": "与合作者研究通过逐步推理示例提示模型，也参与 FLAN 指令微调工作，比较模型在未见任务上的零样本表现。",
+      "evidence_label": "Chain-of-Thought Prompting",
+      "evidence_url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "PPL028",
+      "title": "Hyung Won Chung",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://hwchung2.github.io/",
+      "keywords": [
+        "指令微调",
+        "FLAN",
+        "推理"
+      ],
+      "summary": "《Scaling Instruction-Finetuned Language Models》的第一作者。工作系统比较指令微调在模型尺寸、任务规模和推理示例变化下的效果。",
+      "evidence_label": "Scaling Instruction-Finetuned Language Models",
+      "evidence_url": "https://jmlr.org/papers/v25/23-0870.html"
+    },
+    {
+      "id": "PPL108",
+      "title": "Long Ouyang",
+      "area": "training-alignment",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/173/9522.html",
+      "keywords": [
+        "InstructGPT",
+        "指令微调",
+        "RLHF"
+      ],
+      "summary": "InstructGPT 论文第一作者。团队用人类示范微调语言模型，再根据人类偏好训练奖励模型并优化策略，研究如何让模型更好地遵循指令。",
+      "evidence_label": "InstructGPT 论文",
+      "evidence_url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "PPL109",
+      "title": "Edward J. Hu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://edwardjhu.com/",
+      "keywords": [
+        "LoRA",
+        "低秩适配",
+        "参数高效微调"
+      ],
+      "summary": "LoRA 的第一作者，与合作者提出冻结预训练权重、只训练低秩增量的适配方法。也参与 μP 参数化研究，探索怎样在不同宽度的网络间迁移训练设置。",
+      "evidence_label": "LoRA 官方代码",
+      "evidence_url": "https://github.com/microsoft/LoRA",
+      "aliases": [
+        "Edward Hu"
+      ]
+    },
+    {
+      "id": "PPL029",
+      "title": "Patrick Lewis",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/patrick-lewis/",
+      "keywords": [
+        "RAG",
+        "检索增强",
+        "知识密集型 NLP"
+      ],
+      "summary": "RAG 论文第一作者。该工作把外部文档检索与序列生成结合，让模型回答知识型问题时能够使用可更新的文档索引。",
+      "evidence_label": "RAG 论文",
+      "evidence_url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "PPL030",
+      "title": "Douwe Kiela",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://douwekiela.github.io/",
+      "keywords": [
+        "RAG",
+        "数据与评测",
+        "检索增强"
+      ],
+      "summary": "参与提出 RAG，也研究如何用 Dynabench 等流程迭代构建评测数据，减少固定基准被模型逐渐过拟合的问题。",
+      "evidence_label": "Dynabench 论文",
+      "evidence_url": "https://aclanthology.org/2021.naacl-main.324/"
+    },
+    {
+      "id": "PPL031",
+      "title": "Omar Khattab",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://omarkhattab.com/",
+      "keywords": [
+        "ColBERT",
+        "DSPy",
+        "神经检索"
+      ],
+      "summary": "提出 ColBERT 的迟交互检索方法，并参与开发 DSPy，用可组合的模块和优化器搭建、调优语言模型程序。",
+      "evidence_label": "DSPy 论文",
+      "evidence_url": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+      "id": "PPL032",
+      "title": "姚顺雨 Shunyu Yao",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://ysymyth.github.io/",
+      "keywords": [
+        "ReAct",
+        "Tree of Thoughts",
+        "Agent"
+      ],
+      "summary": "ReAct 和 Tree of Thoughts 论文第一作者。前者交替生成推理与行动，后者让模型对多个中间思路进行搜索和评估。",
+      "evidence_label": "ReAct 项目",
+      "evidence_url": "https://react-lm.github.io/"
+    },
+    {
+      "id": "PPL033",
+      "title": "Jim Fan",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://jimfan.me/",
+      "keywords": [
+        "Voyager",
+        "MineDojo",
+        "具身智能体"
+      ],
+      "summary": "参与 Voyager 与 MineDojo。在 Minecraft 中研究智能体如何用代码执行动作、保存可复用技能并持续探索。",
+      "evidence_label": "Voyager 项目",
+      "evidence_url": "https://voyager.minedojo.org/",
+      "aliases": [
+        "Linxi Fan"
+      ]
+    },
+    {
+      "id": "PPL034",
+      "title": "Percy Liang",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://cs.stanford.edu/~pliang/",
+      "keywords": [
+        "HELM",
+        "基础模型",
+        "评测"
+      ],
+      "summary": "参与发起 Stanford CRFM 的 HELM，将场景、评测指标、提示和模型输出组织在可对照的评测框架里。",
+      "evidence_label": "HELM",
+      "evidence_url": "https://crfm.stanford.edu/helm/"
+    },
+    {
+      "id": "PPL035",
+      "title": "Tatsunori B. Hashimoto",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://thashim.github.io/",
+      "keywords": [
+        "HELM",
+        "统计学习",
+        "对齐评测"
+      ],
+      "summary": "与合作者研究基础模型训练数据和评测，在 HELM 等工作中比较模型在准确率、校准与鲁棒性等维度的表现。",
+      "evidence_label": "Holistic Evaluation of Language Models",
+      "evidence_url": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "PPL036",
+      "title": "Emily M. Bender",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://faculty.washington.edu/ebender/",
+      "keywords": [
+        "计算语言学",
+        "语言意义",
+        "模型风险"
+      ],
+      "summary": "研究语法工程、语言多样性与模型风险。与合作者讨论了用大规模网络语料训练语言模型时的数据偏差、成本和文档问题。",
+      "evidence_label": "On the Dangers of Stochastic Parrots",
+      "evidence_url": "https://faculty.washington.edu/ebender/stochasticparrots/"
+    },
+    {
+      "id": "PPL037",
+      "title": "Timnit Gebru",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://carnegie.org/great-immigrants/timnit-gebru/",
+      "keywords": [
+        "Datasheets",
+        "数据治理",
+        "算法公平"
+      ],
+      "summary": "《Datasheets for Datasets》第一作者。论文建议随数据集发布采集过程、组成、用途和维护说明，以便研究者评估它在新任务上的适用性。",
+      "evidence_label": "Datasheets for Datasets",
+      "evidence_url": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "PPL038",
+      "title": "Tri Dao",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://tridao.me/",
+      "keywords": [
+        "FlashAttention",
+        "算子",
+        "LLM Infra"
+      ],
+      "summary": "FlashAttention 第一作者。该方法按块计算精确注意力，减少 GPU 显存与片上存储间的读写，从而降低长序列注意力的开销。",
+      "evidence_label": "FlashAttention",
+      "evidence_url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "PPL039",
+      "title": "Woosuk Kwon",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://woosuk.me/",
+      "keywords": [
+        "vLLM",
+        "PagedAttention",
+        "KV Cache"
+      ],
+      "summary": "与合作者创建 vLLM。PagedAttention 将 KV Cache 按块管理，减少显存碎片，并支持在不同序列间共享部分 KV 块。",
+      "evidence_label": "vLLM 原始论文",
+      "evidence_url": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "PPL040",
+      "title": "郑联民 Lianmin Zheng",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://lmzheng.net/",
+      "keywords": [
+        "SGLang",
+        "RadixAttention",
+        "Serving"
+      ],
+      "summary": "SGLang 论文第一作者，研究怎样执行由多次模型调用组成的程序，并通过前缀缓存复用已计算的 KV 状态。",
+      "evidence_label": "SGLang 项目",
+      "evidence_url": "https://sky.cs.berkeley.edu/project/sglang/"
+    },
+    {
+      "id": "PPL041",
+      "title": "韩松 Song Han",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://hanlab.mit.edu/songhan",
+      "keywords": [
+        "模型压缩",
+        "量化",
+        "AWQ"
+      ],
+      "summary": "与合作者研究剪枝、量化和高效部署。团队的 AWQ 工作使用激活统计识别量化时需要重点保护的权重通道。",
+      "evidence_label": "AWQ 论文",
+      "evidence_url": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "PPL042",
+      "title": "Tim Dettmers",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://timdettmers.com/",
+      "keywords": [
+        "QLoRA",
+        "低比特",
+        "参数高效微调"
+      ],
+      "summary": "QLoRA 第一作者。该方法冻结量化到 4 位的底座权重，以低秩适配器完成微调，在保持效果的同时降低显存需求。",
+      "evidence_label": "QLoRA 论文",
+      "evidence_url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "PPL043",
+      "title": "Ion Stoica",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://people.eecs.berkeley.edu/~istoica/",
+      "keywords": [
+        "Ray",
+        "分布式系统",
+        "vLLM"
+      ],
+      "summary": "参与 Ray、Spark 和 vLLM 等系统研究。Ray 为分布式机器学习提供任务与 Actor 抽象，vLLM 则面向语言模型推理服务。",
+      "evidence_label": "Ray 原始论文",
+      "evidence_url": "https://www.usenix.org/conference/osdi18/presentation/moritz"
+    },
+    {
+      "id": "PPL044",
+      "title": "Thomas Wolf",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://thomwolf.io/",
+      "keywords": [
+        "Hugging Face",
+        "Transformers",
+        "开放工具"
+      ],
+      "summary": "Hugging Face 共同创始人，参与建设 Transformers 库和开放模型生态。Transformers 论文说明如何用通用 API 复用不同模型架构和预训练权重。",
+      "evidence_label": "Transformers 工具论文",
+      "evidence_url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "id": "PPL045",
+      "title": "Andrej Karpathy",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://karpathy.ai/",
+      "keywords": [
+        "nanoGPT",
+        "Transformer",
+        "模型训练"
+      ],
+      "summary": "发布 nanoGPT 与面向开发者的大模型教程。nanoGPT 提供可读的 GPT 训练与采样实现，便于对照学习模型结构和训练过程。",
+      "evidence_label": "nanoGPT",
+      "evidence_url": "https://github.com/karpathy/nanoGPT",
+      "aliases": [
+        "安德烈·卡帕西"
+      ]
+    },
+    {
+      "id": "PPL110",
+      "title": "Oriol Vinyals",
+      "area": "multimodal-models",
+      "homepage_kind": "institution",
+      "url": "https://www.upc.edu/en/press-room/news/oriol-vinyals-honorary-doctoral-degree-upc-ai-allows-us-to-focus-on-asking-the-right-questions-to-advance-science",
+      "keywords": [
+        "Gemini",
+        "多模态",
+        "Seq2Seq"
+      ],
+      "summary": "与合作者开展序列到序列学习和知识蒸馏研究，参与领导早期 Gemini 的技术研发。Gemini 报告介绍了模型在语言、视觉和音频等任务上的训练与评测。",
+      "evidence_label": "Gemini 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2312.11805"
+    },
+    {
+      "id": "PPL046",
+      "title": "Haotian Liu",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://hliu.cc/",
+      "keywords": [
+        "LLaVA",
+        "视觉指令微调",
+        "多模态"
+      ],
+      "summary": "LLaVA 共同第一作者。项目把视觉编码器接到语言模型上，并使用视觉指令数据训练可进行图文对话的模型。",
+      "evidence_label": "Visual Instruction Tuning",
+      "evidence_url": "https://arxiv.org/abs/2304.08485"
+    },
+    {
+      "id": "PPL047",
+      "title": "Junnan Li",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/LiJunnan1992",
+      "keywords": [
+        "BLIP",
+        "BLIP-2",
+        "视觉语言模型"
+      ],
+      "summary": "BLIP 和 BLIP-2 论文第一作者。BLIP-2 使用轻量 Q-Former 在冻结的图像编码器和语言模型之间传递视觉信息。",
+      "evidence_label": "BLIP-2 论文",
+      "evidence_url": "https://proceedings.mlr.press/v202/li23q.html"
+    },
+    {
+      "id": "PPL048",
+      "title": "Moo Jin Kim",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://moojink.github.io/",
+      "keywords": [
+        "OpenVLA",
+        "视觉语言动作模型",
+        "机器人"
+      ],
+      "summary": "OpenVLA 的共同第一作者。项目用机器人轨迹数据训练开放视觉语言动作模型，使模型能接收图像与语言并输出控制动作。",
+      "evidence_label": "OpenVLA",
+      "evidence_url": "https://openvla.github.io/"
+    },
+    {
+      "id": "PPL049",
+      "title": "Kevin Black",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://kevin.black/",
+      "keywords": [
+        "π0",
+        "机器人",
+        "视觉语言动作模型"
+      ],
+      "summary": "π0 的共同第一作者。项目将视觉语言预训练与流匹配动作生成结合，研究通用机器人策略如何跨任务迁移。",
+      "evidence_label": "π0 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "PPL050",
+      "title": "唐杰 Jie Tang",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://keg.cs.tsinghua.edu.cn/jietang/",
+      "keywords": [
+        "GLM",
+        "ChatGLM",
+        "知识图谱"
+      ],
+      "summary": "研究知识图谱与数据挖掘，参与清华团队的 GLM、GLM-130B 与 ChatGLM 工作。相关论文展示了用缺失片段填充统一语言理解和生成的思路。",
+      "evidence_label": "GLM 论文",
+      "evidence_url": "https://aclanthology.org/2022.acl-long.26/"
+    },
+    {
+      "id": "PPL051",
+      "title": "杜政晓 Zhengxiao Du",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://zxdu.xyz/",
+      "keywords": [
+        "GLM",
+        "GLM-130B",
+        "双语预训练"
+      ],
+      "summary": "GLM 与 GLM-130B 论文第一作者。GLM 使用自回归的缺失片段填充作为预训练目标，GLM-130B 将这一框架扩展到中英文大模型。",
+      "evidence_label": "GLM-130B 项目",
+      "evidence_url": "https://models.aminer.cn/glm-130b/index-cn.html"
+    },
+    {
+      "id": "PPL052",
+      "title": "刘知远 Zhiyuan Liu",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://nlp.csai.tsinghua.edu.cn/~lzy/",
+      "keywords": [
+        "MiniCPM",
+        "OpenBMB",
+        "知识表示"
+      ],
+      "summary": "研究自然语言处理、知识图谱和基础模型，参与 OpenBMB 以及 MiniCPM 系列。MiniCPM 团队考察小语言模型的训练配方和规模规律。",
+      "evidence_label": "MiniCPM 论文",
+      "evidence_url": "https://arxiv.org/abs/2404.06395"
+    },
+    {
+      "id": "PPL053",
+      "title": "杨植麟 Zhilin Yang",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://kimiyoung.github.io/",
+      "keywords": [
+        "Transformer-XL",
+        "XLNet",
+        "Kimi"
+      ],
+      "summary": "参与 Transformer-XL 和 XLNet，研究怎样复用跨片段状态及通过排列目标改进语言模型预训练。后来共同创立月之暗面。",
+      "evidence_label": "XLNet 论文",
+      "evidence_url": "https://arxiv.org/abs/1906.08237"
+    },
+    {
+      "id": "PPL054",
+      "title": "林俊旸 Junyang Lin",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://justinlin610.github.io/",
+      "keywords": [
+        "通义千问",
+        "Qwen",
+        "开源模型"
+      ],
+      "summary": "曾负责 Qwen 系列技术研发与开放权重发布。其主页记录了相关语言与视觉语言模型研究，Qwen 技术报告给出了团队成果及署名。",
+      "evidence_label": "Qwen 官方项目",
+      "evidence_url": "https://github.com/QwenLM/Qwen",
+      "aliases": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "PPL055",
+      "title": "周靖人 Jingren Zhou",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://www.cs.columbia.edu/~jrzhou/",
+      "keywords": [
+        "Qwen",
+        "云计算",
+        "分布式数据"
+      ],
+      "summary": "研究分布式数据处理，曾负责阿里云的技术研发。参与通义千问团队的公开研究，也在高校讲座中介绍过大规模基础模型建设。",
+      "evidence_label": "Qwen3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.09388"
+    },
+    {
+      "id": "PPL056",
+      "title": "郭达雅 Daya Guo",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://guoday.github.io/index.html",
+      "keywords": [
+        "DeepSeek-R1",
+        "强化学习",
+        "代码模型"
+      ],
+      "summary": "DeepSeek-R1 署名第一作者。也参与 DeepSeek-Coder、DeepSeekMath 等项目。R1 论文研究如何使用强化学习训练语言模型的推理能力。",
+      "evidence_label": "DeepSeek-R1 论文",
+      "evidence_url": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "PPL057",
+      "title": "梁文锋 Liang Wenfeng",
+      "area": "chinese-models",
+      "homepage_kind": "institution",
+      "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=52646",
+      "keywords": [
+        "DeepSeek",
+        "开放权重",
+        "推理模型"
+      ],
+      "summary": "创立 DeepSeek。团队公开 DeepSeek-V3 和 DeepSeek-R1 等模型权重及技术报告，介绍稀疏架构、训练成本和推理模型的研发。",
+      "evidence_label": "DeepSeek-V3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "PPL058",
+      "title": "艾伦·图灵 Alan Turing",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "archive",
+      "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing",
+      "keywords": [
+        "可计算性",
+        "图灵机",
+        "计算理论"
+      ],
+      "summary": "用抽象机器刻画机械计算过程，并证明某些问题不能由这样的过程判定。这为理解计算机能解决什么问题打下了基础。",
+      "evidence_label": "On Computable Numbers",
+      "evidence_url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf"
+    },
+    {
+      "id": "PPL059",
+      "title": "阿达·洛夫莱斯 Ada Lovelace",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "archive",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/",
+      "keywords": [
+        "分析机",
+        "程序设计史",
+        "通用计算"
+      ],
+      "summary": "翻译关于巴贝奇分析机的文章并撰写详细注释。附注描述了计算伯努利数的步骤，也讨论了机器处理符号的可能性。",
+      "evidence_label": "分析机与洛夫莱斯档案",
+      "evidence_url": "https://www.computerhistory.org/babbage/adalovelace/"
+    },
+    {
+      "id": "PPL060",
+      "title": "克劳德·香农 Claude Shannon",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "archive",
+      "url": "https://news.mit.edu/2001/shannon",
+      "keywords": [
+        "信息论",
+        "编码理论",
+        "布尔电路"
+      ],
+      "summary": "用熵衡量信息的不确定性，并刻画有噪声的通信信道在何种速率下可以可靠传输。早期也研究了布尔代数与开关电路的关系。",
+      "evidence_label": "A Mathematical Theory of Communication",
+      "evidence_url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+    },
+    {
+      "id": "PPL061",
+      "title": "艾兹赫尔·戴克斯特拉 Edsger W. Dijkstra",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "archive",
+      "url": "https://www.cs.utexas.edu/~EWD/",
+      "keywords": [
+        "图算法",
+        "最短路径",
+        "结构化程序设计"
+      ],
+      "summary": "提出在非负权图上求单源最短路径的经典算法。其手稿还系统讨论了结构化编程、并发和程序正确性。",
+      "evidence_label": "最短路径论文",
+      "evidence_url": "https://doi.org/10.1007/BF01386390",
+      "aliases": [
+        "迪杰斯特拉 Dijkstra"
+      ]
+    },
+    {
+      "id": "PPL062",
+      "title": "高德纳 Donald E. Knuth",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "personal",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/",
+      "keywords": [
+        "算法分析",
+        "TeX",
+        "计算机程序设计艺术"
+      ],
+      "summary": "在《计算机程序设计艺术》中将算法实现与数学分析相结合。也是 TeX 排版系统的开发者。",
+      "evidence_label": "The Art of Computer Programming",
+      "evidence_url": "https://www-cs-faculty.stanford.edu/~knuth/taocp.html",
+      "aliases": [
+        "Donald Knuth"
+      ]
+    },
+    {
+      "id": "PPL063",
+      "title": "罗伯特·塔扬 Robert E. Tarjan",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "personal",
+      "url": "https://www.cs.princeton.edu/~ret/",
+      "keywords": [
+        "深度优先搜索",
+        "强连通分量",
+        "并查集"
+      ],
+      "summary": "用深度优先搜索设计图上的线性时间算法，包括强连通分量求解。也对并查集等数据结构的复杂度分析作出贡献。",
+      "evidence_label": "Depth-First Search and Linear Graph Algorithms",
+      "evidence_url": "https://collaborate.princeton.edu/en/publications/depth-first-search-and-linear-graph-algorithms/",
+      "aliases": [
+        "Robert Tarjan"
+      ]
+    },
+    {
+      "id": "PPL064",
+      "title": "Leslie G. Valiant",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "personal",
+      "url": "https://people.seas.harvard.edu/~valiant/bio.htm",
+      "keywords": [
+        "计算学习理论",
+        "PAC 学习",
+        "复杂性"
+      ],
+      "summary": "提出 PAC 学习框架，以样本规模、误差与置信度定义学习问题。相关工作把学习的可行性转成可证明的问题。",
+      "evidence_label": "哈佛大学图灵奖报道",
+      "evidence_url": "https://news.harvard.edu/gazette/story/2011/03/leslie-valiant-wins-turing-award/",
+      "aliases": [
+        "Leslie Valiant"
+      ]
+    },
+    {
+      "id": "PPL065",
+      "title": "姚期智 Andrew Chi-Chih Yao",
+      "area": "theory-and-algorithms",
+      "homepage_kind": "institution",
+      "url": "https://iiis.tsinghua.edu.cn/en/People/Faculty/yaoqizhi.htm",
+      "keywords": [
+        "通信复杂性",
+        "随机算法",
+        "密码学"
+      ],
+      "summary": "奠定通信复杂性的一些基本模型，分析参与者为求解问题最少需要交换多少信息。也对随机计算与密码协议的理论作出贡献。",
+      "evidence_label": "清华大学图灵奖介绍",
+      "evidence_url": "https://iiis.tsinghua.edu.cn/en/info/1020/2659.htm",
+      "aliases": [
+        "Andrew Yao"
+      ]
+    },
+    {
+      "id": "PPL066",
+      "title": "约翰·冯·诺依曼 John von Neumann",
+      "area": "systems-and-programming",
+      "homepage_kind": "archive",
+      "url": "https://www.ias.edu/scholars/john-von-neumann",
+      "keywords": [
+        "存储程序",
+        "IAS 计算机",
+        "计算架构"
+      ],
+      "summary": "参与早期存储程序计算机的设计，并推动 IAS 电子计算机项目。程序与数据都存放在可寻址的存储中，这一思想影响了后继计算机。",
+      "evidence_label": "IAS 电子计算机项目档案",
+      "evidence_url": "https://www.ias.edu/ideas/electronic-computer-project"
+    },
+    {
+      "id": "PPL067",
+      "title": "格蕾丝·霍珀 Grace Hopper",
+      "area": "systems-and-programming",
+      "homepage_kind": "archive",
+      "url": "https://president.yale.edu/biography-grace-murray-hopper",
+      "keywords": [
+        "编译器",
+        "COBOL",
+        "程序设计史"
+      ],
+      "summary": "开发早期自动编程系统 A-0，推动以更接近英语的形式编写商业数据处理程序。此类工作影响了 COBOL 的设计和普及。",
+      "evidence_label": "霍珀口述历史",
+      "evidence_url": "https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf"
+    },
+    {
+      "id": "PPL068",
+      "title": "丹尼斯·里奇 Dennis M. Ritchie",
+      "area": "systems-and-programming",
+      "homepage_kind": "archive",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/index.html",
+      "keywords": [
+        "C 语言",
+        "Unix",
+        "操作系统"
+      ],
+      "summary": "设计 C 语言，并和肯·汤普森等人共同开发 Unix。Unix 大量以 C 重写后，移植到不同硬件变得更容易。",
+      "evidence_label": "The Development of the C Language",
+      "evidence_url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
+      "aliases": [
+        "Dennis Ritchie"
+      ]
+    },
+    {
+      "id": "PPL069",
+      "title": "肯·汤普森 Ken Thompson",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://computerhistory.org/profile/ken-thompson/",
+      "keywords": [
+        "Unix",
+        "B 语言",
+        "系统软件"
+      ],
+      "summary": "参与创建 Unix，编写其早期实现，并设计了 B 语言。Unix 的工具组合与文件抽象深刻影响了后来的操作系统。",
+      "evidence_label": "The Programming Language B",
+      "evidence_url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/bintro.html"
+    },
+    {
+      "id": "PPL070",
+      "title": "芭芭拉·利斯科夫 Barbara Liskov",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://www.csail.mit.edu/person/barbara-liskov",
+      "keywords": [
+        "数据抽象",
+        "行为子类型",
+        "分布式系统"
+      ],
+      "summary": "通过 CLU 等研究说明如何用抽象数据类型隔离接口与实现。与 Jeannette Wing 形式化了行为子类型的可替换要求。",
+      "evidence_label": "A Behavioral Notion of Subtyping",
+      "evidence_url": "https://www.cs.cmu.edu/Groups/venari/subtype-toplas.html"
+    },
+    {
+      "id": "PPL071",
+      "title": "莱斯利·兰波特 Leslie Lamport",
+      "area": "systems-and-programming",
+      "homepage_kind": "personal",
+      "url": "https://lamport.azurewebsites.net/",
+      "keywords": [
+        "逻辑时钟",
+        "Paxos",
+        "TLA+"
+      ],
+      "summary": "提出描述分布式事件因果先后的逻辑时钟。也写作了 Paxos 共识算法与 TLA+ 形式化规格方面的代表性工作。",
+      "evidence_label": "Time, Clocks, and the Ordering of Events",
+      "evidence_url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf"
+    },
+    {
+      "id": "PPL072",
+      "title": "弗朗西丝·艾伦 Frances E. Allen",
+      "area": "systems-and-programming",
+      "homepage_kind": "archive",
+      "url": "https://women.acm.org/spotlight-on-frances-e-allen/",
+      "keywords": [
+        "编译器优化",
+        "程序分析",
+        "并行化"
+      ],
+      "summary": "研究如何通过控制流与数据流分析发现优化机会，使编译器能够自动变换程序。她是首位获 ACM 图灵奖的女性。",
+      "evidence_label": "IBM 人物档案",
+      "evidence_url": "https://www.ibm.com/history/frances-allen",
+      "aliases": [
+        "Frances Allen"
+      ]
+    },
+    {
+      "id": "PPL073",
+      "title": "约翰·亨尼斯 John L. Hennessy",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://profiles.stanford.edu/john-hennessy",
+      "keywords": [
+        "RISC",
+        "MIPS",
+        "计算机体系结构"
+      ],
+      "summary": "参与推动 RISC 架构设计，并带领斯坦福 MIPS 项目。与帕特森合著的体系结构教材强调用可测量的性能讨论设计取舍。",
+      "evidence_label": "ACM 图灵奖获奖演讲",
+      "evidence_url": "https://www.youtube.com/watch?v=3LVeEjsn8Ts",
+      "aliases": [
+        "John Hennessy"
+      ]
+    },
+    {
+      "id": "PPL074",
+      "title": "戴维·帕特森 David A. Patterson",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/patterson.html",
+      "keywords": [
+        "RISC",
+        "RAID",
+        "计算机体系结构"
+      ],
+      "summary": "参与 Berkeley RISC 与 RAID 研究。前者探索精简指令集，后者研究如何用磁盘阵列提高整体性能与可靠性。",
+      "evidence_label": "ACM 图灵奖获奖演讲",
+      "evidence_url": "https://www.youtube.com/watch?v=3LVeEjsn8Ts",
+      "aliases": [
+        "David Patterson"
+      ]
+    },
+    {
+      "id": "PPL075",
+      "title": "蒂姆·伯纳斯-李 Tim Berners-Lee",
+      "area": "systems-and-programming",
+      "homepage_kind": "personal",
+      "url": "https://www.w3.org/People/Berners-Lee/",
+      "keywords": [
+        "万维网",
+        "HTTP",
+        "HTML"
+      ],
+      "summary": "在 CERN 提出并实现早期万维网，用网址、超文本与传输协议把不同服务器上的文档连接起来。之后创立万维网联盟 W3C。",
+      "evidence_label": "CERN 万维网历史档案",
+      "evidence_url": "https://home.cern/science/computing/the-birth-of-the-web"
+    },
+    {
+      "id": "PPL076",
+      "title": "林纳斯·托瓦兹 Linus Torvalds",
+      "area": "systems-and-programming",
+      "homepage_kind": "developer",
+      "url": "https://github.com/torvalds",
+      "keywords": [
+        "Linux",
+        "Git",
+        "版本控制"
+      ],
+      "summary": "发起 Linux 内核项目，后来为内核协作开发 Git。Git 的分布式版本管理适合跨团队维护大型代码库。",
+      "evidence_label": "Linux 内核源码",
+      "evidence_url": "https://github.com/torvalds/linux"
+    },
+    {
+      "id": "PPL077",
+      "title": "Jeff Dean",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://cse.umn.edu/college/feature-stories/jeff-dean-googles-unsung-hero",
+      "keywords": [
+        "MapReduce",
+        "分布式系统",
+        "机器学习系统"
+      ],
+      "summary": "参与开发 MapReduce。系统将大规模数据处理拆成 map 与 reduce，并由运行时负责数据分发、任务调度和故障恢复。",
+      "evidence_label": "MapReduce 论文",
+      "evidence_url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+    },
+    {
+      "id": "PPL078",
+      "title": "王选 Wang Xuan",
+      "area": "systems-and-programming",
+      "homepage_kind": "archive",
+      "url": "https://news.pku.edu.cn/info/7921/3164251.htm",
+      "keywords": [
+        "汉字激光照排",
+        "字形存储",
+        "计算机排版"
+      ],
+      "summary": "主持研制汉字激光照排系统，研究如何压缩存储高分辨率汉字字形并快速还原，推进了中文出版的数字化。",
+      "evidence_label": "北大照排成果档案",
+      "evidence_url": "https://www.wict.pku.edu.cn/kxyj/kycg/1201844icst1222286.htm"
+    },
+    {
+      "id": "PPL079",
+      "title": "约翰·麦卡锡 John McCarthy",
+      "area": "ai-foundations",
+      "homepage_kind": "archive",
+      "url": "https://www-formal.stanford.edu/jmc/",
+      "keywords": [
+        "人工智能",
+        "Lisp",
+        "符号推理"
+      ],
+      "summary": "参与发起达特茅斯人工智能研讨会，设计 Lisp，并研究怎样用逻辑表达知识、行动及其后果。",
+      "evidence_label": "Lisp 原始论文",
+      "evidence_url": "https://www-formal.stanford.edu/jmc/recursive.html"
+    },
+    {
+      "id": "PPL080",
+      "title": "马文·明斯基 Marvin Minsky",
+      "area": "ai-foundations",
+      "homepage_kind": "archive",
+      "url": "https://www.media.mit.edu/people/minsky/overview/",
+      "keywords": [
+        "符号 AI",
+        "知识表示",
+        "框架理论"
+      ],
+      "summary": "研究机器推理与知识表示，提出用框架表示典型情境和默认信息，也参与创办 MIT 的人工智能实验室。",
+      "evidence_label": "框架理论原稿",
+      "evidence_url": "https://dspace.mit.edu/entities/publication/0eca0164-cb5f-42de-8c86-43f54b23306d"
+    },
+    {
+      "id": "PPL081",
+      "title": "艾伦·纽厄尔 Allen Newell",
+      "area": "ai-foundations",
+      "homepage_kind": "archive",
+      "url": "https://library.cmu.edu/about/news/2023-07/herb-simon-allen-newell-ai-cmu",
+      "keywords": [
+        "符号 AI",
+        "启发式搜索",
+        "认知建模"
+      ],
+      "summary": "与 Herbert Simon 等人开发 Logic Theorist 与 General Problem Solver，用符号规则和启发式搜索模拟求解过程。",
+      "evidence_label": "The Logic Theory Machine",
+      "evidence_url": "https://www.rand.org/pubs/papers/P868.html"
+    },
+    {
+      "id": "PPL082",
+      "title": "赫伯特·西蒙 Herbert A. Simon",
+      "area": "ai-foundations",
+      "homepage_kind": "archive",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/biographical/",
+      "keywords": [
+        "决策",
+        "有限理性",
+        "符号 AI"
+      ],
+      "summary": "与合作者研究程序如何通过搜索完成证明和求解。有限理性研究探讨决策者怎样在信息和计算能力有限时作选择。",
+      "evidence_label": "诺贝尔奖获奖事实",
+      "evidence_url": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/facts/",
+      "aliases": [
+        "Herbert Simon"
+      ]
+    },
+    {
+      "id": "PPL083",
+      "title": "朱迪亚·珀尔 Judea Pearl",
+      "area": "ai-foundations",
+      "homepage_kind": "personal",
+      "url": "https://bayes.cs.ucla.edu/jp_home.html",
+      "keywords": [
+        "贝叶斯网络",
+        "因果推断",
+        "概率推理"
+      ],
+      "summary": "推动以图结构表达条件独立关系，并为因果推断建立形式化方法，区分观察到的统计关系、主动干预和反事实。",
+      "evidence_label": "Causality",
+      "evidence_url": "https://bayes.cs.ucla.edu/BOOK-2K/"
+    },
+    {
+      "id": "PPL084",
+      "title": "Stuart Russell",
+      "area": "ai-foundations",
+      "homepage_kind": "personal",
+      "url": "https://people.eecs.berkeley.edu/~russell/",
+      "keywords": [
+        "智能体",
+        "概率推理",
+        "AI 安全"
+      ],
+      "summary": "研究智能体的推理、决策与学习。与 Peter Norvig 合著《Artificial Intelligence: A Modern Approach》，以智能体视角组织经典 AI 方法。",
+      "evidence_label": "Artificial Intelligence: A Modern Approach",
+      "evidence_url": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "PPL085",
+      "title": "Peter Norvig",
+      "area": "ai-foundations",
+      "homepage_kind": "personal",
+      "url": "https://www.norvig.com/",
+      "keywords": [
+        "搜索",
+        "自然语言处理",
+        "AI 教材"
+      ],
+      "summary": "研究人工智能与自然语言处理。与 Stuart Russell 合著 AIMA，系统讲解搜索、逻辑、概率、学习和决策。",
+      "evidence_label": "Artificial Intelligence: A Modern Approach",
+      "evidence_url": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "PPL086",
+      "title": "Daphne Koller",
+      "area": "ai-foundations",
+      "homepage_kind": "personal",
+      "url": "https://ai.stanford.edu/~koller/",
+      "keywords": [
+        "概率图模型",
+        "机器学习",
+        "推断"
+      ],
+      "summary": "研究怎样用图结构表达复杂的概率关系，并高效进行推断与学习。与 Nir Friedman 合著概率图模型教材。",
+      "evidence_label": "Probabilistic Graphical Models",
+      "evidence_url": "https://mitpress.mit.edu/9780262013192/probabilistic-graphical-models/"
+    },
+    {
+      "id": "PPL087",
+      "title": "杰弗里·辛顿 Geoffrey Hinton",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://www.cs.toronto.edu/~hinton/",
+      "keywords": [
+        "反向传播",
+        "表示学习",
+        "深度学习"
+      ],
+      "summary": "与合作者展示反向传播如何让多层网络学习内部表示，后来推进深度神经网络研究。2018 年与 Bengio、LeCun 共享 ACM 图灵奖。",
+      "evidence_label": "Learning Representations by Back-Propagating Errors",
+      "evidence_url": "https://doi.org/10.1038/323533a0"
+    },
+    {
+      "id": "PPL088",
+      "title": "约书亚·本吉奥 Yoshua Bengio",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://yoshuabengio.org/",
+      "keywords": [
+        "深度学习",
+        "神经语言模型",
+        "表示学习"
+      ],
+      "summary": "与合作者提出神经概率语言模型，用词的分布式表示缓解离散 n-gram 的数据稀疏问题，是现代神经语言建模的重要先行工作。",
+      "evidence_label": "A Neural Probabilistic Language Model",
+      "evidence_url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "PPL089",
+      "title": "杨立昆 Yann LeCun",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://engineering.nyu.edu/faculty/yann-lecun",
+      "keywords": [
+        "卷积网络",
+        "LeNet",
+        "表示学习"
+      ],
+      "summary": "与合作者发展用于手写字符识别的卷积网络，将局部感受野与共享权重用于端到端识别。",
+      "evidence_label": "Gradient-Based Learning Applied to Document Recognition",
+      "evidence_url": "https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf"
+    },
+    {
+      "id": "PPL090",
+      "title": "John J. Hopfield",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
+      "keywords": [
+        "联想记忆",
+        "Hopfield 网络",
+        "能量函数"
+      ],
+      "summary": "提出利用神经网络状态的能量下降实现联想记忆。网络可以从不完整或含噪的输入恢复已存储的模式。",
+      "evidence_label": "Hopfield 网络原始论文",
+      "evidence_url": "https://authors.library.caltech.edu/records/w41x7-8bn13",
+      "aliases": [
+        "约翰·霍普菲尔德"
+      ]
+    },
+    {
+      "id": "PPL091",
+      "title": "弗拉基米尔·万普尼克 Vladimir Vapnik",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://www.engineering.columbia.edu/faculty-staff/directory/vladimir-vapnik",
+      "keywords": [
+        "统计学习理论",
+        "VC 维",
+        "SVM"
+      ],
+      "summary": "与合作者建立统计学习的一些基本理论，并发展支持向量机，用间隔和核方法处理分类。这些研究将训练误差与泛化能力联系起来。",
+      "evidence_label": "Support-Vector Networks",
+      "evidence_url": "https://link.springer.com/article/10.1007/BF00994018",
+      "aliases": [
+        "瓦普尼克"
+      ]
+    },
+    {
+      "id": "PPL092",
+      "title": "Michael I. Jordan",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://people.eecs.berkeley.edu/~jordan/",
+      "keywords": [
+        "概率图模型",
+        "变分推断",
+        "统计机器学习"
+      ],
+      "summary": "推动概率图模型与统计机器学习的发展。代表性工作总结了如何用较容易计算的分布近似复杂模型中的后验概率。",
+      "evidence_label": "变分推断综述",
+      "evidence_url": "https://doi.org/10.1023/A:1007665907178",
+      "aliases": [
+        "迈克尔·乔丹 Michael Jordan"
+      ]
+    },
+    {
+      "id": "PPL093",
+      "title": "吴恩达 Andrew Ng",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://www.andrewng.org/",
+      "keywords": [
+        "机器学习",
+        "深度学习",
+        "AI 教育"
+      ],
+      "summary": "研究机器学习与机器人控制，参与 Google Brain 早期大规模表示学习实验。其公开课程让广泛受众能够系统学习机器学习。",
+      "evidence_label": "Building High-level Features Using Large Scale Unsupervised Learning",
+      "evidence_url": "https://arxiv.org/abs/1112.6209"
+    },
+    {
+      "id": "PPL094",
+      "title": "周志华 Zhi-Hua Zhou",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://cs.nju.edu.cn/zhouzh/",
+      "keywords": [
+        "集成学习",
+        "弱监督",
+        "机器学习"
+      ],
+      "summary": "系统研究集成学习中多个基学习器的组合，也关注弱监督学习。其教材介绍集成构建、差异性与组合策略。",
+      "evidence_label": "Ensemble Methods: Foundations and Algorithms",
+      "evidence_url": "https://doi.org/10.1201/b12207",
+      "aliases": [
+        "Zhihua Zhou"
+      ]
+    },
+    {
+      "id": "PPL095",
+      "title": "理查德·萨顿 Richard S. Sutton",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://www.amii.ca/people/richard-s-sutton",
+      "keywords": [
+        "强化学习",
+        "时序差分",
+        "TD"
+      ],
+      "summary": "提出时序差分学习的经典方法，通过相邻时间步的预测差更新价值估计。与 Andrew Barto 合著强化学习教材。",
+      "evidence_label": "Reinforcement Learning: An Introduction",
+      "evidence_url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+      "aliases": [
+        "Richard Sutton Rich Sutton"
+      ]
+    },
+    {
+      "id": "PPL096",
+      "title": "Andrew G. Barto",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://www.cics.umass.edu/about/directory/andrew-barto",
+      "keywords": [
+        "强化学习",
+        "Actor-Critic",
+        "评价反馈"
+      ],
+      "summary": "研究如何让学习系统从评价信号改进行为，参与发展 Actor-Critic 等经典思路。与 Richard Sutton 共享 2024 年 ACM 图灵奖。",
+      "evidence_label": "Reinforcement Learning: An Introduction",
+      "evidence_url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+      "aliases": [
+        "安德鲁·巴托 Andrew Barto"
+      ]
+    },
+    {
+      "id": "PPL097",
+      "title": "Ian Goodfellow",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://www.iangoodfellow.com/",
+      "keywords": [
+        "GAN",
+        "生成模型",
+        "深度学习"
+      ],
+      "summary": "与合作者提出生成对抗网络。生成器学习产生样本，判别器学习区分真实与生成样本，两者通过相互反馈共同训练。",
+      "evidence_label": "Generative Adversarial Networks",
+      "evidence_url": "https://arxiv.org/abs/1406.2661",
+      "aliases": [
+        "伊恩·古德费洛"
+      ]
+    },
+    {
+      "id": "PPL098",
+      "title": "David Silver",
+      "area": "classic-machine-learning",
+      "homepage_kind": "personal",
+      "url": "https://www.davidsilver.uk/",
+      "keywords": [
+        "AlphaGo",
+        "强化学习",
+        "蒙特卡洛树搜索"
+      ],
+      "summary": "参与领导 AlphaGo 和 AlphaZero 研究，将学习得到的策略、价值估计与蒙特卡洛树搜索结合，用于围棋等决策问题。",
+      "evidence_label": "AlphaGo 论文",
+      "evidence_url": "https://doi.org/10.1038/nature16961",
+      "aliases": [
+        "大卫·西尔弗"
+      ]
+    },
+    {
+      "id": "PPL099",
+      "title": "戴密斯·哈萨比斯 Demis Hassabis",
+      "area": "classic-machine-learning",
+      "homepage_kind": "institution",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/",
+      "keywords": [
+        "DeepMind",
+        "AlphaGo",
+        "AlphaFold"
+      ],
+      "summary": "共同创立 DeepMind，参与推进 AlphaGo 等强化学习项目和 AlphaFold 蛋白质结构预测研究。与 John Jumper 因后者获得 2024 年诺贝尔化学奖的一部分。",
+      "evidence_label": "AlphaFold 结构预测论文",
+      "evidence_url": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "id": "PPL100",
+      "title": "李飞飞 Fei-Fei Li",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://cs.stanford.edu/people/feifeili/",
+      "keywords": [
+        "计算机视觉",
+        "ImageNet",
+        "视觉数据"
+      ],
+      "summary": "发起并领导 ImageNet 项目。大规模带标注的图像及配套评测促进了视觉算法的统一比较，也为早期深度卷积网络提供了训练数据。",
+      "evidence_label": "ImageNet 数据集论文",
+      "evidence_url": "https://collaborate.princeton.edu/en/publications/imagenet-a-large-scale-hierarchical-image-database/",
+      "aliases": [
+        "Fei Fei Li"
+      ]
+    },
+    {
+      "id": "PPL101",
+      "title": "何恺明 Kaiming He",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://people.csail.mit.edu/kaiming/",
+      "keywords": [
+        "ResNet",
+        "Mask R-CNN",
+        "视觉学习"
+      ],
+      "summary": "与合作者提出 ResNet，用残差连接缓解深层网络的训练困难。也参与 Mask R-CNN 和掩码图像建模研究。",
+      "evidence_label": "ResNet 论文",
+      "evidence_url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html"
+    },
+    {
+      "id": "PPL102",
+      "title": "Jitendra Malik",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://people.eecs.berkeley.edu/~malik/",
+      "keywords": [
+        "计算机视觉",
+        "图像分割",
+        "识别"
+      ],
+      "summary": "研究图像分组与识别。与 Jianbo Shi 提出的 Normalized Cuts 将图像分割表述为带权图上的切分问题。",
+      "evidence_label": "Normalized Cuts and Image Segmentation",
+      "evidence_url": "https://people.eecs.berkeley.edu/~malik/papers/SM-ncut.pdf"
+    },
+    {
+      "id": "PPL103",
+      "title": "Christopher D. Manning",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://www-nlp.stanford.edu/~manning/",
+      "keywords": [
+        "NLP",
+        "句法分析",
+        "词表示"
+      ],
+      "summary": "推进统计和神经自然语言处理，参与建设 Stanford NLP 工具，也与合作者提出基于全局共现统计的 GloVe 词向量。",
+      "evidence_label": "GloVe 论文",
+      "evidence_url": "https://aclanthology.org/D14-1162/",
+      "aliases": [
+        "Chris Manning Christopher Manning"
+      ]
+    },
+    {
+      "id": "PPL104",
+      "title": "Dan Jurafsky",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://web.stanford.edu/~jurafsky/",
+      "keywords": [
+        "计算语言学",
+        "语音",
+        "NLP"
+      ],
+      "summary": "研究语言、语音与社会计算。与 James H. Martin 合著《Speech and Language Processing》，覆盖语言建模、语音和对话等主题。",
+      "evidence_label": "Speech and Language Processing",
+      "evidence_url": "https://web.stanford.edu/~jurafsky/slp3/"
+    },
+    {
+      "id": "PPL105",
+      "title": "Yejin Choi",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://homes.cs.washington.edu/~yejin/",
+      "keywords": [
+        "常识推理",
+        "NLP",
+        "知识资源"
+      ],
+      "summary": "研究自然语言中的常识推理，与合作者建设 ATOMIC 等数据资源，用意图、前提与后果等关系表达日常事件。",
+      "evidence_label": "ATOMIC 论文",
+      "evidence_url": "https://arxiv.org/abs/1811.00146"
+    },
+    {
+      "id": "PPL106",
+      "title": "Pieter Abbeel",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://people.eecs.berkeley.edu/~pabbeel/",
+      "keywords": [
+        "机器人",
+        "模仿学习",
+        "逆强化学习"
+      ],
+      "summary": "研究通过示范和反馈训练机器人。与 Andrew Ng 的学徒学习工作从专家演示中学习策略，并研究了奖励难以直接指定时的办法。",
+      "evidence_label": "Apprenticeship Learning via Inverse Reinforcement Learning",
+      "evidence_url": "https://ai.stanford.edu/~ang/papers/icml04-apprentice.pdf"
+    },
+    {
+      "id": "PPL107",
+      "title": "Chelsea Finn",
+      "area": "language-vision-robotics",
+      "homepage_kind": "personal",
+      "url": "https://ai.stanford.edu/~cbfinn/",
+      "keywords": [
+        "元学习",
+        "机器人学习",
+        "MAML"
+      ],
+      "summary": "与合作者提出 MAML，学习能够用少量梯度更新适应新任务的初始化。后续研究把泛化与快速适应用于机器人学习。",
+      "evidence_label": "MAML 论文",
+      "evidence_url": "https://proceedings.mlr.press/v70/finn17a.html"
+    }
+  ]
+}

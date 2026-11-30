@@ -10,6 +10,12 @@
 另有96份参考资料、414道专题题解和26道项目/手写练习。论文、文档和原帖共475个去重链接，见[来源目录](docs/source-catalog.md)。
 <!-- STATS:END -->
 
+## 人物目录
+
+从计算理论、系统和经典机器学习一路查到大模型。每位附研究简介、个人主页或机构档案，以及一项代表性的论文、项目或获奖介绍。
+
+[网页人物目录](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [网页只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [GitHub 人物索引](docs/people.md) · [GitHub 大模型人物专题](docs/people.md#llm)
+
 ## 找岗位
 
 [打开岗位列表](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [在 GitHub 按公司、方向查岗位](docs/recruiting/README.md)。

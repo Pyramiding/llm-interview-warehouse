@@ -9,6 +9,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 from discussions import build_discussion_index
 from layoffs import build_layoff_index
+from people import build_people_index
 from recruiting import build_recruiting_index
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -275,6 +276,7 @@ def main():
     recruiting = build_recruiting_index({code for code, *_ in TOPICS})
     build_discussion_index()
     build_layoff_index(recruiting['jobs'])
+    build_people_index()
     interviews = read_json(ROOT/'data/interviews.json')
     resources = read_json(ROOT/'data/resources.json')
     source_fragments = sorted((ROOT/'data').glob('sources-*.json'))

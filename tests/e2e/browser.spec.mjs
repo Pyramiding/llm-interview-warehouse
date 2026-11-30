@@ -265,6 +265,32 @@ test('discussion board filters, bookmarks and restores a shared thread', async (
   await expect(reader.getByRole('heading', {name: /Gemini 4 Neon 写代码/})).toBeVisible();
 });
 
+test('people directory opens with the keyboard and keeps topic and profile links on reload', async ({page}) => {
+  await ready(page);
+  await page.getByRole('tab', {name: /^面经/}).focus();
+  await page.keyboard.press('End');
+  await expect(page.getByRole('tab', {name: /人物目录/})).toHaveAttribute('aria-selected', 'true');
+  await expect(page).toHaveTitle(/^人物目录/);
+  const shortcuts = page.getByRole('navigation', {name: '人物快捷入口'});
+  await shortcuts.getByRole('link', {name: '计算机与 AI 基础'}).click();
+  await expect(page.getByRole('heading', {name: /Alan Turing/})).toBeVisible();
+  await shortcuts.getByRole('link', {name: '大模型人物', exact: true}).click();
+  await expect(page).toHaveURL(/people_area=llm/);
+  await expect(page.getByRole('heading', {name: /Alan Turing/})).toHaveCount(0);
+
+  await filters(page);
+  await page.getByRole('combobox', {name: '研究方向'}).selectOption('inference-systems');
+  await page.getByRole('searchbox', {name: '搜索人物'}).fill('PagedAttention');
+  const card = page.locator('.person-card');
+  await expect(card).toHaveCount(1);
+  await expect(card.getByRole('link', {name: /个人主页.*Woosuk Kwon/})).toHaveAttribute('href', 'https://woosuk.me/');
+  await card.getByRole('button', {name: /代表作/}).click();
+  await expect(page.getByRole('dialog').getByRole('link', {name: 'vLLM 原始论文'})).toHaveAttribute('href', 'https://arxiv.org/abs/2309.06180');
+  await page.reload();
+  await expect(page.getByRole('dialog').getByRole('heading', {name: /Woosuk Kwon/})).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

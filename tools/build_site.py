@@ -13,6 +13,7 @@ from build_indexes import (ROOT, TOPICS, access_label, normalized_companies,
 from discussions import VERIFICATION_LABELS as DISCUSSION_ACCESS_LABELS, load_discussions
 from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
+from people import HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS, load_people
 from recruiting import STATUS_LABELS, VERIFICATION_LABELS, load_recruiting
 
 SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
@@ -144,6 +145,13 @@ def build(output=ROOT / '_site'):
         platforms = dict.fromkeys([row['platform'], *(source['platform'] for source in row.get('community_sources', []))])
         layoffs.append(dict(row, kind='layoffs', order=order, companies=[row['company_key']], company_keys=[row['company_key']],
                             status_label=LAYOFF_STATUS_LABELS[row['status']], platforms=list(platforms)))
+    people_data = load_people()
+    people_areas = people_data['areas']
+    people = [
+        dict(person, kind='people', order=order, area_label=people_areas[person['area']]['label'],
+             people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']])
+        for order, person in enumerate(people_data['people'])
+    ]
     counts = Counter(topic for item in questions for topic in item['topic_ids'])
     topics = [dict(id=code, name=name, description=description, path='docs/topics/' + filename, count=counts[code])
               for code, name, filename, description in TOPICS]
@@ -153,12 +161,13 @@ def build(output=ROOT / '_site'):
                    specialties=specialties, interviews=interviews, resources=resources, jobs=jobs,
                    discussion_categories=discussion_categories, discussions=discussions,
                    layoffs=layoffs, layoff_status_labels=LAYOFF_STATUS_LABELS, layoff_access_labels=COMMUNITY_ACCESS_LABELS,
+                   people=people, people_areas=people_areas, people_section_labels=PEOPLE_SECTION_LABELS,
                    job_channels=recruiting['channels'], job_directions=recruiting['directions'],
                    job_status_labels=STATUS_LABELS, jobs_checked=max(job['accessed'] for job in jobs))
     assert len(interviews) == stats['interview_records']
     assert len(resources) == stats['reading_resources']
     assert len(questions) == stats['total_questions']
-    all_records = interviews + resources + questions + jobs + discussions + layoffs
+    all_records = interviews + resources + questions + jobs + discussions + layoffs + people
     assert len({item['id'] for item in all_records}) == len(all_records)
     assert all(item['body'] for item in questions)
     assets = {name: (ROOT / 'site' / name).read_bytes() for name in STATIC_FILES}
@@ -172,6 +181,7 @@ def build(output=ROOT / '_site'):
                     'QUESTION_COUNT': str(len(questions)), 'SPECIALTY_COUNT': str(len(specialties)),
                     'RESOURCE_COUNT': str(len(resources)), 'JOB_COUNT': str(len(jobs)),
                     'DISCUSSION_COUNT': str(len(discussions)), 'LAYOFF_COUNT': str(len(layoffs)),
+                    'PEOPLE_COUNT': str(len(people)),
                     'LAYOFF_CHECKED': layoff_data['checked'], 'LAYOFF_REDNOTE_SEARCH': REDNOTE_SEARCH_URL,
                     'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions)}
     output = Path(output)
@@ -191,7 +201,7 @@ def build(output=ROOT / '_site'):
     (output / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + xml_escape(SITE_URL) + '</loc></url></urlset>\n')
     print(f'Built {output.name}: {len(interviews)} interviews, {len(questions)} questions, '
           f'{len(resources)} resources, {len(jobs)} jobs, {len(discussions)} discussions, '
-          f'{len(layoffs)} layoff records; version {version}')
+          f'{len(layoffs)} layoff records, {len(people)} people; version {version}')
     return catalog, questions
 
 
