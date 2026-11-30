@@ -278,14 +278,24 @@ function setupJobModule() {
 }
 
 function setupPeopleModule() {
-  const select = $('#people-area-filter');
-  if (!select) return;
-  const areas = Object.entries(catalog.people_areas ?? {});
-  const groups = Object.entries(catalog.people_section_labels ?? {});
-  select.innerHTML = option('', '全部方向') + groups.map(([section, label]) =>
-    '<optgroup label="' + esc(label) + '">' + option(section, '全部 · ' + label) +
-    areas.filter(([, area]) => area.section === section).map(([id, area]) => option(id, area.label)).join('') +
-    '</optgroup>').join('');
+  const areaSelect = $('#people-area-filter');
+  if (areaSelect) {
+    const areas = Object.entries(catalog.people_areas ?? {});
+    const groups = Object.entries(catalog.people_section_labels ?? {});
+    areaSelect.innerHTML = option('', '全部方向') + groups.map(([section, label]) =>
+      '<optgroup label="' + esc(label) + '">' + option(section, '全部 · ' + label) +
+      areas.filter(([, area]) => area.section === section).map(([id, area]) => option(id, area.label)).join('') +
+      '</optgroup>').join('');
+  }
+  const teamSelect = $('#people-team-filter');
+  if (teamSelect) {
+    const teams = Object.entries(catalog.people_teams ?? {});
+    const groups = Object.entries(catalog.people_team_groups ?? {});
+    teamSelect.innerHTML = option('', '全部团队') + groups.map(([key, label]) => {
+      const options = teams.filter(([, team]) => team.group === key).map(([id, team]) => option(id, team.label)).join('');
+      return options ? '<optgroup label="' + esc(label) + '">' + options + '</optgroup>' : '';
+    }).join('');
+  }
 }
 
 function filterLabel(key, value) {
@@ -300,6 +310,7 @@ function filterLabel(key, value) {
   if (key === 'discussion_category') return catalog.discussion_categories?.[value] || value;
   if (key === 'layoff_status') return catalog.layoff_status_labels?.[value] || value;
   if (key === 'people_area') return catalog.people_areas?.[value]?.label || catalog.people_section_labels?.[value] || value;
+  if (key === 'people_team') return catalog.people_teams?.[value]?.label || value;
   return value;
 }
 
@@ -331,11 +342,11 @@ function syncControls() {
   for (const id of ['jobs-intro', 'job-filters']) if ($('#' + id)) $('#' + id).hidden = !jobs;
   for (const id of ['discussion-caption', 'discussion-filters']) if ($('#' + id)) $('#' + id).hidden = !discussions;
   for (const id of ['layoff-caption', 'layoff-filters']) if ($('#' + id)) $('#' + id).hidden = !layoffs;
-  for (const id of ['people-shortcuts', 'people-filters']) if ($('#' + id)) $('#' + id).hidden = !people;
+  for (const id of ['people-shortcuts', 'people-filters', 'people-team-lookup']) if ($('#' + id)) $('#' + id).hidden = !people;
   if ($('#discovery-rail')) $('#discovery-rail').hidden = separate;
   for (const link of $$('[data-library-view], .jobs-entry')) {
     const target = readState(link.search);
-    if (state.view === target.view && (!target.people_area || state.people_area === target.people_area)) link.setAttribute('aria-current', 'page');
+    if (state.view === target.view && (!target.people_area || (state.people_area === target.people_area && !state.people_team))) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
   for (const field of $$('[data-filter]')) field.value = state[field.dataset.filter];
@@ -357,14 +368,14 @@ function syncControls() {
   $('#saved-count').textContent = saved.size;
   for (const chip of $$('#company-quick [data-company]')) chip.setAttribute('aria-pressed', String(state.view === 'interviews' && state.company === chip.dataset.company));
   $('.sidebar-note-title').textContent = people ? '主页类型' : layoffs ? '怎么看人数' : jobs ? '关于投递状态' : discussions ? '原帖与评论' : question ? '按知识点复习' : '读面经，也看上下文';
-  $('.sidebar-note p').textContent = people ? '卡片上的链接标明个人主页、机构人物页、历史档案或学术作者页。详情里可以打开代表作。' : layoffs ? '人数按来源的业务、地区和时间口径记录。暂无收录的公司仍保留在筛选清单里。' : jobs ? '状态以条目所列核验日期为准。招聘方可随时关闭或调整岗位。' : discussions ? '原帖保留作者和上下文。部分平台在 App 里才能查看完整内容或评论。' : question ? '题解按公开论文与文档编写，参考链接随题保留。具体企业问了什么，可以回面经原帖查看。' : '公司、岗位和过程沿用原作者描述。日期疑问、付费截断等情况见条目备注。';
+  $('.sidebar-note p').textContent = people ? '卡片标明主页类型，并附已核对的 Google Scholar 作者页。详情可查代表作和公开团队经历。' : layoffs ? '人数按来源的业务、地区和时间口径记录。暂无收录的公司仍保留在筛选清单里。' : jobs ? '状态以条目所列核验日期为准。招聘方可随时关闭或调整岗位。' : discussions ? '原帖保留作者和上下文。部分平台在 App 里才能查看完整内容或评论。' : question ? '题解按公开论文与文档编写，参考链接随题保留。具体企业问了什么，可以回面经原帖查看。' : '公司、岗位和过程沿用原作者描述。日期疑问、付费截断等情况见条目备注。';
   if ($('.sidebar-note a')) {
     $('.sidebar-note a').href = catalog.repo_url + (people ? '/blob/main/docs/people.md' : layoffs ? '/blob/main/docs/layoffs.md' : jobs ? '/blob/main/docs/recruiting/README.md' : discussions ? '/blob/main/docs/discussions.md' : '/blob/main/docs/methodology.md');
     $('.sidebar-note a span')?.replaceChildren(people ? '在 GitHub 读目录' : layoffs ? '在 GitHub 读时间线' : discussions ? '在 GitHub 读话题' : '来源说明');
   }
   if ($('.contribute-link')) $('.contribute-link').hidden = separate;
   const filterKeys = jobs ? ['q', 'direction', 'company', 'city', 'job_type', 'job_status', 'platform', 'saved'] :
-    people ? ['q', 'people_area', 'saved'] :
+    people ? ['q', 'people_area', 'people_team', 'saved'] :
     layoffs ? ['q', 'company', 'layoff_status', 'platform', 'saved'] :
     discussions ? ['q', 'discussion_category', 'platform', 'saved'] : question ? ['q', 'collection', 'topic', 'saved'] : ['q', 'collection', 'company', 'topic', 'specialty', 'domain', 'year', 'platform', 'saved'];
   const active = filterKeys.filter(key => state[key]);
@@ -479,14 +490,16 @@ function layoffCard(record) {
 
 function personCard(person) {
   const tone = person.people_section === 'llm' ? 'violet' : 'cyan';
+  const teams = person.team_names?.length ? '<span class="person-teams">' + esc(person.team_names.join(' · ')) + '</span>' : '';
   return `<article class="record-card person-card" data-tone="${tone}" data-record="${esc(person.id)}">
-    <div class="record-eyebrow"><span class="record-company">${esc(person.area_label)}</span>${bookmarkButton(person)}</div>
+    <div class="record-eyebrow"><span class="record-company">${esc(person.area_label)}</span>${teams}${bookmarkButton(person)}</div>
     <h3><button class="record-title" data-open="${esc(person.id)}">${esc(person.title)}</button></h3>
     <p class="record-excerpt">${esc(person.summary)}</p>
     <div class="record-bottom">
       <div class="record-tags">${person.keywords.map(word => '<span class="record-tag">' + esc(word) + '</span>').join('')}</div>
       <div class="record-actions">
         ${externalLink(person.url, person.homepage_label, 'read-source', person.title)}
+        ${externalLink(person.scholar_url, 'Google Scholar', 'read-source', person.title)}
         <button type="button" class="read-detail" data-open="${esc(person.id)}">代表作<span class="sr-only">：${esc(person.title)}</span>${icon('chevron')}</button>
       </div>
     </div>
@@ -653,15 +666,26 @@ function showRecord(record) {
   const sourceLabel = people ? record.homepage_label : jobs ? (record.verification === 'reprint' ? '查看公开转载' : '查看招聘原页') :
     layoffs ? '查看原始来源' : question ? '在GitHub读本专题' : record.kind === 'resources' ? '打开资料' : '阅读原帖';
   content += '<div class="detail-links">' + externalLink(record.url, sourceLabel, 'primary-button');
+  if (people) content += externalLink(record.scholar_url, 'Google Scholar', 'secondary-button', record.title);
   if (record.evidence_url) content += externalLink(record.evidence_url, record.evidence_label || (jobs ? '查看公开摘要' : '其他阅读入口'), 'secondary-button');
   content += '</div>';
   if (question) content += '<div class="markdown">' + renderMarkdown(record.body, record.url) + '</div>';
   else if (jobs) content += jobDetails(record);
   else if (discussions) content += discussionDetails(record);
   else if (layoffs) content += layoffDetails(record);
-  else if (people) content += section('研究简介', '<p>' + esc(record.summary) + '</p>') +
-    section('关键词', '<p>' + esc(record.keywords.join(' · ')) + '</p>');
-  else {
+  else if (people) {
+    content += section('研究简介', '<p>' + esc(record.summary) + '</p>');
+    const affiliationItems = Object.entries(record.affiliations ?? {}).map(([key, affiliation]) => {
+      const query = stateQuery({...DEFAULT_STATE, view: 'people', people_team: key});
+      const team = catalog.people_teams[key].label;
+      const source = affiliation.url && ![record.url, record.evidence_url].includes(affiliation.url)
+        ? ' · ' + externalLink(affiliation.url, '团队或任职出处', '', team)
+        : '';
+      return '<li><a href="?' + esc(query) + '#library">' + esc(team) + '</a><p>' + esc(affiliation.credit) + source + '</p></li>';
+    });
+    if (affiliationItems.length) content += section('公开团队经历', '<ul class="community-source-list">' + affiliationItems.join('') + '</ul>');
+    content += section('关键词', '<p>' + esc(record.keywords.join(' · ')) + '</p>');
+  } else {
     content += '<dl class="detail-metadata">' + metadataRow('公司', record.companies?.length ? record.companies : '未明确') + metadataRow('岗位 / 内容', record.role) + metadataRow('面试时间', record.event_date) + metadataRow(record.published_at ? '发布时间' : '页面日期', displayTime(record.published_at || record.published)) + metadataRow('编辑时间', record.updated_at !== record.published_at ? displayTime(record.updated_at) : '') + metadataRow('查阅日期', record.accessed) + metadataRow('作者', record.author) + metadataRow('阅读情况', record.access_label) + metadataRow('资料类型', record.source_label) + '</dl>';
     content += section('主要内容', record.summary ? '<p>' + esc(record.summary) + '</p>' : '');
     if (record.question_prompts?.length) content += section('问题摘录', '<ol>' + record.question_prompts.map(prompt => '<li>' + esc(prompt) + '</li>').join('') + '</ol>');
@@ -766,7 +790,7 @@ function bindEvents() {
     if (!catalog || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const target = readState(link.search);
-    navigate(link.closest('#people-shortcuts') ? {people_area: target.people_area} : target);
+    navigate(link.closest('#people-shortcuts') ? {people_area: target.people_area, people_team: ''} : target);
     $('#library').scrollIntoView({block: 'start'});
   });
   for (const tab of $$('.library-tab')) tab.addEventListener('click', () => {

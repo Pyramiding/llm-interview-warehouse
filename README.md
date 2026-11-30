@@ -12,9 +12,11 @@
 
 ## 人物目录
 
-从计算理论、系统和经典机器学习一路查到大模型。每位附研究简介、个人主页或机构档案，以及一项代表性的论文、项目或获奖介绍。
+从计算理论、系统和经典机器学习一路查到大模型。每位附研究简介、个人主页或机构档案，以及一项代表作或获奖介绍。可核对的 Google Scholar 作者页另有入口。
 
 [网页人物目录](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [网页只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [GitHub 人物索引](docs/people.md) · [GitHub 大模型人物专题](docs/people.md#llm)
+
+[按公司或实验室查人物](docs/people-by-team.md) · 从 DeepSeek、通义千问、字节 Seed、腾讯混元到 OpenAI、Google DeepMind、Anthropic、Meta AI 和 NVIDIA Research，附公开项目署名与论文。
 
 ## 找岗位
 

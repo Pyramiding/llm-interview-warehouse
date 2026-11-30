@@ -79,17 +79,19 @@ def main():
         assert set(published['platforms']) == {source['platform'], *(post['platform'] for post in source.get('community_sources', []))}
     people_data = json.loads((ROOT / 'data/people.json').read_text())
     assert catalog['people_areas'] == people_data['areas']
+    assert catalog['people_teams'] == people_data.get('teams', {})
     assert len(catalog['people']) == len(people_data['people'])
     for source, published in zip(people_data['people'], catalog['people']):
         assert all(published[key] == value for key, value in source.items()), source['id']
         assert published['people_section'] == people_data['areas'][source['area']]['section']
+        assert published['team_names'] == [catalog['people_teams'][key]['label'] for key in source.get('affiliations', {})]
     page = (output / 'index.html').read_text()
     parser = PageParser()
     parser.feed(page)
     assert len(parser.ids) == len(set(parser.ids)), 'Duplicate HTML IDs'
     assert 'tab-discussions' in parser.ids
     assert 'tab-layoffs' in parser.ids
-    assert 'tab-people' in parser.ids and 'people-area-filter' in parser.ids
+    assert {'tab-people', 'people-area-filter', 'people-team-filter'} <= set(parser.ids)
     for name, expected in [('initial-catalog', catalog), ('initial-questions', questions)]:
         payload = parser.embedded[name]
         assert '<' not in payload, 'Embedded data can break out of its JSON element'

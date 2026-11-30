@@ -291,6 +291,31 @@ test('people directory opens with the keyboard and keeps topic and profile links
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
 
+test('people directory filters by team and opens verified author and paper links', async ({page}) => {
+  await ready(page, '/?view=people&people_area=llm&people_team=deepseek#library');
+  const team = page.getByRole('combobox', {name: '按公司或实验室'});
+  await expect(team).toHaveValue('deepseek');
+  await expect(page.getByRole('heading', {name: /Daya Guo/})).toBeVisible();
+  await expect(page.getByRole('heading', {name: /Shuai Bai/})).toHaveCount(0);
+  await expect(page.getByRole('link', {name: 'GitHub 团队索引'})).toHaveAttribute('href', /\/docs\/people-by-team\.md$/);
+
+  await team.selectOption('qwen');
+  await expect(page).toHaveURL(/people_team=qwen/);
+  await filters(page);
+  await page.getByRole('searchbox', {name: '搜索人物'}).fill('白帅');
+  const card = page.locator('.person-card');
+  await expect(card).toHaveCount(1);
+  await expect(card.getByRole('link', {name: /个人主页.*Shuai Bai/})).toHaveAttribute('href', 'https://shuaibai623.github.io/');
+  await expect(card.getByRole('link', {name: /Google Scholar.*Shuai Bai/})).toHaveAttribute('href', 'https://scholar.google.com/citations?user=ylhI1JsAAAAJ');
+  await card.getByRole('button', {name: /代表作/}).click();
+  const detail = page.getByRole('dialog');
+  await expect(detail.getByRole('link', {name: 'Qwen3-VL 技术报告'})).toHaveAttribute('href', 'https://arxiv.org/abs/2511.21631');
+  await expect(detail.getByRole('link', {name: '阿里巴巴 / 通义千问', exact: true})).toHaveAttribute('href', /people_team=qwen/);
+  await page.reload();
+  await expect(team).toHaveValue('qwen');
+  await expect(detail.getByRole('heading', {name: /Shuai Bai/})).toBeVisible();
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

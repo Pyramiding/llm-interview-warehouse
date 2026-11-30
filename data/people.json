@@ -45,6 +45,313 @@
       "label": "语言、视觉与机器人"
     }
   },
+  "teams": {
+    "deepseek": {
+      "label": "DeepSeek",
+      "group": "domestic",
+      "url": "https://github.com/deepseek-ai"
+    },
+    "qwen": {
+      "label": "阿里巴巴 / 通义千问",
+      "group": "domestic",
+      "url": "https://qwen.ai/"
+    },
+    "seed": {
+      "label": "字节跳动 Seed",
+      "group": "domestic",
+      "url": "https://seed.bytedance.com/"
+    },
+    "hunyuan": {
+      "label": "腾讯混元",
+      "group": "domestic",
+      "url": "https://hunyuan.tencent.com/"
+    },
+    "kimi": {
+      "label": "月之暗面 / Kimi",
+      "group": "domestic",
+      "url": "https://github.com/MoonshotAI"
+    },
+    "glm": {
+      "label": "智谱（Z.ai / GLM）",
+      "group": "domestic",
+      "url": "https://github.com/zai-org"
+    },
+    "minimax": {
+      "label": "MiniMax",
+      "group": "domestic",
+      "url": "https://www.minimax.io/"
+    },
+    "baidu": {
+      "label": "百度文心 / ERNIE",
+      "group": "domestic",
+      "url": "https://ernie.baidu.com/"
+    },
+    "huawei": {
+      "label": "华为 / 盘古",
+      "group": "domestic",
+      "url": "https://www.huaweicloud.com/product/pangu.html"
+    },
+    "sensetime": {
+      "label": "商汤科技",
+      "group": "domestic",
+      "url": "https://www.sensetime.com/"
+    },
+    "shanghai-ai": {
+      "label": "上海人工智能实验室",
+      "group": "domestic",
+      "url": "https://www.shlab.org.cn/"
+    },
+    "xiaomi": {
+      "label": "小米 / MiMo",
+      "group": "domestic",
+      "url": "https://github.com/XiaomiMiMo"
+    },
+    "stepfun": {
+      "label": "阶跃星辰",
+      "group": "domestic",
+      "url": "https://www.stepfun.com/"
+    },
+    "meituan": {
+      "label": "美团 / LongCat",
+      "group": "domestic",
+      "url": "https://github.com/meituan-longcat"
+    },
+    "kuaishou": {
+      "label": "快手 / 可灵 AI",
+      "group": "domestic",
+      "url": "https://klingai.com/"
+    },
+    "baichuan": {
+      "label": "百川智能",
+      "group": "domestic",
+      "url": "https://www.baichuan-ai.com/"
+    },
+    "yi": {
+      "label": "零一万物 / Yi",
+      "group": "domestic",
+      "url": "https://github.com/01-ai"
+    },
+    "baai": {
+      "label": "北京智源人工智能研究院",
+      "group": "domestic",
+      "url": "https://github.com/FlagOpen/FlagEmbedding"
+    },
+    "openbmb": {
+      "label": "面壁智能 / OpenBMB（MiniCPM）",
+      "group": "domestic",
+      "url": "https://github.com/OpenBMB/MiniCPM"
+    },
+    "shengshu": {
+      "label": "生数科技 / Vidu",
+      "group": "domestic",
+      "url": "https://www.shengshu-ai.com/en"
+    },
+    "jd": {
+      "label": "京东 / JD AI Research",
+      "group": "domestic",
+      "url": "https://github.com/jd-opensource"
+    },
+    "ant": {
+      "label": "蚂蚁集团 / 百灵",
+      "group": "domestic",
+      "url": "https://github.com/antgroup"
+    },
+    "iflytek": {
+      "label": "科大讯飞 / 星火",
+      "group": "domestic",
+      "url": "https://xinghuo.xfyun.cn/"
+    },
+    "google": {
+      "label": "Google Research / Google DeepMind",
+      "group": "international",
+      "url": "https://deepmind.google/"
+    },
+    "openai": {
+      "label": "OpenAI",
+      "group": "international",
+      "url": "https://openai.com/research/"
+    },
+    "anthropic": {
+      "label": "Anthropic",
+      "group": "international",
+      "url": "https://www.anthropic.com/research"
+    },
+    "meta": {
+      "label": "Meta AI / FAIR",
+      "group": "international",
+      "url": "https://ai.meta.com/"
+    },
+    "microsoft": {
+      "label": "Microsoft Research",
+      "group": "international",
+      "url": "https://www.microsoft.com/en-us/research/"
+    },
+    "nvidia": {
+      "label": "NVIDIA Research",
+      "group": "international",
+      "url": "https://research.nvidia.com/"
+    },
+    "apple": {
+      "label": "Apple Machine Learning Research",
+      "group": "international",
+      "url": "https://machinelearning.apple.com/"
+    },
+    "amazon": {
+      "label": "Amazon / AWS AI",
+      "group": "international",
+      "url": "https://www.amazon.science/"
+    },
+    "xai": {
+      "label": "xAI",
+      "group": "international",
+      "url": "https://x.ai/"
+    },
+    "mistral": {
+      "label": "Mistral AI",
+      "group": "international",
+      "url": "https://mistral.ai/"
+    },
+    "cohere": {
+      "label": "Cohere / Cohere For AI",
+      "group": "international",
+      "url": "https://cohere.com/research"
+    },
+    "perplexity": {
+      "label": "Perplexity",
+      "group": "international",
+      "url": "https://www.perplexity.ai/"
+    },
+    "huggingface": {
+      "label": "Hugging Face",
+      "group": "international",
+      "url": "https://huggingface.co/"
+    },
+    "databricks": {
+      "label": "Databricks / MosaicML",
+      "group": "international",
+      "url": "https://www.databricks.com/research"
+    },
+    "allenai": {
+      "label": "Allen Institute for AI（Ai2）",
+      "group": "international",
+      "url": "https://allenai.org/"
+    },
+    "sakana": {
+      "label": "Sakana AI",
+      "group": "international",
+      "url": "https://sakana.ai/"
+    },
+    "ssi": {
+      "label": "Safe Superintelligence",
+      "group": "international",
+      "url": "https://ssi.inc/"
+    },
+    "thinking-machines": {
+      "label": "Thinking Machines Lab",
+      "group": "international",
+      "url": "https://thinkingmachines.ai/"
+    },
+    "physical-intelligence": {
+      "label": "Physical Intelligence",
+      "group": "international",
+      "url": "https://www.physicalintelligence.company/"
+    },
+    "bfl": {
+      "label": "Black Forest Labs",
+      "group": "international",
+      "url": "https://bfl.ai/"
+    },
+    "stability": {
+      "label": "Stability AI",
+      "group": "international",
+      "url": "https://stability.ai/"
+    },
+    "runway": {
+      "label": "Runway",
+      "group": "international",
+      "url": "https://runwayml.com/research"
+    },
+    "ai21": {
+      "label": "AI21 Labs",
+      "group": "international",
+      "url": "https://www.ai21.com/"
+    },
+    "salesforce": {
+      "label": "Salesforce AI Research",
+      "group": "international",
+      "url": "https://www.salesforceairesearch.com/"
+    },
+    "ibm": {
+      "label": "IBM Research",
+      "group": "international",
+      "url": "https://research.ibm.com/"
+    },
+    "adobe": {
+      "label": "Adobe Research",
+      "group": "international",
+      "url": "https://research.adobe.com/"
+    },
+    "together": {
+      "label": "Together AI",
+      "group": "international",
+      "url": "https://www.together.ai/"
+    },
+    "naver": {
+      "label": "NAVER Cloud / HyperCLOVA X",
+      "group": "international",
+      "url": "https://clova.ai/"
+    },
+    "lg": {
+      "label": "LG AI Research / EXAONE",
+      "group": "international",
+      "url": "https://www.lgresearch.ai/"
+    },
+    "tii": {
+      "label": "Technology Innovation Institute / Falcon",
+      "group": "international",
+      "url": "https://falconllm.tii.ae/"
+    },
+    "reka": {
+      "label": "Reka AI",
+      "group": "international",
+      "url": "https://www.reka.ai/"
+    },
+    "waymo": {
+      "label": "Waymo Research",
+      "group": "international",
+      "url": "https://waymo.com/research/"
+    },
+    "skild": {
+      "label": "Skild AI",
+      "group": "international",
+      "url": "https://www.skild.ai/"
+    },
+    "crfm": {
+      "label": "斯坦福大学 CRFM",
+      "group": "international",
+      "url": "https://crfm.stanford.edu/"
+    },
+    "berkeley-sky": {
+      "label": "UC Berkeley Sky Computing Lab",
+      "group": "international",
+      "url": "https://sky.cs.berkeley.edu/"
+    },
+    "mit-han": {
+      "label": "MIT HAN Lab",
+      "group": "international",
+      "url": "https://hanlab.mit.edu/"
+    },
+    "mila": {
+      "label": "Mila — 魁北克人工智能研究院",
+      "group": "international",
+      "url": "https://mila.quebec/"
+    },
+    "amii": {
+      "label": "Alberta Machine Intelligence Institute（Amii）",
+      "group": "international",
+      "url": "https://www.amii.ca/"
+    }
+  },
   "people": [
     {
       "id": "PPL001",
@@ -59,7 +366,13 @@
       ],
       "summary": "《Attention Is All You Need》的八位共同作者之一。与团队设计并实现 Transformer，以自注意力替代序列建模中的循环结构。",
       "evidence_label": "Attention Is All You Need",
-      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/"
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
+      "affiliations": {
+        "google": {
+          "credit": "在 Google Brain 参与 Transformer 原始研究。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      }
     },
     {
       "id": "PPL002",
@@ -74,7 +387,13 @@
       ],
       "summary": "Transformer 共同作者。率先与合作者系统研究可训练的稀疏 MoE 层，每个样本只激活部分专家，在控制计算量的同时扩大模型容量。",
       "evidence_label": "稀疏门控 MoE 论文",
-      "evidence_url": "https://arxiv.org/abs/1701.06538"
+      "evidence_url": "https://arxiv.org/abs/1701.06538",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google Brain 的 Transformer 和稀疏门控 MoE 研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=wsGvgA8AAAAJ"
     },
     {
       "id": "PPL003",
@@ -89,7 +408,13 @@
       ],
       "summary": "Transformer 共同作者，参与模型变体的实现和评估。随后与合作者提出 Image Transformer，将局部自注意力用于自回归图像生成。",
       "evidence_label": "Image Transformer",
-      "evidence_url": "https://proceedings.mlr.press/v80/parmar18a.html"
+      "evidence_url": "https://proceedings.mlr.press/v80/parmar18a.html",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Transformer 和 Image Transformer 两篇 Google 研究。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      }
     },
     {
       "id": "PPL004",
@@ -104,7 +429,13 @@
       ],
       "summary": "Transformer 共同作者。在早期团队中探索用自注意力建立序列模型，这条思路最初通过机器翻译实验得到验证。",
       "evidence_label": "Attention Is All You Need",
-      "evidence_url": "https://arxiv.org/abs/1706.03762"
+      "evidence_url": "https://arxiv.org/abs/1706.03762",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 Transformer 原始论文。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      }
     },
     {
       "id": "PPL005",
@@ -119,7 +450,17 @@
       ],
       "summary": "Transformer 共同作者之一，参与早期模型的实验和实现。后来共同创立 Sakana AI，继续从事模型研究。",
       "evidence_label": "Attention Is All You Need",
-      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/"
+      "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 Transformer 原始论文。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        },
+        "sakana": {
+          "credit": "Sakana AI 联合创始人，延续基础模型与进化式计算研究。",
+          "url": "https://sakana.ai/company-info/"
+        }
+      }
     },
     {
       "id": "PPL006",
@@ -137,7 +478,17 @@
       "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
       "aliases": [
         "Aidan Gomez"
-      ]
+      ],
+      "affiliations": {
+        "google": {
+          "credit": "以 Google 研究实习生身份参与 Transformer。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        },
+        "cohere": {
+          "credit": "Cohere 联合创始人。",
+          "url": "https://cohere.com/about"
+        }
+      }
     },
     {
       "id": "PPL007",
@@ -155,7 +506,13 @@
       "evidence_url": "https://arxiv.org/abs/2001.04451",
       "aliases": [
         "Lukasz Kaiser"
-      ]
+      ],
+      "affiliations": {
+        "google": {
+          "credit": "署名 Transformer 和后续 Google Research 的 Reformer。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      }
     },
     {
       "id": "PPL008",
@@ -173,7 +530,14 @@
       "evidence_url": "https://research.google/pubs/attention-is-all-you-need/",
       "aliases": [
         "Ilia Polosukhin"
-      ]
+      ],
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 Transformer 原始论文。",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=3SyxFIAAAAAJ"
     },
     {
       "id": "PPL009",
@@ -191,7 +555,18 @@
       "evidence_url": "https://arxiv.org/abs/1409.3215",
       "aliases": [
         "伊利亚·苏茨克维"
-      ]
+      ],
+      "affiliations": {
+        "openai": {
+          "credit": "早期联合创始成员，署名 GPT-2。",
+          "url": "https://openai.com/index/better-language-models/"
+        },
+        "ssi": {
+          "credit": "参与创立 Safe Superintelligence。",
+          "url": "https://ssi.inc/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=x04W_mMAAAAJ"
     },
     {
       "id": "PPL010",
@@ -206,7 +581,13 @@
       ],
       "summary": "GPT 和 GPT-2 的第一作者。其公开作品还包括 CLIP 和 Whisper，分别把网络规模的监督信号用于图文表示和语音识别。",
       "evidence_label": "GPT-2 项目",
-      "evidence_url": "https://github.com/openai/gpt-2"
+      "evidence_url": "https://github.com/openai/gpt-2",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 GPT-2 与 CLIP。",
+          "url": "https://openai.com/index/clip/"
+        }
+      }
     },
     {
       "id": "PPL011",
@@ -221,7 +602,12 @@
       ],
       "summary": "BERT 的第一作者。论文通过掩码语言建模训练双向 Transformer 编码器，并用微调把同一底座迁移到问答和文本分类。",
       "evidence_label": "BERT 论文",
-      "evidence_url": "https://aclanthology.org/N19-1423/"
+      "evidence_url": "https://aclanthology.org/N19-1423/",
+      "affiliations": {
+        "google": {
+          "credit": "署名 BERT 原始论文，论文列研究单位为 Google AI Language。"
+        }
+      }
     },
     {
       "id": "PPL012",
@@ -236,7 +622,12 @@
       ],
       "summary": "T5 论文第一作者。该工作把多类 NLP 任务统一成文本到文本，系统比较预训练目标、数据和迁移设置。",
       "evidence_label": "T5 论文",
-      "evidence_url": "https://jmlr.org/papers/v21/20-074.html"
+      "evidence_url": "https://jmlr.org/papers/v21/20-074.html",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 T5 文本到文本迁移学习研究。"
+        }
+      }
     },
     {
       "id": "PPL013",
@@ -254,7 +645,16 @@
       "evidence_url": "https://arxiv.org/abs/2005.14165",
       "aliases": [
         "Tom Brown"
-      ]
+      ],
+      "affiliations": {
+        "openai": {
+          "credit": "署名 OpenAI 的 GPT-3 研究。"
+        },
+        "anthropic": {
+          "credit": "Anthropic 联合创始人。",
+          "url": "https://www.anthropic.com/company/leadership"
+        }
+      }
     },
     {
       "id": "PPL014",
@@ -269,7 +669,17 @@
       ],
       "summary": "与合作者实证研究了语言模型损失随模型规模、数据量和训练计算量变化的规律。",
       "evidence_label": "Scaling Laws for Neural Language Models",
-      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/"
+      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 OpenAI 的语言模型扩展定律研究。"
+        },
+        "anthropic": {
+          "credit": "Anthropic 联合创始人。",
+          "url": "https://www.anthropic.com/company/leadership"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=KNr3vb4AAAAJ"
     },
     {
       "id": "PPL015",
@@ -284,7 +694,13 @@
       ],
       "summary": "Chinchilla 研究的第一作者。与团队比较固定训练算力下参数规模和训练数据量的分配，展示许多大型模型训练数据不足。",
       "evidence_label": "Chinchilla 原始研究",
-      "evidence_url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training/"
+      "evidence_url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training/",
+      "affiliations": {
+        "google": {
+          "credit": "署名 DeepMind 的 Chinchilla 计算最优训练研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=4A91qjAAAAAJ"
     },
     {
       "id": "PPL016",
@@ -299,7 +715,17 @@
       ],
       "summary": "参与 Chinchilla 的算力最优训练研究。后来共同创立 Mistral AI，参与推出 Mistral 系列开放权重模型。",
       "evidence_label": "Mistral 7B 论文",
-      "evidence_url": "https://arxiv.org/abs/2310.06825"
+      "evidence_url": "https://arxiv.org/abs/2310.06825",
+      "affiliations": {
+        "google": {
+          "credit": "署名 DeepMind 的 Chinchilla 研究。",
+          "url": "https://arxiv.org/abs/2203.15556"
+        },
+        "mistral": {
+          "credit": "Mistral AI 联合创始人，署名 Mistral 7B。",
+          "url": "https://mistral.ai/about/"
+        }
+      }
     },
     {
       "id": "PPL017",
@@ -314,7 +740,12 @@
       ],
       "summary": "LLaMA 与 Llama 2 论文的第一作者。LLaMA 研究比较不同模型规模，并验证在较多训练数据上训练较小模型的效果。",
       "evidence_label": "LLaMA 论文",
-      "evidence_url": "https://arxiv.org/abs/2302.13971"
+      "evidence_url": "https://arxiv.org/abs/2302.13971",
+      "affiliations": {
+        "meta": {
+          "credit": "署名 Meta AI 的 LLaMA 原始论文。"
+        }
+      }
     },
     {
       "id": "PPL018",
@@ -329,7 +760,12 @@
       ],
       "summary": "PaLM 论文第一作者。团队使用 Pathways 训练大规模稠密模型，并系统评估其在语言、推理和代码任务上的表现。",
       "evidence_label": "PaLM 论文",
-      "evidence_url": "https://www.jmlr.org/papers/v24/22-1144.html"
+      "evidence_url": "https://www.jmlr.org/papers/v24/22-1144.html",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 PaLM 技术报告。"
+        }
+      }
     },
     {
       "id": "PPL019",
@@ -344,7 +780,12 @@
       ],
       "summary": "Switch Transformer 第一作者。该工作以单专家路由简化稀疏 MoE 的通信和实现，研究如何把模型扩展到万亿参数规模。",
       "evidence_label": "Switch Transformer 论文",
-      "evidence_url": "https://www.jmlr.org/papers/v23/21-0998.html"
+      "evidence_url": "https://www.jmlr.org/papers/v23/21-0998.html",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 Switch Transformer 研究。"
+        }
+      }
     },
     {
       "id": "PPL020",
@@ -359,7 +800,17 @@
       ],
       "summary": "Anthropic 共同创始人。参与早期语言模型 Scaling Laws 研究，也与合作者研究模型在训练中的风险与人类反馈。",
       "evidence_label": "Scaling Laws for Neural Language Models",
-      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/"
+      "evidence_url": "https://openai.com/index/scaling-laws-for-neural-language-models/",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 OpenAI 的语言模型扩展定律研究。"
+        },
+        "anthropic": {
+          "credit": "Anthropic 联合创始人。",
+          "url": "https://www.anthropic.com/company/leadership"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=6-e-ZBEAAAAJ"
     },
     {
       "id": "PPL021",
@@ -374,7 +825,13 @@
       ],
       "summary": "研究怎样通过微调塑造助手的行为，并将有帮助、诚实和无害等目标转成可训练、可评估的要求。",
       "evidence_label": "A General Language Assistant as a Laboratory for Alignment",
-      "evidence_url": "https://arxiv.org/abs/2112.00861"
+      "evidence_url": "https://arxiv.org/abs/2112.00861",
+      "affiliations": {
+        "anthropic": {
+          "credit": "署名早期通用助手对齐研究，个人主页介绍在 Anthropic 的研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=NYOJzM4AAAAJ"
     },
     {
       "id": "PPL022",
@@ -389,7 +846,13 @@
       ],
       "summary": "与合作者用电路分析的方法研究神经网络。Transformer Circuits 系列尝试把注意力头、特征与模型行为联系起来。",
       "evidence_label": "A Mathematical Framework for Transformer Circuits",
-      "evidence_url": "https://transformer-circuits.pub/2021/framework/index.html"
+      "evidence_url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "affiliations": {
+        "anthropic": {
+          "credit": "署名 Transformer Circuits 等可解释性研究。",
+          "url": "https://www.anthropic.com/company/leadership"
+        }
+      }
     },
     {
       "id": "PPL023",
@@ -404,7 +867,16 @@
       ],
       "summary": "PPO 论文第一作者。PPO 的裁剪目标限制策略更新幅度，后来被一些早期的语言模型 RLHF 方案采用。",
       "evidence_label": "Proximal Policy Optimization Algorithms",
-      "evidence_url": "https://arxiv.org/abs/1707.06347"
+      "evidence_url": "https://arxiv.org/abs/1707.06347",
+      "affiliations": {
+        "openai": {
+          "credit": "联合创始成员，在 OpenAI 期间署名 PPO 等强化学习研究。"
+        },
+        "thinking-machines": {
+          "credit": "参与创立 Thinking Machines Lab。",
+          "url": "https://thinkingmachines.ai/blog/introducing-thinking-machines-lab/"
+        }
+      }
     },
     {
       "id": "PPL024",
@@ -419,7 +891,18 @@
       ],
       "summary": "参与 InstructGPT 和早期人类反馈强化学习研究。后续工作关注当模型能力超过监督者时，怎样获得仍然可靠的反馈。",
       "evidence_label": "Deep Reinforcement Learning from Human Preferences",
-      "evidence_url": "https://arxiv.org/abs/1706.03741"
+      "evidence_url": "https://arxiv.org/abs/1706.03741",
+      "affiliations": {
+        "openai": {
+          "credit": "署名人类偏好强化学习与 InstructGPT 研究。",
+          "url": "https://arxiv.org/abs/2203.02155"
+        },
+        "anthropic": {
+          "credit": "公开研究主页列有在 Anthropic 的对齐研究经历。",
+          "url": "https://jan.leike.name/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=beiWcokAAAAJ"
     },
     {
       "id": "PPL025",
@@ -434,7 +917,13 @@
       ],
       "summary": "与合作者研究从人类对轨迹片段的比较中学习奖励模型，再用奖励训练策略。这为后来的语言模型偏好学习提供了方法。",
       "evidence_label": "Learning from Human Preferences",
-      "evidence_url": "https://openai.com/index/learning-from-human-preferences/"
+      "evidence_url": "https://openai.com/index/learning-from-human-preferences/",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 OpenAI 与 DeepMind 联合进行的人类偏好强化学习研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=B7oP0bIAAAAJ"
     },
     {
       "id": "PPL026",
@@ -449,7 +938,8 @@
       ],
       "summary": "与合作者提出 DPO，将成对偏好直接写成策略优化损失，省去单独拟合奖励模型和在线策略优化的步骤。",
       "evidence_label": "Direct Preference Optimization",
-      "evidence_url": "https://arxiv.org/abs/2305.18290"
+      "evidence_url": "https://arxiv.org/abs/2305.18290",
+      "scholar_url": "https://scholar.google.com/citations?user=TwABcRgAAAAJ"
     },
     {
       "id": "PPL027",
@@ -464,7 +954,18 @@
       ],
       "summary": "与合作者研究通过逐步推理示例提示模型，也参与 FLAN 指令微调工作，比较模型在未见任务上的零样本表现。",
       "evidence_label": "Chain-of-Thought Prompting",
-      "evidence_url": "https://arxiv.org/abs/2201.11903"
+      "evidence_url": "https://arxiv.org/abs/2201.11903",
+      "affiliations": {
+        "google": {
+          "credit": "在 Google Brain 研究思维链提示。",
+          "url": "https://research.google/blog/language-models-perform-reasoning-via-chain-of-thought/"
+        },
+        "openai": {
+          "credit": "个人主页记录在 OpenAI 参与 o1 系列研究。",
+          "url": "https://www.jasonwei.net/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=wA5TK_0AAAAJ"
     },
     {
       "id": "PPL028",
@@ -479,7 +980,13 @@
       ],
       "summary": "《Scaling Instruction-Finetuned Language Models》的第一作者。工作系统比较指令微调在模型尺寸、任务规模和推理示例变化下的效果。",
       "evidence_label": "Scaling Instruction-Finetuned Language Models",
-      "evidence_url": "https://jmlr.org/papers/v25/23-0870.html"
+      "evidence_url": "https://jmlr.org/papers/v25/23-0870.html",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 Flan 指令微调研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=1CAlXvYAAAAJ"
     },
     {
       "id": "PPL108",
@@ -494,7 +1001,12 @@
       ],
       "summary": "InstructGPT 论文第一作者。团队用人类示范微调语言模型，再根据人类偏好训练奖励模型并优化策略，研究如何让模型更好地遵循指令。",
       "evidence_label": "InstructGPT 论文",
-      "evidence_url": "https://arxiv.org/abs/2203.02155"
+      "evidence_url": "https://arxiv.org/abs/2203.02155",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 InstructGPT 原始论文，文章公开基于人类反馈的训练流程。"
+        }
+      }
     },
     {
       "id": "PPL109",
@@ -512,7 +1024,13 @@
       "evidence_url": "https://github.com/microsoft/LoRA",
       "aliases": [
         "Edward Hu"
-      ]
+      ],
+      "affiliations": {
+        "microsoft": {
+          "credit": "署名 Microsoft 的 LoRA 参数高效微调研究。",
+          "url": "https://arxiv.org/abs/2106.09685"
+        }
+      }
     },
     {
       "id": "PPL029",
@@ -527,7 +1045,12 @@
       ],
       "summary": "RAG 论文第一作者。该工作把外部文档检索与序列生成结合，让模型回答知识型问题时能够使用可更新的文档索引。",
       "evidence_label": "RAG 论文",
-      "evidence_url": "https://arxiv.org/abs/2005.11401"
+      "evidence_url": "https://arxiv.org/abs/2005.11401",
+      "affiliations": {
+        "meta": {
+          "credit": "在 FAIR 与合作者开展检索增强生成研究，署名 RAG 原始论文。"
+        }
+      }
     },
     {
       "id": "PPL030",
@@ -542,7 +1065,14 @@
       ],
       "summary": "参与提出 RAG，也研究如何用 Dynabench 等流程迭代构建评测数据，减少固定基准被模型逐渐过拟合的问题。",
       "evidence_label": "Dynabench 论文",
-      "evidence_url": "https://aclanthology.org/2021.naacl-main.324/"
+      "evidence_url": "https://aclanthology.org/2021.naacl-main.324/",
+      "affiliations": {
+        "meta": {
+          "credit": "署名 FAIR 的 Dynabench 与联合进行的 RAG 原始研究。",
+          "url": "https://arxiv.org/abs/2005.11401"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=Q0piorUAAAAJ"
     },
     {
       "id": "PPL031",
@@ -557,7 +1087,8 @@
       ],
       "summary": "提出 ColBERT 的迟交互检索方法，并参与开发 DSPy，用可组合的模块和优化器搭建、调优语言模型程序。",
       "evidence_label": "DSPy 论文",
-      "evidence_url": "https://arxiv.org/abs/2310.03714"
+      "evidence_url": "https://arxiv.org/abs/2310.03714",
+      "scholar_url": "https://scholar.google.com/citations?user=Lwr5ozgAAAAJ"
     },
     {
       "id": "PPL032",
@@ -572,7 +1103,8 @@
       ],
       "summary": "ReAct 和 Tree of Thoughts 论文第一作者。前者交替生成推理与行动，后者让模型对多个中间思路进行搜索和评估。",
       "evidence_label": "ReAct 项目",
-      "evidence_url": "https://react-lm.github.io/"
+      "evidence_url": "https://react-lm.github.io/",
+      "scholar_url": "https://scholar.google.com/citations?user=qJBXk9cAAAAJ"
     },
     {
       "id": "PPL033",
@@ -590,7 +1122,13 @@
       "evidence_url": "https://voyager.minedojo.org/",
       "aliases": [
         "Linxi Fan"
-      ]
+      ],
+      "affiliations": {
+        "nvidia": {
+          "credit": "参与 NVIDIA 的具身智能与通用智能体研究，署名 Voyager。",
+          "url": "https://research.nvidia.com/person/linxi-jim-fan"
+        }
+      }
     },
     {
       "id": "PPL034",
@@ -605,7 +1143,14 @@
       ],
       "summary": "参与发起 Stanford CRFM 的 HELM，将场景、评测指标、提示和模型输出组织在可对照的评测框架里。",
       "evidence_label": "HELM",
-      "evidence_url": "https://crfm.stanford.edu/helm/"
+      "evidence_url": "https://crfm.stanford.edu/helm/",
+      "affiliations": {
+        "crfm": {
+          "credit": "参与发起斯坦福基础模型研究中心，署名 HELM。",
+          "url": "https://crfm.stanford.edu/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=pouyVyUAAAAJ"
     },
     {
       "id": "PPL035",
@@ -620,7 +1165,13 @@
       ],
       "summary": "与合作者研究基础模型训练数据和评测，在 HELM 等工作中比较模型在准确率、校准与鲁棒性等维度的表现。",
       "evidence_label": "Holistic Evaluation of Language Models",
-      "evidence_url": "https://arxiv.org/abs/2211.09110"
+      "evidence_url": "https://arxiv.org/abs/2211.09110",
+      "affiliations": {
+        "crfm": {
+          "credit": "署名斯坦福 CRFM 的 HELM 多维语言模型评估研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=5ygiTwsAAAAJ"
     },
     {
       "id": "PPL036",
@@ -665,7 +1216,14 @@
       ],
       "summary": "FlashAttention 第一作者。该方法按块计算精确注意力，减少 GPU 显存与片上存储间的读写，从而降低长序列注意力的开销。",
       "evidence_label": "FlashAttention",
-      "evidence_url": "https://arxiv.org/abs/2205.14135"
+      "evidence_url": "https://arxiv.org/abs/2205.14135",
+      "affiliations": {
+        "together": {
+          "credit": "参与创立 Together AI，公开资料介绍其 FlashAttention 和高效模型研究。",
+          "url": "https://www.together.ai/about"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=NQRw0bQAAAAJ"
     },
     {
       "id": "PPL039",
@@ -680,7 +1238,14 @@
       ],
       "summary": "与合作者创建 vLLM。PagedAttention 将 KV Cache 按块管理，减少显存碎片，并支持在不同序列间共享部分 KV 块。",
       "evidence_label": "vLLM 原始论文",
-      "evidence_url": "https://arxiv.org/abs/2309.06180"
+      "evidence_url": "https://arxiv.org/abs/2309.06180",
+      "affiliations": {
+        "berkeley-sky": {
+          "credit": "署名 Berkeley Sky Computing Lab 的 vLLM 研究。",
+          "url": "https://sky.cs.berkeley.edu/project/vllm/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=_AT3eUcAAAAJ"
     },
     {
       "id": "PPL040",
@@ -695,7 +1260,13 @@
       ],
       "summary": "SGLang 论文第一作者，研究怎样执行由多次模型调用组成的程序，并通过前缀缓存复用已计算的 KV 状态。",
       "evidence_label": "SGLang 项目",
-      "evidence_url": "https://sky.cs.berkeley.edu/project/sglang/"
+      "evidence_url": "https://sky.cs.berkeley.edu/project/sglang/",
+      "affiliations": {
+        "berkeley-sky": {
+          "credit": "署名 SGLang 研究，实验室项目页收录该工作。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=_7Q8uIYAAAAJ"
     },
     {
       "id": "PPL041",
@@ -710,7 +1281,14 @@
       ],
       "summary": "与合作者研究剪枝、量化和高效部署。团队的 AWQ 工作使用激活统计识别量化时需要重点保护的权重通道。",
       "evidence_label": "AWQ 论文",
-      "evidence_url": "https://arxiv.org/abs/2306.00978"
+      "evidence_url": "https://arxiv.org/abs/2306.00978",
+      "affiliations": {
+        "mit-han": {
+          "credit": "MIT HAN Lab 负责人，署名面向低比特推理的 AWQ。",
+          "url": "https://hanlab.mit.edu/songhan"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=E0iCaa4AAAAJ"
     },
     {
       "id": "PPL042",
@@ -740,7 +1318,13 @@
       ],
       "summary": "参与 Ray、Spark 和 vLLM 等系统研究。Ray 为分布式机器学习提供任务与 Actor 抽象，vLLM 则面向语言模型推理服务。",
       "evidence_label": "Ray 原始论文",
-      "evidence_url": "https://www.usenix.org/conference/osdi18/presentation/moritz"
+      "evidence_url": "https://www.usenix.org/conference/osdi18/presentation/moritz",
+      "affiliations": {
+        "berkeley-sky": {
+          "credit": "参与 Berkeley Sky Computing Lab 及早期 Ray 分布式运行时研究。",
+          "url": "https://sky.cs.berkeley.edu/people/"
+        }
+      }
     },
     {
       "id": "PPL044",
@@ -755,7 +1339,13 @@
       ],
       "summary": "Hugging Face 共同创始人，参与建设 Transformers 库和开放模型生态。Transformers 论文说明如何用通用 API 复用不同模型架构和预训练权重。",
       "evidence_label": "Transformers 工具论文",
-      "evidence_url": "https://aclanthology.org/2020.emnlp-demos.6/"
+      "evidence_url": "https://aclanthology.org/2020.emnlp-demos.6/",
+      "affiliations": {
+        "huggingface": {
+          "credit": "Hugging Face 联合创始人，署名 Transformers 工具论文。",
+          "url": "https://huggingface.co/thomwolf"
+        }
+      }
     },
     {
       "id": "PPL045",
@@ -773,7 +1363,14 @@
       "evidence_url": "https://github.com/karpathy/nanoGPT",
       "aliases": [
         "安德烈·卡帕西"
-      ]
+      ],
+      "affiliations": {
+        "openai": {
+          "credit": "个人履历记载其早期在 OpenAI 的研究经历。",
+          "url": "https://karpathy.ai/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=l8WuQJgAAAAJ"
     },
     {
       "id": "PPL110",
@@ -788,7 +1385,12 @@
       ],
       "summary": "与合作者开展序列到序列学习和知识蒸馏研究，参与领导早期 Gemini 的技术研发。Gemini 报告介绍了模型在语言、视觉和音频等任务上的训练与评测。",
       "evidence_label": "Gemini 技术报告",
-      "evidence_url": "https://arxiv.org/abs/2312.11805"
+      "evidence_url": "https://arxiv.org/abs/2312.11805",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Gemini 技术报告，机构报道介绍其模型研究经历。"
+        }
+      }
     },
     {
       "id": "PPL046",
@@ -803,7 +1405,8 @@
       ],
       "summary": "LLaVA 共同第一作者。项目把视觉编码器接到语言模型上，并使用视觉指令数据训练可进行图文对话的模型。",
       "evidence_label": "Visual Instruction Tuning",
-      "evidence_url": "https://arxiv.org/abs/2304.08485"
+      "evidence_url": "https://arxiv.org/abs/2304.08485",
+      "scholar_url": "https://scholar.google.com/citations?user=Xo6wfnQAAAAJ"
     },
     {
       "id": "PPL047",
@@ -818,7 +1421,13 @@
       ],
       "summary": "BLIP 和 BLIP-2 论文第一作者。BLIP-2 使用轻量 Q-Former 在冻结的图像编码器和语言模型之间传递视觉信息。",
       "evidence_label": "BLIP-2 论文",
-      "evidence_url": "https://proceedings.mlr.press/v202/li23q.html"
+      "evidence_url": "https://proceedings.mlr.press/v202/li23q.html",
+      "affiliations": {
+        "salesforce": {
+          "credit": "在 Salesforce Research 参与 BLIP 与 BLIP-2。",
+          "url": "https://www.salesforce.com/blog/blip-2/"
+        }
+      }
     },
     {
       "id": "PPL048",
@@ -833,7 +1442,8 @@
       ],
       "summary": "OpenVLA 的共同第一作者。项目用机器人轨迹数据训练开放视觉语言动作模型，使模型能接收图像与语言并输出控制动作。",
       "evidence_label": "OpenVLA",
-      "evidence_url": "https://openvla.github.io/"
+      "evidence_url": "https://openvla.github.io/",
+      "scholar_url": "https://scholar.google.com/citations?user=ZKRs0oEAAAAJ"
     },
     {
       "id": "PPL049",
@@ -848,7 +1458,14 @@
       ],
       "summary": "π0 的共同第一作者。项目将视觉语言预训练与流匹配动作生成结合，研究通用机器人策略如何跨任务迁移。",
       "evidence_label": "π0 技术报告",
-      "evidence_url": "https://arxiv.org/abs/2410.24164"
+      "evidence_url": "https://arxiv.org/abs/2410.24164",
+      "affiliations": {
+        "physical-intelligence": {
+          "credit": "署名 Physical Intelligence 的 π0 通用机器人策略。",
+          "url": "https://www.physicalintelligence.company/blog/pi0"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=axX7PCwAAAAJ"
     },
     {
       "id": "PPL050",
@@ -863,7 +1480,13 @@
       ],
       "summary": "研究知识图谱与数据挖掘，参与清华团队的 GLM、GLM-130B 与 ChatGLM 工作。相关论文展示了用缺失片段填充统一语言理解和生成的思路。",
       "evidence_label": "GLM 论文",
-      "evidence_url": "https://aclanthology.org/2022.acl-long.26/"
+      "evidence_url": "https://aclanthology.org/2022.acl-long.26/",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 GLM、GLM-130B 和 GLM-5 等清华与智谱相关工作。",
+          "url": "https://arxiv.org/abs/2602.15763"
+        }
+      }
     },
     {
       "id": "PPL051",
@@ -878,7 +1501,14 @@
       ],
       "summary": "GLM 与 GLM-130B 论文第一作者。GLM 使用自回归的缺失片段填充作为预训练目标，GLM-130B 将这一框架扩展到中英文大模型。",
       "evidence_label": "GLM-130B 项目",
-      "evidence_url": "https://models.aminer.cn/glm-130b/index-cn.html"
+      "evidence_url": "https://models.aminer.cn/glm-130b/index-cn.html",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 GLM-130B 和 GLM-4.5V，多篇 GLM 相关报告公开可查。",
+          "url": "https://arxiv.org/abs/2507.01006"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=A8x07E0AAAAJ"
     },
     {
       "id": "PPL052",
@@ -893,7 +1523,14 @@
       ],
       "summary": "研究自然语言处理、知识图谱和基础模型，参与 OpenBMB 以及 MiniCPM 系列。MiniCPM 团队考察小语言模型的训练配方和规模规律。",
       "evidence_label": "MiniCPM 论文",
-      "evidence_url": "https://arxiv.org/abs/2404.06395"
+      "evidence_url": "https://arxiv.org/abs/2404.06395",
+      "affiliations": {
+        "openbmb": {
+          "credit": "署名 MiniCPM，并参加清华与面壁智能的 OpenBMB 研究合作。",
+          "url": "https://arxiv.org/abs/2404.06395"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=dT0v5u0AAAAJ"
     },
     {
       "id": "PPL053",
@@ -908,7 +1545,14 @@
       ],
       "summary": "参与 Transformer-XL 和 XLNet，研究怎样复用跨片段状态及通过排列目标改进语言模型预训练。后来共同创立月之暗面。",
       "evidence_label": "XLNet 论文",
-      "evidence_url": "https://arxiv.org/abs/1906.08237"
+      "evidence_url": "https://arxiv.org/abs/1906.08237",
+      "affiliations": {
+        "kimi": {
+          "credit": "月之暗面联合创始人，署名 Kimi K2 技术报告。",
+          "url": "https://arxiv.org/abs/2507.20534"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=7qXxyJkAAAAJ"
     },
     {
       "id": "PPL054",
@@ -926,7 +1570,14 @@
       "evidence_url": "https://github.com/QwenLM/Qwen",
       "aliases": [
         "Justin Lin"
-      ]
+      ],
+      "affiliations": {
+        "qwen": {
+          "credit": "个人主页记载曾负责通义千问团队，署名 Qwen 等模型报告。",
+          "url": "https://justinlin610.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=qp6IwtgAAAAJ"
     },
     {
       "id": "PPL055",
@@ -941,7 +1592,13 @@
       ],
       "summary": "研究分布式数据处理，曾负责阿里云的技术研发。参与通义千问团队的公开研究，也在高校讲座中介绍过大规模基础模型建设。",
       "evidence_label": "Qwen3 技术报告",
-      "evidence_url": "https://arxiv.org/abs/2505.09388"
+      "evidence_url": "https://arxiv.org/abs/2505.09388",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen3 技术报告，参与阿里云和通义模型研发。",
+          "url": "https://arxiv.org/abs/2505.09388"
+        }
+      }
     },
     {
       "id": "PPL056",
@@ -956,7 +1613,13 @@
       ],
       "summary": "DeepSeek-R1 署名第一作者。也参与 DeepSeek-Coder、DeepSeekMath 等项目。R1 论文研究如何使用强化学习训练语言模型的推理能力。",
       "evidence_label": "DeepSeek-R1 论文",
-      "evidence_url": "https://www.nature.com/articles/s41586-025-09422-z"
+      "evidence_url": "https://www.nature.com/articles/s41586-025-09422-z",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMath、DeepSeek-Coder 与 DeepSeek-R1，R1 的 Nature 论文列为共同贡献作者。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=gCG4cPYAAAAJ"
     },
     {
       "id": "PPL057",
@@ -971,7 +1634,13 @@
       ],
       "summary": "创立 DeepSeek。团队公开 DeepSeek-V3 和 DeepSeek-R1 等模型权重及技术报告，介绍稀疏架构、训练成本和推理模型的研发。",
       "evidence_label": "DeepSeek-V3 技术报告",
-      "evidence_url": "https://arxiv.org/abs/2412.19437"
+      "evidence_url": "https://arxiv.org/abs/2412.19437",
+      "affiliations": {
+        "deepseek": {
+          "credit": "DeepSeek 创始人，署名 DeepSeek-V3 技术报告。",
+          "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=52646"
+        }
+      }
     },
     {
       "id": "PPL058",
@@ -1199,7 +1868,13 @@
       ],
       "summary": "提出描述分布式事件因果先后的逻辑时钟。也写作了 Paxos 共识算法与 TLA+ 形式化规格方面的代表性工作。",
       "evidence_label": "Time, Clocks, and the Ordering of Events",
-      "evidence_url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf"
+      "evidence_url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "affiliations": {
+        "microsoft": {
+          "credit": "曾任 Microsoft Research 研究员，公开档案记录其 TLA+ 和分布式系统研究。",
+          "url": "https://www.microsoft.com/en-us/research/people/lamport/"
+        }
+      }
     },
     {
       "id": "PPL072",
@@ -1217,7 +1892,12 @@
       "evidence_url": "https://www.ibm.com/history/frances-allen",
       "aliases": [
         "Frances Allen"
-      ]
+      ],
+      "affiliations": {
+        "ibm": {
+          "credit": "在 IBM 从事并行化编译与程序优化研究。"
+        }
+      }
     },
     {
       "id": "PPL073",
@@ -1253,7 +1933,13 @@
       "evidence_url": "https://www.youtube.com/watch?v=3LVeEjsn8Ts",
       "aliases": [
         "David Patterson"
-      ]
+      ],
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google TPU 的数据中心性能研究。",
+          "url": "https://arxiv.org/abs/1704.04760"
+        }
+      }
     },
     {
       "id": "PPL075",
@@ -1298,7 +1984,12 @@
       ],
       "summary": "参与开发 MapReduce。系统将大规模数据处理拆成 map 与 reduce，并由运行时负责数据分发、任务调度和故障恢复。",
       "evidence_label": "MapReduce 论文",
-      "evidence_url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+      "evidence_url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/",
+      "affiliations": {
+        "google": {
+          "credit": "署名 Google 的 MapReduce 等基础设施研究。"
+        }
+      }
     },
     {
       "id": "PPL078",
@@ -1421,7 +2112,13 @@
       ],
       "summary": "研究人工智能与自然语言处理。与 Stuart Russell 合著 AIMA，系统讲解搜索、逻辑、概率、学习和决策。",
       "evidence_label": "Artificial Intelligence: A Modern Approach",
-      "evidence_url": "https://aima.cs.berkeley.edu/"
+      "evidence_url": "https://aima.cs.berkeley.edu/",
+      "affiliations": {
+        "google": {
+          "credit": "Google Research 作者页列有其搜索和机器学习研究。",
+          "url": "https://research.google/people/peter-norvig/"
+        }
+      }
     },
     {
       "id": "PPL086",
@@ -1451,7 +2148,13 @@
       ],
       "summary": "与合作者展示反向传播如何让多层网络学习内部表示，后来推进深度神经网络研究。2018 年与 Bengio、LeCun 共享 ACM 图灵奖。",
       "evidence_label": "Learning Representations by Back-Propagating Errors",
-      "evidence_url": "https://doi.org/10.1038/323533a0"
+      "evidence_url": "https://doi.org/10.1038/323533a0",
+      "affiliations": {
+        "google": {
+          "credit": "在 Google 期间署名知识蒸馏等研究。",
+          "url": "https://arxiv.org/abs/1503.02531"
+        }
+      }
     },
     {
       "id": "PPL088",
@@ -1466,7 +2169,13 @@
       ],
       "summary": "与合作者提出神经概率语言模型，用词的分布式表示缓解离散 n-gram 的数据稀疏问题，是现代神经语言建模的重要先行工作。",
       "evidence_label": "A Neural Probabilistic Language Model",
-      "evidence_url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+      "evidence_url": "https://www.jmlr.org/papers/v3/bengio03a.html",
+      "affiliations": {
+        "mila": {
+          "credit": "Mila 创始人，研究神经网络语言建模。",
+          "url": "https://mila.quebec/en/directory/yoshua-bengio"
+        }
+      }
     },
     {
       "id": "PPL089",
@@ -1481,7 +2190,12 @@
       ],
       "summary": "与合作者发展用于手写字符识别的卷积网络，将局部感受野与共享权重用于端到端识别。",
       "evidence_label": "Gradient-Based Learning Applied to Document Recognition",
-      "evidence_url": "https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf"
+      "evidence_url": "https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf",
+      "affiliations": {
+        "meta": {
+          "credit": "创立 FAIR，院校人物页公开记录其在 Meta 的研究经历。"
+        }
+      }
     },
     {
       "id": "PPL090",
@@ -1586,7 +2300,13 @@
       "evidence_url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
       "aliases": [
         "Richard Sutton Rich Sutton"
-      ]
+      ],
+      "affiliations": {
+        "amii": {
+          "credit": "Amii 人物页公开其强化学习研究与合作经历。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=6m4wv6gAAAAJ"
     },
     {
       "id": "PPL096",
@@ -1622,7 +2342,8 @@
       "evidence_url": "https://arxiv.org/abs/1406.2661",
       "aliases": [
         "伊恩·古德费洛"
-      ]
+      ],
+      "scholar_url": "https://scholar.google.com/citations?user=iYN86KEAAAAJ"
     },
     {
       "id": "PPL098",
@@ -1640,7 +2361,12 @@
       "evidence_url": "https://doi.org/10.1038/nature16961",
       "aliases": [
         "大卫·西尔弗"
-      ]
+      ],
+      "affiliations": {
+        "google": {
+          "credit": "署名 DeepMind 的 AlphaGo 与 AlphaZero 研究。"
+        }
+      }
     },
     {
       "id": "PPL099",
@@ -1655,7 +2381,13 @@
       ],
       "summary": "共同创立 DeepMind，参与推进 AlphaGo 等强化学习项目和 AlphaFold 蛋白质结构预测研究。与 John Jumper 因后者获得 2024 年诺贝尔化学奖的一部分。",
       "evidence_label": "AlphaFold 结构预测论文",
-      "evidence_url": "https://doi.org/10.1038/s41586-021-03819-2"
+      "evidence_url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "affiliations": {
+        "google": {
+          "credit": "DeepMind 联合创始人，署名 AlphaFold 的结构预测研究。",
+          "url": "https://deepmind.google/about/"
+        }
+      }
     },
     {
       "id": "PPL100",
@@ -1688,7 +2420,17 @@
       ],
       "summary": "与合作者提出 ResNet，用残差连接缓解深层网络的训练困难。也参与 Mask R-CNN 和掩码图像建模研究。",
       "evidence_label": "ResNet 论文",
-      "evidence_url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html"
+      "evidence_url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html",
+      "affiliations": {
+        "meta": {
+          "credit": "在 FAIR 期间署名 Mask R-CNN 和 Masked Autoencoders。",
+          "url": "https://arxiv.org/abs/2111.06377"
+        },
+        "microsoft": {
+          "credit": "署名在 Microsoft Research 进行的 ResNet 原始研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=DhtAFkwAAAAJ"
     },
     {
       "id": "PPL102",
@@ -1703,7 +2445,8 @@
       ],
       "summary": "研究图像分组与识别。与 Jianbo Shi 提出的 Normalized Cuts 将图像分割表述为带权图上的切分问题。",
       "evidence_label": "Normalized Cuts and Image Segmentation",
-      "evidence_url": "https://people.eecs.berkeley.edu/~malik/papers/SM-ncut.pdf"
+      "evidence_url": "https://people.eecs.berkeley.edu/~malik/papers/SM-ncut.pdf",
+      "scholar_url": "https://scholar.google.com/citations?user=aOklxsQAAAAJ"
     },
     {
       "id": "PPL103",
@@ -1736,7 +2479,8 @@
       ],
       "summary": "研究语言、语音与社会计算。与 James H. Martin 合著《Speech and Language Processing》，覆盖语言建模、语音和对话等主题。",
       "evidence_label": "Speech and Language Processing",
-      "evidence_url": "https://web.stanford.edu/~jurafsky/slp3/"
+      "evidence_url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "scholar_url": "https://scholar.google.com/citations?user=uZg9l58AAAAJ"
     },
     {
       "id": "PPL105",
@@ -1781,7 +2525,2000 @@
       ],
       "summary": "与合作者提出 MAML，学习能够用少量梯度更新适应新任务的初始化。后续研究把泛化与快速适应用于机器人学习。",
       "evidence_label": "MAML 论文",
-      "evidence_url": "https://proceedings.mlr.press/v70/finn17a.html"
+      "evidence_url": "https://proceedings.mlr.press/v70/finn17a.html",
+      "affiliations": {
+        "physical-intelligence": {
+          "credit": "参与 Physical Intelligence 机器人基础模型研究，署名 π0。",
+          "url": "https://www.physicalintelligence.company/blog/pi0"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=vfPE6hgAAAAJ"
+    },
+    {
+      "id": "PPL111",
+      "title": "邵智宏 Zhihong Shao",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://zhihongshao.github.io/",
+      "keywords": [
+        "DeepSeekMath",
+        "GRPO",
+        "数学推理"
+      ],
+      "summary": "《DeepSeekMath》第一作者。团队在数学语料上继续预训练，并用 GRPO 研究怎样通过组内相对奖励优化解题策略。",
+      "evidence_label": "DeepSeekMath",
+      "evidence_url": "https://arxiv.org/abs/2402.03300",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=PZy4HEIAAAAJ"
+    },
+    {
+      "id": "PPL112",
+      "title": "许润昕 Runxin Xu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://runxinxu.github.io/",
+      "keywords": [
+        "DeepSeek-R1",
+        "强化学习",
+        "DeepSeekMath"
+      ],
+      "summary": "参与 DeepSeek 系列的基座训练与推理模型研究。R1 报告比较了直接强化学习与加入冷启动、后续对齐等阶段的训练路线。",
+      "evidence_label": "DeepSeek-R1 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2501.12948",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeek-R1、DeepSeekMath 等报告，个人主页列有 DeepSeek V 系列项目。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=dRp21l4AAAAJ"
+    },
+    {
+      "id": "PPL113",
+      "title": "朱琪豪 Qihao Zhu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://pkuzqh.github.io/",
+      "keywords": [
+        "代码智能",
+        "DeepSeek-Prover",
+        "可验证推理"
+      ],
+      "summary": "研究代码生成与可验证推理。参与 DeepSeek-Prover-V2，用子目标分解和 Lean 校验组织形式化证明的搜索与训练。",
+      "evidence_label": "DeepSeek-Prover-V2",
+      "evidence_url": "https://arxiv.org/abs/2504.21801",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=TZUn02oAAAAJ"
+    },
+    {
+      "id": "PPL114",
+      "title": "Huajian Xin",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://xinhuajian.wordpress.com/",
+      "keywords": [
+        "DeepSeek-Prover",
+        "Seed-Prover",
+        "Lean"
+      ],
+      "summary": "研究用 Lean 检查神经模型生成的形式化证明。参与 DeepSeek-Prover 系列与 Seed-Prover 的研究。",
+      "evidence_label": "DeepSeek-Prover-V2",
+      "evidence_url": "https://arxiv.org/abs/2504.21801",
+      "affiliations": {
+        "deepseek": {
+          "credit": "曾在 DeepSeek 实习，参与 DeepSeek-Prover 系列。",
+          "url": "https://xinhuajian.wordpress.com/"
+        },
+        "seed": {
+          "credit": "参与 Seed-Prover，研究大模型与 Lean 结合的定理证明。",
+          "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=E5M9x8wAAAAJ"
+    },
+    {
+      "id": "PPL115",
+      "title": "Peiyi Wang",
+      "area": "training-alignment",
+      "homepage_kind": "developer",
+      "url": "https://github.com/Wangpeiyi9979",
+      "keywords": [
+        "DeepSeekMath",
+        "DeepSeek-R1",
+        "强化学习"
+      ],
+      "summary": "参与 DeepSeekMath 与 DeepSeek-R1。DeepSeekMath 报告给出了数学语料整理、监督训练和组相对策略优化的实验。",
+      "evidence_label": "DeepSeekMath",
+      "evidence_url": "https://arxiv.org/abs/2402.03300",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMath 和 DeepSeek-R1。"
+        }
+      }
+    },
+    {
+      "id": "PPL116",
+      "title": "Junxiao Song",
+      "area": "training-alignment",
+      "homepage_kind": "developer",
+      "url": "https://github.com/junxiaosong",
+      "keywords": [
+        "DeepSeek-R1",
+        "DeepSeek-Prover",
+        "数学推理"
+      ],
+      "summary": "参与 DeepSeek 的数学推理与形式化证明研究。DeepSeek-Prover-V2 用非形式化推理拆解子目标，再由形式化工具检验证明。",
+      "evidence_label": "DeepSeek-Prover-V2",
+      "evidence_url": "https://arxiv.org/abs/2504.21801",
+      "affiliations": {
+        "deepseek": {
+          "credit": "署名 DeepSeekMath、DeepSeek-R1 和 DeepSeek-Prover-V2。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=J95hmyQAAAAJ"
+    },
+    {
+      "id": "PPL117",
+      "title": "白帅 Shuai Bai",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://shuaibai623.github.io/",
+      "keywords": [
+        "Qwen-VL",
+        "视觉语言模型",
+        "视觉定位"
+      ],
+      "summary": "个人主页列有 Qwen-VL 与视觉智能方向负责人经历。Qwen3-VL 报告介绍图像、视频与文本交错输入下的理解和定位能力。",
+      "evidence_label": "Qwen3-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2511.21631",
+      "affiliations": {
+        "qwen": {
+          "credit": "Qwen-VL 与视觉智能方向负责人，署名 Qwen-VL、Qwen2.5-VL 和 Qwen3-VL。",
+          "url": "https://shuaibai623.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=ylhI1JsAAAAJ"
+    },
+    {
+      "id": "PPL118",
+      "title": "Dayiheng Liu",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://liudayiheng.github.io/",
+      "keywords": [
+        "Qwen",
+        "PolyLM",
+        "多语种预训练"
+      ],
+      "summary": "研究多语种语言建模与大模型训练，个人主页列有 Qwen 与 PolyLM 等开放项目。Qwen2 报告讨论不同规模的稠密和 MoE 模型。",
+      "evidence_label": "Qwen2 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2407.10671",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen2、Qwen2.5 和 Qwen3 等报告。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=pPLQrX4AAAAJ"
+    },
+    {
+      "id": "PPL119",
+      "title": "郑楚杰 Chujie Zheng",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://chujiezheng.github.io/",
+      "keywords": [
+        "Qwen3",
+        "后训练",
+        "策略蒸馏"
+      ],
+      "summary": "在 Qwen 研究强化学习扩展与后训练。个人主页列出负责同策略蒸馏团队的经历，以及推理和智能体方向的工作。",
+      "evidence_label": "Qwen3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.09388",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen3。个人主页列有 Qwen 后训练阶段的同策略蒸馏分工。",
+          "url": "https://chujiezheng.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=55zBNgUAAAAJ"
+    },
+    {
+      "id": "PPL120",
+      "title": "Kaixin Li",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://likaixin2000.github.io/",
+      "keywords": [
+        "Qwen Coder",
+        "Qwen-VL",
+        "代码智能体"
+      ],
+      "summary": "个人主页记载曾在 Qwen 研究实习，参与视觉语言模型与代码模型开发，涉及 Qwen-VL、Qwen3.5 和 Qwen-Coder。",
+      "evidence_label": "Qwen3-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2511.21631",
+      "affiliations": {
+        "qwen": {
+          "credit": "曾在 Qwen 研究实习，参与 Qwen3-VL 和 Qwen-Coder 等项目。",
+          "url": "https://likaixin2000.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=crl_1igAAAAJ"
+    },
+    {
+      "id": "PPL121",
+      "title": "唐天一 Tianyi Tang",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://steventang1998.github.io/",
+      "keywords": [
+        "Qwen3",
+        "偏好对齐",
+        "QwQ"
+      ],
+      "summary": "研究大模型的人类偏好对齐，参与 Qwen2.5、QwQ 和 Qwen3。Qwen3 报告展示了将思考和直接输出两种模式放进同一模型的做法。",
+      "evidence_label": "Qwen3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.09388",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen2.5 和 Qwen3，个人主页列有 QwQ 研发经历。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=t1mRUvQAAAAJ"
+    },
+    {
+      "id": "PPL122",
+      "title": "Jialong Tang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://tangjialong.github.io/",
+      "keywords": [
+        "Qwen3",
+        "多语种",
+        "实时翻译"
+      ],
+      "summary": "研究多语种大模型与实时翻译。个人主页列有全模态模型和 Qwen 实时翻译项目，并署名 Qwen3 技术报告。",
+      "evidence_label": "Qwen3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.09388",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen3，个人主页列有 Qwen3.5-Omni 和 Qwen3.5-LiveTranslate 项目经历。",
+          "url": "https://tangjialong.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=J57FNKcAAAAJ"
+    },
+    {
+      "id": "PPL123",
+      "title": "An Yang",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/an-yang/",
+      "keywords": [
+        "Qwen2",
+        "Qwen2.5",
+        "Qwen3"
+      ],
+      "summary": "参与 Qwen 基座与指令模型的研究。Qwen2 和 Qwen3 报告比较不同尺寸、架构及后训练设置下的模型表现。",
+      "evidence_label": "Qwen2 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2407.10671",
+      "affiliations": {
+        "qwen": {
+          "credit": "署名 Qwen、Qwen2、Qwen2.5 和 Qwen3 技术报告。"
+        }
+      }
+    },
+    {
+      "id": "PPL124",
+      "title": "吴永辉 Yonghui Wu",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://openalex.org/authors/A5010253402",
+      "keywords": [
+        "Seed 基础模型",
+        "GNMT",
+        "Seed-Prover"
+      ],
+      "summary": "研究神经机器翻译与基础模型。Google 神经机器翻译系统论文介绍了使用子词建模、注意力和深层编码器解码器的部署方案。",
+      "evidence_label": "Google's Neural Machine Translation System",
+      "evidence_url": "https://arxiv.org/abs/1609.08144",
+      "affiliations": {
+        "seed": {
+          "credit": "2025 年公开报道记载其加入字节负责基础研究，后署名 Seed-Prover。",
+          "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+        },
+        "google": {
+          "credit": "署名 Google 神经机器翻译系统 GNMT。",
+          "url": "https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=bMWMlk4AAAAJ"
+    },
+    {
+      "id": "PPL125",
+      "title": "冯佳时 Jiashi Feng",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://www.jiashifeng.com/",
+      "keywords": [
+        "视觉研究",
+        "Seed1.5-VL",
+        "视频生成"
+      ],
+      "summary": "研究计算机视觉与视频生成。2025 年香港理工大学讲座将其介绍为字节视觉研究负责人，他也是 Seed1.5-VL 技术报告作者。",
+      "evidence_label": "Seed1.5-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.07062",
+      "affiliations": {
+        "seed": {
+          "credit": "2025 年公开讲座列为字节视觉研究负责人，署名 Seed1.5-VL。",
+          "url": "https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=Q8iay0gAAAAJ"
+    },
+    {
+      "id": "PPL126",
+      "title": "Mingxuan Wang",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://mingxuan.github.io/",
+      "keywords": [
+        "Seed1.5-Thinking",
+        "机器翻译",
+        "LightSeq"
+      ],
+      "summary": "从机器翻译和序列模型工程延伸到推理模型研究。署名 Seed1.5-Thinking，个人主页也列有 LightSeq 等训练和推理工作。",
+      "evidence_label": "Seed1.5-Thinking",
+      "evidence_url": "https://arxiv.org/abs/2504.13914",
+      "affiliations": {
+        "seed": {
+          "credit": "公开主页记载其字节 AI Lab 研究管理经历，署名 Seed1.5-Thinking 和 Seed1.5-VL。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=hOQ6G6EAAAAJ"
+    },
+    {
+      "id": "PPL127",
+      "title": "Xiangpeng Wei",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://pemywei.github.io/",
+      "keywords": [
+        "Seed1.5-Thinking",
+        "强化学习",
+        "多语言 NLP"
+      ],
+      "summary": "个人主页列有 Seed 的推理模型研发经历。Seed1.5-Thinking 报告介绍从可验证奖励到更复杂任务的强化学习训练和评测。",
+      "evidence_label": "Seed1.5-Thinking",
+      "evidence_url": "https://arxiv.org/abs/2504.13914",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 Seed1.5-Thinking，个人主页列有 Seed 算法工程经历。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=KnLk78UAAAAJ"
+    },
+    {
+      "id": "PPL128",
+      "title": "Yiyuan Zhang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://invictus717.github.io/",
+      "keywords": [
+        "Seed1.5-VL",
+        "视觉语言预训练",
+        "多模态"
+      ],
+      "summary": "研究视觉语言模型的预训练和建模，个人主页列有 Seed1.5-VL、Seed 1.8 和 Seed 2.0 基座模型研发经历。",
+      "evidence_label": "Seed1.5-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.07062",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 Seed1.5-VL，个人主页记录在 Seed-VL 团队的预训练研究。",
+          "url": "https://invictus717.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=KuYlJCIAAAAJ"
+    },
+    {
+      "id": "PPL129",
+      "title": "Zihao Wang",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://zhwang4ai.github.io/",
+      "keywords": [
+        "Seed1.5-VL",
+        "计算机操作智能体",
+        "游戏智能体"
+      ],
+      "summary": "研究面向通用任务的智能体，包括计算机操作与实时游戏。个人主页列有 Game-TARS 等项目，并署名 Seed1.5-VL 报告。",
+      "evidence_label": "Seed1.5-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2505.07062",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 Seed1.5-VL，个人主页公开 Seed 的智能体研究经历。",
+          "url": "https://zhwang4ai.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=I0D-EgQAAAAJ"
+    },
+    {
+      "id": "PPL130",
+      "title": "林靖 Jing Lin",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://jinglin7.github.io/",
+      "keywords": [
+        "Seed3D",
+        "三维生成",
+        "仿真资产"
+      ],
+      "summary": "参与 Seed3D 研究。Seed3D 2.0 报告关注几何、材质和可交互场景生成，让三维资产能够用于后续仿真。",
+      "evidence_label": "Seed3D 2.0 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2605.13862",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列为 Seed3D 2.0 核心贡献者，并公开项目署名。",
+          "url": "https://seed.bytedance.com/en/public_papers/seed3d-2-0-advancing-high-fidelity-simulation-ready-3d-content-generation"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=SvaU2GMAAAAJ"
+    },
+    {
+      "id": "PPL131",
+      "title": "Zibo Zhao",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://maikouuu.github.io/",
+      "keywords": [
+        "Hunyuan3D",
+        "三维生成",
+        "扩散模型"
+      ],
+      "summary": "研究基础模型的三维感知，以及三维资产的几何和纹理生成。个人主页列有负责部分 Hunyuan3D 系列模型研发的经历。",
+      "evidence_label": "Hunyuan3D 2.0",
+      "evidence_url": "https://arxiv.org/abs/2501.12202",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "署名 Hunyuan3D 2.0，个人主页列有部分混元 3D 模型的研发负责人经历。",
+          "url": "https://maikouuu.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=x3EgqesAAAAJ"
+    },
+    {
+      "id": "PPL132",
+      "title": "Zeqiang Lai",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://zeqiang-lai.github.io/",
+      "keywords": [
+        "Hunyuan3D",
+        "多模态生成",
+        "三维资产"
+      ],
+      "summary": "研究可扩展的多模态生成模型，关注高保真三维内容。Hunyuan3D 2.0 将几何生成和纹理生成分成两个阶段。",
+      "evidence_label": "Hunyuan3D 2.0",
+      "evidence_url": "https://arxiv.org/abs/2501.12202",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "个人主页公开混元 3D 系列研发经历，署名 Hunyuan3D 2.0。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=WUMu1KkAAAAJ"
+    },
+    {
+      "id": "PPL133",
+      "title": "陈卓 Zhuo Chen",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://chenzhuooooo.github.io/",
+      "keywords": [
+        "Hunyuan3D",
+        "三维流水线",
+        "视觉语言"
+      ],
+      "summary": "个人主页列有混元 3D 流水线模型团队负责人经历。研究范围包括网格生成、统一三维多模态、UV 展开和动画。",
+      "evidence_label": "Hunyuan3D 2.0",
+      "evidence_url": "https://arxiv.org/abs/2501.12202",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "署名 Hunyuan3D 2.0，个人主页列有负责三维流水线研究团队的经历。",
+          "url": "https://chenzhuooooo.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=qTIpn-8AAAAJ"
+    },
+    {
+      "id": "PPL134",
+      "title": "Zijian Zhang",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/ckczzj",
+      "keywords": [
+        "HunyuanVideo",
+        "HunyuanImage",
+        "视频生成"
+      ],
+      "summary": "参与混元图像与视频生成研究。HunyuanVideo 报告记录大规模视频生成的时空压缩、模型训练及数据处理。",
+      "evidence_label": "HunyuanVideo 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2412.03603",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "个人开发主页公开混元算法研发经历，署名 HunyuanVideo。",
+          "url": "https://github.com/ckczzj"
+        }
+      }
+    },
+    {
+      "id": "PPL135",
+      "title": "Xianghui Yang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://wi-sc.github.io/xianghui-yang/",
+      "keywords": [
+        "Hunyuan3D",
+        "三维生成",
+        "几何建模"
+      ],
+      "summary": "研究三维内容生成与几何建模，参与 Hunyuan3D 2.0，报告讨论高分辨率几何和纹理资产的生成。",
+      "evidence_label": "Hunyuan3D 2.0",
+      "evidence_url": "https://arxiv.org/abs/2501.12202",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "署名 Hunyuan3D 2.0，个人主页列出腾讯混元相关项目。"
+        }
+      }
+    },
+    {
+      "id": "PPL136",
+      "title": "张宇 Yu Zhang",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://yzhang.site/",
+      "keywords": [
+        "Kimi Linear",
+        "线性注意力",
+        "长上下文"
+      ],
+      "summary": "参与 Kimi Linear。该架构让部分注意力层以门控状态更新处理长序列，并保留全注意力层，用于权衡长上下文能力和推理成本。",
+      "evidence_label": "Kimi Linear",
+      "evidence_url": "https://arxiv.org/abs/2510.26692",
+      "affiliations": {
+        "kimi": {
+          "credit": "署名 Kimi K2 和 Kimi Linear，个人主页列有基座模型研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=y3JK-1oAAAAJ"
+    },
+    {
+      "id": "PPL137",
+      "title": "Bowen Qu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://coobiw.site/",
+      "keywords": [
+        "Kimi K2",
+        "Kimi-VL",
+        "工具推理"
+      ],
+      "summary": "个人主页列有月之暗面后训练经历，研究多模态模型、工具参与的推理和智能体强化学习。",
+      "evidence_label": "Kimi-VL 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2504.07491",
+      "affiliations": {
+        "kimi": {
+          "credit": "署名 Kimi-VL 和 Kimi K2，公开主页注明后训练经历。",
+          "url": "https://coobiw.site/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=m8ttvBkAAAAJ"
+    },
+    {
+      "id": "PPL138",
+      "title": "Longguang Zhong",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://mrggls.github.io/",
+      "keywords": [
+        "Kimi Linear",
+        "Kimi K2",
+        "长上下文"
+      ],
+      "summary": "参与 Kimi 的基座模型研究。Kimi K2 报告讨论 MoE、Muon 优化器和智能体后训练，Kimi Linear 另从注意力结构降低长上下文开销。",
+      "evidence_label": "Kimi K2 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2507.20534",
+      "affiliations": {
+        "kimi": {
+          "credit": "署名 Kimi K2 与 Kimi Linear。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=7oUXmjYAAAAJ"
+    },
+    {
+      "id": "PPL139",
+      "title": "Chenzhuang Du",
+      "area": "training-alignment",
+      "homepage_kind": "developer",
+      "url": "https://github.com/duchenzhuang",
+      "keywords": [
+        "Kimi k1.5",
+        "Kimi K2",
+        "多模态推理"
+      ],
+      "summary": "参与 Kimi 的推理模型与视觉语言模型研究。k1.5 报告分析强化学习训练、长推理链和短推理链之间的关系。",
+      "evidence_label": "Kimi k1.5",
+      "evidence_url": "https://arxiv.org/abs/2501.12599",
+      "affiliations": {
+        "kimi": {
+          "credit": "署名 Kimi k1.5、Kimi K2 与 Kimi-VL。"
+        }
+      }
+    },
+    {
+      "id": "PPL140",
+      "title": "Bofei Gao",
+      "area": "training-alignment",
+      "homepage_kind": "developer",
+      "url": "https://github.com/KbsdJames",
+      "keywords": [
+        "Kimi k1.5",
+        "强化学习",
+        "推理模型"
+      ],
+      "summary": "参与 Kimi k1.5 和 Kimi K2。k1.5 是月之暗面对大模型强化学习规模化和多模态推理的一次公开研究。",
+      "evidence_label": "Kimi k1.5",
+      "evidence_url": "https://arxiv.org/abs/2501.12599",
+      "affiliations": {
+        "kimi": {
+          "credit": "署名 Kimi k1.5 和 Kimi K2。"
+        }
+      }
+    },
+    {
+      "id": "PPL141",
+      "title": "Songlin Yang",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://sustcsonglin.github.io/",
+      "keywords": [
+        "Kimi Linear",
+        "线性注意力",
+        "FLA"
+      ],
+      "summary": "研究高效序列模型和线性注意力实现。Flash Linear Attention 项目提供可训练的 GPU 算子，Kimi Linear 报告展示了相应架构在大模型中的使用。",
+      "evidence_label": "Kimi Linear",
+      "evidence_url": "https://arxiv.org/abs/2510.26692",
+      "affiliations": {
+        "kimi": {
+          "credit": "参与 Kimi Linear 合作研究，论文署名列于 Kimi Team 之后。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=1chlis0AAAAJ"
+    },
+    {
+      "id": "PPL142",
+      "title": "Aohan Zeng",
+      "area": "model-architecture",
+      "homepage_kind": "developer",
+      "url": "https://github.com/Sengxian",
+      "keywords": [
+        "GLM-5",
+        "ChatGLM",
+        "基座模型"
+      ],
+      "summary": "参与 ChatGLM 与 GLM-4.5、GLM-5 的模型研究。GLM-5 报告讨论稀疏注意力、训练效率以及对代码和智能体任务的评估。",
+      "evidence_label": "GLM-5 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2602.15763",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 ChatGLM、GLM-4.5 和 GLM-5 等技术报告。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=STftvjoAAAAJ"
+    },
+    {
+      "id": "PPL143",
+      "title": "Wenyi Hong",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://wenyihong.github.io/",
+      "keywords": [
+        "GLM-4.5V",
+        "多模态推理",
+        "CogVLM"
+      ],
+      "summary": "研究视觉语言模型和视觉推理。GLM-4.5V 与 GLM-4.1V-Thinking 的报告介绍了视觉推理数据与强化学习训练。",
+      "evidence_label": "GLM-4.5V 与 GLM-4.1V-Thinking",
+      "evidence_url": "https://arxiv.org/abs/2507.01006",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 GLM-4.5V、CogVLM 与 CogVideoX，列为 GLM 视觉推理论文首位实名作者。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=JSEzrlwAAAAJ"
+    },
+    {
+      "id": "PPL144",
+      "title": "Wendi Zheng",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/minkowski0125",
+      "keywords": [
+        "CogVideoX",
+        "GLM-130B",
+        "视频生成"
+      ],
+      "summary": "参与双语基座 GLM-130B 和视频生成模型 CogVideoX。CogVideoX 研究时空压缩、视频扩散与可扩展的视频训练。",
+      "evidence_label": "CogVideoX",
+      "evidence_url": "https://arxiv.org/abs/2408.06072",
+      "affiliations": {
+        "glm": {
+          "credit": "署名 GLM-130B 和 CogVideoX，后者为智谱与清华研究项目。"
+        }
+      }
+    },
+    {
+      "id": "PPL145",
+      "title": "Chengxing Xie",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://yitianlian.github.io/",
+      "keywords": [
+        "GLM-5",
+        "GLM-4.5",
+        "强化学习系统"
+      ],
+      "summary": "研究大模型后训练和强化学习系统，参与 slime、SGLang 等工具。个人主页列为 GLM-4.5 与 GLM-5 的核心贡献者。",
+      "evidence_label": "GLM-5 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2602.15763",
+      "affiliations": {
+        "glm": {
+          "credit": "公开主页注明在智谱实习期间参与 GLM-4.5、GLM-5。",
+          "url": "https://yitianlian.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=emzHNrIAAAAJ"
+    },
+    {
+      "id": "PPL146",
+      "title": "齐济 Ji Qi",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://qijimrc.github.io/",
+      "keywords": [
+        "GLM-4.5V",
+        "视觉推理",
+        "多模态"
+      ],
+      "summary": "研究多模态推理，参与 GLM-4.5V 与 GLM-4.1V-Thinking。相关报告评估图表、GUI 和其他需要同时理解图像与文字的任务。",
+      "evidence_label": "GLM-4.5V 与 GLM-4.1V-Thinking",
+      "evidence_url": "https://arxiv.org/abs/2507.01006",
+      "affiliations": {
+        "glm": {
+          "credit": "个人主页公开清华与智谱的联合研究经历，并列有 GLM 视觉系列项目。",
+          "url": "https://qijimrc.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=vv6bZjMAAAAJ"
+    },
+    {
+      "id": "PPL147",
+      "title": "Ziwei Chai",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://zwchai.com/",
+      "keywords": [
+        "GLM-5",
+        "预训练数据",
+        "同策略蒸馏"
+      ],
+      "summary": "研究预训练数据和模型蒸馏。个人主页记载与同事共同负责 GLM 数理数据管线，并负责 GLM-5 的同策略跨阶段蒸馏。",
+      "evidence_label": "GLM-5 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2602.15763",
+      "affiliations": {
+        "glm": {
+          "credit": "个人主页列有 2025 年 2 月至 2026 年 2 月在智谱的研究经历。",
+          "url": "https://zwchai.com/"
+        },
+        "seed": {
+          "credit": "个人主页记录 2023 年 11 月至 2025 年 2 月在字节 Seed 参与多智能体研究。",
+          "url": "https://zwchai.com/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=m9a1Uu0AAAAJ"
+    },
+    {
+      "id": "PPL148",
+      "title": "闫俊杰 Junjie Yan",
+      "area": "chinese-models",
+      "homepage_kind": "institution",
+      "url": "https://ir.minimax.io/corporate-information/management",
+      "keywords": [
+        "MiniMax",
+        "技术管理",
+        "基础模型"
+      ],
+      "summary": "MiniMax 创始人。公司投资者关系页列为 CEO 兼 CTO，职责含制定人工智能研发战略。曾从事计算机视觉研究，署名 MiniMax-01、M1 和 MiniMax-Speech。",
+      "evidence_label": "MiniMax-01 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2501.08313",
+      "affiliations": {
+        "minimax": {
+          "credit": "投资者关系页列为创始人、CEO 和 CTO，负责人工智能研发战略。",
+          "url": "https://ir.minimax.io/corporate-information/management"
+        }
+      }
+    },
+    {
+      "id": "PPL149",
+      "title": "Guojun Zhang",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://gordon-guojun-zhang.github.io/",
+      "keywords": [
+        "MiniMax-01",
+        "后训练",
+        "优化"
+      ],
+      "summary": "研究大模型训练与优化。个人主页记载曾在 MiniMax 做后训练，署名 MiniMax-01，现有主页还列出后续研究经历。",
+      "evidence_label": "MiniMax-01 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2501.08313",
+      "affiliations": {
+        "minimax": {
+          "credit": "曾在 MiniMax 从事大模型后训练，署名 MiniMax-01。",
+          "url": "https://gordon-guojun-zhang.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=p8Y0xJEAAAAJ"
+    },
+    {
+      "id": "PPL150",
+      "title": "Weigao Sun",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://weigao266.github.io/",
+      "keywords": [
+        "Lightning Attention",
+        "线性注意力",
+        "序列并行"
+      ],
+      "summary": "研究线性注意力算子与序列并行。Lightning Attention-2 的分块实现用于降低长序列计算开销，相关技术被 MiniMax-01 报告采用。",
+      "evidence_label": "Lightning Attention-2",
+      "evidence_url": "https://arxiv.org/abs/2401.04658",
+      "affiliations": {
+        "minimax": {
+          "credit": "署名 MiniMax-01，参与其所采用的线性注意力与并行技术研究。",
+          "url": "https://arxiv.org/abs/2501.08313"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=HGQ7pdkAAAAJ"
+    },
+    {
+      "id": "PPL151",
+      "title": "Junteng Liu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://vicent0205.github.io/",
+      "keywords": [
+        "MiniMax-M1",
+        "MiniMax-M2",
+        "搜索智能体"
+      ],
+      "summary": "研究逻辑推理强化学习和搜索智能体。个人主页列有 MiniMax-M1 与 MiniMax-M2 的核心贡献经历。",
+      "evidence_label": "MiniMax-M1 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2506.13585",
+      "affiliations": {
+        "minimax": {
+          "credit": "曾参与 MiniMax 的逻辑推理和搜索智能体强化学习，署名 MiniMax-M1。",
+          "url": "https://vicent0205.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=tbK9jl4AAAAJ"
+    },
+    {
+      "id": "PPL152",
+      "title": "Aili Chen",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://sheep333c.github.io/",
+      "keywords": [
+        "MiniMax-M1",
+        "可验证奖励",
+        "逻辑推理"
+      ],
+      "summary": "研究语言模型的逻辑推理和可验证奖励。署名 MiniMax-M1，也参与 Seed 的 Enigmata，后者以可自动验证的合成谜题训练推理模型。",
+      "evidence_label": "MiniMax-M1 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2506.13585",
+      "affiliations": {
+        "minimax": {
+          "credit": "个人主页记载曾在 MiniMax 研究实习并署名 MiniMax-M1。",
+          "url": "https://sheep333c.github.io/"
+        },
+        "seed": {
+          "credit": "署名 Seed 的 Enigmata 项目，研究具有可验证奖励的逻辑推理。",
+          "url": "https://seed-enigmata.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=FAJzMAQAAAAJ"
+    },
+    {
+      "id": "PPL153",
+      "title": "Jialong Mai",
+      "area": "multimodal-models",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.uni-trier.de/pid/405/2352.html",
+      "keywords": [
+        "MiniMax-Speech",
+        "文字转语音",
+        "语音合成"
+      ],
+      "summary": "参与 MiniMax-Speech。论文介绍可学习的说话人编码器，用于只给一段参考语音时的文本转语音。",
+      "evidence_label": "MiniMax-Speech",
+      "evidence_url": "https://arxiv.org/abs/2505.07916",
+      "affiliations": {
+        "minimax": {
+          "credit": "署名 MiniMax-Speech 技术报告。"
+        }
+      }
+    },
+    {
+      "id": "PPL154",
+      "title": "Binyuan Hui",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "personal",
+      "url": "https://huybery.github.io/",
+      "keywords": [
+        "Qwen-Coder",
+        "代码模型",
+        "智能体"
+      ],
+      "summary": "从事代码大模型的预训练、后训练与代码智能体研究。《Qwen2.5-Coder 技术报告》讨论代码数据训练和多语言编程能力。",
+      "evidence_label": "Qwen2.5-Coder 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2409.12186",
+      "affiliations": {
+        "qwen": {
+          "credit": "个人主页介绍在 Qwen 的代码模型研发，署名 Qwen2.5-Coder。",
+          "url": "https://huybery.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=RBb3ItMAAAAJ"
+    },
+    {
+      "id": "PPL155",
+      "title": "徐灿 Can Xu",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://nlpxucan.github.io/",
+      "keywords": [
+        "Hunyuan-A13B",
+        "WizardLM",
+        "指令训练"
+      ],
+      "summary": "参与腾讯的混元语言模型研究，署名 Hunyuan-A13B。其早期 WizardLM 工作研究如何从简单指令自动构造更复杂的指令。",
+      "evidence_label": "Hunyuan-A13B 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2609.27284",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "2025 年公开宣布从微软加入腾讯混元，后署名 Hunyuan-A13B。",
+          "url": "https://www.ithome.com/0/852/918.htm"
+        },
+        "microsoft": {
+          "credit": "个人主页记载在 Microsoft AI 负责过 WizardLM 家族研发。",
+          "url": "https://nlpxucan.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=5aiE_NcAAAAJ"
+    },
+    {
+      "id": "PPL156",
+      "title": "Chenjun Xiao",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://chenjun-x.github.io/",
+      "keywords": [
+        "Kimi k1.5",
+        "离线强化学习",
+        "推理模型"
+      ],
+      "summary": "研究强化学习中的探索、泛化与策略优化，参与 Kimi k1.5 和 Kimi K2 的推理模型研究。",
+      "evidence_label": "Kimi k1.5",
+      "evidence_url": "https://arxiv.org/abs/2501.12599",
+      "affiliations": {
+        "kimi": {
+          "credit": "个人主页公开在月之暗面的研究经历，署名 Kimi k1.5、Kimi K2。",
+          "url": "https://chenjun-x.github.io/"
+        },
+        "huawei": {
+          "credit": "个人主页记录 2022 至 2024 年在华为诺亚方舟实验室从事研究。",
+          "url": "https://chenjun-x.github.io/"
+        }
+      }
+    },
+    {
+      "id": "PPL157",
+      "title": "Xiao Liu",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "developer",
+      "url": "https://github.com/xiao9905",
+      "keywords": [
+        "WebGLM",
+        "网页问答",
+        "智能体"
+      ],
+      "summary": "《WebGLM》第一作者。研究如何接入网页检索、筛选证据，并让语言模型生成带引用的回答。",
+      "evidence_label": "WebGLM",
+      "evidence_url": "https://arxiv.org/abs/2306.07906",
+      "affiliations": {
+        "glm": {
+          "credit": "参与 GLM 系列研究，署名 WebGLM 和 GLM-4.5V。",
+          "url": "https://arxiv.org/abs/2507.01006"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=VKI8EhUAAAAJ"
+    },
+    {
+      "id": "PPL158",
+      "title": "Zhuoyi Yang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://yzy-thu.github.io/zhuoyiyang.github.io/",
+      "keywords": [
+        "CogVideoX",
+        "CogVLM",
+        "视频扩散"
+      ],
+      "summary": "《CogVideoX》第一作者。论文讨论用三维时空压缩、专家 Transformer 和渐进式训练生成较长的高清视频。",
+      "evidence_label": "CogVideoX",
+      "evidence_url": "https://arxiv.org/abs/2408.06072",
+      "affiliations": {
+        "glm": {
+          "credit": "署名清华与智谱合作的 CogVideoX 和 CogVLM 项目。",
+          "url": "https://arxiv.org/abs/2311.03079"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=tgAt-gEAAAAJ"
+    },
+    {
+      "id": "PPL159",
+      "title": "Yuanxin Liu",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://llyx97.github.io/",
+      "keywords": [
+        "多模态模型",
+        "视频理解",
+        "视觉推理"
+      ],
+      "summary": "个人主页记录在字节 Seed 和月之暗面的实习经历，公开研究涉及视频时序理解和视觉语言推理。",
+      "evidence_label": "Kimi K2.5 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2602.02276",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列出 2024 年 7 月至 2025 年 3 月在字节 Seed 的研究实习。",
+          "url": "https://llyx97.github.io/"
+        },
+        "kimi": {
+          "credit": "个人主页记录 2025 年 3 月至 12 月在月之暗面的研究实习。",
+          "url": "https://llyx97.github.io/"
+        },
+        "xiaomi": {
+          "credit": "个人主页记载在小米 MiMo 的多模态和智能体研究。",
+          "url": "https://llyx97.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=pLOm4rYAAAAJ"
+    },
+    {
+      "id": "PPL160",
+      "title": "吴华 Hua Wu",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://wuhuanlp.github.io/",
+      "keywords": [
+        "ERNIE",
+        "知识增强预训练",
+        "机器翻译"
+      ],
+      "summary": "长期研究自然语言处理与机器翻译。参与 ERNIE 3.0，用知识增强与多任务训练统一语言理解和生成。",
+      "evidence_label": "ERNIE 3.0",
+      "evidence_url": "https://arxiv.org/abs/2107.02137",
+      "affiliations": {
+        "baidu": {
+          "credit": "在百度参与文心预训练研究，署名 ERNIE 3.0。",
+          "url": "https://wuhuanlp.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=9X2ThuAAAAAJ"
+    },
+    {
+      "id": "PPL161",
+      "title": "王海峰 Haifeng Wang",
+      "area": "chinese-models",
+      "homepage_kind": "personal",
+      "url": "https://haifengwang.net/",
+      "keywords": [
+        "ERNIE",
+        "机器翻译",
+        "自然语言处理"
+      ],
+      "summary": "从机器翻译和自然语言处理研究延伸到大规模知识增强预训练，署名百度的 ERNIE 3.0。",
+      "evidence_label": "ERNIE 3.0",
+      "evidence_url": "https://arxiv.org/abs/2107.02137",
+      "affiliations": {
+        "baidu": {
+          "credit": "个人主页公开百度研发管理经历，署名 ERNIE 3.0。",
+          "url": "https://haifengwang.net/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=jgy4jCAAAAAJ"
+    },
+    {
+      "id": "PPL162",
+      "title": "Xiaozhe Ren",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/248/7679.html",
+      "keywords": [
+        "盘古",
+        "中文预训练",
+        "自动并行"
+      ],
+      "summary": "署名盘古 α。论文讨论自动并行如何支撑大规模中文自回归语言模型训练。",
+      "evidence_label": "盘古 α 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2104.12369",
+      "affiliations": {
+        "huawei": {
+          "credit": "署名华为盘古 α 研究。"
+        }
+      }
+    },
+    {
+      "id": "PPL163",
+      "title": "Kai Chen",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://chenkai.site/",
+      "keywords": [
+        "视觉语言模型",
+        "OpenMMLab",
+        "MMDetection"
+      ],
+      "summary": "从计算机视觉工具链扩展到视觉语言模型研究。其代表作 MMDetection 将检测器的常用模块拆分，便于复现实验并比较不同算法。",
+      "evidence_label": "MMDetection",
+      "evidence_url": "https://arxiv.org/abs/1906.07155",
+      "affiliations": {
+        "shanghai-ai": {
+          "credit": "个人主页记载曾在上海人工智能实验室负责大模型中心。",
+          "url": "https://chenkai.site/"
+        },
+        "sensetime": {
+          "credit": "个人主页记录在商汤管理计算机视觉研发团队，署名当时的 MMDetection 合作研究。",
+          "url": "https://chenkai.site/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=eGD0b7IAAAAJ"
+    },
+    {
+      "id": "PPL164",
+      "title": "Zhe Chen",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://czczup.github.io/",
+      "keywords": [
+        "InternVL",
+        "视觉编码器",
+        "多模态后训练"
+      ],
+      "summary": "《InternVL》第一作者。个人主页记录对 InternViT 视觉编码器预训练、多模态后训练及 InternVL 系列研发的分工。",
+      "evidence_label": "InternVL",
+      "evidence_url": "https://arxiv.org/abs/2312.14238",
+      "affiliations": {
+        "shanghai-ai": {
+          "credit": "与上海人工智能实验室等单位合作，署名 InternVL 系列。",
+          "url": "https://www.shlab.org.cn/news/5443856"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=j1rq_lYAAAAJ"
+    },
+    {
+      "id": "PPL165",
+      "title": "Manyuan Zhang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://manyuan97.github.io/",
+      "keywords": [
+        "LongCat",
+        "世界模型",
+        "具身智能"
+      ],
+      "summary": "参与美团 LongCat 基础模型研究。个人主页列有视觉语言动作模型及世界动作模型研究，并署名 LongCat-Flash 报告。",
+      "evidence_label": "LongCat-Flash 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2509.01322",
+      "affiliations": {
+        "meituan": {
+          "credit": "个人主页公开在美团 M17 的基础模型研发经历。",
+          "url": "https://manyuan97.github.io/"
+        },
+        "sensetime": {
+          "credit": "个人主页记录曾在商汤从事计算机视觉研究。",
+          "url": "https://manyuan97.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=ZYmcm0EAAAAJ"
+    },
+    {
+      "id": "PPL166",
+      "title": "Yunyao Mao",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://maoyunyao.github.io/personal-homepage/",
+      "keywords": [
+        "Kling",
+        "视频生成",
+        "多模态统一建模"
+      ],
+      "summary": "在快手参与可灵视频生成研究。Kling-Omni 报告介绍多模态条件下的视频生成和编辑。",
+      "evidence_label": "Kling-Omni 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2512.16776",
+      "affiliations": {
+        "kuaishou": {
+          "credit": "个人主页介绍在快手可灵团队从事多模态视频生成研究。",
+          "url": "https://maoyunyao.github.io/personal-homepage/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=uQJ7Df0AAAAJ"
+    },
+    {
+      "id": "PPL167",
+      "title": "王炳宁 Bingning Wang",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://www.bingning.wang/",
+      "keywords": [
+        "Baichuan 2",
+        "中文预训练",
+        "模型评测"
+      ],
+      "summary": "研究自然语言处理与预训练。署名 Baichuan 2 技术报告，报告介绍中文与英文语言模型的训练、对齐和评测。",
+      "evidence_label": "Baichuan 2 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2309.10305",
+      "affiliations": {
+        "baichuan": {
+          "credit": "署名百川智能的 Baichuan 2 技术报告。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=wW00MTkAAAAJ"
+    },
+    {
+      "id": "PPL168",
+      "title": "Shitao Xiao",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "developer",
+      "url": "https://github.com/staoxiao",
+      "keywords": [
+        "BGE",
+        "多语言向量",
+        "检索"
+      ],
+      "summary": "《C-Pack》第一作者。论文给出中文通用向量训练资源、评估基准及 Embedding 模型，支撑语义检索与 RAG。",
+      "evidence_label": "C-Pack / BGE",
+      "evidence_url": "https://arxiv.org/abs/2309.07597",
+      "affiliations": {
+        "baai": {
+          "credit": "参与智源 FlagEmbedding，署名 C-Pack。",
+          "url": "https://github.com/FlagOpen/FlagEmbedding"
+        }
+      }
+    },
+    {
+      "id": "PPL169",
+      "title": "朱军 Jun Zhu",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+      "keywords": [
+        "Vidu",
+        "扩散模型",
+        "概率机器学习"
+      ],
+      "summary": "研究概率机器学习与生成模型，参与 Vidu 文生视频研究，探索视频生成中的动作连贯性和画面一致性。",
+      "evidence_label": "Vidu 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2405.04233",
+      "affiliations": {
+        "shengshu": {
+          "credit": "清华大学在 2024 年的项目报道中列为生数科技首席科学家，署名 Vidu。",
+          "url": "https://www.tsinghua.edu.cn/info/1182/113034.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL170",
+      "title": "何晓冬 Xiaodong He",
+      "area": "multimodal-models",
+      "homepage_kind": "institution",
+      "url": "https://ee.washington.edu/people/xiaodong-he/",
+      "keywords": [
+        "JoyAI",
+        "多模态交互",
+        "自然语言处理"
+      ],
+      "summary": "研究语言与视觉交互，署名京东 JoyAI-LLM Flash。报告围绕中等规模模型的 Token 使用效率、推理及工具调用展开。",
+      "evidence_label": "JoyAI-LLM Flash",
+      "evidence_url": "https://arxiv.org/abs/2604.03044",
+      "affiliations": {
+        "jd": {
+          "credit": "在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。",
+          "url": "https://www.cuhk.edu.cn/en/event/15524"
+        }
+      }
+    },
+    {
+      "id": "PPL171",
+      "title": "姜大昕 Daxin Jiang",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/77/5094.html",
+      "keywords": [
+        "Step-3",
+        "混合专家",
+        "基础模型"
+      ],
+      "summary": "阶跃星辰联合创始人，署名 Step-3、Step-Audio。Step-3 用模型与推理系统协同设计控制解码成本。",
+      "evidence_label": "Step-3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2507.19427",
+      "affiliations": {
+        "stepfun": {
+          "credit": "阶跃星辰联合创始人，参与 Step 系列模型研究。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3269507/chinese-ai-can-benefit-bigger-models-more-data-says-start-founder"
+        }
+      }
+    },
+    {
+      "id": "PPL172",
+      "title": "Zili Wang",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://commencement.github.io/",
+      "keywords": [
+        "Step-3",
+        "数据工程",
+        "代码预训练"
+      ],
+      "summary": "参与阶跃星辰的基座模型训练。个人主页列出在 Step-3 负责数据和代码预训练的工作。",
+      "evidence_label": "Step-3 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2507.19427",
+      "affiliations": {
+        "stepfun": {
+          "credit": "个人主页记载在 Step-3 的预训练分工。",
+          "url": "https://commencement.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=E9zWgmwAAAAJ"
+    },
+    {
+      "id": "PPL173",
+      "title": "Bryan Catanzaro",
+      "area": "inference-systems",
+      "homepage_kind": "institution",
+      "url": "https://research.nvidia.com/labs/lpr/author/bryan-catanzaro/",
+      "keywords": [
+        "Megatron-LM",
+        "模型并行",
+        "训练系统"
+      ],
+      "summary": "参与 Megatron-LM，将 Transformer 层的张量计算拆到多张 GPU，以扩展训练规模。其 NVIDIA 主页还记录多项应用深度学习工作。",
+      "evidence_label": "Megatron-LM",
+      "evidence_url": "https://arxiv.org/abs/1909.08053",
+      "affiliations": {
+        "nvidia": {
+          "credit": "NVIDIA 研究团队成员，署名 Megatron-LM。",
+          "url": "https://research.nvidia.com/labs/lpr/author/bryan-catanzaro/"
+        }
+      }
+    },
+    {
+      "id": "PPL174",
+      "title": "Sébastien Bubeck",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://simons.berkeley.edu/people/sebastien-bubeck",
+      "keywords": [
+        "GPT-4",
+        "能力评估",
+        "优化"
+      ],
+      "summary": "参与 Microsoft Research 对早期 GPT-4 的能力评估，系统考察数学、代码等任务的表现及失误。也从事优化与机器学习理论研究。",
+      "evidence_label": "Sparks of Artificial General Intelligence",
+      "evidence_url": "https://arxiv.org/abs/2303.12712",
+      "affiliations": {
+        "microsoft": {
+          "credit": "署名 Microsoft Research 的早期 GPT-4 能力评估研究。"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=V2Y1L4sAAAAJ"
+    },
+    {
+      "id": "PPL175",
+      "title": "Brandon McKinzie",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/mckinziebrandon",
+      "keywords": [
+        "MM1",
+        "多模态预训练",
+        "数据配比"
+      ],
+      "summary": "Apple 的 MM1 报告首位作者。通过消融实验比较图像编码器、连接器和训练数据配比对多模态能力的影响。",
+      "evidence_label": "MM1 技术报告",
+      "evidence_url": "https://machinelearning.apple.com/research/mm1-methods-analysis-insights",
+      "affiliations": {
+        "apple": {
+          "credit": "署名 Apple Machine Learning Research 的 MM1 技术报告。"
+        }
+      }
+    },
+    {
+      "id": "PPL176",
+      "title": "李沐 Mu Li",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://www.cs.cmu.edu/~muli/",
+      "keywords": [
+        "MXNet",
+        "深度学习系统",
+        "分布式训练"
+      ],
+      "summary": "参与创建 MXNet 深度学习框架，合著《Dive into Deep Learning》。同时研究训练系统和模型实现。",
+      "evidence_label": "MXNet 论文",
+      "evidence_url": "https://arxiv.org/abs/1512.01274",
+      "affiliations": {
+        "amazon": {
+          "credit": "AWS 公开研究访谈记载其深度学习框架与训练系统研究。",
+          "url": "https://aws.amazon.com/blogs/machine-learning/in-the-research-spotlight-mu-li/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=Z_WrhK8AAAAJ"
+    },
+    {
+      "id": "PPL177",
+      "title": "Jimmy Ba",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://jimmylba.github.io/",
+      "keywords": [
+        "Adam",
+        "优化",
+        "Grok"
+      ],
+      "summary": "与 Diederik P. Kingma 提出 Adam，用梯度一阶与二阶矩的滑动估计调整参数更新幅度。后来参与创建 xAI。",
+      "evidence_label": "Adam",
+      "evidence_url": "https://arxiv.org/abs/1412.6980",
+      "affiliations": {
+        "xai": {
+          "credit": "xAI 创立团队成员，公开报道记录其曾在 xAI 研究。",
+          "url": "https://www.reuters.com/business/two-co-founders-elon-musks-xai-resign-joining-exodus-2026-02-11/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=ymzxRhAAAAAJ"
+    },
+    {
+      "id": "PPL178",
+      "title": "Aravind Srinivas",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "institution",
+      "url": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/",
+      "keywords": [
+        "Perplexity",
+        "对比学习",
+        "强化学习"
+      ],
+      "summary": "Perplexity 联合创始人。在伯克利读博期间研究视觉强化学习，CURL 用对比学习改善从像素中学习策略的样本效率。",
+      "evidence_label": "CURL",
+      "evidence_url": "https://arxiv.org/abs/2004.04136",
+      "affiliations": {
+        "perplexity": {
+          "credit": "伯克利工程学院的采访记录其在 Perplexity 探索生成式搜索的工作。",
+          "url": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/"
+        }
+      }
+    },
+    {
+      "id": "PPL179",
+      "title": "Jonathan Frankle",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://jfrankle.com/",
+      "keywords": [
+        "DBRX",
+        "稀疏网络",
+        "语言模型"
+      ],
+      "summary": "研究彩票假设，探索稠密神经网络中哪些稀疏子网络能够单独训练；在 MosaicML 与 Databricks 参与大语言模型研发。",
+      "evidence_label": "The Lottery Ticket Hypothesis",
+      "evidence_url": "https://arxiv.org/abs/1803.03635",
+      "affiliations": {
+        "databricks": {
+          "credit": "Databricks 公开人物页记录其 MosaicML 和模型研发经历。",
+          "url": "https://www.databricks.com/dataaisummit/speaker/jonathan-frankle"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=MlLJapIAAAAJ"
+    },
+    {
+      "id": "PPL180",
+      "title": "Noah A. Smith",
+      "area": "model-architecture",
+      "homepage_kind": "institution",
+      "url": "https://www.cs.washington.edu/people/faculty/noah-smith/",
+      "keywords": [
+        "OLMo",
+        "开放语言模型",
+        "自然语言处理"
+      ],
+      "summary": "参与 Ai2 的 OLMo 项目，公开模型权重之外的训练代码、数据和评测流程，支持研究者复现语言模型训练。",
+      "evidence_label": "OLMo",
+      "evidence_url": "https://arxiv.org/abs/2402.00838",
+      "affiliations": {
+        "allenai": {
+          "credit": "署名 Ai2 的 OLMo 论文，机构简介记录其与 Ai2 的研究经历。"
+        }
+      }
+    },
+    {
+      "id": "PPL181",
+      "title": "Robin Rombach",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/rromb",
+      "keywords": [
+        "潜空间扩散",
+        "Stable Diffusion",
+        "FLUX"
+      ],
+      "summary": "《High-Resolution Image Synthesis with Latent Diffusion Models》第一作者。论文在压缩后的潜空间中进行扩散建模，以降低高分辨率图像生成的计算开销。",
+      "evidence_label": "Latent Diffusion Models",
+      "evidence_url": "https://arxiv.org/abs/2112.10752",
+      "affiliations": {
+        "bfl": {
+          "credit": "Black Forest Labs 联合创始人，参与 FLUX 系列图像模型。",
+          "url": "https://bfl.ai/blog/24-08-01-bfl"
+        },
+        "stability": {
+          "credit": "在早期 Stable Diffusion 中将潜空间扩散用于开放图像模型，项目由 CompVis、Stability AI 和 Runway 合作。",
+          "url": "https://github.com/CompVis/stable-diffusion"
+        }
+      }
+    },
+    {
+      "id": "PPL182",
+      "title": "Patrick Esser",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/pesser",
+      "keywords": [
+        "图像生成",
+        "VQGAN",
+        "潜空间扩散"
+      ],
+      "summary": "研究视觉表示和图像生成。《Taming Transformers》将图像压缩成离散表示，再用 Transformer 建模。",
+      "evidence_label": "Taming Transformers",
+      "evidence_url": "https://arxiv.org/abs/2012.09841",
+      "affiliations": {
+        "bfl": {
+          "credit": "Black Forest Labs 联合创始人，参与早期 FLUX 模型研发。",
+          "url": "https://bfl.ai/blog/24-08-01-bfl"
+        },
+        "runway": {
+          "credit": "参与 Runway 和 CompVis 合作的 Stable Diffusion 图像生成研究。",
+          "url": "https://github.com/runwayml/stable-diffusion"
+        }
+      }
+    },
+    {
+      "id": "PPL183",
+      "title": "Yoav Shoham",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://ai.stanford.edu/~shoham/",
+      "keywords": [
+        "Jamba",
+        "混合架构",
+        "人工智能"
+      ],
+      "summary": "AI21 Labs 联合创始人。署名 Jamba，论文结合 Transformer 注意力、Mamba 状态空间层与混合专家，权衡长上下文与计算成本。",
+      "evidence_label": "Jamba",
+      "evidence_url": "https://arxiv.org/abs/2403.19887",
+      "affiliations": {
+        "ai21": {
+          "credit": "AI21 Labs 官方团队页列为共同创始人，署名 Jamba。",
+          "url": "https://www.ai21.com/about/"
+        }
+      }
+    },
+    {
+      "id": "PPL184",
+      "title": "Rameswar Panda",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://rpand002.github.io/",
+      "keywords": [
+        "Granite",
+        "代码模型",
+        "长上下文"
+      ],
+      "summary": "研究高效机器学习和模型系统。参与 Granite Code 系列研究，覆盖代码生成、补全和不同规模的模型训练。",
+      "evidence_label": "Granite Code Models",
+      "evidence_url": "https://arxiv.org/abs/2405.04324",
+      "affiliations": {
+        "ibm": {
+          "credit": "个人主页记载在 IBM Research 负责 Granite 核心团队，署名 Granite Code Models。",
+          "url": "https://rpand002.github.io/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=_ySuu6gAAAAJ"
+    },
+    {
+      "id": "PPL185",
+      "title": "Guilherme Penedo",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://guipenedo.com/",
+      "keywords": [
+        "Falcon",
+        "RefinedWeb",
+        "预训练数据"
+      ],
+      "summary": "参与 Falcon 训练并署名 RefinedWeb 数据集论文。工作关注如何清洗、过滤和去重网页数据来改善语言模型预训练。",
+      "evidence_label": "RefinedWeb",
+      "evidence_url": "https://arxiv.org/abs/2306.01116",
+      "affiliations": {
+        "tii": {
+          "credit": "曾以 LightOn 研究员身份参与 TII 的 Falcon 预训练数据工作。",
+          "url": "https://guipenedo.com/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=L-jmoJYAAAAJ"
+    },
+    {
+      "id": "PPL186",
+      "title": "Deepak Pathak",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://www.cs.cmu.edu/~dpathak/",
+      "keywords": [
+        "机器人基础模型",
+        "自监督探索",
+        "强化学习"
+      ],
+      "summary": "研究智能体的自监督学习。提出基于预测误差的好奇心奖励，帮助智能体在外部奖励稀疏时进行探索，并参与创立机器人研究公司 Skild AI。",
+      "evidence_label": "Curiosity-driven Exploration",
+      "evidence_url": "https://arxiv.org/abs/1705.05363",
+      "affiliations": {
+        "skild": {
+          "credit": "Skild AI 联合创始人，研究通用机器人模型。",
+          "url": "https://www.skild.ai/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=AEsPCAUAAAAJ"
+    },
+    {
+      "id": "PPL187",
+      "title": "Drago Anguelov",
+      "area": "multimodal-models",
+      "homepage_kind": "institution",
+      "url": "https://cap.csail.mit.edu/members/people/drago-anguelov",
+      "keywords": [
+        "自动驾驶感知",
+        "开放数据集",
+        "多传感器"
+      ],
+      "summary": "参与 Waymo Open Dataset，论文介绍多传感器感知数据、标注及跨区域评测，代表自动驾驶模型研究中的数据路线。",
+      "evidence_label": "Waymo Open Dataset 论文",
+      "evidence_url": "https://arxiv.org/abs/1912.04838",
+      "affiliations": {
+        "waymo": {
+          "credit": "署名 Waymo 的开放数据集研究，MIT 人物页公开在 Waymo 的研究管理经历。",
+          "url": "https://cap.csail.mit.edu/members/people/drago-anguelov"
+        }
+      }
+    },
+    {
+      "id": "PPL188",
+      "title": "Tim Brooks",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://timothybrooks.com/research/",
+      "keywords": [
+        "Sora",
+        "视频生成",
+        "世界模型"
+      ],
+      "summary": "参与 OpenAI 的 Sora 视频生成研究，工作探索通过时空 Patch 与扩散 Transformer 建模跨时长、分辨率的视觉数据。",
+      "evidence_label": "Video generation models as world simulators",
+      "evidence_url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+      "affiliations": {
+        "openai": {
+          "credit": "在 OpenAI 署名 Sora 的技术介绍。",
+          "url": "https://timothybrooks.com/research/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=l9iNFaMAAAAJ"
+    },
+    {
+      "id": "PPL189",
+      "title": "Yang Song",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://yang-song.net/",
+      "keywords": [
+        "扩散模型",
+        "分数匹配",
+        "GPT-4"
+      ],
+      "summary": "提出基于随机微分方程的分数生成模型框架，以统一理解加噪和反向生成过程。其后参与 OpenAI 的多模态模型研究。",
+      "evidence_label": "Score-Based Generative Modeling through SDEs",
+      "evidence_url": "https://arxiv.org/abs/2011.13456",
+      "affiliations": {
+        "openai": {
+          "credit": "署名 OpenAI 的 GPT-4 技术报告。",
+          "url": "https://arxiv.org/abs/2303.08774"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=o_J2CroAAAAJ"
+    },
+    {
+      "id": "PPL190",
+      "title": "Denny Zhou",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://dennyzhou.github.io/",
+      "keywords": [
+        "大模型推理",
+        "Least-to-Most",
+        "提示学习"
+      ],
+      "summary": "研究语言模型的推理能力。《Least-to-Most Prompting》通过分解复杂问题并逐步求解，分析组合泛化表现。",
+      "evidence_label": "Least-to-Most Prompting",
+      "evidence_url": "https://arxiv.org/abs/2205.10625",
+      "affiliations": {
+        "google": {
+          "credit": "参与 Google Research 的大模型推理研究，署名 Least-to-Most。",
+          "url": "https://research.google/pubs/least-to-most-prompting-enables-complex-reasoning-in-large-language-models/"
+        }
+      }
+    },
+    {
+      "id": "PPL191",
+      "title": "罗福莉 Fuli Luo",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/fuli-luo/",
+      "keywords": [
+        "MiMo",
+        "稀疏模型",
+        "预训练"
+      ],
+      "summary": "参与 DeepSeek-V3 与小米 MiMo 系列。MiMo-V2-Flash 报告介绍混合注意力和多专家架构在推理与智能体任务上的设计。",
+      "evidence_label": "MiMo-V2-Flash 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2601.02780",
+      "affiliations": {
+        "xiaomi": {
+          "credit": "列在小米 MiMo-V2-Flash 技术报告的核心团队名单。"
+        },
+        "deepseek": {
+          "credit": "署名 DeepSeek-V2 与 DeepSeek-V3 技术报告。",
+          "url": "https://arxiv.org/abs/2412.19437"
+        }
+      }
+    },
+    {
+      "id": "PPL192",
+      "title": "Yuxin Wu",
+      "area": "inference-systems",
+      "homepage_kind": "personal",
+      "url": "https://ppwwyyxx.com/",
+      "keywords": [
+        "Kimi",
+        "深度学习工程",
+        "Group Normalization"
+      ],
+      "summary": "参与 Kimi 基础模型研发，也从事深度学习基础设施研究。Group Normalization 将特征通道分组，使归一化不依赖批大小。",
+      "evidence_label": "Group Normalization",
+      "evidence_url": "https://arxiv.org/abs/1803.08494",
+      "affiliations": {
+        "kimi": {
+          "credit": "个人主页记录在月之暗面参与基础模型研发。",
+          "url": "https://ppwwyyxx.com/"
+        },
+        "meta": {
+          "credit": "早期在 FAIR 从事视觉系统研究，参与 Detectron2。",
+          "url": "https://ppwwyyxx.com/"
+        },
+        "google": {
+          "credit": "个人主页记录曾在 Google Brain 开展基础模型研究。",
+          "url": "https://ppwwyyxx.com/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=mJQI-gUAAAAJ"
+    },
+    {
+      "id": "PPL193",
+      "title": "Jing Chang",
+      "area": "model-architecture",
+      "homepage_kind": "professional",
+      "url": "https://cn.linkedin.com/in/jing-chang-02250057",
+      "keywords": [
+        "Yi",
+        "开源基础模型",
+        "中英双语"
+      ],
+      "summary": "署名零一万物的 Yi 技术报告。该系列是从头训练的中英双语基础模型，报告涵盖数据、预训练、长上下文和多模态延伸。",
+      "evidence_label": "Yi 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2403.04652",
+      "affiliations": {
+        "yi": {
+          "credit": "本人公开职业档案列有零一万物经历，署名 Yi 技术报告。",
+          "url": "https://github.com/01-ai/Yi"
+        }
+      }
+    },
+    {
+      "id": "PPL194",
+      "title": "Yuxin Tian",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://cs-yuxintian.github.io/",
+      "keywords": [
+        "Ling",
+        "Ring",
+        "基础模型预训练"
+      ],
+      "summary": "参与蚂蚁集团 inclusionAI 的模型预训练。Ling 与 Ring 2.6 报告聚焦稀疏模型的高效智能体能力和推理。",
+      "evidence_label": "Ling and Ring 2.6 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2606.15079",
+      "affiliations": {
+        "ant": {
+          "credit": "个人主页公开在百灵大模型预训练团队的研究经历。",
+          "url": "https://cs-yuxintian.github.io/"
+        }
+      }
+    },
+    {
+      "id": "PPL195",
+      "title": "刘聪 Cong Liu",
+      "area": "multimodal-models",
+      "homepage_kind": "institution",
+      "url": "https://www.ccf.org.cn/c/2019-01-21/660119.shtml",
+      "keywords": [
+        "讯飞星火",
+        "语音识别",
+        "语音交互"
+      ],
+      "summary": "从事语音识别与交互研究。参与端到端语音识别论文，研究在转录中引入停顿、重音等韵律特征。",
+      "evidence_label": "基于韵律特征辅助的端到端语音识别方法",
+      "evidence_url": "https://www.joca.cn/CN/abstract/abstract25434.shtml",
+      "affiliations": {
+        "iflytek": {
+          "credit": "中国电子学会报告资料列为科大讯飞研究院院长，介绍讯飞星火在具身智能和语音交互中的应用。",
+          "url": "https://www.cie.org.cn/list_42/13406.html"
+        }
+      }
+    },
+    {
+      "id": "PPL196",
+      "title": "Yi Tay",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://www.yitay.net/about",
+      "keywords": [
+        "Reka",
+        "Gemini",
+        "模型后训练"
+      ],
+      "summary": "个人主页记载共同创立 Reka AI，并参与基础模型及 Gemini 的后训练研究。Reka 技术报告覆盖文本、图像、视频和音频输入。",
+      "evidence_label": "Reka Core、Flash 与 Edge",
+      "evidence_url": "https://arxiv.org/abs/2404.12387",
+      "affiliations": {
+        "reka": {
+          "credit": "曾任 Reka AI 联合创始人兼首席科学家，署名 Reka 系列模型报告。",
+          "url": "https://www.yitay.net/about"
+        },
+        "google": {
+          "credit": "曾在 Google Brain 署名 Flan，并公开在 Google DeepMind 的 Gemini 研发经历。",
+          "url": "https://www.yitay.net/about"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=VBclY_cAAAAJ"
+    },
+    {
+      "id": "PPL197",
+      "title": "Kang Min Yoo",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/kang-min-yoo/",
+      "keywords": [
+        "HyperCLOVA X",
+        "韩语大模型",
+        "多语种"
+      ],
+      "summary": "署名 HyperCLOVA X 技术报告。模型重点训练韩语及英语，报告还评估数学、代码和工具使用能力。",
+      "evidence_label": "HyperCLOVA X 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2404.01954",
+      "affiliations": {
+        "naver": {
+          "credit": "署名 NAVER HyperCLOVA X 技术报告。",
+          "url": "https://navercorp.com/en/media/pressReleasesDetail?seq=31721"
+        }
+      }
+    },
+    {
+      "id": "PPL198",
+      "title": "Hyeongu Yun",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/194/2671.html",
+      "keywords": [
+        "EXAONE",
+        "韩语大模型",
+        "长上下文"
+      ],
+      "summary": "研究语言模型与指令训练，署名 LG AI Research 的 EXAONE 4.0，该报告讨论在一个模型中统一推理与非推理模式。",
+      "evidence_label": "EXAONE 4.0",
+      "evidence_url": "https://arxiv.org/abs/2507.11407",
+      "affiliations": {
+        "lg": {
+          "credit": "LG AI Research 站内署名文章公开其大模型研究，署名 EXAONE 4.0。",
+          "url": "https://www.lgresearch.ai/blog/view?seq=351"
+        }
+      }
+    },
+    {
+      "id": "PPL199",
+      "title": "Richard Zhang",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://richzhang.github.io/",
+      "keywords": [
+        "图像生成",
+        "视觉感知",
+        "LPIPS"
+      ],
+      "summary": "在 Adobe Research 从事生成模型和视觉研究。LPIPS 论文借助深度网络特征衡量图像感知相似性，常用于比较生成和图像复原结果。",
+      "evidence_label": "LPIPS 论文",
+      "evidence_url": "https://arxiv.org/abs/1801.03924",
+      "affiliations": {
+        "adobe": {
+          "credit": "Adobe 人物页公开其图像生成和视觉研究。",
+          "url": "https://research.adobe.com/person/richard-zhang/"
+        }
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=LW8ze_UAAAAJ"
+    },
+    {
+      "id": "PPL200",
+      "title": "Xingwu Sun",
+      "area": "model-architecture",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/xingwu-sun/",
+      "keywords": [
+        "Hunyuan-Large",
+        "MoE",
+        "语言模型"
+      ],
+      "summary": "《Hunyuan-Large》第一作者。论文介绍混合专家路由、合成训练数据和 KV Cache 压缩，用于扩展大语言模型的训练与推理。",
+      "evidence_label": "Hunyuan-Large 技术报告",
+      "evidence_url": "https://arxiv.org/abs/2411.02265",
+      "affiliations": {
+        "hunyuan": {
+          "credit": "署名 Hunyuan-Large 和 Hunyuan-A13B。",
+          "url": "https://arxiv.org/abs/2609.27284"
+        }
+      }
     }
   ]
 }

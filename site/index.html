@@ -191,6 +191,11 @@
       </search>
 
       <section class="results-panel">
+        <search id="people-team-lookup" class="people-team-lookup filter-field" aria-label="人物团队筛选" hidden>
+          <label for="people-team-filter">按公司或实验室</label>
+          <select id="people-team-filter" name="people_team" data-filter="people_team"><option value="">全部团队</option></select>
+          <a href="__REPO_URL__/blob/main/docs/people-by-team.md" target="_blank" rel="noopener noreferrer">GitHub 团队索引</a>
+        </search>
         <div class="jobs-intro" id="jobs-intro" hidden>
           <button type="button" class="official-open-toggle" id="official-open-toggle" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>只看官网可投</button>
           <span class="jobs-check-date">最近核验 <time id="jobs-checked"></time></span>

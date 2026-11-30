@@ -13,7 +13,7 @@ from build_indexes import (ROOT, TOPICS, access_label, normalized_companies,
 from discussions import VERIFICATION_LABELS as DISCUSSION_ACCESS_LABELS, load_discussions
 from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
-from people import HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS, load_people
+from people import HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS, TEAM_GROUPS, load_people
 from recruiting import STATUS_LABELS, VERIFICATION_LABELS, load_recruiting
 
 SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
@@ -147,9 +147,11 @@ def build(output=ROOT / '_site'):
                             status_label=LAYOFF_STATUS_LABELS[row['status']], platforms=list(platforms)))
     people_data = load_people()
     people_areas = people_data['areas']
+    people_teams = people_data.get('teams', {})
     people = [
         dict(person, kind='people', order=order, area_label=people_areas[person['area']]['label'],
-             people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']])
+             people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']],
+             team_names=[people_teams[key]['label'] for key in person.get('affiliations', {})])
         for order, person in enumerate(people_data['people'])
     ]
     counts = Counter(topic for item in questions for topic in item['topic_ids'])
@@ -162,6 +164,7 @@ def build(output=ROOT / '_site'):
                    discussion_categories=discussion_categories, discussions=discussions,
                    layoffs=layoffs, layoff_status_labels=LAYOFF_STATUS_LABELS, layoff_access_labels=COMMUNITY_ACCESS_LABELS,
                    people=people, people_areas=people_areas, people_section_labels=PEOPLE_SECTION_LABELS,
+                   people_teams=people_teams, people_team_groups=TEAM_GROUPS,
                    job_channels=recruiting['channels'], job_directions=recruiting['directions'],
                    job_status_labels=STATUS_LABELS, jobs_checked=max(job['accessed'] for job in jobs))
     assert len(interviews) == stats['interview_records']
