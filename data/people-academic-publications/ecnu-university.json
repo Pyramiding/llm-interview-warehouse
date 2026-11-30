@@ -1,0 +1,210 @@
+{
+  "team": "ecnu-university",
+  "organization": {
+    "label": "华东师范大学",
+    "group": "academic-domestic",
+    "url": "https://www.ecnu.edu.cn/"
+  },
+  "works": {
+    "W3003472620": {
+      "title": "Estimating Departure Time Using Thermal Camera and Heat Traces Tracking Technique",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.3390/s20030782"
+    },
+    "W3160404663": {
+      "title": "TCL: Transformer-based Dynamic Graph Modelling via Contrastive Learning",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2105.07944"
+    },
+    "W3200427277": {
+      "title": "Incorporating Link Prediction into Multi-Relational Item Graph Modeling for Session-based Recommendation",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2021.3111436"
+    },
+    "W4387977958": {
+      "title": "TACFN: Transformer-Based Adaptive Cross-Modal Fusion Network for Multimodal Emotion Recognition",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.26599/air.2023.9150019"
+    },
+    "W4395022471": {
+      "title": "TextSquare: Scaling up Text-Centric Visual Instruction Tuning",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2404.12803"
+    },
+    "W4406457650": {
+      "title": "Mitigating the Tail Effect in Fraud Detection by Community Enhanced Multi-Relation Graph Neural Networks",
+      "year": 2025,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2025.3530467"
+    },
+    "W4413465567": {
+      "title": "Fusion-Mamba for Cross-Modality Object Detection",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2025.3599020"
+    },
+    "W4414587011": {
+      "title": "MT$^{3}$: Scaling MLLM-based Text Image Machine Translation via Multi-Task Reinforcement Learning",
+      "year": 2025,
+      "area": "natural-language-processing",
+      "url": "https://arxiv.org/abs/2505.19714"
+    },
+    "W4415016576": {
+      "title": "CompBench: Benchmarking Complex Instruction-guided Image Editing",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2505.12200"
+    },
+    "W4417147545": {
+      "title": "Efficient multimodal large language models: a survey",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s44267-025-00099-6"
+    },
+    "W4417189833": {
+      "title": "A Survey on Diffusion Models for Time Series and Spatio-Temporal Data",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3783986"
+    },
+    "W7127415714": {
+      "title": "Vision-DeepResearch Benchmark: Rethinking Visual and Textual Search for Multimodal Large Language Models",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2602.02185"
+    },
+    "W7128773051": {
+      "title": "Valley: Video Assistant with Large Language Model Enhanced Ability",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3796716"
+    },
+    "W7136958704": {
+      "title": "Deepfake Generation and Detection: A Benchmark and Survey",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1145/3801962"
+    },
+    "W7163995337": {
+      "title": "A mechanistic interpretability perspective on personality in large language models",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1016/j.ipm.2026.104962"
+    }
+  },
+  "people": [
+    {
+      "name": "Bin Yang",
+      "author": "A5072309548",
+      "work": "W4417189833",
+      "id": "PPL2818"
+    },
+    {
+      "name": "Bohan Jia",
+      "author": "A5059810815",
+      "work": "W4415016576",
+      "id": "PPL2819"
+    },
+    {
+      "name": "Gan Pei",
+      "author": "A5109661284",
+      "work": "W7136958704",
+      "id": "PPL2820"
+    },
+    {
+      "name": "Li Han",
+      "author": "A5101566937",
+      "work": "W4406457650",
+      "id": "PPL2821"
+    },
+    {
+      "name": "Longxun Wang",
+      "author": "A5088971112",
+      "work": "W4406457650",
+      "id": "PPL2822"
+    },
+    {
+      "name": "Lu Wang",
+      "author": "A5100364536",
+      "work": "W3160404663",
+      "id": "PPL2823"
+    },
+    {
+      "name": "Menghan Hu",
+      "author": "A5058455658",
+      "work": "W7136958704",
+      "id": "PPL2824"
+    },
+    {
+      "name": "Qijian Zheng",
+      "author": "A5057906567",
+      "work": "W4387977958",
+      "id": "PPL2825"
+    },
+    {
+      "name": "Shaohui Lin",
+      "author": "A5043643513",
+      "work": "W4413465567",
+      "id": "PPL2826"
+    },
+    {
+      "name": "Tianjun Gu",
+      "author": "A5113222156",
+      "work": "W4417147545",
+      "id": "PPL2827"
+    },
+    {
+      "name": "Wen Wang",
+      "author": "A5100396400",
+      "work": "W3200427277",
+      "id": "PPL2828"
+    },
+    {
+      "name": "Wenxuan Huang",
+      "author": "A5042058617",
+      "work": "W4414587011",
+      "id": "PPL2829"
+    },
+    {
+      "name": "Xiaofeng He",
+      "author": "A5101434435",
+      "work": "W3160404663",
+      "id": "PPL2830"
+    },
+    {
+      "name": "Xiaoman Wang",
+      "author": "A5124937164",
+      "work": "W7127415714",
+      "id": "PPL2831"
+    },
+    {
+      "name": "Yanhao Wang",
+      "author": "A5065488679",
+      "work": "W7128773051",
+      "id": "PPL2832"
+    },
+    {
+      "name": "Yuan Xie",
+      "author": "A5100385338",
+      "work": "W4395022471",
+      "id": "PPL2833"
+    },
+    {
+      "name": "Yuhao Dan",
+      "author": "A5005426696",
+      "work": "W7163995337",
+      "id": "PPL2834"
+    },
+    {
+      "name": "Ziyi Xu",
+      "author": "A5070273121",
+      "work": "W3003472620",
+      "id": "PPL2835"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "team": "nwpu-university",
+  "organization": {
+    "label": "西北工业大学",
+    "group": "academic-domestic",
+    "url": "https://www.nwpu.edu.cn/"
+  },
+  "works": {
+    "W2575940230": {
+      "title": "VideoSet: A large-scale compressed video quality dataset based on JND measurement",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.jvcir.2017.04.009"
+    },
+    "W2955147859": {
+      "title": "Person Reidentification via Multi-Feature Fusion With Adaptive Graph Learning",
+      "year": 2019,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tnnls.2019.2920905"
+    },
+    "W3156028762": {
+      "title": "Mobile App Cross-Domain Recommendation with Multi-Graph Neural Network",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3442201"
+    },
+    "W4210777104": {
+      "title": "MsEmoTTS: Multi-Scale Emotion Transfer, Prediction, and Control for Emotional Speech Synthesis",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/taslp.2022.3145293"
+    },
+    "W4285040393": {
+      "title": "Mutual consistency learning for semi-supervised medical image segmentation",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102530"
+    },
+    "W4298017177": {
+      "title": "VISinger: Variational Inference with Adversarial Learning for End-to-End Singing Voice Synthesis",
+      "year": 2021,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2110.08813"
+    },
+    "W4407590260": {
+      "title": "Diffusion Models for Molecules: A Survey of Methods and Tasks",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2502.09511"
+    },
+    "W4413743216": {
+      "title": "MLoRA+: Transformer-fusion mixture-of-LoRA network for multi-domain click-through rate prediction",
+      "year": 2025,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1016/j.eswa.2025.129486"
+    },
+    "W4415085369": {
+      "title": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+      "year": 2025,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2503.01710"
+    }
+  },
+  "people": [
+    {
+      "name": "Bin Guo",
+      "author": "A5078005520",
+      "work": "W3156028762",
+      "id": "PPL3005"
+    },
+    {
+      "name": "Chao Song",
+      "author": "A5101442263",
+      "work": "W4407590260",
+      "id": "PPL3006"
+    },
+    {
+      "name": "Dehong Gao",
+      "author": "A5062149619",
+      "work": "W4413743216",
+      "id": "PPL3007"
+    },
+    {
+      "name": "Feiping Nie",
+      "author": "A5003222421",
+      "work": "W2955147859",
+      "id": "PPL3008"
+    },
+    {
+      "name": "Libin Yang",
+      "author": "A5058065759",
+      "work": "W4413743216",
+      "id": "PPL3009"
+    },
+    {
+      "name": "Xiaoyan Cai",
+      "author": "A5078351384",
+      "work": "W4413743216",
+      "id": "PPL3010"
+    },
+    {
+      "name": "Xin Zhou",
+      "author": "A5101644680",
+      "work": "W2575940230",
+      "id": "PPL3011"
+    },
+    {
+      "name": "Xinfa Zhu",
+      "author": "A5101883211",
+      "work": "W4415085369",
+      "id": "PPL3012"
+    },
+    {
+      "name": "Yi Lei",
+      "author": "A5013928267",
+      "work": "W4210777104",
+      "id": "PPL3013"
+    },
+    {
+      "name": "Yi Ouyang",
+      "author": "A5102758747",
+      "work": "W3156028762",
+      "id": "PPL3014"
+    },
+    {
+      "name": "Yong Xia",
+      "author": "A5100670074",
+      "work": "W4285040393",
+      "id": "PPL3015"
+    },
+    {
+      "name": "Yongmao Zhang",
+      "author": "A5060467975",
+      "work": "W4298017177",
+      "id": "PPL3016"
+    },
+    {
+      "name": "Zhiwen Yu",
+      "author": "A5100701166",
+      "work": "W3156028762",
+      "id": "PPL3017"
+    }
+  ]
+}

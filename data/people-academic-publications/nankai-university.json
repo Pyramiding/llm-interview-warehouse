@@ -1,0 +1,150 @@
+{
+  "team": "nankai-university",
+  "organization": {
+    "label": "南开大学",
+    "group": "academic-domestic",
+    "url": "https://www.nankai.edu.cn/"
+  },
+  "works": {
+    "W3216325077": {
+      "title": "Semantic Edge Detection with Diverse Deep Supervision",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-021-01539-8"
+    },
+    "W4282827695": {
+      "title": "Multiphysical graph neural network (MP-GNN) for COVID-19 drug design",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1093/bib/bbac231"
+    },
+    "W4312364648": {
+      "title": "IC9600: A Benchmark Dataset for Automatic Image Complexity Assessment",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2022.3232328"
+    },
+    "W4312458120": {
+      "title": "Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/tdsc.2022.3220673"
+    },
+    "W4377864950": {
+      "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2305.12954"
+    },
+    "W4396918399": {
+      "title": "Conv2Former: A Simple Transformer-Style ConvNet for Visual Recognition",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2024.3401450"
+    },
+    "W4401328675": {
+      "title": "CamoFormer: Masked Separable Attention for Camouflaged Object Detection",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2024.3438565"
+    },
+    "W4410290064": {
+      "title": "Advancements in recommender systems: a comprehensive analysis based on data, algorithms, and evaluation",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.12928/ijio.v6i1.11107"
+    },
+    "W7131317196": {
+      "title": "FPC-VLA: A vision-language-action framework with a supervisor for failure prediction and correction",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1016/j.eswa.2026.131742"
+    }
+  },
+  "people": [
+    {
+      "name": "Bowen Yin",
+      "author": "A5081256699",
+      "work": "W4401328675",
+      "id": "PPL2991"
+    },
+    {
+      "name": "Cheng-Ze Lu",
+      "author": "A5065936389",
+      "work": "W4396918399",
+      "id": "PPL2992"
+    },
+    {
+      "name": "Chenyang Zhao",
+      "author": "A5126665212",
+      "work": "W7131317196",
+      "id": "PPL2993"
+    },
+    {
+      "name": "Deng-Ping Fan",
+      "author": "A5056294284",
+      "work": "W4401328675",
+      "id": "PPL2994"
+    },
+    {
+      "name": "Jingtai Liu",
+      "author": "A5030233306",
+      "work": "W7131317196",
+      "id": "PPL2995"
+    },
+    {
+      "name": "Lingling Fan",
+      "author": "A5102012317",
+      "work": "W4312458120",
+      "id": "PPL2996"
+    },
+    {
+      "name": "Peili Song",
+      "author": "A5126678686",
+      "work": "W7131317196",
+      "id": "PPL2997"
+    },
+    {
+      "name": "Penghai Zhao",
+      "author": "A5104119808",
+      "work": "W4377864950",
+      "id": "PPL2998"
+    },
+    {
+      "name": "Qibin Hou",
+      "author": "A5040392623",
+      "work": "W4396918399",
+      "id": "PPL2999"
+    },
+    {
+      "name": "Tinglei Feng",
+      "author": "A5003415833",
+      "work": "W4312364648",
+      "id": "PPL3000"
+    },
+    {
+      "name": "Xiang Liu",
+      "author": "A5100408571",
+      "work": "W4282827695",
+      "id": "PPL3001"
+    },
+    {
+      "name": "Xin Ma",
+      "author": "A5032105492",
+      "work": "W4410290064",
+      "id": "PPL3002"
+    },
+    {
+      "name": "Yun Liu",
+      "author": "A5056961910",
+      "work": "W3216325077",
+      "id": "PPL3003"
+    },
+    {
+      "name": "Yuxuan Li",
+      "author": "A5102744907",
+      "work": "W4377864950",
+      "id": "PPL3004"
+    }
+  ]
+}

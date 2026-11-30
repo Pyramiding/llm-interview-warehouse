@@ -1,0 +1,162 @@
+{
+  "team": "xjtu-university",
+  "organization": {
+    "label": "西安交通大学",
+    "group": "academic-domestic",
+    "url": "https://www.xjtu.edu.cn/"
+  },
+  "works": {
+    "W2916582722": {
+      "title": "Exploring Users' Internal Influence from Reviews for Social Recommendation",
+      "year": 2018,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tmm.2018.2863598"
+    },
+    "W3021893287": {
+      "title": "Deep Transfer Hashing for Image Retrieval",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2020.2991171"
+    },
+    "W3165352316": {
+      "title": "DBCFace: Towards Pure Convolutional Neural Network Face Detection",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2021.3082635"
+    },
+    "W4210777104": {
+      "title": "MsEmoTTS: Multi-Scale Emotion Transfer, Prediction, and Control for Emotional Speech Synthesis",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/taslp.2022.3145293"
+    },
+    "W4389821140": {
+      "title": "iComMa: Inverting 3D Gaussian Splatting for Camera Pose Estimation via Comparing and Matching",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2312.09031"
+    },
+    "W4391756202": {
+      "title": "Graph-enhanced and collaborative attention networks for session-based recommendation",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2024.111509"
+    },
+    "W4399152130": {
+      "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W7123359483": {
+      "title": "A Systematic Survey on Large Language Models for Algorithm Design",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3787585"
+    },
+    "W7163360553": {
+      "title": "SenseJudge: Human-Centric Preference-Driven Judgment Framework",
+      "year": 2026,
+      "area": "natural-language-processing",
+      "url": "https://arxiv.org/abs/2606.03189"
+    }
+  },
+  "people": [
+    {
+      "name": "Guoshuai Zhao",
+      "author": "A5079805574",
+      "work": "W2916582722",
+      "id": "PPL2906"
+    },
+    {
+      "name": "Hanyang Jin",
+      "author": "A5074441436",
+      "work": "W3021893287",
+      "id": "PPL2907"
+    },
+    {
+      "name": "Hongjia Zhai",
+      "author": "A5069707429",
+      "work": "W3021893287",
+      "id": "PPL2908"
+    },
+    {
+      "name": "Jiayin Wang",
+      "author": "A5027360778",
+      "work": "W4391756202",
+      "id": "PPL2909"
+    },
+    {
+      "name": "Junfeng Liu",
+      "author": "A5100339319",
+      "work": "W7163360553",
+      "id": "PPL2910"
+    },
+    {
+      "name": "Linhai Xu",
+      "author": "A5137797717",
+      "work": "W7163360553",
+      "id": "PPL2911"
+    },
+    {
+      "name": "Shenqi Lai",
+      "author": "A5101685414",
+      "work": "W3165352316",
+      "id": "PPL2912"
+    },
+    {
+      "name": "Wei Xing",
+      "author": "A5106406606",
+      "work": "W4399152130",
+      "id": "PPL2913"
+    },
+    {
+      "name": "Xi Lin",
+      "author": "A5068670330",
+      "work": "W7123359483",
+      "id": "PPL2914"
+    },
+    {
+      "name": "Xiaojiang Lei",
+      "author": "A5079781389",
+      "work": "W2916582722",
+      "id": "PPL2915"
+    },
+    {
+      "name": "Xiaoyan Zhu",
+      "author": "A5100452974",
+      "work": "W4391756202",
+      "id": "PPL2916"
+    },
+    {
+      "name": "Xinsheng Wang",
+      "author": "A5021472684",
+      "work": "W4210777104",
+      "id": "PPL2917"
+    },
+    {
+      "name": "Xueming Qian",
+      "author": "A5014825654",
+      "work": "W2916582722",
+      "id": "PPL2918"
+    },
+    {
+      "name": "Yifan Bai",
+      "author": "A5101233277",
+      "work": "W4399152130",
+      "id": "PPL2919"
+    },
+    {
+      "name": "Yu Guo",
+      "author": "A5104317174",
+      "work": "W4389821140",
+      "id": "PPL2920"
+    },
+    {
+      "name": "Yuan Sun",
+      "author": "A5100376513",
+      "work": "W4389821140",
+      "id": "PPL2921"
+    }
+  ]
+}

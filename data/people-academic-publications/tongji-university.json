@@ -1,0 +1,158 @@
+{
+  "team": "tongji-university",
+  "organization": {
+    "label": "同济大学",
+    "group": "academic-domestic",
+    "url": "https://www.tongji.edu.cn/"
+  },
+  "works": {
+    "W3013294057": {
+      "title": "Study on the application of reinforcement learning in the operation optimization of HVAC system",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1007/s12273-020-0602-9"
+    },
+    "W3115390238": {
+      "title": "TransTrack: Multiple Object Tracking with Transformer",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2012.15460"
+    },
+    "W4200196407": {
+      "title": "Automated and accurate assessment for postural abnormalities in patients with Parkinson’s disease based on Kinect and machine learning",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1186/s12984-021-00959-4"
+    },
+    "W4210693780": {
+      "title": "TimeAutoAD: Autonomous Anomaly Detection With Self-Supervised Contrastive Loss for Multivariate Time Series",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tnse.2022.3148276"
+    },
+    "W4282935002": {
+      "title": "Semi-supervised medical image segmentation via uncertainty rectified pyramid consistency",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102517"
+    },
+    "W4317796367": {
+      "title": "ISTVT: Interpretable Spatial-Temporal Video Transformer for Deepfake Detection",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tifs.2023.3239223"
+    },
+    "W4406457650": {
+      "title": "Mitigating the Tail Effect in Fraud Detection by Community Enhanced Multi-Relation Graph Neural Networks",
+      "year": 2025,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2025.3530467"
+    },
+    "W7126106194": {
+      "title": "Augmenting Large Language Model With Prompt Engineering and Supervised Fine-Tuning in Non-Small Cell Lung Cancer Tumor-Node-Metastasis Staging: Framework Development and Validation",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.2196/77988"
+    },
+    "W7204211876": {
+      "title": "Adaptive Item-based Collaborative Structures via Noise Rescheduling in Diffusion for Generative Recommendation",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2608.23400"
+    }
+  },
+  "people": [
+    {
+      "name": "Cairong Zhao",
+      "author": "A5064237960",
+      "work": "W4317796367",
+      "id": "PPL2937"
+    },
+    {
+      "name": "Chun Liu",
+      "author": "A5003709575",
+      "work": "W4317796367",
+      "id": "PPL2938"
+    },
+    {
+      "name": "Chutian Wang",
+      "author": "A5028928250",
+      "work": "W4317796367",
+      "id": "PPL2939"
+    },
+    {
+      "name": "Dawei Cheng",
+      "author": "A5069869295",
+      "work": "W4406457650",
+      "id": "PPL2940"
+    },
+    {
+      "name": "Heng Chang",
+      "author": "A5124934525",
+      "work": "W7204211876",
+      "id": "PPL2941"
+    },
+    {
+      "name": "Jieneng Chen",
+      "author": "A5066600512",
+      "work": "W4282935002",
+      "id": "PPL2942"
+    },
+    {
+      "name": "Jihong Guan",
+      "author": "A5121302179",
+      "work": "W7204211876",
+      "id": "PPL2943"
+    },
+    {
+      "name": "Kai Yang",
+      "author": "A5100420873",
+      "work": "W4210693780",
+      "homepage": "https://kaiyangcn.github.io",
+      "scholar": "irQuUaYAAAAJ",
+      "id": "PPL2944"
+    },
+    {
+      "name": "Rufeng Zhang",
+      "author": "A5101554884",
+      "work": "W3115390238",
+      "id": "PPL2945"
+    },
+    {
+      "name": "Xiaolei Yuan",
+      "author": "A5057967610",
+      "work": "W3013294057",
+      "id": "PPL2946"
+    },
+    {
+      "name": "Yang Jiao",
+      "author": "A5115594043",
+      "work": "W4210693780",
+      "id": "PPL2947"
+    },
+    {
+      "name": "Yiqun Pan",
+      "author": "A5009633977",
+      "work": "W3013294057",
+      "id": "PPL2948"
+    },
+    {
+      "name": "Yixuan Hou",
+      "author": "A5124206014",
+      "work": "W7126106194",
+      "id": "PPL2949"
+    },
+    {
+      "name": "Zhuoyu Zhang",
+      "author": "A5048189224",
+      "work": "W4200196407",
+      "id": "PPL2950"
+    },
+    {
+      "name": "Ziyang Cheng",
+      "author": "A5017638299",
+      "work": "W4406457650",
+      "id": "PPL2951"
+    }
+  ]
+}

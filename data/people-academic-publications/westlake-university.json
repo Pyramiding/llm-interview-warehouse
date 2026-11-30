@@ -1,0 +1,110 @@
+{
+  "team": "westlake-university",
+  "organization": {
+    "label": "西湖大学",
+    "group": "academic-domestic",
+    "url": "https://www.westlake.edu.cn/"
+  },
+  "works": {
+    "W4390573197": {
+      "title": "Masked Modeling for Self-supervised Representation Learning on Vision and Beyond",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2401.00897"
+    },
+    "W4395481595": {
+      "title": "Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2024.3444912"
+    },
+    "W4403444324": {
+      "title": "Baichuan-Omni Technical Report",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2410.08565"
+    },
+    "W4414037010": {
+      "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning",
+      "year": 2025,
+      "area": "training-alignment",
+      "url": "https://doi.org/10.1109/taslpro.2025.3606231"
+    },
+    "W7161251955": {
+      "title": "Head Forcing: Long Autoregressive Video Generation via Head Heterogeneity",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2605.14487"
+    },
+    "W7202196132": {
+      "title": "BAG: Budget-Aware Gating for Diffusion Caching",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2608.09231"
+    }
+  },
+  "people": [
+    {
+      "name": "Bowen Ding",
+      "author": "A5102597845",
+      "work": "W4403444324",
+      "id": "PPL3042"
+    },
+    {
+      "name": "Cheng Tan",
+      "author": "A5100763145",
+      "work": "W4390573197",
+      "id": "PPL3043"
+    },
+    {
+      "name": "Chi Zhang",
+      "author": "A5101460427",
+      "work": "W4395481595",
+      "homepage": "https://en.westlake.edu.cn/faculty/chi-zhang.html",
+      "id": "PPL3044"
+    },
+    {
+      "name": "Di Wu",
+      "author": "A5100599890",
+      "work": "W4390573197",
+      "id": "PPL3045"
+    },
+    {
+      "name": "Jiahao Tian",
+      "author": "A5064158181",
+      "work": "W7161251955",
+      "id": "PPL3046"
+    },
+    {
+      "name": "Tao Lin",
+      "author": "A5112240718",
+      "work": "W4403444324",
+      "id": "PPL3047"
+    },
+    {
+      "name": "Tong Zhao",
+      "author": "A5138530282",
+      "work": "W7202196132",
+      "id": "PPL3048"
+    },
+    {
+      "name": "Yue Zhang",
+      "author": "A5100333729",
+      "work": "W4414037010",
+      "homepage": "https://frcchang.github.io",
+      "id": "PPL3049"
+    },
+    {
+      "name": "Yun Luo",
+      "author": "A5064252236",
+      "work": "W4414037010",
+      "id": "PPL3050"
+    },
+    {
+      "name": "Zicheng Liu",
+      "author": "A5101728120",
+      "work": "W4390573197",
+      "id": "PPL3051"
+    }
+  ]
+}

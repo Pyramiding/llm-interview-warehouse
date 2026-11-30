@@ -1,0 +1,192 @@
+{
+  "team": "scut-university",
+  "organization": {
+    "label": "华南理工大学",
+    "group": "academic-domestic",
+    "url": "https://www.scut.edu.cn/"
+  },
+  "works": {
+    "W1915785815": {
+      "title": "Encoding Color Information for Visual Tracking: Algorithms and Benchmark",
+      "year": 2015,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2015.2482905"
+    },
+    "W2765840589": {
+      "title": "Improving user recommendation by extracting social topics and interest topics of users in uni-directional social networks",
+      "year": 2017,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2017.10.031"
+    },
+    "W2984810221": {
+      "title": "Collaborative Unsupervised Domain Adaptation for Medical Image Diagnosis",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tip.2020.3006377"
+    },
+    "W3099106497": {
+      "title": "Stochastic Client Selection for Federated Learning With Volatile Clients",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jiot.2022.3172113"
+    },
+    "W3136450870": {
+      "title": "Discrimination-aware Network Pruning for Deep Model Compression",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2021.3066410"
+    },
+    "W3138410940": {
+      "title": "Spatiotemporal and frequential cascaded attention networks for speech emotion recognition",
+      "year": 2021,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1016/j.neucom.2021.02.094"
+    },
+    "W4225706465": {
+      "title": "Quality-Aware Part Models for Occluded Person Re-Identification",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2022.3156282"
+    },
+    "W4313887688": {
+      "title": "SpeechFormer++: A Hierarchical Efficient Framework for Paralinguistic Speech Processing",
+      "year": 2023,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/taslp.2023.3235194"
+    },
+    "W4385638369": {
+      "title": "Information Retrieval meets Large Language Models: A strategic report from Chinese IR community",
+      "year": 2023,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1016/j.aiopen.2023.08.001"
+    },
+    "W4386025785": {
+      "title": "Focal Contrastive Learning for Palm Vein Authentication",
+      "year": 2023,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tim.2023.3304689"
+    },
+    "W4389778207": {
+      "title": "SideNet: Learning representations from interactive side information for zero-shot Chinese character recognition",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.patcog.2023.110208"
+    },
+    "W4414690224": {
+      "title": "Dynamic Parameter Memory: Temporary LoRA-Enhanced LLM for Long-Sequence Emotion Recognition in Conversation",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2507.09076"
+    }
+  },
+  "people": [
+    {
+      "name": "Haibin Ling",
+      "author": "A5061469520",
+      "work": "W1915785815",
+      "id": "PPL2888"
+    },
+    {
+      "name": "Huaqing Min",
+      "author": "A5041506521",
+      "work": "W2765840589",
+      "id": "PPL2889"
+    },
+    {
+      "name": "Jinhui Zhu",
+      "author": "A5100370144",
+      "work": "W3136450870",
+      "id": "PPL2890"
+    },
+    {
+      "name": "Lianwen Jin",
+      "author": "A5080674767",
+      "work": "W4389778207",
+      "id": "PPL2891"
+    },
+    {
+      "name": "Mingkui Tan",
+      "author": "A5032352025",
+      "work": "W2984810221",
+      "id": "PPL2892"
+    },
+    {
+      "name": "Pengfei Wang",
+      "author": "A5100399557",
+      "work": "W4225706465",
+      "id": "PPL2893"
+    },
+    {
+      "name": "Shoubin Dong",
+      "author": "A5052760299",
+      "work": "W4385638369",
+      "id": "PPL2894"
+    },
+    {
+      "name": "Shuaicheng Niu",
+      "author": "A5064880801",
+      "work": "W2984810221",
+      "id": "PPL2895"
+    },
+    {
+      "name": "Shuzhen Li",
+      "author": "A5101646382",
+      "work": "W3138410940",
+      "id": "PPL2896"
+    },
+    {
+      "name": "Tiansheng Huang",
+      "author": "A5020135180",
+      "work": "W3099106497",
+      "id": "PPL2897"
+    },
+    {
+      "name": "Weidong Chen",
+      "author": "A5041597624",
+      "work": "W4313887688",
+      "id": "PPL2898"
+    },
+    {
+      "name": "Weiwei Lin",
+      "author": "A5007440245",
+      "work": "W3099106497",
+      "id": "PPL2899"
+    },
+    {
+      "name": "Xiangmin Xu",
+      "author": "A5109652414",
+      "work": "W4414690224",
+      "id": "PPL2900"
+    },
+    {
+      "name": "Xiaofen Xing",
+      "author": "A5036301580",
+      "work": "W4313887688",
+      "id": "PPL2901"
+    },
+    {
+      "name": "Yi Cai",
+      "author": "A5102008984",
+      "work": "W2765840589",
+      "id": "PPL2902"
+    },
+    {
+      "name": "Yuer Ma",
+      "author": "A5057007383",
+      "work": "W4386025785",
+      "id": "PPL2903"
+    },
+    {
+      "name": "Zhuangwei Zhuang",
+      "author": "A5091673843",
+      "work": "W3136450870",
+      "id": "PPL2904"
+    },
+    {
+      "name": "Ziyan Li",
+      "author": "A5100605490",
+      "work": "W4389778207",
+      "id": "PPL2905"
+    }
+  ]
+}

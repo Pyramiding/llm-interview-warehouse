@@ -1,0 +1,84 @@
+{
+  "team": "csu-university",
+  "organization": {
+    "label": "中南大学",
+    "group": "academic-domestic",
+    "url": "https://www.csu.edu.cn/"
+  },
+  "works": {
+    "W3179429918": {
+      "title": "A3T-GCN: Attention Temporal Graph Convolutional Network for Traffic Forecasting",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.3390/ijgi10070485"
+    },
+    "W3184572086": {
+      "title": "Graph-Based Stock Recommendation by Time-Aware Relational Attention Network",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3451397"
+    },
+    "W3217681006": {
+      "title": "A unified drug–target interaction prediction framework based on knowledge graph and recommendation system",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1038/s41467-021-27137-3"
+    },
+    "W4414846003": {
+      "title": "FilterLLM: Text-To-Distribution LLM for Billion-Scale Cold-Start Recommendation",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2502.16924"
+    }
+  },
+  "people": [
+    {
+      "name": "Dongsheng Cao",
+      "author": "A5083809384",
+      "work": "W3217681006",
+      "id": "PPL3116"
+    },
+    {
+      "name": "Haifeng Li",
+      "author": "A5100398353",
+      "work": "W3179429918",
+      "id": "PPL3117"
+    },
+    {
+      "name": "Jianliang Gao",
+      "author": "A5060720664",
+      "work": "W3184572086",
+      "id": "PPL3118"
+    },
+    {
+      "name": "Jianxin Wang",
+      "author": "A5100438360",
+      "work": "W3184572086",
+      "id": "PPL3119"
+    },
+    {
+      "name": "Jiawei Zhu",
+      "author": "A5003813154",
+      "work": "W3179429918",
+      "id": "PPL3120"
+    },
+    {
+      "name": "Ruochen Liu",
+      "author": "A5022334584",
+      "work": "W4414846003",
+      "id": "PPL3121"
+    },
+    {
+      "name": "Shichao Zhang",
+      "author": "A5100764178",
+      "work": "W3184572086",
+      "id": "PPL3122"
+    },
+    {
+      "name": "Xiaoting Ying",
+      "author": "A5084081579",
+      "work": "W3184572086",
+      "id": "PPL3123"
+    }
+  ]
+}

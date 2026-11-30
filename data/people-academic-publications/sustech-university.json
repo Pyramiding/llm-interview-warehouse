@@ -1,0 +1,132 @@
+{
+  "team": "sustech-university",
+  "organization": {
+    "label": "南方科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.sustech.edu.cn/"
+  },
+  "works": {
+    "W2921900517": {
+      "title": "A Deep Learning System for Automated Angle-Closure Detection in Anterior Segment Optical Coherence Tomography Images",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.ajo.2019.02.028"
+    },
+    "W3026777299": {
+      "title": "ASVspoof 2019: A large-scale public database of synthesized, converted and replayed speech",
+      "year": 2020,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1016/j.csl.2020.101114"
+    },
+    "W3120182027": {
+      "title": "Contextual Non-Local Alignment over Full-Scale Representation for Text-Based Person Search",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2101.03036"
+    },
+    "W4367835739": {
+      "title": "FedMed-GAN: Federated domain translation on unsupervised cross-modality brain image synthesis",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.neucom.2023.126282"
+    },
+    "W4390824300": {
+      "title": "Promoting interactions between cognitive science and large language models",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1016/j.xinn.2024.100579"
+    },
+    "W4391632739": {
+      "title": "Large Language Model Distilling Medication Recommendation Model",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2402.02803"
+    },
+    "W4408868317": {
+      "title": "Prompt-Based Code Completion via Multi-Retrieval Augmented Generation",
+      "year": 2025,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://doi.org/10.1145/3725812"
+    },
+    "W7161596599": {
+      "title": "Practical LLM-Based Function-Level Automated Program Repair: How Far Are We?",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3812804"
+    }
+  },
+  "people": [
+    {
+      "name": "Chenyang Gao",
+      "author": "A5101425534",
+      "work": "W3120182027",
+      "id": "PPL2952"
+    },
+    {
+      "name": "Fanchu Kong",
+      "author": "A5113184518",
+      "work": "W7161596599",
+      "id": "PPL2953"
+    },
+    {
+      "name": "Feng Zheng",
+      "author": "A5063285882",
+      "work": "W3120182027",
+      "id": "PPL2954"
+    },
+    {
+      "name": "Hanzhuo Tan",
+      "author": "A5059294724",
+      "work": "W4408868317",
+      "id": "PPL2955"
+    },
+    {
+      "name": "Jiahong Xiang",
+      "author": "A5047554822",
+      "work": "W7161596599",
+      "id": "PPL2956"
+    },
+    {
+      "name": "Jiang Liu",
+      "author": "A5100325209",
+      "work": "W2921900517",
+      "id": "PPL2957"
+    },
+    {
+      "name": "Jinbao Wang",
+      "author": "A5101698854",
+      "work": "W4367835739",
+      "id": "PPL2958"
+    },
+    {
+      "name": "Jingxuan Zhang",
+      "author": "A5100688796",
+      "work": "W3026777299",
+      "id": "PPL2959"
+    },
+    {
+      "name": "Ling Jiang",
+      "author": "A5102894249",
+      "work": "W4408868317",
+      "id": "PPL2960"
+    },
+    {
+      "name": "Qi Luo",
+      "author": "A5100579386",
+      "work": "W4408868317",
+      "id": "PPL2961"
+    },
+    {
+      "name": "Youzhi Qu",
+      "author": "A5102482957",
+      "work": "W4390824300",
+      "id": "PPL2962"
+    },
+    {
+      "name": "Yuanshao Zhu",
+      "author": "A5084537731",
+      "work": "W4391632739",
+      "id": "PPL2963"
+    }
+  ]
+}

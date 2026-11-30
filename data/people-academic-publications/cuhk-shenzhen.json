@@ -1,0 +1,138 @@
+{
+  "team": "cuhk-shenzhen",
+  "organization": {
+    "label": "香港中文大学（深圳）",
+    "group": "academic-domestic",
+    "url": "https://www.cuhk.edu.cn/"
+  },
+  "works": {
+    "W2575940230": {
+      "title": "VideoSet: A large-scale compressed video quality dataset based on JND measurement",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.jvcir.2017.04.009"
+    },
+    "W3097072081": {
+      "title": "FedLoc: Federated Learning Framework for Data-Driven Cooperative Localization and Location Data Processing",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/ojsp.2020.3036276"
+    },
+    "W3147954272": {
+      "title": "Cross-Modal Knowledge Adaptation for Language-Based Person Search",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3068825"
+    },
+    "W3200427277": {
+      "title": "Incorporating Link Prediction into Multi-Relational Item Graph Modeling for Session-based Recommendation",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2021.3111436"
+    },
+    "W3214308028": {
+      "title": "FastFlow: Unsupervised Anomaly Detection and Localization via 2D Normalizing Flows",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://arxiv.org/abs/2111.07677"
+    },
+    "W4214698081": {
+      "title": "Selective Listening by Synchronizing Speech With Lips",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/taslp.2022.3153258"
+    },
+    "W4387344337": {
+      "title": "Spatio-temporal Contrastive Learning-enhanced GNNs for Session-based Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3626091"
+    },
+    "W4415135960": {
+      "title": "ORV: 4D Occupancy-centric Robot Video Generation",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2506.03079"
+    },
+    "W7214892509": {
+      "title": "RoXDrive: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving via Action-Faithful Rollouts",
+      "year": 2026,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2609.36851"
+    }
+  },
+  "people": [
+    {
+      "name": "Benyou Wang",
+      "author": "A5057282504",
+      "work": "W4387344337",
+      "id": "PPL3064"
+    },
+    {
+      "name": "Chongjie Ye",
+      "author": "A5113156008",
+      "work": "W4415135960",
+      "id": "PPL3065"
+    },
+    {
+      "name": "Feng Yin",
+      "author": "A5100696174",
+      "work": "W3097072081",
+      "id": "PPL3066"
+    },
+    {
+      "name": "Haizhou Li",
+      "author": "A5032690182",
+      "work": "W4214698081",
+      "id": "PPL3067"
+    },
+    {
+      "name": "Hongbin Lin",
+      "author": "A5153614558",
+      "work": "W7214892509",
+      "id": "PPL3068"
+    },
+    {
+      "name": "Hongyuan Zha",
+      "author": "A5046703129",
+      "work": "W3200427277",
+      "id": "PPL3069"
+    },
+    {
+      "name": "Man-On Pun",
+      "author": "A5040559125",
+      "work": "W2575940230",
+      "id": "PPL3070"
+    },
+    {
+      "name": "Rui Huang",
+      "author": "A5029499523",
+      "work": "W3147954272",
+      "id": "PPL3071"
+    },
+    {
+      "name": "Sergios Theodoridis",
+      "author": "A5085953846",
+      "work": "W3097072081",
+      "id": "PPL3072"
+    },
+    {
+      "name": "Shuguang Robert Cui",
+      "author": "A5009164482",
+      "work": "W3097072081",
+      "id": "PPL3073"
+    },
+    {
+      "name": "Yushuang Wu",
+      "author": "A5034378184",
+      "work": "W3214308028",
+      "id": "PPL3074"
+    },
+    {
+      "name": "Zhidi Lin",
+      "author": "A5074292578",
+      "work": "W3097072081",
+      "id": "PPL3075"
+    }
+  ]
+}

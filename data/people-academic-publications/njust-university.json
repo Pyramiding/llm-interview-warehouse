@@ -1,0 +1,132 @@
+{
+  "team": "njust-university",
+  "organization": {
+    "label": "南京理工大学",
+    "group": "academic-domestic",
+    "url": "https://www.njust.edu.cn/"
+  },
+  "works": {
+    "W2771872884": {
+      "title": "Unsupervised Deep Hashing With Pseudo Labels for Scalable Image Retrieval",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2017.2781422"
+    },
+    "W2832876791": {
+      "title": "Deep Collaborative Embedding for Social Image Understanding",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2018.2852750"
+    },
+    "W2962907114": {
+      "title": "Adversarial Training Towards Robust Multimedia Recommender System",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2019.2893638"
+    },
+    "W2974686944": {
+      "title": "Hierarchical Long Short-Term Concurrent Memory for Human Interaction Recognition",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2019.2942030"
+    },
+    "W3007026795": {
+      "title": "Person Search by Separated Modeling and A Mask-Guided Two-Stream CNN Model",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2020.2973513"
+    },
+    "W3128487205": {
+      "title": "An Accurate and Lightweight Method for Human Body Image Super-Resolution",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3055737"
+    },
+    "W3175515048": {
+      "title": "PVT v2: Improved baselines with pyramid vision transformer",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s41095-022-0274-8"
+    },
+    "W3190693140": {
+      "title": "Dense Semantics-Assisted Networks for Video Action Recognition",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2021.3100842"
+    },
+    "W4226152953": {
+      "title": "Dual Convolutional Neural Networks for Low-Level Vision",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1007/s11263-022-01583-y"
+    },
+    "W4410616445": {
+      "title": "Spatially adaptive pyramid feature fusion for scale-aware crowd counting",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.patcog.2025.111832"
+    }
+  },
+  "people": [
+    {
+      "name": "Di Chen",
+      "author": "A5101509181",
+      "work": "W3007026795",
+      "id": "PPL3133"
+    },
+    {
+      "name": "Haofeng Zhang",
+      "author": "A5064008061",
+      "work": "W2771872884",
+      "id": "PPL3134"
+    },
+    {
+      "name": "Haonan Luo",
+      "author": "A5085348492",
+      "work": "W3190693140",
+      "id": "PPL3135"
+    },
+    {
+      "name": "Jinhui Tang",
+      "author": "A5035112538",
+      "work": "W2962907114",
+      "id": "PPL3136"
+    },
+    {
+      "name": "Jinshan Pan",
+      "author": "A5004164569",
+      "work": "W4226152953",
+      "id": "PPL3137"
+    },
+    {
+      "name": "Kaitao Song",
+      "author": "A5028035527",
+      "work": "W3175515048",
+      "id": "PPL3138"
+    },
+    {
+      "name": "Shenjian Gong",
+      "author": "A5041495486",
+      "work": "W4410616445",
+      "id": "PPL3139"
+    },
+    {
+      "name": "Xiangbo Shu",
+      "author": "A5040437528",
+      "work": "W2974686944",
+      "id": "PPL3140"
+    },
+    {
+      "name": "Yunan Liu",
+      "author": "A5101792310",
+      "work": "W3128487205",
+      "id": "PPL3141"
+    },
+    {
+      "name": "Zechao Li",
+      "author": "A5017096005",
+      "work": "W2832876791",
+      "id": "PPL3142"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "team": "xmu-university",
+  "organization": {
+    "label": "厦门大学",
+    "group": "academic-domestic",
+    "url": "https://www.xmu.edu.cn/"
+  },
+  "works": {
+    "W2990804422": {
+      "title": "Exploring Discriminative Word-Level Domain Contexts for Multi-Domain Neural Machine Translation",
+      "year": 2019,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1109/tpami.2019.2954406"
+    },
+    "W2997003477": {
+      "title": "Neural Machine Translation With GRU-Gated Attention Model",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1109/tnnls.2019.2957276"
+    },
+    "W3172681723": {
+      "title": "The Medical Segmentation Decathlon",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1038/s41467-022-30695-9"
+    },
+    "W4281679347": {
+      "title": "Bilingual attention based neural machine translation",
+      "year": 2022,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1007/s10489-022-03563-8"
+    },
+    "W4318954855": {
+      "title": "DDPNAS: Efficient Neural Architecture Search via Dynamic Distribution Pruning",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-023-01753-6"
+    },
+    "W4382998948": {
+      "title": "LViT: Language Meets Vision Transformer in Medical Image Segmentation",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmi.2023.3291719"
+    },
+    "W4385335882": {
+      "title": "Multi-modal graph contrastive encoding for neural machine translation",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.artint.2023.103986"
+    },
+    "W4409045915": {
+      "title": "MLLM-Selector: Necessity and Diversity-driven High-Value Data Selection for Enhanced Visual Instruction Tuning",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2503.20502"
+    },
+    "W4415249216": {
+      "title": "VITA-Audio: Fast Interleaved Cross-Modal Token Generation for Efficient Large Speech-Language Model",
+      "year": 2025,
+      "area": "speech-and-audio",
+      "url": "https://arxiv.org/abs/2505.03739"
+    },
+    "W4416458930": {
+      "title": "On-device large language models: a survey of model compression and system optimization",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s10462-026-11538-1"
+    },
+    "W7196977530": {
+      "title": "Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2608.04404"
+    }
+  },
+  "people": [
+    {
+      "name": "Biao Zhang",
+      "author": "A5100363719",
+      "work": "W2997003477",
+      "id": "PPL2871"
+    },
+    {
+      "name": "Chulun Zhou",
+      "author": "A5056683457",
+      "work": "W4385335882",
+      "id": "PPL2872"
+    },
+    {
+      "name": "Fan Huang",
+      "author": "A5144719706",
+      "work": "W7196977530",
+      "id": "PPL2873"
+    },
+    {
+      "name": "Jia-Yi Ji",
+      "author": "A5022781344",
+      "work": "W4409045915",
+      "id": "PPL2874"
+    },
+    {
+      "name": "Jiali Zeng",
+      "author": "A5112495273",
+      "work": "W2990804422",
+      "id": "PPL2875"
+    },
+    {
+      "name": "Jinsong Su",
+      "author": "A5066326238",
+      "work": "W2990804422",
+      "id": "PPL2876"
+    },
+    {
+      "name": "Liansheng Wang",
+      "author": "A5100613491",
+      "work": "W3172681723",
+      "id": "PPL2877"
+    },
+    {
+      "name": "Liyan Kang",
+      "author": "A5110370576",
+      "work": "W4281679347",
+      "id": "PPL2878"
+    },
+    {
+      "name": "Qingqi Hong",
+      "author": "A5102714385",
+      "work": "W4382998948",
+      "id": "PPL2879"
+    },
+    {
+      "name": "Rongrong Ji",
+      "author": "A5016080094",
+      "work": "W4415249216",
+      "id": "PPL2880"
+    },
+    {
+      "name": "Shaojie He",
+      "author": "A5088426364",
+      "work": "W4281679347",
+      "id": "PPL2881"
+    },
+    {
+      "name": "Xiawu Zheng",
+      "author": "A5054226277",
+      "work": "W4318954855",
+      "id": "PPL2882"
+    },
+    {
+      "name": "Yang Lu",
+      "author": "A5025579605",
+      "work": "W4416458930",
+      "homepage": "https://jasonyanglu.github.io",
+      "scholar": "r7r4FGwAAAAJ",
+      "id": "PPL2883"
+    },
+    {
+      "name": "Yiwei Ma",
+      "author": "A5112112605",
+      "work": "W4409045915",
+      "id": "PPL2884"
+    },
+    {
+      "name": "Yongjing Yin",
+      "author": "A5102965197",
+      "work": "W4385335882",
+      "id": "PPL2885"
+    },
+    {
+      "name": "Yuanfeng Ji",
+      "author": "A5034586348",
+      "work": "W3172681723",
+      "id": "PPL2886"
+    },
+    {
+      "name": "Zihan Li",
+      "author": "A5100672514",
+      "work": "W4382998948",
+      "id": "PPL2887"
+    }
+  ]
+}

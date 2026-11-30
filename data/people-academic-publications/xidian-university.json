@@ -1,0 +1,168 @@
+{
+  "team": "xidian-university",
+  "organization": {
+    "label": "西安电子科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.xidian.edu.cn/"
+  },
+  "works": {
+    "W2327302159": {
+      "title": "Hyperspectral Image Super-Resolution via Non-Negative Structured Sparse Representation",
+      "year": 2016,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2016.2542360"
+    },
+    "W2910892140": {
+      "title": "Flow Prediction in Spatio-Temporal Networks Based on Multitask Deep Learning",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tkde.2019.2891537"
+    },
+    "W2922521335": {
+      "title": "Unsupervised Semantic-Preserving Adversarial Hashing for Image Search",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2019.2903661"
+    },
+    "W3196756430": {
+      "title": "AP-10K: A Benchmark for Animal Pose Estimation in the Wild",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2108.12617"
+    },
+    "W4220791861": {
+      "title": "Recurrent Neural Networks for Snapshot Compressive Imaging",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2022.3161934"
+    },
+    "W4224307186": {
+      "title": "Fluid Micelle Network for Image Super-Resolution Reconstruction",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcyb.2022.3163294"
+    },
+    "W4309915768": {
+      "title": "Mitosis domain generalization in histopathology images — The MIDOG challenge",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.media.2022.102699"
+    },
+    "W4403022803": {
+      "title": "SCINet: Spatial and Contrast Interactive Super-Resolution Assisted Infrared UAV Target Detection",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tgrs.2024.3471786"
+    },
+    "W4409963643": {
+      "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3732941"
+    }
+  },
+  "people": [
+    {
+      "name": "Erkun Yang",
+      "author": "A5057526429",
+      "work": "W2922521335",
+      "id": "PPL2854"
+    },
+    {
+      "name": "Fazuo Fu",
+      "author": "A5081445904",
+      "work": "W2327302159",
+      "id": "PPL2855"
+    },
+    {
+      "name": "Guangming Shi",
+      "author": "A5101549504",
+      "work": "W2327302159",
+      "id": "PPL2856"
+    },
+    {
+      "name": "Hang Yu",
+      "author": "A5100432192",
+      "work": "W3196756430",
+      "id": "PPL2857"
+    },
+    {
+      "name": "Houzhang Fang",
+      "author": "A5032109527",
+      "work": "W4403022803",
+      "id": "PPL2858"
+    },
+    {
+      "name": "Jie Li",
+      "author": "A5075376655",
+      "work": "W2922521335",
+      "id": "PPL2859"
+    },
+    {
+      "name": "Jingtang Liang",
+      "author": "A5072956619",
+      "work": "W4309915768",
+      "id": "PPL2860"
+    },
+    {
+      "name": "Jinjian Wu",
+      "author": "A5074780876",
+      "work": "W2327302159",
+      "id": "PPL2861"
+    },
+    {
+      "name": "Junkai Sun",
+      "author": "A5101532747",
+      "work": "W2910892140",
+      "id": "PPL2862"
+    },
+    {
+      "name": "Liangliang Xu",
+      "author": "A5101773824",
+      "work": "W4409963643",
+      "id": "PPL2863"
+    },
+    {
+      "name": "Mingjin Zhang",
+      "author": "A5101464703",
+      "work": "W4224307186",
+      "id": "PPL2864"
+    },
+    {
+      "name": "Ruiying Lu",
+      "author": "A5017220281",
+      "work": "W4220791861",
+      "id": "PPL2865"
+    },
+    {
+      "name": "Tongliang Liu",
+      "author": "A5065250332",
+      "work": "W2922521335",
+      "id": "PPL2866"
+    },
+    {
+      "name": "Wei Zhao",
+      "author": "A5067671443",
+      "work": "W3196756430",
+      "id": "PPL2867"
+    },
+    {
+      "name": "Weisheng Dong",
+      "author": "A5037310802",
+      "work": "W2327302159",
+      "id": "PPL2868"
+    },
+    {
+      "name": "Zhengjue Wang",
+      "author": "A5068379071",
+      "work": "W4220791861",
+      "id": "PPL2869"
+    },
+    {
+      "name": "Ziyu Guan",
+      "author": "A5065194313",
+      "work": "W3196756430",
+      "id": "PPL2870"
+    }
+  ]
+}

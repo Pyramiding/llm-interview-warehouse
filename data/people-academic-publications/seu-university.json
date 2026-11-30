@@ -1,0 +1,127 @@
+{
+  "team": "seu-university",
+  "organization": {
+    "label": "东南大学",
+    "group": "academic-domestic",
+    "url": "https://www.seu.edu.cn/"
+  },
+  "works": {
+    "W2993973109": {
+      "title": "Machine Learning Assisted Side-Channel-Attack Countermeasure and Its Application on a 28-nm AES Circuit",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jssc.2019.2953855"
+    },
+    "W3216759837": {
+      "title": "A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tkde.2021.3130191"
+    },
+    "W4389156632": {
+      "title": "ChartLlama: A Multimodal LLM for Chart Understanding and Generation",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2311.16483"
+    },
+    "W4399728346": {
+      "title": "A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2024.3415112"
+    },
+    "W4411336874": {
+      "title": "Flow-Anything: Learning Real-World Optical Flow Estimation From Large-Scale Single-View Images",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2025.3576851"
+    },
+    "W4414565117": {
+      "title": "LMM-R1: Empowering 3B LMMs with Strong Reasoning Abilities Through Two-Stage Rule-Based RL",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2503.07536"
+    },
+    "W7105833406": {
+      "title": "FastPillars: A Deployment-Friendly Pillar-Based 3D Detector",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3633725"
+    }
+  },
+  "people": [
+    {
+      "name": "Gongrui Zhang",
+      "author": "A5004922650",
+      "work": "W4414565117",
+      "id": "PPL3018"
+    },
+    {
+      "name": "Jie Gui",
+      "author": "A5110740283",
+      "work": "W3216759837",
+      "id": "PPL3019"
+    },
+    {
+      "name": "Jun Yang",
+      "author": "A5030384645",
+      "work": "W2993973109",
+      "id": "PPL3020"
+    },
+    {
+      "name": "Longxing Shi",
+      "author": "A5101499715",
+      "work": "W2993973109",
+      "id": "PPL3021"
+    },
+    {
+      "name": "Miaosen Zhang",
+      "author": "A5061732983",
+      "work": "W4414565117",
+      "id": "PPL3022"
+    },
+    {
+      "name": "Minyi Lu",
+      "author": "A5063093628",
+      "work": "W2993973109",
+      "id": "PPL3023"
+    },
+    {
+      "name": "Sifan Zhou",
+      "author": "A5103268513",
+      "work": "W7105833406",
+      "id": "PPL3024"
+    },
+    {
+      "name": "Tuo Chen",
+      "author": "A5119272135",
+      "work": "W4399728346",
+      "id": "PPL3025"
+    },
+    {
+      "name": "Weiwei Shan",
+      "author": "A5057291086",
+      "work": "W2993973109",
+      "id": "PPL3026"
+    },
+    {
+      "name": "Xin Geng",
+      "author": "A5074742406",
+      "work": "W4414565117",
+      "homepage": "https://palm.seu.edu.cn/xgeng/index.html",
+      "id": "PPL3027"
+    },
+    {
+      "name": "Xu Yang",
+      "author": "A5100637624",
+      "work": "W4389156632",
+      "id": "PPL3028"
+    },
+    {
+      "name": "Yutao Hu",
+      "author": "A5088224164",
+      "work": "W4411336874",
+      "id": "PPL3029"
+    }
+  ]
+}

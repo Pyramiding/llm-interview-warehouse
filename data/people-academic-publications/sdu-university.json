@@ -1,0 +1,156 @@
+{
+  "team": "sdu-university",
+  "organization": {
+    "label": "山东大学",
+    "group": "academic-domestic",
+    "url": "https://www.sdu.edu.cn/"
+  },
+  "works": {
+    "W3036708415": {
+      "title": "DO-Conv: Depthwise Over-Parameterized Convolutional Layer",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2022.3175432"
+    },
+    "W3174026887": {
+      "title": "Coarse-to-Fine Semantic Alignment for Cross-Modal Moment Localization",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3090521"
+    },
+    "W3177158382": {
+      "title": "Improving Transformer-based Sequential Recommenders through Preference Editing",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3564282"
+    },
+    "W4307168805": {
+      "title": "On the User Behavior Leakage from Recommender System Exposure",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3568954"
+    },
+    "W4365420704": {
+      "title": "MM-FRec: Multi-Modal Enhanced Fashion Item Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2023.3266423"
+    },
+    "W4385638369": {
+      "title": "Information Retrieval meets Large Language Models: A strategic report from Chinese IR community",
+      "year": 2023,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1016/j.aiopen.2023.08.001"
+    },
+    "W4386302587": {
+      "title": "Evaluation and Analysis of Hallucination in Large Vision-Language Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2308.15126"
+    },
+    "W4390105435": {
+      "title": "Triple Sequence Learning for Cross-domain Recommendation",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3638351"
+    },
+    "W4396594800": {
+      "title": "DeTAL: Open-Vocabulary Temporal Action Localization With Decoupled Networks",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2024.3395778"
+    },
+    "W4412489709": {
+      "title": "Joint bidding in ad auctions",
+      "year": 2025,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1016/j.tcs.2025.115449"
+    },
+    "W7126218402": {
+      "title": "Self-Compression of Chain-of-Thought via Multi-Agent Reinforcement Learning",
+      "year": 2026,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2601.21919"
+    }
+  },
+  "people": [
+    {
+      "name": "Haokai Ma",
+      "author": "A5006833163",
+      "work": "W4390105435",
+      "id": "PPL2978"
+    },
+    {
+      "name": "Haoyu Tang",
+      "author": "A5101669572",
+      "work": "W4386302587",
+      "id": "PPL2979"
+    },
+    {
+      "name": "Jinming Cao",
+      "author": "A5102959539",
+      "work": "W3036708415",
+      "id": "PPL2980"
+    },
+    {
+      "name": "Jun Ma",
+      "author": "A5100643097",
+      "work": "W4385638369",
+      "id": "PPL2981"
+    },
+    {
+      "name": "Muyang Ma",
+      "author": "A5077734168",
+      "work": "W3177158382",
+      "id": "PPL2982"
+    },
+    {
+      "name": "Shen Gao",
+      "author": "A5109302882",
+      "work": "W4385638369",
+      "id": "PPL2983"
+    },
+    {
+      "name": "Weian Li",
+      "author": "A5008740585",
+      "work": "W4412489709",
+      "id": "PPL2984"
+    },
+    {
+      "name": "Xin Xin",
+      "author": "A5100393241",
+      "work": "W4307168805",
+      "id": "PPL2985"
+    },
+    {
+      "name": "Xuemeng Song",
+      "author": "A5072768866",
+      "work": "W4365420704",
+      "id": "PPL2986"
+    },
+    {
+      "name": "Yupeng Hu",
+      "author": "A5101875643",
+      "work": "W3174026887",
+      "id": "PPL2987"
+    },
+    {
+      "name": "Zhaochun Ren",
+      "author": "A5100384130",
+      "work": "W4385638369",
+      "id": "PPL2988"
+    },
+    {
+      "name": "Zhengliang Shi",
+      "author": "A5124312751",
+      "work": "W7126218402",
+      "id": "PPL2989"
+    },
+    {
+      "name": "Zhiheng Li",
+      "author": "A5050561793",
+      "work": "W4396594800",
+      "id": "PPL2990"
+    }
+  ]
+}

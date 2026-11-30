@@ -1,0 +1,195 @@
+{
+  "team": "cityu-university",
+  "organization": {
+    "label": "香港城市大学",
+    "group": "academic-domestic",
+    "url": "https://www.cityu.edu.hk/"
+  },
+  "works": {
+    "W2790392345": {
+      "title": "Unsupervised Domain Adaptation for Face Anti-Spoofing",
+      "year": 2018,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tifs.2018.2801312"
+    },
+    "W2889143500": {
+      "title": "Localization Guided Learning for Pedestrian Attribute Recognition",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1808.09102"
+    },
+    "W3042856524": {
+      "title": "A Graph Neural Network Framework for Social Recommendations",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2020.3008732"
+    },
+    "W3088478528": {
+      "title": "Towards Unsupervised Deep Image Enhancement With Generative Adversarial Network",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2020.3023615"
+    },
+    "W3134765225": {
+      "title": "Band Representation-Based Semi-Supervised Low-Light Image Enhancement: Bridging the Gap Between Signal Fidelity and Perceptual Quality",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3062184"
+    },
+    "W4319653773": {
+      "title": "Towards Skilled Population Curriculum for Multi-Agent Reinforcement Learning",
+      "year": 2023,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2302.03429"
+    },
+    "W4389893572": {
+      "title": "SMLP4Rec: An Efficient All-MLP Architecture for Sequential Recommendations",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3637871"
+    },
+    "W4391547698": {
+      "title": "Text2NeRF: Text-Driven 3D Scene Generation With Neural Radiance Fields",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tvcg.2024.3361502"
+    },
+    "W4404856308": {
+      "title": "RecRanker: Instruction Tuning Large Language Model as Ranker for Top-k Recommendation",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3705728"
+    },
+    "W7123359483": {
+      "title": "A Systematic Survey on Large Language Models for Algorithm Design",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3787585"
+    }
+  },
+  "people": [
+    {
+      "name": "Bowei He",
+      "author": "A5079956921",
+      "work": "W4319653773",
+      "id": "PPL2778"
+    },
+    {
+      "name": "Fei Liu",
+      "author": "A5113282053",
+      "work": "W7123359483",
+      "id": "PPL2779"
+    },
+    {
+      "name": "Jianping Wang",
+      "author": "A5100356291",
+      "work": "W3042856524",
+      "id": "PPL2780"
+    },
+    {
+      "name": "Jing Liao",
+      "author": "A5013972536",
+      "work": "W4391547698",
+      "id": "PPL2781"
+    },
+    {
+      "name": "Jingbo Zhang",
+      "author": "A5031225215",
+      "work": "W4391547698",
+      "id": "PPL2782"
+    },
+    {
+      "name": "Jingtong Gao",
+      "author": "A5040803163",
+      "work": "W4389893572",
+      "id": "PPL2783"
+    },
+    {
+      "name": "Pengze Liu",
+      "author": "A5031756689",
+      "work": "W2889143500",
+      "id": "PPL2784"
+    },
+    {
+      "name": "Ping Guo",
+      "author": "A5069989561",
+      "work": "W7123359483",
+      "id": "PPL2785"
+    },
+    {
+      "name": "Qingfu Zhang",
+      "author": "A5000546219",
+      "work": "W7123359483",
+      "homepage": "https://www.cs.cityu.edu.hk/~qzhan7/index.html",
+      "id": "PPL2786"
+    },
+    {
+      "name": "Shiqi Wang",
+      "author": "A5100385178",
+      "work": "W2790392345",
+      "homepage": "https://www.cs.cityu.edu.hk/~shiqwang/",
+      "scholar": "Pr7s2VUAAAAJ",
+      "id": "PPL2787"
+    },
+    {
+      "name": "Wei Shao",
+      "author": "A5078512276",
+      "work": "W4404856308",
+      "id": "PPL2788"
+    },
+    {
+      "name": "Wenhan Yang",
+      "author": "A5070884682",
+      "work": "W3134765225",
+      "id": "PPL2789"
+    },
+    {
+      "name": "Wenqi Fan",
+      "author": "A5043696243",
+      "work": "W3042856524",
+      "id": "PPL2790"
+    },
+    {
+      "name": "Yiming Yao",
+      "author": "A5100315475",
+      "work": "W7123359483",
+      "id": "PPL2791"
+    },
+    {
+      "name": "Yinya Huang",
+      "author": "A5045946026",
+      "work": "W4404856308",
+      "id": "PPL2792"
+    },
+    {
+      "name": "Yuxuan Yao",
+      "author": "A5094363868",
+      "work": "W4404856308",
+      "id": "PPL2793"
+    },
+    {
+      "name": "Zhangkai Ni",
+      "author": "A5032273272",
+      "work": "W3088478528",
+      "id": "PPL2794"
+    },
+    {
+      "name": "Zhe Zhao",
+      "author": "A5076585321",
+      "work": "W7123359483",
+      "id": "PPL2795"
+    },
+    {
+      "name": "Zhichao Lu",
+      "author": "A5122868001",
+      "work": "W7123359483",
+      "id": "PPL2796"
+    },
+    {
+      "name": "Ziyu Wan",
+      "author": "A5026082030",
+      "work": "W4391547698",
+      "id": "PPL2797"
+    }
+  ]
+}

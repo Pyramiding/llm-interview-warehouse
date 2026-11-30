@@ -26,7 +26,7 @@
 
 [国内企业论文作者名录](docs/people-publications.md) · [网页版按公司和方向筛选论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-publications#library)
 
-[国内高校与科研院所人物](docs/people-by-team.md#teams-academic-domestic) · [网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
+[国内高校与科研院所人物](docs/people-by-team.md#teams-academic-domestic) · [国内学术论文作者名录](docs/people-academia.md) · [网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
 
 ## 找岗位
 

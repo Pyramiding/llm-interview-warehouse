@@ -1,0 +1,298 @@
+{
+  "team": "hku-university",
+  "organization": {
+    "label": "香港大学",
+    "group": "academic-domestic",
+    "url": "https://www.hku.hk/"
+  },
+  "works": {
+    "W3031798691": {
+      "title": "Distributed multi-robot collision avoidance via deep reinforcement learning for navigation in complex scenarios",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1177/0278364920916531"
+    },
+    "W3175515048": {
+      "title": "PVT v2: Improved baselines with pyramid vision transformer",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s41095-022-0274-8"
+    },
+    "W3195311297": {
+      "title": "ST3D++: Denoised Self-Training for Unsupervised Domain Adaptation on 3D Object Detection",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2022.3216606"
+    },
+    "W4206453098": {
+      "title": "Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2022.3144250"
+    },
+    "W4320843382": {
+      "title": "A Reparameterized Discrete Diffusion Model for Text Generation",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2302.05737"
+    },
+    "W4385656546": {
+      "title": "CycleMLP: A MLP-Like Architecture for Dense Visual Predictions",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3303397"
+    },
+    "W4386221015": {
+      "title": "Context Autoencoder for Self-supervised Representation Learning",
+      "year": 2023,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1007/s11263-023-01852-4"
+    },
+    "W4389764468": {
+      "title": "A Survey of Reasoning with Foundation Models",
+      "year": 2023,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.31219/osf.io/ac4sp"
+    },
+    "W4392825180": {
+      "title": "Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2403.08604"
+    },
+    "W4399554455": {
+      "title": "Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2406.06525"
+    },
+    "W4401202565": {
+      "title": "ByteCheckpoint: A Unified Checkpointing System for Large Foundation Model Development",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2407.20143"
+    },
+    "W4402618489": {
+      "title": "Quantum self-attention neural networks for text classification",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11432-023-3879-7"
+    },
+    "W4403884298": {
+      "title": "Loong: Generating Minute-level Long Videos with Autoregressive Language Models",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2410.02757"
+    },
+    "W4406457559": {
+      "title": "GameFactory: Creating New Games with Generative Interactive Videos",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2501.08325"
+    },
+    "W4408841099": {
+      "title": "NavCoT: Boosting LLM-Based Vision-and-Language Navigation via Learning Disentangled Reasoning",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2025.3554559"
+    },
+    "W4417189833": {
+      "title": "A Survey on Diffusion Models for Time Series and Spatio-Temporal Data",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3783986"
+    },
+    "W4417299422": {
+      "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2504.15585"
+    },
+    "W4417474384": {
+      "title": "MemFlow: Flowing Adaptive Memory for Consistent and Efficient Long Video Narratives",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2512.14699"
+    },
+    "W7154220992": {
+      "title": "Relax: An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+      "year": 2026,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2604.11554"
+    },
+    "W7202174808": {
+      "title": "UniMoMo: Expert Merging-Based MoE Acceleration for Large Recommendation Models",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2608.08627"
+    },
+    "W7215132078": {
+      "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2609.39601"
+    }
+  },
+  "people": [
+    {
+      "name": "Borui Wan",
+      "author": "A5093967737",
+      "work": "W4401202565",
+      "id": "PPL2752"
+    },
+    {
+      "name": "Chongjian Ge",
+      "author": "A5030551813",
+      "work": "W4385656546",
+      "id": "PPL2753"
+    },
+    {
+      "name": "Chuan Wu",
+      "author": "A5012597518",
+      "work": "W4401202565",
+      "id": "PPL2754"
+    },
+    {
+      "name": "Cong Wu",
+      "author": "A5101623391",
+      "work": "W4417299422",
+      "id": "PPL2755"
+    },
+    {
+      "name": "Enze Xie",
+      "author": "A5041031140",
+      "work": "W3175515048",
+      "id": "PPL2756"
+    },
+    {
+      "name": "Jiaqi Chen",
+      "author": "A5100434210",
+      "work": "W4408841099",
+      "id": "PPL2757"
+    },
+    {
+      "name": "Jiaren Xiao",
+      "author": "A5016406977",
+      "work": "W4206453098",
+      "id": "PPL2758"
+    },
+    {
+      "name": "Jihan Yang",
+      "author": "A5075014670",
+      "work": "W3195311297",
+      "id": "PPL2759"
+    },
+    {
+      "name": "Jinyang Li",
+      "author": "A5100320427",
+      "work": "W4392825180",
+      "homepage": "https://jinyang-li.me/",
+      "scholar": "tUKTndwAAAAJ",
+      "id": "PPL2760"
+    },
+    {
+      "name": "Jiwen Yu",
+      "author": "A5112281651",
+      "work": "W4406457559",
+      "id": "PPL2761"
+    },
+    {
+      "name": "Lingpeng Kong",
+      "author": "A5101497114",
+      "work": "W4320843382",
+      "id": "PPL2762"
+    },
+    {
+      "name": "Lumeng Wu",
+      "author": "A5133606645",
+      "work": "W7154220992",
+      "id": "PPL2763"
+    },
+    {
+      "name": "Mingyu Ding",
+      "author": "A5022382771",
+      "work": "W4386221015",
+      "id": "PPL2764"
+    },
+    {
+      "name": "Peize Sun",
+      "author": "A5002942097",
+      "work": "W4399554455",
+      "id": "PPL2765"
+    },
+    {
+      "name": "Runjian Chen",
+      "author": "A5000349453",
+      "work": "W4385656546",
+      "id": "PPL2766"
+    },
+    {
+      "name": "Shilong Zhang",
+      "author": "A5100643295",
+      "work": "W4399554455",
+      "id": "PPL2767"
+    },
+    {
+      "name": "Shoufa Chen",
+      "author": "A5010085734",
+      "work": "W4385656546",
+      "id": "PPL2768"
+    },
+    {
+      "name": "Sihui Ji",
+      "author": "A5103129202",
+      "work": "W4417474384",
+      "id": "PPL2769"
+    },
+    {
+      "name": "Tianxing Chen",
+      "author": "A5154113122",
+      "work": "W7215132078",
+      "id": "PPL2770"
+    },
+    {
+      "name": "Tingxiang Fan",
+      "author": "A5054924375",
+      "work": "W3031798691",
+      "id": "PPL2771"
+    },
+    {
+      "name": "Xihui Liu",
+      "author": "A5027234036",
+      "work": "W4389764468",
+      "homepage": "https://xh-liu.github.io",
+      "scholar": "4YL23GMAAAAJ",
+      "id": "PPL2772"
+    },
+    {
+      "name": "Xuanqiang Zhao",
+      "author": "A5058653887",
+      "work": "W4402618489",
+      "id": "PPL2773"
+    },
+    {
+      "name": "Yi Wang",
+      "author": "A5100764495",
+      "work": "W4417189833",
+      "id": "PPL2774"
+    },
+    {
+      "name": "Yuqing Wang",
+      "author": "A5092147080",
+      "work": "W4403884298",
+      "id": "PPL2775"
+    },
+    {
+      "name": "Zheng Lin",
+      "author": "A5067997634",
+      "work": "W4320843382",
+      "id": "PPL2776"
+    },
+    {
+      "name": "Zunhai Su",
+      "author": "A5122136707",
+      "work": "W7202174808",
+      "id": "PPL2777"
+    }
+  ]
+}

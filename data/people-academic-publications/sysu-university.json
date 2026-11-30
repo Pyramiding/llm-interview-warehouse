@@ -1,0 +1,281 @@
+{
+  "team": "sysu-university",
+  "organization": {
+    "label": "中山大学",
+    "group": "academic-domestic",
+    "url": "https://www.sysu.edu.cn/"
+  },
+  "works": {
+    "W3205744512": {
+      "title": "SHNE: Semantics and Homophily Preserving Network Embedding",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tnnls.2021.3116936"
+    },
+    "W3212456749": {
+      "title": "FILIP: Fine-grained Interactive Language-Image Pre-Training",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2111.07783"
+    },
+    "W4282983723": {
+      "title": "GraphRR: A multiplex Graph based Reciprocal friend Recommender system with applications on online gaming service",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2022.109187"
+    },
+    "W4360993864": {
+      "title": "AVoiD-DF: Audio-Visual Joint Learning for Detecting Deepfake",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tifs.2023.3262148"
+    },
+    "W4379473526": {
+      "title": "Hierarchical Alignment With Polar Contrastive Learning for Next-Basket Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2023.3282914"
+    },
+    "W4392152054": {
+      "title": "Motif-Based Contrastive Learning for Community Detection",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tnnls.2024.3367873"
+    },
+    "W4399420637": {
+      "title": "Heterogeneous graph contrastive learning for cold start cross-domain recommendation",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2024.112054"
+    },
+    "W4399800955": {
+      "title": "Advancing Real-World Image Dehazing: Perspective, Modules, and Training",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2024.3416731"
+    },
+    "W4405838341": {
+      "title": "Hierarchical Multi-Agent Meta-Reinforcement Learning for Cross-Channel Bidding",
+      "year": 2024,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1109/tkde.2024.3523472"
+    },
+    "W4406093522": {
+      "title": "Cross-Modal Attention Calibration for LVLM Hallucination Mitigation",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2501.01926"
+    },
+    "W4408841099": {
+      "title": "NavCoT: Boosting LLM-Based Vision-and-Language Navigation via Learning Disentangled Reasoning",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2025.3554559"
+    },
+    "W4410738219": {
+      "title": "Heterophily-Aware Representation Learning on Heterogeneous Graphs",
+      "year": 2025,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2025.3573615"
+    },
+    "W4411523078": {
+      "title": "LLM Hallucinations in Practical Code Generation: Phenomena, Mechanism, and Mitigation",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3728894"
+    },
+    "W4417429541": {
+      "title": "LPS-GNN: Deploying Graph Neural Networks on Graphs with 100-Billion Edges",
+      "year": 2026,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1145/3801100"
+    },
+    "W7130652904": {
+      "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+      "year": 2026,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://doi.org/10.1145/3797277"
+    }
+  },
+  "people": [
+    {
+      "name": "Bingqian Lin",
+      "author": "A5101923104",
+      "work": "W4408841099",
+      "id": "PPL2630"
+    },
+    {
+      "name": "Chang‐Dong Wang",
+      "author": "A5076335744",
+      "work": "W4392152054",
+      "id": "PPL2631"
+    },
+    {
+      "name": "Chao Yu",
+      "author": "A5074681163",
+      "work": "W4405838341",
+      "id": "PPL2632"
+    },
+    {
+      "name": "Chenyun Yu",
+      "author": "A5050042433",
+      "work": "W4399420637",
+      "id": "PPL2633"
+    },
+    {
+      "name": "Chuan Chen",
+      "author": "A5100429133",
+      "work": "W4282983723",
+      "homepage": "https://chuanchen.weebly.com/",
+      "id": "PPL2634"
+    },
+    {
+      "name": "Huizhe Zhang",
+      "author": "A5047252346",
+      "work": "W4410738219",
+      "id": "PPL2635"
+    },
+    {
+      "name": "Jiachi Chen",
+      "author": "A5086118824",
+      "work": "W4411523078",
+      "id": "PPL2636"
+    },
+    {
+      "name": "Jiaming Li",
+      "author": "A5100326750",
+      "work": "W4406093522",
+      "id": "PPL2637"
+    },
+    {
+      "name": "Jiaqi Lin",
+      "author": "A5084493338",
+      "work": "W4392152054",
+      "id": "PPL2638"
+    },
+    {
+      "name": "Jintang Li",
+      "author": "A5018091726",
+      "work": "W4410738219",
+      "id": "PPL2639"
+    },
+    {
+      "name": "Liang Yao",
+      "author": "A5101613727",
+      "work": "W4417429541",
+      "id": "PPL2640"
+    },
+    {
+      "name": "Mingwei Liu",
+      "author": "A5100697907",
+      "work": "W7130652904",
+      "homepage": "https://mingwei-liu.github.io/",
+      "scholar": "pd8zNUoAAAAJ",
+      "id": "PPL2641"
+    },
+    {
+      "name": "Mingzhi Mao",
+      "author": "A5057897875",
+      "work": "W4411523078",
+      "id": "PPL2642"
+    },
+    {
+      "name": "Qian Lin",
+      "author": "A5100659445",
+      "work": "W4405838341",
+      "id": "PPL2643"
+    },
+    {
+      "name": "Runhui Huang",
+      "author": "A5001888307",
+      "work": "W3212456749",
+      "id": "PPL2644"
+    },
+    {
+      "name": "Shenghong He",
+      "author": "A5102751081",
+      "work": "W4405838341",
+      "id": "PPL2645"
+    },
+    {
+      "name": "Ting-Ting Su",
+      "author": "A5101461041",
+      "work": "W4379473526",
+      "id": "PPL2646"
+    },
+    {
+      "name": "Wanjun Zhong",
+      "author": "A5019101763",
+      "work": "W4411523078",
+      "id": "PPL2647"
+    },
+    {
+      "name": "Weibo Hu",
+      "author": "A5064708104",
+      "work": "W3205744512",
+      "id": "PPL2648"
+    },
+    {
+      "name": "Wenyuan Yang",
+      "author": "A5101619232",
+      "work": "W4360993864",
+      "id": "PPL2649"
+    },
+    {
+      "name": "Xiaodan Liang",
+      "author": "A5047878798",
+      "work": "W3212456749",
+      "id": "PPL2650"
+    },
+    {
+      "name": "Xinzhou Jin",
+      "author": "A5111082746",
+      "work": "W4399420637",
+      "id": "PPL2651"
+    },
+    {
+      "name": "Yanlin Wang",
+      "author": "A5100350708",
+      "work": "W4411523078",
+      "homepage": "https://yanlin.info/",
+      "scholar": "xSCoImAAAAAJ",
+      "id": "PPL2652"
+    },
+    {
+      "name": "Yaomin Chang",
+      "author": "A5075696732",
+      "work": "W4282983723",
+      "id": "PPL2653"
+    },
+    {
+      "name": "Yuchang Zhu",
+      "author": "A5018562657",
+      "work": "W4410738219",
+      "id": "PPL2654"
+    },
+    {
+      "name": "Yuren Zhou",
+      "author": "A5056123187",
+      "work": "W3205744512",
+      "id": "PPL2655"
+    },
+    {
+      "name": "Yuxin Feng",
+      "author": "A5101445813",
+      "work": "W4399800955",
+      "id": "PPL2656"
+    },
+    {
+      "name": "Zibin Zheng",
+      "author": "A5000582109",
+      "work": "W4411523078",
+      "id": "PPL2657"
+    },
+    {
+      "name": "Ziyang Zhang",
+      "author": "A5100357831",
+      "work": "W3205744512",
+      "id": "PPL2658"
+    }
+  ]
+}

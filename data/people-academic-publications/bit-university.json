@@ -1,0 +1,210 @@
+{
+  "team": "bit-university",
+  "organization": {
+    "label": "北京理工大学",
+    "group": "academic-domestic",
+    "url": "https://www.bit.edu.cn/"
+  },
+  "works": {
+    "W2790194629": {
+      "title": "Quadruplet Network With One-Shot Learning for Fast Visual Object Tracking",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2019.2898567"
+    },
+    "W2804488433": {
+      "title": "Pyramid Attention Network for Semantic Segmentation",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1805.10180"
+    },
+    "W2910828286": {
+      "title": "A Hybrid Discriminative Mixture Model for Cumulative Citation Recommendation",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2019.2893328"
+    },
+    "W3019577029": {
+      "title": "A Quantum-Like multimodal network framework for modeling interaction dynamics in multiparty conversational sentiment analysis",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1016/j.inffus.2020.04.003"
+    },
+    "W3175238080": {
+      "title": "Anomaly Detection for Medical Images Using Self-Supervised and Translation-Consistent Features",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tmi.2021.3093883"
+    },
+    "W4385525174": {
+      "title": "Learnability Enhancement for Low-Light Raw Image Denoising: A Data Perspective",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3301502"
+    },
+    "W4386158527": {
+      "title": "Exploring global information for session-based recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.patcog.2023.109911"
+    },
+    "W4387587685": {
+      "title": "Non-Intrusive Speech Quality Assessment Based on Deep Neural Networks for Speech Communication",
+      "year": 2023,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/tnnls.2023.3321076"
+    },
+    "W4389723380": {
+      "title": "HiBid: A Cross-Channel Constrained Bidding System With Budget Allocation by Hierarchical Offline Deep Reinforcement Learning",
+      "year": 2023,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1109/tc.2023.3343111"
+    },
+    "W4390824300": {
+      "title": "Promoting interactions between cognitive science and large language models",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1016/j.xinn.2024.100579"
+    },
+    "W4399152130": {
+      "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4402705860": {
+      "title": "Boosting Lossless Speculative Decoding via Feature Sampling and Partial Alignment Distillation",
+      "year": 2024,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2408.15562"
+    },
+    "W4404987470": {
+      "title": "Multi-modal Retrieval Augmented Multi-modal Generation: Datasets, Evaluation Metrics and Strong Baselines",
+      "year": 2024,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2411.16365"
+    },
+    "W4406316526": {
+      "title": "Retrieval-Augmented Generation by Evidence Retroactivity in LLMs",
+      "year": 2025,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2501.05475"
+    },
+    "W7156754828": {
+      "title": "AeSlides: Incentivizing Aesthetic Layout in LLM-Based Slide Generation via Verifiable Rewards",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2604.22840"
+    }
+  },
+  "people": [
+    {
+      "name": "Bin Hu",
+      "author": "A5057003938",
+      "work": "W4390824300",
+      "id": "PPL2836"
+    },
+    {
+      "name": "Chi Harold Liu",
+      "author": "A5102923184",
+      "work": "W4389723380",
+      "id": "PPL2837"
+    },
+    {
+      "name": "Dawei Song",
+      "author": "A5050532724",
+      "work": "W3019577029",
+      "id": "PPL2838"
+    },
+    {
+      "name": "Dongming Wu",
+      "author": "A5112976777",
+      "work": "W4399152130",
+      "id": "PPL2839"
+    },
+    {
+      "name": "Hanchao Li",
+      "author": "A5013479932",
+      "work": "W2804488433",
+      "id": "PPL2840"
+    },
+    {
+      "name": "Hansen Feng",
+      "author": "A5011392592",
+      "work": "W4385525174",
+      "id": "PPL2841"
+    },
+    {
+      "name": "Haopeng Jing",
+      "author": "A5115860825",
+      "work": "W4406316526",
+      "id": "PPL2842"
+    },
+    {
+      "name": "Huiqi Li",
+      "author": "A5100778076",
+      "work": "W3175238080",
+      "id": "PPL2843"
+    },
+    {
+      "name": "Lejian Liao",
+      "author": "A5044196762",
+      "work": "W2910828286",
+      "id": "PPL2844"
+    },
+    {
+      "name": "Lerong Ma",
+      "author": "A5100632268",
+      "work": "W2910828286",
+      "id": "PPL2845"
+    },
+    {
+      "name": "Lujun Gui",
+      "author": "A5109794104",
+      "work": "W4402705860",
+      "id": "PPL2846"
+    },
+    {
+      "name": "Miao Liu",
+      "author": "A5045241725",
+      "work": "W4387587685",
+      "id": "PPL2847"
+    },
+    {
+      "name": "Xian-Ling Mao",
+      "author": "A5017626590",
+      "work": "W4386158527",
+      "id": "PPL2848"
+    },
+    {
+      "name": "Xiao Liang",
+      "author": "A5109481789",
+      "work": "W4406316526",
+      "id": "PPL2849"
+    },
+    {
+      "name": "Xingping Dong",
+      "author": "A5080155791",
+      "work": "W2790194629",
+      "id": "PPL2850"
+    },
+    {
+      "name": "Yiming Pan",
+      "author": "A5134808320",
+      "work": "W7156754828",
+      "id": "PPL2851"
+    },
+    {
+      "name": "Zi-Ao Ma",
+      "author": "A5115061672",
+      "work": "W4404987470",
+      "id": "PPL2852"
+    },
+    {
+      "name": "Zipeng Dai",
+      "author": "A5038171053",
+      "work": "W4389723380",
+      "id": "PPL2853"
+    }
+  ]
+}

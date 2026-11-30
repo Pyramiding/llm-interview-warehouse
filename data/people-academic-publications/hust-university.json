@@ -1,0 +1,356 @@
+{
+  "team": "hust-university",
+  "organization": {
+    "label": "华中科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.hust.edu.cn/"
+  },
+  "works": {
+    "W2810983211": {
+      "title": "ASTER: An Attentional Scene Text Recognizer with Flexible Rectification",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2018.2848939"
+    },
+    "W2902494497": {
+      "title": "TextField: Learning a Deep Direction Field for Irregular Scene Text Detection",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2019.2900589"
+    },
+    "W2962804345": {
+      "title": "In-Edge AI: Intelligentizing Mobile Edge Computing, Caching and Communication by Federated Learning",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/mnet.2019.1800286"
+    },
+    "W2970910956": {
+      "title": "Mask TextSpotter: An End-to-End Trainable Neural Network for Spotting Text with Arbitrary Shapes",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2019.2937086"
+    },
+    "W3025313707": {
+      "title": "Structure-aware human pose estimation with graph convolutional networks",
+      "year": 2020,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.patcog.2020.107410"
+    },
+    "W3040304705": {
+      "title": "CCNet: Criss-Cross Attention for Semantic Segmentation",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2020.3007032"
+    },
+    "W3173459793": {
+      "title": "End-to-End Temporal Action Detection With Transformer",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2022.3195321"
+    },
+    "W3196904463": {
+      "title": "BiSeNet V2: Bilateral Network with Guided Aggregation for Real-Time Semantic Segmentation",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-021-01515-2"
+    },
+    "W4386158527": {
+      "title": "Exploring global information for session-based recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.patcog.2023.109911"
+    },
+    "W4386977634": {
+      "title": "InstructERC: Reforming Emotion Recognition in Conversation with Multi-task Retrieval-Augmented Large Language Models",
+      "year": 2023,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2309.11911"
+    },
+    "W4389708725": {
+      "title": "Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2312.06109"
+    },
+    "W4389785536": {
+      "title": "Embedding Compression in Recommender Systems: A Survey",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3637841"
+    },
+    "W4395022471": {
+      "title": "TextSquare: Scaling up Text-Centric Visual Instruction Tuning",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2404.12803"
+    },
+    "W4399759382": {
+      "title": "SkySenseGPT: A Fine-Grained Instruction Tuning Dataset and Model for Remote Sensing Vision-Language Understanding",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2406.10100"
+    },
+    "W4404341829": {
+      "title": "Senna: Bridging Large Vision-Language Models and End-to-End Autonomous Driving",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1007/s11263-026-03002-y"
+    },
+    "W4404801144": {
+      "title": "MSAttnFlow: Normalizing flow for unsupervised anomaly detection with multi-scale attention",
+      "year": 2024,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.patcog.2024.111220"
+    },
+    "W4407308251": {
+      "title": "PerPO: Perceptual Preference Optimization via Discriminative Rewarding",
+      "year": 2025,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2502.04371"
+    },
+    "W4408564211": {
+      "title": "Intrinsic and Extrinsic Factor Disentanglement for Recommendation in Various Context Scenarios",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3722553"
+    },
+    "W4415622538": {
+      "title": "UNGER: Generative Recommendation with A Unified Code via Semantic and Collaborative Integration",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3773771"
+    },
+    "W4416458930": {
+      "title": "On-device large language models: a survey of model compression and system optimization",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s10462-026-11538-1"
+    },
+    "W7117692002": {
+      "title": "DriveLaW:Unifying Planning and Video Generation in a Latent Driving World",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2512.23421"
+    },
+    "W7196977530": {
+      "title": "Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models",
+      "year": 2026,
+      "area": "inference-systems",
+      "url": "https://arxiv.org/abs/2608.04404"
+    },
+    "W7201855872": {
+      "title": "Extending Large Vision–Language Model for Diverse Interactive Tasks in Autonomous Driving",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1109/tip.2026.3719473"
+    }
+  },
+  "people": [
+    {
+      "name": "Baoguang Shi",
+      "author": "A5080734619",
+      "work": "W2810983211",
+      "id": "PPL2562"
+    },
+    {
+      "name": "Bencheng Liao",
+      "author": "A5068257496",
+      "work": "W4404341829",
+      "id": "PPL2563"
+    },
+    {
+      "name": "Changqian Yu",
+      "author": "A5013651586",
+      "work": "W3196904463",
+      "id": "PPL2564"
+    },
+    {
+      "name": "Changxin Gao",
+      "author": "A5035295689",
+      "work": "W3196904463",
+      "id": "PPL2565"
+    },
+    {
+      "name": "En Yu",
+      "author": "A5033952997",
+      "work": "W4407308251",
+      "id": "PPL2566"
+    },
+    {
+      "name": "Haoyi Jiang",
+      "author": "A5126779163",
+      "work": "W7196977530",
+      "id": "PPL2567"
+    },
+    {
+      "name": "Haozhao Wang",
+      "author": "A5027119797",
+      "work": "W4415622538",
+      "id": "PPL2568"
+    },
+    {
+      "name": "Jingfeng Yao",
+      "author": "A5108920046",
+      "work": "W7117692002",
+      "id": "PPL2569"
+    },
+    {
+      "name": "Jinrong Yang",
+      "author": "A5101930120",
+      "work": "W4389708725",
+      "id": "PPL2570"
+    },
+    {
+      "name": "Longtao Xiao",
+      "author": "A5100591572",
+      "work": "W4415622538",
+      "id": "PPL2571"
+    },
+    {
+      "name": "Min Chen",
+      "author": "A5100337209",
+      "work": "W2962804345",
+      "id": "PPL2572"
+    },
+    {
+      "name": "Minghang He",
+      "author": "A5025388895",
+      "work": "W2970910956",
+      "id": "PPL2573"
+    },
+    {
+      "name": "Nong Sang",
+      "author": "A5013734579",
+      "work": "W3196904463",
+      "id": "PPL2574"
+    },
+    {
+      "name": "Pengyuan Lyu",
+      "author": "A5027156714",
+      "work": "W2970910956",
+      "id": "PPL2575"
+    },
+    {
+      "name": "Ruixuan Li",
+      "author": "A5039670436",
+      "work": "W4415622538",
+      "id": "PPL2576"
+    },
+    {
+      "name": "Shanglin Lei",
+      "author": "A5102632239",
+      "work": "W4386977634",
+      "id": "PPL2577"
+    },
+    {
+      "name": "Shiwei Li",
+      "author": "A5100639499",
+      "work": "W4389785536",
+      "homepage": "https://leopold1423.github.io/",
+      "scholar": "H0egTIsAAAAJ",
+      "id": "PPL2578"
+    },
+    {
+      "name": "Weiheng Zhao",
+      "author": "A5101915761",
+      "work": "W7196977530",
+      "id": "PPL2579"
+    },
+    {
+      "name": "Xiang Bai",
+      "author": "A5039363991",
+      "work": "W2970910956",
+      "id": "PPL2580"
+    },
+    {
+      "name": "Xiaolong Liu",
+      "author": "A5022801548",
+      "work": "W3173459793",
+      "id": "PPL2581"
+    },
+    {
+      "name": "Xiaoping Wang",
+      "author": "A5100459915",
+      "work": "W4386977634",
+      "id": "PPL2582"
+    },
+    {
+      "name": "Xinya Chen",
+      "author": "A5102912838",
+      "work": "W3025313707",
+      "id": "PPL2583"
+    },
+    {
+      "name": "Yanrui Bin",
+      "author": "A5023140183",
+      "work": "W3025313707",
+      "id": "PPL2584"
+    },
+    {
+      "name": "Yichen Li",
+      "author": "A5100426712",
+      "work": "W4416458930",
+      "id": "PPL2585"
+    },
+    {
+      "name": "Yihua Tan",
+      "author": "A5086504815",
+      "work": "W4399759382",
+      "id": "PPL2586"
+    },
+    {
+      "name": "Yiqun Li",
+      "author": "A5100604267",
+      "work": "W4404801144",
+      "id": "PPL2587"
+    },
+    {
+      "name": "Yixin Su",
+      "author": "A5037482496",
+      "work": "W4408564211",
+      "id": "PPL2588"
+    },
+    {
+      "name": "Yongchao Xu",
+      "author": "A5082564408",
+      "work": "W2902494497",
+      "id": "PPL2589"
+    },
+    {
+      "name": "Yuliang Liu",
+      "author": "A5100389396",
+      "work": "W4395022471",
+      "id": "PPL2590"
+    },
+    {
+      "name": "Zhengnan Hu",
+      "author": "A5101359991",
+      "work": "W4404801144",
+      "id": "PPL2591"
+    },
+    {
+      "name": "Zhouping Yin",
+      "author": "A5053892414",
+      "work": "W4404801144",
+      "id": "PPL2592"
+    },
+    {
+      "name": "Zilong Huang",
+      "author": "A5101462087",
+      "work": "W3040304705",
+      "id": "PPL2593"
+    },
+    {
+      "name": "Ziyang Wang",
+      "author": "A5046233494",
+      "work": "W4386158527",
+      "id": "PPL2594"
+    },
+    {
+      "name": "Zongchuang Zhao",
+      "author": "A5153460412",
+      "work": "W7201855872",
+      "id": "PPL2595"
+    }
+  ]
+}

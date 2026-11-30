@@ -1,0 +1,321 @@
+{
+  "team": "ict-cas",
+  "organization": {
+    "label": "中国科学院计算技术研究所",
+    "group": "academic-domestic",
+    "url": "https://www.ict.cas.cn/"
+  },
+  "works": {
+    "W2945764361": {
+      "title": "Microsoft Concept Graph: Mining Semantic Concepts for Short Text Understanding",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1162/dint_a_00013"
+    },
+    "W3014637033": {
+      "title": "Sequential Recommendation via Cross-Domain Novelty Seeking Trait Mining",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1007/s11390-020-9945-z"
+    },
+    "W3091993229": {
+      "title": "A Survey on Knowledge Graph-Based Recommender Systems",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2020.3028705"
+    },
+    "W3094443197": {
+      "title": "NGAT4Rec: Neighbor-Aware Graph Attention Network For Recommendation",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2010.12256"
+    },
+    "W3137305332": {
+      "title": "Semantic Models for the First-Stage Retrieval: A Comprehensive Review",
+      "year": 2022,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1145/3486250"
+    },
+    "W3147954272": {
+      "title": "Cross-Modal Knowledge Adaptation for Language-Based Person Search",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3068825"
+    },
+    "W3198028914": {
+      "title": "Sequence-Level Training for Non-Autoregressive Neural Machine Translation",
+      "year": 2021,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1162/coli_a_00421"
+    },
+    "W4281729070": {
+      "title": "Knowledge matters: Chest radiology report generation with general and specific knowledge",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102510"
+    },
+    "W4288391486": {
+      "title": "RingMo: A Remote Sensing Foundation Model With Masked Image Modeling",
+      "year": 2022,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tgrs.2022.3194732"
+    },
+    "W4297899592": {
+      "title": "BEVStereo: Enhancing Depth Estimation in Multi-view 3D Object Detection with Dynamic Temporal Stereo",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2209.10248"
+    },
+    "W4327662218": {
+      "title": "Online Knowledge Distillation via Mutual Contrastive Learning for Visual Recognition",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3257878"
+    },
+    "W4388936714": {
+      "title": "Spatio-Temporal Graph Neural Networks for Predictive Learning in Urban Computing: A Survey",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2023.3333824"
+    },
+    "W4389334989": {
+      "title": "ProSpect: Prompt Spectrum for Attribute-Aware Personalization of Diffusion Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3618342"
+    },
+    "W4390134877": {
+      "title": "FairGap: Fairness-Aware Recommendation via Generating Counterfactual Graph",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3638352"
+    },
+    "W4390490761": {
+      "title": "Explainability for Large Language Models: A Survey",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3639372"
+    },
+    "W4399527524": {
+      "title": "Improved Diversity-Promoting Collaborative Metric Learning for Recommendation",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tpami.2024.3412687"
+    },
+    "W4400403028": {
+      "title": "Recent advances in 3D Gaussian splatting",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s41095-024-0436-y"
+    },
+    "W4405810201": {
+      "title": "CRP-RAG: A Retrieval-Augmented Generation Framework for Supporting Complex Logical Reasoning and Knowledge Planning",
+      "year": 2024,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://doi.org/10.3390/electronics14010047"
+    },
+    "W4409963643": {
+      "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1145/3732941"
+    }
+  },
+  "people": [
+    {
+      "name": "Chenxi Wang",
+      "author": "A5100334369",
+      "work": "W4409963643",
+      "id": "PPL2417"
+    },
+    {
+      "name": "Chenze Shao",
+      "author": "A5056500539",
+      "work": "W3198028914",
+      "id": "PPL2418"
+    },
+    {
+      "name": "Chuanguang Yang",
+      "author": "A5046293929",
+      "work": "W4327662218",
+      "id": "PPL2419"
+    },
+    {
+      "name": "Fan Tang",
+      "author": "A5112699696",
+      "work": "W4389334989",
+      "id": "PPL2420"
+    },
+    {
+      "name": "Hengyi Cai",
+      "author": "A5062665223",
+      "work": "W4390490761",
+      "id": "PPL2421"
+    },
+    {
+      "name": "Jie Yang",
+      "author": "A5101892130",
+      "work": "W4400403028",
+      "id": "PPL2422"
+    },
+    {
+      "name": "Jinbo Song",
+      "author": "A5047465365",
+      "work": "W3094443197",
+      "id": "PPL2423"
+    },
+    {
+      "name": "Lei Ji",
+      "author": "A5100754485",
+      "work": "W2945764361",
+      "id": "PPL2424"
+    },
+    {
+      "name": "Li Xiao",
+      "author": "A5100654885",
+      "work": "W4281729070",
+      "id": "PPL2425"
+    },
+    {
+      "name": "Lin Gao",
+      "author": "A5100629376",
+      "work": "W4400403028",
+      "id": "PPL2426"
+    },
+    {
+      "name": "Lingxiao Zhang",
+      "author": "A5101795504",
+      "work": "W4400403028",
+      "id": "PPL2427"
+    },
+    {
+      "name": "Ninghui Sun",
+      "author": "A5101738013",
+      "work": "W4409963643",
+      "id": "PPL2428"
+    },
+    {
+      "name": "Qianqian Xu",
+      "author": "A5089092566",
+      "work": "W4399527524",
+      "id": "PPL2429"
+    },
+    {
+      "name": "Qingyu Guo",
+      "author": "A5039548811",
+      "work": "W3091993229",
+      "id": "PPL2430"
+    },
+    {
+      "name": "Ruiping Wang",
+      "author": "A5100614962",
+      "work": "W4288391486",
+      "id": "PPL2431"
+    },
+    {
+      "name": "Ruqing Zhang",
+      "author": "A5009898523",
+      "work": "W3137305332",
+      "scholar": "qwdqaO4AAAAJ",
+      "id": "PPL2432"
+    },
+    {
+      "name": "Sa Wang",
+      "author": "A5033922611",
+      "work": "W4409963643",
+      "id": "PPL2433"
+    },
+    {
+      "name": "Tong Wu",
+      "author": "A5088233136",
+      "work": "W4400403028",
+      "id": "PPL2434"
+    },
+    {
+      "name": "Xiang Ao",
+      "author": "A5068007462",
+      "work": "W3014637033",
+      "id": "PPL2435"
+    },
+    {
+      "name": "Xinbo Song",
+      "author": "A5050424735",
+      "work": "W3094443197",
+      "id": "PPL2436"
+    },
+    {
+      "name": "Xueqi Cheng",
+      "author": "A5029998682",
+      "work": "W3137305332",
+      "scholar": "hY8aLqAAAAAJ",
+      "id": "PPL2437"
+    },
+    {
+      "name": "Yang Feng",
+      "author": "A5000232528",
+      "work": "W3198028914",
+      "id": "PPL2438"
+    },
+    {
+      "name": "Ying-Min Zhou",
+      "author": "A5102354791",
+      "work": "W3014637033",
+      "id": "PPL2439"
+    },
+    {
+      "name": "Yinhao Li",
+      "author": "A5077752303",
+      "work": "W4297899592",
+      "id": "PPL2440"
+    },
+    {
+      "name": "Yinqiong Cai",
+      "author": "A5084642830",
+      "work": "W3137305332",
+      "id": "PPL2441"
+    },
+    {
+      "name": "Yixing Fan",
+      "author": "A5006971161",
+      "work": "W3137305332",
+      "id": "PPL2442"
+    },
+    {
+      "name": "Yu-Jie Yuan",
+      "author": "A5101893134",
+      "work": "W4400403028",
+      "id": "PPL2443"
+    },
+    {
+      "name": "Yuanzhuo Wang",
+      "author": "A5057538607",
+      "work": "W4405810201",
+      "id": "PPL2444"
+    },
+    {
+      "name": "Yucheng Chen",
+      "author": "A5100773463",
+      "work": "W3147954272",
+      "id": "PPL2445"
+    },
+    {
+      "name": "Yungang Bao",
+      "author": "A5101807410",
+      "work": "W4409963643",
+      "id": "PPL2446"
+    },
+    {
+      "name": "Zezhi Shao",
+      "author": "A5056183845",
+      "work": "W4388936714",
+      "id": "PPL2447"
+    },
+    {
+      "name": "Zhao Zhang",
+      "author": "A5100422985",
+      "work": "W4390134877",
+      "scholar": "i8a07CgAAAAJ",
+      "id": "PPL2448"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "team": "hkust-university",
+  "organization": {
+    "label": "香港科技大学",
+    "group": "academic-domestic",
+    "url": "https://hkust.edu.hk/"
+  },
+  "works": {
+    "W2495425901": {
+      "title": "Network Trimming: A Data-Driven Neuron Pruning Approach towards Efficient Deep Architectures",
+      "year": 2016,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1607.03250"
+    },
+    "W2950141105": {
+      "title": "MMDetection: Open MMLab Detection Toolbox and Benchmark",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/1906.07155"
+    },
+    "W2999762404": {
+      "title": "High-Speed Autonomous Drifting With Deep Reinforcement Learning",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/lra.2020.2967299"
+    },
+    "W3023625663": {
+      "title": "Urban Anomaly Analytics: Description, Detection, and Prediction",
+      "year": 2020,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tbdata.2020.2991008"
+    },
+    "W3094590257": {
+      "title": "Unsupervised Cross-lingual Adaptation for Sequence Tagging and Beyond",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://arxiv.org/abs/2010.12405"
+    },
+    "W4281650445": {
+      "title": "Unified route representation learning for multi-modal transportation recommendation with spatiotemporal pre-training",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1007/s00778-022-00748-y"
+    },
+    "W4282009726": {
+      "title": "Content-aware Recommendation via Dynamic Heterogeneous Graph Convolutional Network",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2022.109185"
+    },
+    "W4309957684": {
+      "title": "Latent Video Diffusion Models for High-Fidelity Long Video Generation",
+      "year": 2022,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2211.13221"
+    },
+    "W4321194930": {
+      "title": "Occlusion-Aware Instance Segmentation Via BiLayer Network Architectures",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3246174"
+    },
+    "W4323338627": {
+      "title": "Feature-Level Deeper Self-Attention Network With Contrastive Learning for Sequential Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2023.3250463"
+    },
+    "W4386148612": {
+      "title": "LLMRec: Benchmarking Large Language Models on Recommendation Task",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2308.12241"
+    },
+    "W4389317971": {
+      "title": "ProtoCLIP: Prototypical Contrastive Language Image Pretraining",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2023.3335859"
+    },
+    "W4392645473": {
+      "title": "DMHomo: Learning Homography with Diffusion Models",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3652207"
+    },
+    "W4394699135": {
+      "title": "Self-Supervised Learning for Time Series Analysis: Taxonomy, Progress, and Prospects",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2024.3387317"
+    },
+    "W4394708573": {
+      "title": "Chinese Tiny LLM: Pretraining a Chinese-Centric Large Language Model",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2404.04167"
+    },
+    "W4395481595": {
+      "title": "Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2024.3444912"
+    },
+    "W4399206662": {
+      "title": "EmotionGesture: Audio-Driven Diverse Emotional Co-Speech 3D Gesture Generation",
+      "year": 2024,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/tmm.2024.3407692"
+    },
+    "W4403570669": {
+      "title": "DOME: Taming Diffusion Model into High-Fidelity Controllable Occupancy World Model",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2410.10429"
+    },
+    "W4414432428": {
+      "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1109/tpami.2025.3613256"
+    },
+    "W4415330146": {
+      "title": "Navigate the Unknown: Enhancing LLM Reasoning with Intrinsic Motivation Guided Exploration",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2505.17621"
+    },
+    "W4417147545": {
+      "title": "Efficient multimodal large language models: a survey",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s44267-025-00099-6"
+    },
+    "W7169060679": {
+      "title": "Beyond interestingness: Semantic and context-aware natural language query recommendations for visual data analysis",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.visinf.2026.100347"
+    }
+  },
+  "people": [
+    {
+      "name": "Chi–Keung Tang",
+      "author": "A5062566088",
+      "work": "W2495425901",
+      "id": "PPL2724"
+    },
+    {
+      "name": "Delong Chen",
+      "author": "A5020620488",
+      "work": "W4389317971",
+      "id": "PPL2725"
+    },
+    {
+      "name": "Hengyuan Hu",
+      "author": "A5044301434",
+      "work": "W2495425901",
+      "id": "PPL2726"
+    },
+    {
+      "name": "Hui Xiong",
+      "author": "A5101862104",
+      "work": "W4281650445",
+      "id": "PPL2727"
+    },
+    {
+      "name": "Jiarui Xu",
+      "author": "A5103009752",
+      "work": "W2950141105",
+      "id": "PPL2728"
+    },
+    {
+      "name": "Jinxiang Lai",
+      "author": "A5057352675",
+      "work": "W4417147545",
+      "id": "PPL2729"
+    },
+    {
+      "name": "Kaixuan Wang",
+      "author": "A5100619525",
+      "work": "W4395481595",
+      "id": "PPL2730"
+    },
+    {
+      "name": "Lei Ke",
+      "author": "A5077165692",
+      "work": "W4321194930",
+      "id": "PPL2731"
+    },
+    {
+      "name": "Ling Pan",
+      "author": "A5090888372",
+      "work": "W4415330146",
+      "id": "PPL2732"
+    },
+    {
+      "name": "Mingyang Zhang",
+      "author": "A5100432809",
+      "work": "W3023625663",
+      "id": "PPL2733"
+    },
+    {
+      "name": "Pan Hui",
+      "author": "A5029925982",
+      "work": "W3023625663",
+      "id": "PPL2734"
+    },
+    {
+      "name": "Peide Cai",
+      "author": "A5054306500",
+      "work": "W2999762404",
+      "id": "PPL2735"
+    },
+    {
+      "name": "Ping Tan",
+      "author": "A5084953118",
+      "work": "W4392645473",
+      "homepage": "https://pingtan.people.ust.hk/index.html",
+      "id": "PPL2736"
+    },
+    {
+      "name": "Qifeng Chen",
+      "author": "A5100719529",
+      "work": "W4309957684",
+      "id": "PPL2737"
+    },
+    {
+      "name": "Shaojie Shen",
+      "author": "A5001947944",
+      "work": "W4395481595",
+      "homepage": "https://researchportal.hkust.edu.hk/en/persons/shaojie-shen/",
+      "scholar": "u8Q0_xsAAAAJ",
+      "id": "PPL2738"
+    },
+    {
+      "name": "Tong Li",
+      "author": "A5100359025",
+      "work": "W3023625663",
+      "id": "PPL2739"
+    },
+    {
+      "name": "Weizhong Zhang",
+      "author": "A5100693733",
+      "work": "W4282009726",
+      "id": "PPL2740"
+    },
+    {
+      "name": "Xiangjun Gao",
+      "author": "A5102890606",
+      "work": "W4414432428",
+      "id": "PPL2741"
+    },
+    {
+      "name": "Xiaodong Mei",
+      "author": "A5056459205",
+      "work": "W2999762404",
+      "id": "PPL2742"
+    },
+    {
+      "name": "Xiaofang Zhou",
+      "author": "A5051566631",
+      "work": "W4323338627",
+      "homepage": "https://cse.hkust.edu.hk/admin/people/faculty/profile/zxf?u=zxf",
+      "id": "PPL2743"
+    },
+    {
+      "name": "Xiaoxiao Long",
+      "author": "A5072177890",
+      "work": "W4403570669",
+      "id": "PPL2744"
+    },
+    {
+      "name": "Xingbo Wang",
+      "author": "A5130545828",
+      "work": "W7169060679",
+      "id": "PPL2745"
+    },
+    {
+      "name": "Xingqun Qi",
+      "author": "A5026841385",
+      "work": "W4399206662",
+      "id": "PPL2746"
+    },
+    {
+      "name": "Yueqi Xie",
+      "author": "A5037356694",
+      "work": "W4386148612",
+      "id": "PPL2747"
+    },
+    {
+      "name": "Yuxiang Sun",
+      "author": "A5039935452",
+      "work": "W2999762404",
+      "id": "PPL2748"
+    },
+    {
+      "name": "Yuxuan Liang",
+      "author": "A5018828723",
+      "work": "W4394699135",
+      "id": "PPL2749"
+    },
+    {
+      "name": "Zheng Li",
+      "author": "A5100414942",
+      "work": "W3094590257",
+      "id": "PPL2750"
+    },
+    {
+      "name": "Zhouliang Yu",
+      "author": "A5101353826",
+      "work": "W4394708573",
+      "id": "PPL2751"
+    }
+  ]
+}

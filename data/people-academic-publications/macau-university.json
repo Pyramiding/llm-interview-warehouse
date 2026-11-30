@@ -1,0 +1,109 @@
+{
+  "team": "macau-university",
+  "organization": {
+    "label": "澳门大学",
+    "group": "academic-domestic",
+    "url": "https://www.um.edu.mo/"
+  },
+  "works": {
+    "W2918431349": {
+      "title": "Quality Evaluation of Image Dehazing Methods Using Synthetic Hazy Images",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2019.2902097"
+    },
+    "W4210827199": {
+      "title": "Meta-Path Based Neighbors for Behavioral Target Generalization in Sequential Recommendation",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tnse.2022.3149328"
+    },
+    "W4214817912": {
+      "title": "GhostNets on Heterogeneous Devices via Cheap Operations",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-022-01575-y"
+    },
+    "W4399152130": {
+      "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4406237009": {
+      "title": "Salute the Classic: Revisiting Challenges of Machine Translation in the Age of Large Language Models",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1162/tacl_a_00730"
+    },
+    "W4415821357": {
+      "title": "HAT: Hybrid Attention Transformer for Image Restoration",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2025.3628275"
+    },
+    "W7131317196": {
+      "title": "FPC-VLA: A vision-language-action framework with a supervisor for failure prediction and correction",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1016/j.eswa.2026.131742"
+    },
+    "W7206206818": {
+      "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2026.3730310"
+    }
+  },
+  "people": [
+    {
+      "name": "Enhua Wu",
+      "author": "A5013119881",
+      "work": "W4214817912",
+      "id": "PPL3076"
+    },
+    {
+      "name": "Hou Pong Chan",
+      "author": "A5101761759",
+      "work": "W7206206818",
+      "homepage": "https://fic.um.edu.mo/people/hpchan/",
+      "id": "PPL3077"
+    },
+    {
+      "name": "Jianbing Shen",
+      "author": "A5023184215",
+      "work": "W4399152130",
+      "id": "PPL3078"
+    },
+    {
+      "name": "Jianhui Pang",
+      "author": "A5051105922",
+      "work": "W4406237009",
+      "id": "PPL3079"
+    },
+    {
+      "name": "Jiantao Zhou",
+      "author": "A5037979193",
+      "work": "W4415821357",
+      "id": "PPL3080"
+    },
+    {
+      "name": "Shaoqing Xu",
+      "author": "A5126677938",
+      "work": "W7131317196",
+      "id": "PPL3081"
+    },
+    {
+      "name": "Xiongkuo Min",
+      "author": "A5043405654",
+      "work": "W2918431349",
+      "id": "PPL3082"
+    },
+    {
+      "name": "Zhiguo Gong",
+      "author": "A5066286956",
+      "work": "W4210827199",
+      "id": "PPL3083"
+    }
+  ]
+}

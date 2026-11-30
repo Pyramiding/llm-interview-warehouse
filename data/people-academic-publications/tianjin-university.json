@@ -1,0 +1,132 @@
+{
+  "team": "tianjin-university",
+  "organization": {
+    "label": "天津大学",
+    "group": "academic-domestic",
+    "url": "https://www.tju.edu.cn/"
+  },
+  "works": {
+    "W2962804345": {
+      "title": "In-Edge AI: Intelligentizing Mobile Edge Computing, Caching and Communication by Federated Learning",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/mnet.2019.1800286"
+    },
+    "W2997003477": {
+      "title": "Neural Machine Translation With GRU-Gated Attention Model",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1109/tnnls.2019.2957276"
+    },
+    "W3019577029": {
+      "title": "A Quantum-Like multimodal network framework for modeling interaction dynamics in multiparty conversational sentiment analysis",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1016/j.inffus.2020.04.003"
+    },
+    "W3040248848": {
+      "title": "MetaSearch: Incremental Product Search via Deep Meta-Learning",
+      "year": 2020,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1109/tip.2020.3004249"
+    },
+    "W3120540810": {
+      "title": "Beyond Brightening Low-light Images",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-020-01407-x"
+    },
+    "W4291144017": {
+      "title": "Personal or General? A Hybrid Strategy with Multi-factors for News Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3555373"
+    },
+    "W4312458120": {
+      "title": "Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/tdsc.2022.3220673"
+    },
+    "W4376851154": {
+      "title": "Knowledge-Enhanced Causal Reinforcement Learning Model for Interactive Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tmm.2023.3276505"
+    }
+  },
+  "people": [
+    {
+      "name": "An-An Liu",
+      "author": "A5081485810",
+      "work": "W3040248848",
+      "id": "PPL3096"
+    },
+    {
+      "name": "Chenyang Wang",
+      "author": "A5100424695",
+      "work": "W2962804345",
+      "id": "PPL3097"
+    },
+    {
+      "name": "Deyi Xiong",
+      "author": "A5055232825",
+      "work": "W2997003477",
+      "id": "PPL3098"
+    },
+    {
+      "name": "Hongke Zhao",
+      "author": "A5017692278",
+      "work": "W4291144017",
+      "id": "PPL3099"
+    },
+    {
+      "name": "Jiawan Zhang",
+      "author": "A5086311840",
+      "work": "W3120540810",
+      "id": "PPL3100"
+    },
+    {
+      "name": "Panpan Wang",
+      "author": "A5100408494",
+      "work": "W3019577029",
+      "id": "PPL3101"
+    },
+    {
+      "name": "Sen Chen",
+      "author": "A5100658276",
+      "work": "W4312458120",
+      "id": "PPL3102"
+    },
+    {
+      "name": "Weizhi Nie",
+      "author": "A5001185571",
+      "work": "W4376851154",
+      "id": "PPL3103"
+    },
+    {
+      "name": "Xiaofei Wang",
+      "author": "A5100363470",
+      "work": "W2962804345",
+      "id": "PPL3104"
+    },
+    {
+      "name": "Xiaojie Guo",
+      "author": "A5090356888",
+      "work": "W3120540810",
+      "id": "PPL3105"
+    },
+    {
+      "name": "Yiwen Han",
+      "author": "A5046729396",
+      "work": "W2962804345",
+      "id": "PPL3106"
+    },
+    {
+      "name": "Yonghua Zhang",
+      "author": "A5100615108",
+      "work": "W3120540810",
+      "id": "PPL3107"
+    }
+  ]
+}

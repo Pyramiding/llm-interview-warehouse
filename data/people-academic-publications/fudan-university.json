@@ -1,0 +1,485 @@
+{
+  "team": "fudan-university",
+  "organization": {
+    "label": "复旦大学",
+    "group": "academic-domestic",
+    "url": "https://www.fudan.edu.cn/"
+  },
+  "works": {
+    "W2800923548": {
+      "title": "DeepProduct: Mobile Product Search With Portable Deep Features",
+      "year": 2018,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1145/3184745"
+    },
+    "W4288015057": {
+      "title": "Practical Privacy Attacks on Vertical Federated Learning",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://arxiv.org/abs/2011.09290"
+    },
+    "W4293732316": {
+      "title": "Solve the Puzzle of Instance Segmentation in Videos: A Weakly Supervised Framework With Spatio-Temporal Collaboration",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2022.3202574"
+    },
+    "W4310837658": {
+      "title": "A neural harmonic-aware network with gated attentive fusion for singing melody extraction",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1016/j.neucom.2022.11.086"
+    },
+    "W4312044727": {
+      "title": "Multi-Modal Knowledge Graph Construction and Application: A Survey",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2022.3224228"
+    },
+    "W4312274522": {
+      "title": "Pull & Push: Leveraging Differential Knowledge Distillation for Efficient Unsupervised Anomaly Detection and Localization",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tcsvt.2022.3218587"
+    },
+    "W4366400290": {
+      "title": "InstructUIE: Multi-task Instruction Tuning for Unified Information Extraction",
+      "year": 2023,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2304.08085"
+    },
+    "W4389333300": {
+      "title": "Collaborative and privacy-preserving retired battery sorting for profitable direct recycling via federated machine learning",
+      "year": 2023,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1038/s41467-023-43883-y"
+    },
+    "W4396936305": {
+      "title": "USFM: A universal ultrasound foundation model generalized to tasks and organs towards label efficient image analysis",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1016/j.media.2024.103202"
+    },
+    "W4399695531": {
+      "title": "Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2406.08801"
+    },
+    "W4402582789": {
+      "title": "A Survey on Video Diffusion Models",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3696415"
+    },
+    "W4403784016": {
+      "title": "EventHallusion: Diagnosing Event Hallucinations in Video LLMs",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2409.16597"
+    },
+    "W4404390452": {
+      "title": "Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2411.02564"
+    },
+    "W4404569805": {
+      "title": "Enhancing the Reasoning Ability of Multimodal Large Language Models via Mixed Preference Optimization",
+      "year": 2024,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2411.10442"
+    },
+    "W4406787072": {
+      "title": "SeaFormer++: Squeeze-Enhanced Axial Transformer for Mobile Visual Recognition",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-025-02345-2"
+    },
+    "W4406800520": {
+      "title": "The rise and potential of large language model based agents: a survey",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s11432-024-4222-0"
+    },
+    "W4406857575": {
+      "title": "ShapeGPT: 3D Shape Generation With a Unified Multi-Modal Language Model",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2025.3535389"
+    },
+    "W4410738219": {
+      "title": "Heterophily-Aware Representation Learning on Heterogeneous Graphs",
+      "year": 2025,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tpami.2025.3573615"
+    },
+    "W4414565117": {
+      "title": "LMM-R1: Empowering 3B LMMs with Strong Reasoning Abilities Through Two-Stage Rule-Based RL",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2503.07536"
+    },
+    "W4414942225": {
+      "title": "SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users",
+      "year": 2025,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2504.10157"
+    },
+    "W4416053382": {
+      "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2504.10479"
+    },
+    "W4417189833": {
+      "title": "A Survey on Diffusion Models for Time Series and Spatio-Temporal Data",
+      "year": 2026,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3783986"
+    },
+    "W7117297007": {
+      "title": "Attention Reallocation: Towards Zero-cost and Controllable Hallucination Mitigation of MLLMs",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-025-02607-z"
+    },
+    "W7130652904": {
+      "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+      "year": 2026,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://doi.org/10.1145/3797277"
+    }
+  },
+  "people": [
+    {
+      "name": "Bihuan Chen",
+      "author": "A5059253116",
+      "work": "W7130652904",
+      "homepage": "https://chenbihuan.github.io",
+      "scholar": "Cz-4wl0AAAAJ",
+      "id": "PPL2061"
+    },
+    {
+      "name": "Boyang Hong",
+      "author": "A5109730221",
+      "work": "W4406800520",
+      "id": "PPL2062"
+    },
+    {
+      "name": "Can Zu",
+      "author": "A5069947190",
+      "work": "W4366400290",
+      "id": "PPL2063"
+    },
+    {
+      "name": "Changhao Jiang",
+      "author": "A5101729628",
+      "work": "W4406800520",
+      "id": "PPL2064"
+    },
+    {
+      "name": "Chongjun Tu",
+      "author": "A5114173608",
+      "work": "W7117297007",
+      "id": "PPL2065"
+    },
+    {
+      "name": "Chunsai Du",
+      "author": "A5122970989",
+      "work": "W4366400290",
+      "id": "PPL2066"
+    },
+    {
+      "name": "Fukun Yin",
+      "author": "A5076278944",
+      "work": "W4406857575",
+      "id": "PPL2067"
+    },
+    {
+      "name": "Han Lin Shang",
+      "author": "A5087947210",
+      "work": "W4399695531",
+      "id": "PPL2068"
+    },
+    {
+      "name": "Haoran Chen",
+      "author": "A5113386215",
+      "work": "W4402582789",
+      "scholar": "g3LC7pkAAAAJ",
+      "id": "PPL2069"
+    },
+    {
+      "name": "Henghui Ding",
+      "author": "A5036631624",
+      "work": "W4404390452",
+      "homepage": "https://henghuiding.com/",
+      "scholar": "WI_flSwAAAAJ",
+      "id": "PPL2070"
+    },
+    {
+      "name": "Jiachen Lu",
+      "author": "A5101805098",
+      "work": "W4406787072",
+      "id": "PPL2071"
+    },
+    {
+      "name": "Jiacheng Zhang",
+      "author": "A5100720452",
+      "work": "W4403784016",
+      "id": "PPL2072"
+    },
+    {
+      "name": "Jiayi Feng",
+      "author": "A5008124792",
+      "work": "W7130652904",
+      "id": "PPL2073"
+    },
+    {
+      "name": "Jing Jiao",
+      "author": "A5102991669",
+      "work": "W4396936305",
+      "id": "PPL2074"
+    },
+    {
+      "name": "Junjie Ye",
+      "author": "A5100777718",
+      "work": "W4366400290",
+      "id": "PPL2075"
+    },
+    {
+      "name": "Junzhe Wang",
+      "author": "A5114723683",
+      "work": "W4406800520",
+      "id": "PPL2076"
+    },
+    {
+      "name": "Kaixin Wang",
+      "author": "A5039575081",
+      "work": "W7130652904",
+      "id": "PPL2077"
+    },
+    {
+      "name": "Liqi Yan",
+      "author": "A5051997091",
+      "work": "W4293732316",
+      "id": "PPL2078"
+    },
+    {
+      "name": "Liwei Zhang",
+      "author": "A5100370820",
+      "work": "W4399695531",
+      "id": "PPL2079"
+    },
+    {
+      "name": "Mingwang Xu",
+      "author": "A5101484936",
+      "work": "W4399695531",
+      "id": "PPL2080"
+    },
+    {
+      "name": "Penglei Sun",
+      "author": "A5114594168",
+      "work": "W4312044727",
+      "id": "PPL2081"
+    },
+    {
+      "name": "Qingkun Su",
+      "author": "A5052281068",
+      "work": "W4399695531",
+      "id": "PPL2082"
+    },
+    {
+      "name": "Qipeng Zhu",
+      "author": "A5058934751",
+      "work": "W4414565117",
+      "id": "PPL2083"
+    },
+    {
+      "name": "Ruofan Wu",
+      "author": "A5076272801",
+      "work": "W4410738219",
+      "id": "PPL2084"
+    },
+    {
+      "name": "Shiyi Fu",
+      "author": "A5087855384",
+      "work": "W4389333300",
+      "id": "PPL2085"
+    },
+    {
+      "name": "Shuai Yu",
+      "author": "A5011482849",
+      "work": "W4310837658",
+      "id": "PPL2086"
+    },
+    {
+      "name": "Siyu Zhu",
+      "author": "A5013549550",
+      "work": "W4399695531",
+      "id": "PPL2087"
+    },
+    {
+      "name": "Tao Chen",
+      "author": "A5021220108",
+      "work": "W4312274522",
+      "scholar": "w3OoFL0AAAAJ",
+      "id": "PPL2088"
+    },
+    {
+      "name": "Tao Gui",
+      "author": "A5058353652",
+      "work": "W4406800520",
+      "homepage": "https://guitaowufeng.github.io",
+      "scholar": "BrOLQdwAAAAJ",
+      "id": "PPL2089"
+    },
+    {
+      "name": "Tianze Chen",
+      "author": "A5046826993",
+      "work": "W4366400290",
+      "id": "PPL2090"
+    },
+    {
+      "name": "Wei‐Yun Wang",
+      "author": "A5049445264",
+      "work": "W4404569805",
+      "id": "PPL2091"
+    },
+    {
+      "name": "Wenhai Wang",
+      "author": "A5113145168",
+      "work": "W4416053382",
+      "id": "PPL2092"
+    },
+    {
+      "name": "Wentai Deng",
+      "author": "A5099230502",
+      "work": "W7130652904",
+      "id": "PPL2093"
+    },
+    {
+      "name": "Xi Wang",
+      "author": "A5101875912",
+      "work": "W2800923548",
+      "id": "PPL2094"
+    },
+    {
+      "name": "Xiangru Zhu",
+      "author": "A5041560675",
+      "work": "W4312044727",
+      "id": "PPL2095"
+    },
+    {
+      "name": "Xiaodan Wang",
+      "author": "A5114594103",
+      "work": "W4312044727",
+      "id": "PPL2096"
+    },
+    {
+      "name": "Xiaoran Fan",
+      "author": "A5101588749",
+      "work": "W4406800520",
+      "id": "PPL2097"
+    },
+    {
+      "name": "Xin Peng",
+      "author": "A5101854992",
+      "work": "W7130652904",
+      "id": "PPL2098"
+    },
+    {
+      "name": "Xingjun Ma",
+      "author": "A5078711649",
+      "work": "W4288015057",
+      "id": "PPL2099"
+    },
+    {
+      "name": "Xinnong Zhang",
+      "author": "A5067791439",
+      "work": "W4414942225",
+      "id": "PPL2100"
+    },
+    {
+      "name": "Xueyao Jiang",
+      "author": "A5110915979",
+      "work": "W4312044727",
+      "id": "PPL2101"
+    },
+    {
+      "name": "Xueying Du",
+      "author": "A5123304790",
+      "work": "W7130652904",
+      "id": "PPL2102"
+    },
+    {
+      "name": "Xuwu Wang",
+      "author": "A5068832926",
+      "work": "W4312044727",
+      "id": "PPL2103"
+    },
+    {
+      "name": "Yaojie Sun",
+      "author": "A5100321737",
+      "work": "W4389333300",
+      "id": "PPL2104"
+    },
+    {
+      "name": "Yi Guo",
+      "author": "A5049706279",
+      "work": "W4396936305",
+      "id": "PPL2105"
+    },
+    {
+      "name": "Yihang Yang",
+      "author": "A5120790493",
+      "work": "W4414942225",
+      "id": "PPL2106"
+    },
+    {
+      "name": "Yiling Lou",
+      "author": "A5024354460",
+      "work": "W7130652904",
+      "id": "PPL2107"
+    },
+    {
+      "name": "Yiwen Ding",
+      "author": "A5108961327",
+      "work": "W4406800520",
+      "id": "PPL2108"
+    },
+    {
+      "name": "Yujia Wang",
+      "author": "A5146924117",
+      "work": "W7130652904",
+      "id": "PPL2109"
+    },
+    {
+      "name": "Zenglin Xu",
+      "author": "A5051227924",
+      "work": "W4417189833",
+      "homepage": "https://faculty.fudan.edu.cn/xuzenglin/en/index.htm",
+      "id": "PPL2110"
+    },
+    {
+      "name": "Zhen Xing",
+      "author": "A5079555419",
+      "work": "W4402582789",
+      "id": "PPL2111"
+    },
+    {
+      "name": "Zhiheng Xi",
+      "author": "A5036875405",
+      "work": "W4406800520",
+      "id": "PPL2112"
+    },
+    {
+      "name": "Zuxuan Wu",
+      "author": "A5026167547",
+      "work": "W4402582789",
+      "homepage": "https://zxwu.azurewebsites.net",
+      "scholar": "7t12hVkAAAAJ",
+      "id": "PPL2113"
+    }
+  ]
+}

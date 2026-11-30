@@ -1,0 +1,108 @@
+{
+  "team": "hdu-university",
+  "organization": {
+    "label": "杭州电子科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.hdu.edu.cn/"
+  },
+  "works": {
+    "W2896263514": {
+      "title": "Multi-Modal and Multi-Domain Embedding Learning for Fashion Retrieval and Analysis",
+      "year": 2018,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2018.2876822"
+    },
+    "W3211246039": {
+      "title": "Dynamic Selective Network for RGB-D Salient Object Detection",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3123548"
+    },
+    "W4282009726": {
+      "title": "Content-aware Recommendation via Dynamic Heterogeneous Graph Convolutional Network",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2022.109185"
+    },
+    "W4312758889": {
+      "title": "BAFN: Bi-Direction Attention Based Fusion Network for Multimodal Sentiment Analysis",
+      "year": 2022,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1109/tcsvt.2022.3218018"
+    },
+    "W4386173299": {
+      "title": "Intent-aware Graph Neural Network for Point-of-Interest embedding and recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.neucom.2023.126734"
+    },
+    "W4387460496": {
+      "title": "MHANER: A Multi-source Heterogeneous Graph Attention Network for Explainable Recommendation in Online Games",
+      "year": 2024,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3626243"
+    },
+    "W4408212600": {
+      "title": "CDRM: Controllable diffusion restoration model for realistic image deblurring",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.eswa.2025.127009"
+    }
+  },
+  "people": [
+    {
+      "name": "Dongjin Yu",
+      "author": "A5042936370",
+      "work": "W4387460496",
+      "id": "PPL3124"
+    },
+    {
+      "name": "Dongjing Wang",
+      "author": "A5043738330",
+      "work": "W4386173299",
+      "id": "PPL3125"
+    },
+    {
+      "name": "Dongjun Liu",
+      "author": "A5101968314",
+      "work": "W4312758889",
+      "id": "PPL3126"
+    },
+    {
+      "name": "Guangmang Cui",
+      "author": "A5017367838",
+      "work": "W4408212600",
+      "id": "PPL3127"
+    },
+    {
+      "name": "Hongfa Wen",
+      "author": "A5084415810",
+      "work": "W3211246039",
+      "id": "PPL3128"
+    },
+    {
+      "name": "Jiajia Tang",
+      "author": "A5032480067",
+      "work": "W4312758889",
+      "id": "PPL3129"
+    },
+    {
+      "name": "Xiaoling Gu",
+      "author": "A5022971426",
+      "work": "W2896263514",
+      "id": "PPL3130"
+    },
+    {
+      "name": "Xuanyu Jin",
+      "author": "A5059861871",
+      "work": "W4312758889",
+      "id": "PPL3131"
+    },
+    {
+      "name": "Yuyu Yin",
+      "author": "A5070185855",
+      "work": "W4282009726",
+      "id": "PPL3132"
+    }
+  ]
+}

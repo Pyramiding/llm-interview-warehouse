@@ -1,0 +1,132 @@
+{
+  "team": "hkust-guangzhou",
+  "organization": {
+    "label": "香港科技大学（广州）",
+    "group": "academic-domestic",
+    "url": "https://www.hkust-gz.edu.cn/"
+  },
+  "works": {
+    "W4285285554": {
+      "title": "RLCharge: Imitative Multi-Agent Spatiotemporal Reinforcement Learning for Electric Vehicle Charging Station Recommendation",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2022.3178819"
+    },
+    "W4366733551": {
+      "title": "Is ChatGPT a Good Recommender? A Preliminary Study",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://arxiv.org/abs/2304.10149"
+    },
+    "W4380447165": {
+      "title": "Automatic Skill-Oriented Question Generation and Recommendation for Intelligent Job Interviews",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3604552"
+    },
+    "W4393118513": {
+      "title": "Trajectory Data Management and Mining: A Survey From Deep Learning to the LLM Era",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tkde.2026.3719144"
+    },
+    "W4399794065": {
+      "title": "Deep learning for cross-domain data fusion in urban computing: Taxonomy, advances, and outlook",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.inffus.2024.102606"
+    },
+    "W4407713029": {
+      "title": "A Survey of Personalized Large Language Models: Progress and Future Directions",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2502.11528"
+    },
+    "W4417531173": {
+      "title": "Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future",
+      "year": 2025,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2512.16760"
+    },
+    "W7106850701": {
+      "title": "VGGT4D: Mining Motion Cues in Visual Geometry Transformers for 4D Scene Reconstruction",
+      "year": 2025,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2511.19971"
+    }
+  },
+  "people": [
+    {
+      "name": "Erdong Liu",
+      "author": "A5104330967",
+      "work": "W4399794065",
+      "id": "PPL3052"
+    },
+    {
+      "name": "Guoyang Zhao",
+      "author": "A5001401379",
+      "work": "W4417531173",
+      "id": "PPL3053"
+    },
+    {
+      "name": "Haomin Wen",
+      "author": "A5018234604",
+      "work": "W4393118513",
+      "id": "PPL3054"
+    },
+    {
+      "name": "Junwei Liang",
+      "author": "A5059207044",
+      "work": "W4417531173",
+      "id": "PPL3055"
+    },
+    {
+      "name": "Menglin Yang",
+      "author": "A5135315775",
+      "work": "W4407713029",
+      "id": "PPL3056"
+    },
+    {
+      "name": "Peilin Zhou",
+      "author": "A5116559848",
+      "work": "W4366733551",
+      "id": "PPL3057"
+    },
+    {
+      "name": "Sicheng Yu",
+      "author": "A5104014314",
+      "work": "W7106850701",
+      "id": "PPL3058"
+    },
+    {
+      "name": "Weijia Zhang",
+      "author": "A5100457935",
+      "work": "W4285285554",
+      "id": "PPL3059"
+    },
+    {
+      "name": "Xingchen Zou",
+      "author": "A5102676483",
+      "work": "W4399794065",
+      "id": "PPL3060"
+    },
+    {
+      "name": "Xixuan Hao",
+      "author": "A5112993208",
+      "work": "W4399794065",
+      "id": "PPL3061"
+    },
+    {
+      "name": "Ying Sun",
+      "author": "A5046835504",
+      "work": "W4380447165",
+      "id": "PPL3062"
+    },
+    {
+      "name": "Zeying Gong",
+      "author": "A5113018339",
+      "work": "W4417531173",
+      "id": "PPL3063"
+    }
+  ]
+}

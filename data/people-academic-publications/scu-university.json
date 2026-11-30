@@ -1,0 +1,96 @@
+{
+  "team": "scu-university",
+  "organization": {
+    "label": "四川大学",
+    "group": "academic-domestic",
+    "url": "https://www.scu.edu.cn/"
+  },
+  "works": {
+    "W4226502176": {
+      "title": "Semi-supervised medical image segmentation via a tripled-uncertainty guided mean teacher model with contrastive learning",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102447"
+    },
+    "W4288809219": {
+      "title": "Transformer-based unsupervised contrastive learning for histopathological image classification",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.media.2022.102559"
+    },
+    "W4298395281": {
+      "title": "RetCCL: Clustering-guided contrastive learning for whole-slide image retrieval",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.media.2022.102645"
+    },
+    "W4367319708": {
+      "title": "CIRS: Bursting Filter Bubbles by Counterfactual Interactive Recommender System",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3594871"
+    },
+    "W4389347891": {
+      "title": "Low-Light Image Enhancement with Wavelet-Based Diffusion Models",
+      "year": 2023,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3618373"
+    },
+    "W4402220065": {
+      "title": "A pathology foundation model for cancer diagnosis and prognosis prediction",
+      "year": 2024,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1038/s41586-024-07894-z"
+    }
+  },
+  "people": [
+    {
+      "name": "Jiayu Zhang",
+      "author": "A5115595724",
+      "work": "W4402220065",
+      "id": "PPL3108"
+    },
+    {
+      "name": "Kaiping Wang",
+      "author": "A5072543841",
+      "work": "W4226502176",
+      "id": "PPL3109"
+    },
+    {
+      "name": "Minghui Wang",
+      "author": "A5100376907",
+      "work": "W4298395281",
+      "id": "PPL3110"
+    },
+    {
+      "name": "Songchen Han",
+      "author": "A5009600888",
+      "work": "W4389347891",
+      "id": "PPL3111"
+    },
+    {
+      "name": "Wei Yuan",
+      "author": "A5100344876",
+      "work": "W4402220065",
+      "id": "PPL3112"
+    },
+    {
+      "name": "Wenqiang Lei",
+      "author": "A5039239180",
+      "work": "W4367319708",
+      "id": "PPL3113"
+    },
+    {
+      "name": "Xiyue Wang",
+      "author": "A5061309609",
+      "work": "W4288809219",
+      "id": "PPL3114"
+    },
+    {
+      "name": "Yan Wang",
+      "author": "A5100733310",
+      "work": "W4226502176",
+      "id": "PPL3115"
+    }
+  ]
+}

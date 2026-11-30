@@ -1,0 +1,150 @@
+{
+  "team": "dalian-university",
+  "organization": {
+    "label": "大连理工大学",
+    "group": "academic-domestic",
+    "url": "https://www.dlut.edu.cn/"
+  },
+  "works": {
+    "W2990207082": {
+      "title": "A supervised term ranking model for diversity enhanced biomedical information retrieval",
+      "year": 2019,
+      "area": "information-retrieval",
+      "url": "https://doi.org/10.1186/s12859-019-3080-2"
+    },
+    "W2998535576": {
+      "title": "Detection of Suicide Ideation in Social Media Forums Using Deep Learning",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.3390/a13010007"
+    },
+    "W3049165041": {
+      "title": "Chinese medical relation extraction based on multi-hop self-attention mechanism",
+      "year": 2020,
+      "area": "natural-language-processing",
+      "url": "https://doi.org/10.1007/s13042-020-01176-6"
+    },
+    "W3176254219": {
+      "title": "Similarity Reasoning and Filtration for Image-Text Matching",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2101.01368"
+    },
+    "W4221014360": {
+      "title": "Personalized knowledge-aware recommendation with collaborative and attentive graph convolutional networks",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.patcog.2022.108628"
+    },
+    "W4385335882": {
+      "title": "Multi-modal graph contrastive encoding for neural machine translation",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.artint.2023.103986"
+    },
+    "W4387696030": {
+      "title": "Bilevel Fast Scene Adaptation for Low-Light Image Enhancement",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-023-01900-z"
+    },
+    "W4389764468": {
+      "title": "A Survey of Reasoning with Foundation Models",
+      "year": 2023,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.31219/osf.io/ac4sp"
+    }
+  },
+  "people": [
+    {
+      "name": "Degen Huang",
+      "author": "A5046871248",
+      "work": "W4385335882",
+      "id": "PPL2922"
+    },
+    {
+      "name": "Dongyu Zhang",
+      "author": "A5101973679",
+      "work": "W2990207082",
+      "id": "PPL2923"
+    },
+    {
+      "name": "Fuliang Yin",
+      "author": "A5080791396",
+      "work": "W2990207082",
+      "id": "PPL2924"
+    },
+    {
+      "name": "Haiwen Diao",
+      "author": "A5015049935",
+      "work": "W3176254219",
+      "id": "PPL2925"
+    },
+    {
+      "name": "Han Liu",
+      "author": "A5100349017",
+      "work": "W4221014360",
+      "id": "PPL2926"
+    },
+    {
+      "name": "Hongfei Lin",
+      "author": "A5023931221",
+      "work": "W2998535576",
+      "id": "PPL2927"
+    },
+    {
+      "name": "Junsong Chen",
+      "author": "A5101911197",
+      "work": "W4389764468",
+      "id": "PPL2928"
+    },
+    {
+      "name": "Kan Xu",
+      "author": "A5100737914",
+      "work": "W2990207082",
+      "id": "PPL2929"
+    },
+    {
+      "name": "Liang Yang",
+      "author": "A5032091007",
+      "work": "W2998535576",
+      "id": "PPL2930"
+    },
+    {
+      "name": "Long Ma",
+      "author": "A5037377300",
+      "work": "W4387696030",
+      "id": "PPL2931"
+    },
+    {
+      "name": "Michael Mesfin Tadesse",
+      "author": "A5016405376",
+      "work": "W2998535576",
+      "id": "PPL2932"
+    },
+    {
+      "name": "Risheng Liu",
+      "author": "A5042370642",
+      "work": "W4387696030",
+      "id": "PPL2933"
+    },
+    {
+      "name": "Tongxuan Zhang",
+      "author": "A5070146932",
+      "work": "W3049165041",
+      "id": "PPL2934"
+    },
+    {
+      "name": "Xiaotong Zhang",
+      "author": "A5100403816",
+      "work": "W4221014360",
+      "id": "PPL2935"
+    },
+    {
+      "name": "Yuqi Ren",
+      "author": "A5026418544",
+      "work": "W3049165041",
+      "id": "PPL2936"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "team": "pcl",
+  "organization": {
+    "label": "鹏城实验室",
+    "group": "academic-domestic",
+    "url": "https://www.pcl.ac.cn/"
+  },
+  "works": {
+    "W3026860374": {
+      "title": "Efficient Low-Resolution Face Recognition via Bridge Distillation",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2020.2995049"
+    },
+    "W3040196063": {
+      "title": "BDCN: Bi-Directional Cascade Network for Perceptual Edge Detection",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2020.3007074"
+    },
+    "W3134119092": {
+      "title": "MIGO-NAS: Towards Fast and Generalizable Neural Architecture Search",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2021.3065138"
+    },
+    "W3154627629": {
+      "title": "Video Super-Resolution and Caching—An Edge-Assisted Adaptive Video Streaming Solution",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tbc.2021.3071010"
+    },
+    "W3161732772": {
+      "title": "Attention Guided Low-Light Image Enhancement with a Large Scale Low-Light Simulation Dataset",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-021-01466-8"
+    },
+    "W4306913475": {
+      "title": "SDN: Semantic Decoupling Network for Temporal Language Grounding",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2022.3211850"
+    },
+    "W4313644222": {
+      "title": "Exploring the Temporal Consistency of Arbitrary Style Transfer: A Channelwise Perspective",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2022.3230084"
+    },
+    "W4320009770": {
+      "title": "Conformer: Local Features Coupling Global Representations for Recognition and Detection",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2023.3243048"
+    },
+    "W4387272106": {
+      "title": "CLIP-VG: Self-Paced Curriculum Adapting of CLIP for Visual Grounding",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2023.3321501"
+    },
+    "W4387385613": {
+      "title": "Parameter-Efficient and Student-Friendly Knowledge Distillation",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2023.3321480"
+    },
+    "W4388685586": {
+      "title": "AMBER: An LLM-free Multi-dimensional Benchmark for MLLMs Hallucination Evaluation",
+      "year": 2023,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2311.07397"
+    },
+    "W4401450512": {
+      "title": "A Comprehensive Study on Robustness of Image Classification Models: Benchmarking and Rethinking",
+      "year": 2024,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-024-02196-3"
+    }
+  },
+  "people": [
+    {
+      "name": "Fang Peng",
+      "author": "A5101801577",
+      "work": "W4387272106",
+      "id": "PPL2964"
+    },
+    {
+      "name": "Feng Lu",
+      "author": "A5050527785",
+      "work": "W3161732772",
+      "id": "PPL2965"
+    },
+    {
+      "name": "Heng Tao Shen",
+      "author": "A5052993469",
+      "work": "W4306913475",
+      "id": "PPL2966"
+    },
+    {
+      "name": "Jia Li",
+      "author": "A5059344854",
+      "work": "W3026860374",
+      "id": "PPL2967"
+    },
+    {
+      "name": "Jie Chen",
+      "author": "A5100333028",
+      "work": "W3134119092",
+      "id": "PPL2968"
+    },
+    {
+      "name": "Jitao Sang",
+      "author": "A5023834030",
+      "work": "W4388685586",
+      "id": "PPL2969"
+    },
+    {
+      "name": "Longhao Zou",
+      "author": "A5086351938",
+      "work": "W3154627629",
+      "id": "PPL2970"
+    },
+    {
+      "name": "Qixiang Ye",
+      "author": "A5015317495",
+      "work": "W3134119092",
+      "id": "PPL2971"
+    },
+    {
+      "name": "Shuhan Qi",
+      "author": "A5050911130",
+      "work": "W4387385613",
+      "id": "PPL2972"
+    },
+    {
+      "name": "Tiejun Huang",
+      "author": "A5058066577",
+      "work": "W3040196063",
+      "scholar": "knvEK4AAAAAJ",
+      "id": "PPL2973"
+    },
+    {
+      "name": "Wenzhao Xiang",
+      "author": "A5024608436",
+      "work": "W4401450512",
+      "id": "PPL2974"
+    },
+    {
+      "name": "Xiaoshan Yang",
+      "author": "A5083991825",
+      "work": "W4387272106",
+      "id": "PPL2975"
+    },
+    {
+      "name": "Yaowei Wang",
+      "author": "A5100631216",
+      "work": "W4320009770",
+      "id": "PPL2976"
+    },
+    {
+      "name": "Zhenyu He",
+      "author": "A5100740564",
+      "work": "W4313644222",
+      "id": "PPL2977"
+    }
+  ]
+}

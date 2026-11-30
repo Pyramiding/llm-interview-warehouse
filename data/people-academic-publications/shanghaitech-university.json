@@ -1,0 +1,120 @@
+{
+  "team": "shanghaitech-university",
+  "organization": {
+    "label": "上海科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.shanghaitech.edu.cn/"
+  },
+  "works": {
+    "W3047223011": {
+      "title": "Cylinder3D: An Effective 3D Framework for Driving-scene LiDAR Semantic Segmentation",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2008.01550"
+    },
+    "W3127555982": {
+      "title": "RGB-D Semantic Segmentation and Label-Oriented Voxelgrid Fusion for Accurate 3D Semantic Mapping",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tcsvt.2021.3056726"
+    },
+    "W3158914867": {
+      "title": "Liquid Warping GAN With Attention: A Unified Framework for Human Image Synthesis",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tpami.2021.3078270"
+    },
+    "W3200038036": {
+      "title": "OH-Former: Omni-Relational High-Order Transformer for Person Re-Identification",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2109.11159"
+    },
+    "W4293211913": {
+      "title": "Trustworthy Federated Learning via Blockchain",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/jiot.2022.3201117"
+    },
+    "W4312458120": {
+      "title": "Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition",
+      "year": 2022,
+      "area": "speech-and-audio",
+      "url": "https://doi.org/10.1109/tdsc.2022.3220673"
+    }
+  },
+  "people": [
+    {
+      "name": "Fu Song",
+      "author": "A5027425633",
+      "work": "W4312458120",
+      "id": "PPL3030"
+    },
+    {
+      "name": "Guangke Chen",
+      "author": "A5010348592",
+      "work": "W4312458120",
+      "id": "PPL3031"
+    },
+    {
+      "name": "Shenghua Gao",
+      "author": "A5034339267",
+      "work": "W3158914867",
+      "id": "PPL3032"
+    },
+    {
+      "name": "Wen Liu",
+      "author": "A5100320278",
+      "work": "W3158914867",
+      "id": "PPL3033"
+    },
+    {
+      "name": "Xianing Chen",
+      "author": "A5000390160",
+      "work": "W3200038036",
+      "id": "PPL3034"
+    },
+    {
+      "name": "Xiaolin Zhang",
+      "author": "A5100403837",
+      "work": "W3127555982",
+      "id": "PPL3035"
+    },
+    {
+      "name": "Yong Zhou",
+      "author": "A5041989556",
+      "work": "W4293211913",
+      "id": "PPL3036"
+    },
+    {
+      "name": "Yuanming Shi",
+      "author": "A5022499594",
+      "work": "W4293211913",
+      "id": "PPL3037"
+    },
+    {
+      "name": "Yuexin Ma",
+      "author": "A5102015139",
+      "work": "W3047223011",
+      "id": "PPL3038"
+    },
+    {
+      "name": "Zhi Tu",
+      "author": "A5030099989",
+      "work": "W3158914867",
+      "id": "PPL3039"
+    },
+    {
+      "name": "Zhixin Piao",
+      "author": "A5069215744",
+      "work": "W3158914867",
+      "id": "PPL3040"
+    },
+    {
+      "name": "Zixin Wang",
+      "author": "A5100727972",
+      "work": "W4293211913",
+      "id": "PPL3041"
+    }
+  ]
+}

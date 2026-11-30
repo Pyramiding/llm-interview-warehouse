@@ -399,6 +399,20 @@ test('domestic enterprise publication profiles keep the company and primary sour
   await expect(team).toHaveValue('alibaba-company');
 });
 
+test('domestic academic publication profiles appear under the university and academic focus', async ({page}) => {
+  await ready(page, '/?view=people&people_focus=domestic-academia&people_team=tsinghua-university#library');
+  const focus = page.getByRole('combobox', {name: '人物专题'});
+  await expect(focus).toHaveValue('domestic-academia');
+  await expect(page.getByRole('combobox', {name: '按公司或实验室'})).toHaveValue('tsinghua-university');
+  await page.locator('.person-card').first().getByRole('button', {name: /代表作/}).click();
+  const detail = page.getByRole('dialog');
+  await expect(detail.getByText(/论文署名机构为 清华大学/)).toBeVisible();
+  await expect(detail.getByRole('link', {name: '团队或任职出处'})).toHaveAttribute('href', /^https:\/\/openalex\.org\/W\d+$/);
+  await detail.getByRole('button', {name: '关闭详情'}).click();
+  await focus.selectOption('domestic-publications');
+  await expect(page.getByRole('heading', {name: '没有找到匹配的资料'})).toBeVisible();
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

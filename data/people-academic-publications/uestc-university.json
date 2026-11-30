@@ -1,0 +1,282 @@
+{
+  "team": "uestc-university",
+  "organization": {
+    "label": "电子科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.uestc.edu.cn/"
+  },
+  "works": {
+    "W2739103128": {
+      "title": "Asymmetric Binary Coding for Image Search",
+      "year": 2017,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2017.2699863"
+    },
+    "W2962907114": {
+      "title": "Adversarial Training Towards Robust Multimedia Recommender System",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2019.2893638"
+    },
+    "W2997914677": {
+      "title": "Hybrid route recommendation with taxi and shared bicycles",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1007/s10619-019-07282-x"
+    },
+    "W3021962567": {
+      "title": "3D Face Reconstruction From A Single Image Assisted by 2D Face Images in the Wild",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2020.2993962"
+    },
+    "W3087338569": {
+      "title": "Rich Visual Knowledge-Based Augmentation Network for Visual Question Answering",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tnnls.2020.3017530"
+    },
+    "W3088257970": {
+      "title": "CA-Net: Comprehensive Attention Convolutional Neural Networks for Explainable Medical Image Segmentation",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmi.2020.3035253"
+    },
+    "W3133451866": {
+      "title": "Point-of-Interest Recommendation With Global and Local Context",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2021.3059744"
+    },
+    "W3133745303": {
+      "title": "A joint learning model for click-through prediction in display advertising",
+      "year": 2021,
+      "area": "computational-advertising",
+      "url": "https://doi.org/10.1016/j.neucom.2021.02.036"
+    },
+    "W3182809356": {
+      "title": "OIFlow: Occlusion-Inpainting Optical Flow Estimation by Unsupervised Learning",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tip.2021.3093781"
+    },
+    "W3184164445": {
+      "title": "Filter pruning with a feature map entropy importance criterion for convolution neural networks compressing",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.neucom.2021.07.034"
+    },
+    "W4200132161": {
+      "title": "PPPNE: Personalized proximity preserved network embedding",
+      "year": 2021,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1016/j.neucom.2021.11.059"
+    },
+    "W4386952174": {
+      "title": "UPL-SFDA: Uncertainty-Aware Pseudo Label Guided Source-Free Domain Adaptation for Medical Image Segmentation",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmi.2023.3318364"
+    },
+    "W4388936714": {
+      "title": "Spatio-Temporal Graph Neural Networks for Predictive Learning in Urban Computing: A Survey",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2023.3333824"
+    },
+    "W4392645473": {
+      "title": "DMHomo: Learning Homography with Diffusion Models",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1145/3652207"
+    },
+    "W4394698802": {
+      "title": "TCJA-SNN: Temporal-Channel Joint Attention for Spiking Neural Networks",
+      "year": 2024,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tnnls.2024.3377717"
+    },
+    "W4408286550": {
+      "title": "Bidirectional alignment text-embeddings with decoupled contrastive for sequential recommendation",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.knosys.2025.113290"
+    },
+    "W4417299422": {
+      "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2504.15585"
+    },
+    "W7172539924": {
+      "title": "Screenshots or Tools? Eliciting Tool Use and Managing Multimodal Context in Hybrid GUI-MCP Computer-Use Agents",
+      "year": 2026,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2608.03327"
+    }
+  },
+  "people": [
+    {
+      "name": "Bing Zeng",
+      "author": "A5077470082",
+      "work": "W4392645473",
+      "id": "PPL2659"
+    },
+    {
+      "name": "Fumin Shen",
+      "author": "A5074492050",
+      "work": "W2739103128",
+      "id": "PPL2660"
+    },
+    {
+      "name": "Ge Fan",
+      "author": "A5101589508",
+      "work": "W4200132161",
+      "id": "PPL2661"
+    },
+    {
+      "name": "Guowen Xu",
+      "author": "A5046950426",
+      "work": "W4417299422",
+      "id": "PPL2662"
+    },
+    {
+      "name": "Haipeng Li",
+      "author": "A5100363276",
+      "work": "W4392645473",
+      "id": "PPL2663"
+    },
+    {
+      "name": "Haoyu Deng",
+      "author": "A5101824758",
+      "work": "W4394698802",
+      "id": "PPL2664"
+    },
+    {
+      "name": "Hongwei Li",
+      "author": "A5100325334",
+      "work": "W4417299422",
+      "id": "PPL2665"
+    },
+    {
+      "name": "Jianghao Wu",
+      "author": "A5054191914",
+      "work": "W4386952174",
+      "id": "PPL2666"
+    },
+    {
+      "name": "Jielei Wang",
+      "author": "A5043163390",
+      "work": "W3184164445",
+      "id": "PPL2667"
+    },
+    {
+      "name": "Kai Zheng",
+      "author": "A5100603979",
+      "work": "W3133451866",
+      "id": "PPL2668"
+    },
+    {
+      "name": "Liang-Jian Deng",
+      "author": "A5088224232",
+      "work": "W4394698802",
+      "id": "PPL2669"
+    },
+    {
+      "name": "Liyang Zhang",
+      "author": "A5014009259",
+      "work": "W3087338569",
+      "id": "PPL2670"
+    },
+    {
+      "name": "Mengjuan Liu",
+      "author": "A5005041726",
+      "work": "W3133745303",
+      "id": "PPL2671"
+    },
+    {
+      "name": "Piao Tong",
+      "author": "A5104504009",
+      "work": "W4408286550",
+      "id": "PPL2672"
+    },
+    {
+      "name": "Ran Gu",
+      "author": "A5044649168",
+      "work": "W3088257970",
+      "id": "PPL2673"
+    },
+    {
+      "name": "Shijia Cai",
+      "author": "A5038368797",
+      "work": "W3133745303",
+      "id": "PPL2674"
+    },
+    {
+      "name": "Shuaicheng Liu",
+      "author": "A5039387461",
+      "work": "W3182809356",
+      "id": "PPL2675"
+    },
+    {
+      "name": "Shuo Shang",
+      "author": "A5102754146",
+      "work": "W3133451866",
+      "id": "PPL2676"
+    },
+    {
+      "name": "Siqi Fan",
+      "author": "A5132576607",
+      "work": "W7172539924",
+      "id": "PPL2677"
+    },
+    {
+      "name": "Wei Zeng",
+      "author": "A5024214644",
+      "work": "W4200132161",
+      "id": "PPL2678"
+    },
+    {
+      "name": "Xiaoguang Tu",
+      "author": "A5013979705",
+      "work": "W3021962567",
+      "id": "PPL2679"
+    },
+    {
+      "name": "Xiaoyu Du",
+      "author": "A5003567218",
+      "work": "W2962907114",
+      "id": "PPL2680"
+    },
+    {
+      "name": "Xuanhao Chen",
+      "author": "A5070723875",
+      "work": "W2997914677",
+      "id": "PPL2681"
+    },
+    {
+      "name": "Yi Ding",
+      "author": "A5030009218",
+      "work": "W3133745303",
+      "id": "PPL2682"
+    },
+    {
+      "name": "Yuchen Fang",
+      "author": "A5022580520",
+      "work": "W4388936714",
+      "id": "PPL2683"
+    },
+    {
+      "name": "Zhengning Hu",
+      "author": "A5103068652",
+      "work": "W3133745303",
+      "id": "PPL2684"
+    },
+    {
+      "name": "Zongjie Cao",
+      "author": "A5019411747",
+      "work": "W3184164445",
+      "id": "PPL2685"
+    }
+  ]
+}

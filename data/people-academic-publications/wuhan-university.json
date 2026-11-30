@@ -1,0 +1,335 @@
+{
+  "team": "wuhan-university",
+  "organization": {
+    "label": "武汉大学",
+    "group": "academic-domestic",
+    "url": "https://www.whu.edu.cn/"
+  },
+  "works": {
+    "W2791365686": {
+      "title": "A Space-Time Periodic Task Model for Recommendation of Remote Sensing Images",
+      "year": 2018,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.3390/ijgi7020040"
+    },
+    "W2971544778": {
+      "title": "Privacy-Preserving Collaborative Deep Learning With Unreliable Participants",
+      "year": 2019,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tifs.2019.2939713"
+    },
+    "W2982600635": {
+      "title": "SSSER: Spatiotemporal Sequential and Social Embedding Rank for Successive Point-of-Interest Recommendation",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/access.2019.2950061"
+    },
+    "W3018015815": {
+      "title": "Joint representation learning with ratings and reviews for recommendation",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.neucom.2020.04.033"
+    },
+    "W3035152990": {
+      "title": "A Comprehensive Pipeline for Complex Text-to-Image Synthesis",
+      "year": 2020,
+      "area": "multimodal-models",
+      "url": "https://doi.org/10.1007/s11390-020-0305-9"
+    },
+    "W3120540810": {
+      "title": "Beyond Brightening Low-light Images",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1007/s11263-020-01407-x"
+    },
+    "W3157967435": {
+      "title": "Learning deep semantic segmentation network under multiple weakly-supervised constraints for cross-domain remote sensing image semantic segmentation",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2021.02.009"
+    },
+    "W3160776689": {
+      "title": "Multi-modal visual adversarial Bayesian personalized ranking model for recommendation",
+      "year": 2021,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.ins.2021.05.022"
+    },
+    "W3195858154": {
+      "title": "Stagewise Unsupervised Domain Adaptation With Adversarial Self-Training for Road Segmentation of Remote-Sensing Images",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tgrs.2021.3104032"
+    },
+    "W4214763222": {
+      "title": "DKDFN: Domain Knowledge-Guided deep collaborative fusion network for multimodal unitemporal remote sensing land cover classification",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2022.02.013"
+    },
+    "W4226087081": {
+      "title": "An End-to-end Supervised Domain Adaptation Framework for Cross-Domain Change Detection",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1016/j.patcog.2022.108960"
+    },
+    "W4322706667": {
+      "title": "Knowledge Graph Augmented Network Towards Multiview Representation Learning for Aspect-Based Sentiment Analysis",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2023.3250499"
+    },
+    "W4362672456": {
+      "title": "From degrade to upgrade: Learning a self-supervised degradation guided adaptive network for blind remote sensing image super-resolution",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1016/j.inffus.2023.03.021"
+    },
+    "W4382203217": {
+      "title": "Comprehensive Graph Gradual Pruning for Sparse Training in Graph Neural Networks",
+      "year": 2023,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tnnls.2023.3282049"
+    },
+    "W4399759382": {
+      "title": "SkySenseGPT: A Fine-Grained Instruction Tuning Dataset and Model for Remote Sensing Vision-Language Understanding",
+      "year": 2024,
+      "area": "multimodal-models",
+      "url": "https://arxiv.org/abs/2406.10100"
+    },
+    "W4404742642": {
+      "title": "One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems",
+      "year": 2025,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3705727"
+    },
+    "W4409263216": {
+      "title": "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1109/tpami.2025.3557581"
+    },
+    "W4412929262": {
+      "title": "A semantic-enhanced multi-modal remote sensing foundation model for Earth observation",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1038/s42256-025-01078-8"
+    },
+    "W4416360931": {
+      "title": "SafeGRPO: Self-Rewarded Multimodal Safety Alignment via Rule-Governed Policy Optimization",
+      "year": 2025,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2511.12982"
+    }
+  },
+  "people": [
+    {
+      "name": "Bo Dang",
+      "author": "A5073794913",
+      "work": "W4399759382",
+      "scholar": "AXlR4OwAAAAJ",
+      "id": "PPL2596"
+    },
+    {
+      "name": "Bo Du",
+      "author": "A5060042752",
+      "work": "W4416360931",
+      "id": "PPL2597"
+    },
+    {
+      "name": "Chuang Liu",
+      "author": "A5100326620",
+      "work": "W4382203217",
+      "id": "PPL2598"
+    },
+    {
+      "name": "Donghong Ji",
+      "author": "A5106672007",
+      "work": "W3160776689",
+      "id": "PPL2599"
+    },
+    {
+      "name": "Fei Fang",
+      "author": "A5061127138",
+      "work": "W3035152990",
+      "id": "PPL2600"
+    },
+    {
+      "name": "Jia Liu",
+      "author": "A5100625089",
+      "work": "W4226087081",
+      "id": "PPL2601"
+    },
+    {
+      "name": "Jiahao Zhang",
+      "author": "A5111299124",
+      "work": "W4412929262",
+      "id": "PPL2602"
+    },
+    {
+      "name": "Jiayi Ma",
+      "author": "A5040010053",
+      "work": "W3120540810",
+      "scholar": "73trMQkAAAAJ",
+      "id": "PPL2603"
+    },
+    {
+      "name": "Jiping Liu",
+      "author": "A5109448683",
+      "work": "W2791365686",
+      "id": "PPL2604"
+    },
+    {
+      "name": "Juhua Liu",
+      "author": "A5026501335",
+      "work": "W4322706667",
+      "id": "PPL2605"
+    },
+    {
+      "name": "Junwei Luo",
+      "author": "A5101665023",
+      "work": "W4399759382",
+      "id": "PPL2606"
+    },
+    {
+      "name": "Kang Wu",
+      "author": "A5114124978",
+      "work": "W4412929262",
+      "id": "PPL2607"
+    },
+    {
+      "name": "Lefei Zhang",
+      "author": "A5024278302",
+      "work": "W3195858154",
+      "id": "PPL2608"
+    },
+    {
+      "name": "Lingchen Zhao",
+      "author": "A5030015523",
+      "work": "W2971544778",
+      "id": "PPL2609"
+    },
+    {
+      "name": "Linlin Wang",
+      "author": "A5101596824",
+      "work": "W4399759382",
+      "id": "PPL2610"
+    },
+    {
+      "name": "Meng Lan",
+      "author": "A5101833357",
+      "work": "W3195858154",
+      "id": "PPL2611"
+    },
+    {
+      "name": "Qian Wang",
+      "author": "A5100391116",
+      "work": "W2971544778",
+      "scholar": "CD7ybnAAAAAJ",
+      "id": "PPL2612"
+    },
+    {
+      "name": "Qiangqiang Yuan",
+      "author": "A5047576305",
+      "work": "W4362672456",
+      "id": "PPL2613"
+    },
+    {
+      "name": "Qin Zou",
+      "author": "A5070093927",
+      "work": "W2971544778",
+      "id": "PPL2614"
+    },
+    {
+      "name": "Tingfeng Wang",
+      "author": "A5120458343",
+      "work": "W4416360931",
+      "id": "PPL2615"
+    },
+    {
+      "name": "Tingzhu Wang",
+      "author": "A5114201223",
+      "work": "W4399759382",
+      "id": "PPL2616"
+    },
+    {
+      "name": "Wenbin Hu",
+      "author": "A5021920057",
+      "work": "W4382203217",
+      "scholar": "K3l1qnoAAAAJ",
+      "id": "PPL2617"
+    },
+    {
+      "name": "Wenke Huang",
+      "author": "A5125772807",
+      "work": "W4416360931",
+      "id": "PPL2618"
+    },
+    {
+      "name": "Xuefei Li",
+      "author": "A5100352630",
+      "work": "W2982600635",
+      "id": "PPL2619"
+    },
+    {
+      "name": "Yansheng Li",
+      "author": "A5100606147",
+      "work": "W3157967435",
+      "scholar": "wn9hc6UAAAAJ",
+      "id": "PPL2620"
+    },
+    {
+      "name": "Yi Xiao",
+      "author": "A5080415474",
+      "work": "W4362672456",
+      "id": "PPL2621"
+    },
+    {
+      "name": "Yichu Xu",
+      "author": "A5032984126",
+      "work": "W4409263216",
+      "id": "PPL2622"
+    },
+    {
+      "name": "Yongjun Zhang",
+      "author": "A5108625236",
+      "work": "W4214763222",
+      "id": "PPL2623"
+    },
+    {
+      "name": "Yue Sun",
+      "author": "A5163778787",
+      "work": "W4412929262",
+      "id": "PPL2624"
+    },
+    {
+      "name": "Yuhan Zhou",
+      "author": "A5102024879",
+      "work": "W4214763222",
+      "id": "PPL2625"
+    },
+    {
+      "name": "Zengmao Wang",
+      "author": "A5086625735",
+      "work": "W3018015815",
+      "id": "PPL2626"
+    },
+    {
+      "name": "Zhen Pang",
+      "author": "A5028781091",
+      "work": "W4399759382",
+      "id": "PPL2627"
+    },
+    {
+      "name": "Zifan Zhu",
+      "author": "A5035120026",
+      "work": "W4412929262",
+      "id": "PPL2628"
+    },
+    {
+      "name": "Zuoli Tang",
+      "author": "A5030274499",
+      "work": "W4404742642",
+      "id": "PPL2629"
+    }
+  ]
+}

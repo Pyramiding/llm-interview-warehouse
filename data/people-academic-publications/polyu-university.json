@@ -1,0 +1,216 @@
+{
+  "team": "polyu-university",
+  "organization": {
+    "label": "香港理工大学",
+    "group": "academic-domestic",
+    "url": "https://www.polyu.edu.hk/"
+  },
+  "works": {
+    "W2912042112": {
+      "title": "Panoramic Background Image Generation for PTZ Cameras",
+      "year": 2019,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2019.2894940"
+    },
+    "W2920770442": {
+      "title": "Dark and Bright Channel Prior Embedded Network for Dynamic Scene Deblurring",
+      "year": 2020,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2020.2995048"
+    },
+    "W2923964967": {
+      "title": "Exploring High-Order User Preference on the Knowledge Graph for Recommender Systems",
+      "year": 2019,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3312738"
+    },
+    "W3042856524": {
+      "title": "A Graph Neural Network Framework for Social Recommendations",
+      "year": 2020,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tkde.2020.3008732"
+    },
+    "W3123187387": {
+      "title": "Joint Denoising and Demosaicking With Green Channel Prior for Real-World Burst Images",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3100312"
+    },
+    "W3133518153": {
+      "title": "Anomaly Detection on Attributed Networks via Contrastive Self-Supervised Learning",
+      "year": 2021,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/tnnls.2021.3068344"
+    },
+    "W4206453098": {
+      "title": "Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tkde.2022.3144250"
+    },
+    "W4221014360": {
+      "title": "Personalized knowledge-aware recommendation with collaborative and attentive graph convolutional networks",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1016/j.patcog.2022.108628"
+    },
+    "W4385658818": {
+      "title": "Contextualized Knowledge Graph Embedding for Explainable Talent Training Course Recommendation",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3597022"
+    },
+    "W4386273147": {
+      "title": "Pixel-Aware Stable Diffusion for Realistic Image Super-resolution and Personalized Stylization",
+      "year": 2023,
+      "area": "computer-vision",
+      "url": "https://arxiv.org/abs/2308.14469"
+    },
+    "W4414981037": {
+      "title": "Refusal Falls off a Cliff: How Safety Alignment Fails in Reasoning?",
+      "year": 2025,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2510.06036"
+    },
+    "W4417299422": {
+      "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+      "year": 2025,
+      "area": "model-architecture",
+      "url": "https://arxiv.org/abs/2504.15585"
+    },
+    "W4417307696": {
+      "title": "GraphRAG-Bench: Challenging Domain-Specific Reasoning for Evaluating Graph Retrieval-Augmented Generation",
+      "year": 2025,
+      "area": "retrieval-agents-evaluation",
+      "url": "https://arxiv.org/abs/2506.02404"
+    },
+    "W7202202555": {
+      "title": "RosePO: Customized Preference Alignment in LLM-Based Recommendation",
+      "year": 2026,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3833420"
+    }
+  },
+  "people": [
+    {
+      "name": "Chak Tou Leong",
+      "author": "A5040632396",
+      "work": "W4414981037",
+      "id": "PPL2798"
+    },
+    {
+      "name": "Chen Gong",
+      "author": "A5100679026",
+      "work": "W3133518153",
+      "id": "PPL2799"
+    },
+    {
+      "name": "Chuang Zhou",
+      "author": "A5113231894",
+      "work": "W4417307696",
+      "id": "PPL2800"
+    },
+    {
+      "name": "Dan Wang",
+      "author": "A5100411794",
+      "work": "W4206453098",
+      "id": "PPL2801"
+    },
+    {
+      "name": "Hongwei Yong",
+      "author": "A5016358822",
+      "work": "W2912042112",
+      "id": "PPL2802"
+    },
+    {
+      "name": "Jiahao Wu",
+      "author": "A5045391880",
+      "work": "W4417299422",
+      "id": "PPL2803"
+    },
+    {
+      "name": "Jianrui Cai",
+      "author": "A5043678224",
+      "work": "W2920770442",
+      "id": "PPL2804"
+    },
+    {
+      "name": "Junlin Wu",
+      "author": "A5101787790",
+      "work": "W4417299422",
+      "id": "PPL2805"
+    },
+    {
+      "name": "Lu Fan",
+      "author": "A5077474877",
+      "work": "W4221014360",
+      "id": "PPL2806"
+    },
+    {
+      "name": "Miao Zhao",
+      "author": "A5074355807",
+      "work": "W2923964967",
+      "id": "PPL2807"
+    },
+    {
+      "name": "Qiankun Li",
+      "author": "A5101431988",
+      "work": "W4417299422",
+      "id": "PPL2808"
+    },
+    {
+      "name": "Qimai Li",
+      "author": "A5014322699",
+      "work": "W4221014360",
+      "id": "PPL2809"
+    },
+    {
+      "name": "Qing Li",
+      "author": "A5100404176",
+      "work": "W3042856524",
+      "id": "PPL2810"
+    },
+    {
+      "name": "Rongyuan Wu",
+      "author": "A5061924580",
+      "work": "W4386273147",
+      "id": "PPL2811"
+    },
+    {
+      "name": "Wenjie Li",
+      "author": "A5100408983",
+      "work": "W4385658818",
+      "id": "PPL2812"
+    },
+    {
+      "name": "Xiao Huang",
+      "author": "A5100565926",
+      "work": "W4417307696",
+      "id": "PPL2813"
+    },
+    {
+      "name": "Xiao-Ming Wu",
+      "author": "A5101981128",
+      "work": "W4206453098",
+      "id": "PPL2814"
+    },
+    {
+      "name": "Yancheng Yuan",
+      "author": "A5004833182",
+      "work": "W7202202555",
+      "id": "PPL2815"
+    },
+    {
+      "name": "Yilin Xiao",
+      "author": "A5034298718",
+      "work": "W4417307696",
+      "id": "PPL2816"
+    },
+    {
+      "name": "Zhetong Liang",
+      "author": "A5060904431",
+      "work": "W3123187387",
+      "id": "PPL2817"
+    }
+  ]
+}

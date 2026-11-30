@@ -1,0 +1,148 @@
+{
+  "team": "szu-university",
+  "organization": {
+    "label": "深圳大学",
+    "group": "academic-domestic",
+    "url": "https://www.szu.edu.cn/"
+  },
+  "works": {
+    "W2962814013": {
+      "title": "Convergence of Edge Computing and Deep Learning: A Comprehensive Survey",
+      "year": 2020,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1109/comst.2020.2970550"
+    },
+    "W3185980597": {
+      "title": "WaveCNet: Wavelet Integrated CNNs to Suppress Aliasing Effect for Noise-Robust Image Classification",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tip.2021.3101395"
+    },
+    "W3200121240": {
+      "title": "AniGAN: Style-Guided Generative Adversarial Networks for Unsupervised Anime Face Generation",
+      "year": 2021,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2021.3113786"
+    },
+    "W4210827199": {
+      "title": "Meta-Path Based Neighbors for Behavioral Target Generalization in Sequential Recommendation",
+      "year": 2022,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1109/tnse.2022.3149328"
+    },
+    "W4213048192": {
+      "title": "Weakly Supervised Semantic Segmentation Via Progressive Patch Learning",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2022.3152388"
+    },
+    "W4220798619": {
+      "title": "Deep learning autofluorescence-harmonic microscopy",
+      "year": 2022,
+      "area": "classic-machine-learning",
+      "url": "https://doi.org/10.1038/s41377-022-00768-x"
+    },
+    "W4225706465": {
+      "title": "Quality-Aware Part Models for Occluded Person Re-Identification",
+      "year": 2022,
+      "area": "computer-vision",
+      "url": "https://doi.org/10.1109/tmm.2022.3156282"
+    },
+    "W4285224136": {
+      "title": "A Variational AutoEncoder-Based Relational Model for Cost-Effective Automatic Medical Fraud Detection",
+      "year": 2022,
+      "area": "graph-learning-and-mining",
+      "url": "https://doi.org/10.1109/tdsc.2022.3187973"
+    },
+    "W4307203553": {
+      "title": "Debiased Representation Learning in Recommendation via Information Bottleneck",
+      "year": 2023,
+      "area": "recommender-systems",
+      "url": "https://doi.org/10.1145/3568030"
+    },
+    "W4416458930": {
+      "title": "On-device large language models: a survey of model compression and system optimization",
+      "year": 2026,
+      "area": "model-architecture",
+      "url": "https://doi.org/10.1007/s10462-026-11538-1"
+    }
+  },
+  "people": [
+    {
+      "name": "Binglin Shen",
+      "author": "A5055806587",
+      "work": "W4220798619",
+      "id": "PPL3084"
+    },
+    {
+      "name": "Dugang Liu",
+      "author": "A5003106644",
+      "work": "W4307203553",
+      "homepage": "https://dgliu.github.io",
+      "scholar": "JQiDCZUAAAAJ",
+      "id": "PPL3085"
+    },
+    {
+      "name": "Jianqiang Li",
+      "author": "A5100393871",
+      "work": "W4285224136",
+      "id": "PPL3086"
+    },
+    {
+      "name": "Jinlong Li",
+      "author": "A5100454985",
+      "work": "W4213048192",
+      "id": "PPL3087"
+    },
+    {
+      "name": "Junyang Chen",
+      "author": "A5045191293",
+      "work": "W4210827199",
+      "id": "PPL3088"
+    },
+    {
+      "name": "Linlin Shen",
+      "author": "A5019313200",
+      "work": "W3185980597",
+      "id": "PPL3089"
+    },
+    {
+      "name": "Liwei Liu",
+      "author": "A5100786345",
+      "work": "W4220798619",
+      "id": "PPL3090"
+    },
+    {
+      "name": "Mengke Li",
+      "author": "A5100730941",
+      "work": "W4416458930",
+      "homepage": "https://keke921.github.io",
+      "scholar": "0N26QgMAAAAJ",
+      "id": "PPL3091"
+    },
+    {
+      "name": "Shengli Zhang",
+      "author": "A5100413418",
+      "work": "W4225706465",
+      "id": "PPL3092"
+    },
+    {
+      "name": "Victor C. M. Leung",
+      "author": "A5035919267",
+      "work": "W2962814013",
+      "id": "PPL3093"
+    },
+    {
+      "name": "Yuanlue Zhu",
+      "author": "A5064410873",
+      "work": "W3200121240",
+      "id": "PPL3094"
+    },
+    {
+      "name": "Zhong Ming",
+      "author": "A5100633973",
+      "work": "W4307203553",
+      "id": "PPL3095"
+    }
+  ]
+}

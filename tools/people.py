@@ -26,6 +26,10 @@ HIGHLIGHT_LABELS = {
 INDUSTRY_FOCUS = 'domestic-industry'
 ACADEMIC_FOCUS = 'domestic-academia'
 PUBLICATIONS_FOCUS = 'domestic-publications'
+PUBLICATION_INDEXES = {
+    'domestic': ('people-publications.md', '国内企业论文作者', PUBLICATIONS_FOCUS),
+    ACADEMIC_TEAM_GROUP: ('people-academia.md', '国内学术论文作者', ACADEMIC_FOCUS),
+}
 FOCUS_LABELS = {
     **HIGHLIGHT_LABELS,
     PUBLICATIONS_FOCUS: '国内企业 · 论文作者',
@@ -46,12 +50,12 @@ HOMEPAGE_LABELS = {
 }
 
 
-def load_publication_people(areas, teams):
+def load_publication_people(areas, teams, directory, group):
     profiles = []
-    for source in sorted((ROOT / 'data/people-publications').glob('*.json')):
+    for source in sorted((ROOT / 'data' / directory).glob('*.json')):
         data = json.loads(source.read_text())
         team, organization, works = data['team'], data['organization'], data['works']
-        assert team == source.stem and organization['group'] == 'domestic', f'Invalid publication team: {source.name}'
+        assert team == source.stem and organization['group'] == group, f'Invalid publication team: {source.name}'
         assert team not in teams or teams[team] == organization, f'Conflicting company metadata: {source.name}'
         teams[team] = organization
         assert {row['work'] for row in data['people']} == set(works), f'Unmatched publications: {source.name}'
@@ -68,21 +72,29 @@ def load_publication_people(areas, teams):
                 'credit': f'{year} 年论文署名机构为 {organization["label"]}。',
                 'url': f'https://openalex.org/{work_id}',
             }
-            if area in INDUSTRY_AREAS:
+            if group == 'domestic' and area in INDUSTRY_AREAS:
                 affiliation['industry_areas'] = [area]
-            profiles.append({
-                'id': row['id'], 'title': row['name'], 'area': area, 'homepage_kind': 'bibliography',
-                'url': f'https://openalex.org/{author}', 'keywords': [areas[area]['label']],
+            author_url = f'https://openalex.org/{author}'
+            profile = {
+                'id': row['id'], 'title': row['name'], 'area': area,
+                'homepage_kind': 'personal' if row.get('homepage') else 'bibliography',
+                'url': row.get('homepage', author_url), 'keywords': [areas[area]['label']],
                 'summary': f'{year} 年署名《{title}》。', 'evidence_label': title, 'evidence_url': work['url'],
                 'affiliations': {team: affiliation}, 'publication_profile': True,
-            })
+            }
+            if row.get('homepage'):
+                profile['author_url'] = author_url
+            if row.get('scholar'):
+                profile['scholar_url'] = f'https://scholar.google.com/citations?user={row["scholar"]}'
+            profiles.append(profile)
     return sorted(profiles, key=lambda person: int(person['id'][3:]))
 
 
 def load_people():
     data = json.loads((ROOT / 'data/people.json').read_text())
     areas, teams, people = data['areas'], data.get('teams', {}), data['people']
-    people.extend(load_publication_people(areas, teams))
+    people.extend(load_publication_people(areas, teams, 'people-publications', 'domestic'))
+    people.extend(load_publication_people(areas, teams, 'people-academic-publications', ACADEMIC_TEAM_GROUP))
     assert all(re.fullmatch(r'[a-z]+(?:-[a-z]+)*', key) and key not in SECTION_LABELS for key in areas)
     assert {area['section'] for area in areas.values()} == set(SECTION_LABELS)
     assert all(area['label'].strip() for area in areas.values())
@@ -90,6 +102,7 @@ def load_people():
         assert re.fullmatch(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*', key), f'Invalid team ID: {key}'
         assert team['label'].strip() and team['group'] in TEAM_GROUPS and is_https(team['url']), f'Invalid team: {key}'
     ids, names, urls, scholars = set(), set(), set(), set()
+    publication_authors = set()
     for person in people:
         key, name, url = person['id'], person['title'].strip(), person['url']
         assert re.fullmatch(r'PPL\d{3,4}', key) and key not in ids, f'Invalid or duplicate ID: {key}'
@@ -107,6 +120,12 @@ def load_people():
             assert re.fullmatch(r'https://scholar\.google\.com/citations\?user=[A-Za-z0-9_-]+', scholar), f'Invalid Scholar profile: {key}'
             assert scholar not in scholars, f'Duplicate Scholar profile: {key}'
             scholars.add(scholar)
+        if person.get('publication_profile'):
+            author = person.get('author_url', url)
+            assert re.fullmatch(r'https://openalex\.org/A\d+', author) and author not in publication_authors, (
+                f'Invalid or duplicate OpenAlex author: {key}'
+            )
+            publication_authors.add(author)
         if 'leadership' in person:
             role = person['leadership']
             assert role['credit'].strip() and is_https(role['url']), f'Missing leadership source: {key}'
@@ -146,10 +165,10 @@ def person_focuses(person, teams):
     ]
     if any(affiliation.get('industry_areas') for affiliation in person.get('affiliations', {}).values()):
         focuses.append(INDUSTRY_FOCUS)
-    if person.get('publication_profile'):
-        focuses.append(PUBLICATIONS_FOCUS)
     if domestic_academic_teams(person, teams):
         focuses.append(ACADEMIC_FOCUS)
+    elif person.get('publication_profile'):
+        focuses.append(PUBLICATIONS_FOCUS)
     return focuses
 
 
@@ -167,42 +186,54 @@ def people_url(area='', *, team='', focus=''):
 def person_links(person):
     homepage = HOMEPAGE_LABELS[person['homepage_kind']]
     links = [f'[{homepage}]({person["url"]})']
+    if person.get('author_url'):
+        links.append(f'[学术作者页]({person["author_url"]})')
     if person.get('scholar_url'):
         links.append(f'[Google Scholar]({person["scholar_url"]})')
     links.append(f'[{person["evidence_label"]}]({person["evidence_url"]})')
     return ' · '.join(links)
 
 
-def build_publication_index(areas, teams, people):
+def build_publication_index(areas, teams, people, group):
+    path, label, focus = PUBLICATION_INDEXES[group]
+    academic = group == ACADEMIC_TEAM_GROUP
+    institutions = '所国内高校和科研院所' if academic else '家国内企业'
+    browse = '网页版按机构和方向筛选' if academic else '网页版按公司和方向筛选'
+    team_index = '机构索引' if academic else '公司和实验室索引'
+    author_links_note = (
+        '每位均有学术作者页和论文原文入口。个人主页和 Google Scholar 按已核对的链接收录。' if academic else
+        '每位均有学术作者页和论文原文入口。个人站及已核对的 Google Scholar 链接见总目录中的人物条目。'
+    )
     grouped = {}
     for person in people:
         if person.get('publication_profile'):
             team = next(iter(person['affiliations']))
-            grouped.setdefault(team, []).append(person)
+            if teams[team]['group'] == group:
+                grouped.setdefault(team, []).append(person)
     lines = [
-        '# 国内企业论文作者名录', '',
-        f'[网页版按公司和方向筛选]({people_url(focus=PUBLICATIONS_FOCUS)}) · [人物总目录](people.md) · [公司和实验室索引](people-by-team.md)', '',
-        f'收录 {sum(map(len, grouped.values()))} 位公开论文作者，覆盖 {len(grouped)} 家国内企业。', '',
+        f'# {label}名录', '',
+        f'[{browse}]({people_url(focus=focus)}) · [人物总目录](people.md) · [{team_index}](people-by-team.md)', '',
+        f'收录 {sum(map(len, grouped.values()))} 位公开论文作者，覆盖 {len(grouped)} {institutions}。', '',
         '依据 [OpenAlex](https://openalex.org/) 的逐作者机构记录和论文来源整理。每条保留一篇代表作及其出版年份，机构对应论文发表时的署名。同名、单位拼接和联合机构的可疑匹配经筛除。方向依据所附论文归类，可能只覆盖个人研究的一部分。', '',
-        '每位均有学术作者页和论文原文入口。个人站及已核对的 Google Scholar 链接见总目录中的人物条目。', '',
+        author_links_note, '',
         ' · '.join(f'[{teams[team]["label"]}（{len(rows)}）](#publications-{team})' for team, rows in grouped.items()), '',
     ]
     for team, rows in grouped.items():
         lines.extend([f'<a id="publications-{team}"></a>', '', f'## {teams[team]["label"]}（{len(rows)} 位）', '',
-                      f'[在网页筛选]({people_url(team=team, focus=PUBLICATIONS_FOCUS)})', ''])
+                      f'[在网页筛选]({people_url(team=team, focus=focus)})', ''])
         for person in rows:
             title = person['title']
             topic = areas[person['area']]['label']
             affiliation_url = person['affiliations'][team]['url']
             lines.append(f'- **{title}** · {topic} · {person_links(person)} · [署名记录]({affiliation_url})')
         lines.append('')
-    (ROOT / 'docs/people-publications.md').write_text('\n'.join(lines).rstrip() + '\n')
+    (ROOT / 'docs' / path).write_text('\n'.join(lines).rstrip() + '\n')
 
 
 def build_team_index(teams, people):
     lines = [
         '# 按公司或实验室查人物', '',
-        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [领军人物与新一代](people-highlights.md)', '',
+        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [领军人物与新一代](people-highlights.md)', '',
         ' · '.join(f'[{label}](#teams-{group})' for group, label in TEAM_GROUPS.items()
                    if any(team['group'] == group for team in teams.values())), '',
         '名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。', '',
@@ -215,14 +246,15 @@ def build_team_index(teams, people):
         lines.extend([f'<a id="teams-{group}"></a>', '', f'## {label}', '',
                       ' · '.join(f'[{team["label"]}](#team-{key})' for key, team in members), ''])
         if group == ACADEMIC_TEAM_GROUP:
-            lines.extend([f'[在网页版筛选国内高校与科研院所]({people_url(focus=ACADEMIC_FOCUS)})', ''])
+            lines.extend([f'[在网页版筛选国内高校与科研院所]({people_url(focus=ACADEMIC_FOCUS)}) · [查国内学术论文作者](people-academia.md)', ''])
         for key, team in members:
             rows = [(person, person['affiliations'][key]) for person in people if key in person.get('affiliations', {})]
             lines.extend([f'<a id="team-{key}"></a>', '', f'### {team["label"]}（{len(rows)} 位）', '',
                           f'[在网页筛选]({people_url(team=key)}) · [团队官网或项目]({team["url"]})', ''])
             publication_count = sum(bool(person.get('publication_profile')) for person, _ in rows)
             if publication_count:
-                lines.extend([f'[查本公司 {publication_count} 位论文作者](people-publications.md#publications-{key})', ''])
+                path, _, _ = PUBLICATION_INDEXES[group]
+                lines.extend([f'[查本机构 {publication_count} 位论文作者]({path}#publications-{key})', ''])
             for person, affiliation in rows:
                 if person.get('publication_profile'):
                     continue
@@ -301,13 +333,16 @@ def build_people_index():
     data = load_people()
     areas, people = data['areas'], data['people']
     llm_count = sum(areas[person['area']]['section'] == 'llm' for person in people)
-    publication_counts = Counter(person['area'] for person in people if person.get('publication_profile'))
+    publication_counts = Counter(
+        (data['teams'][next(iter(person['affiliations']))]['group'], person['area'])
+        for person in people if person.get('publication_profile')
+    )
     lines = [
         '# 人物目录', '',
         f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
         f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
-        f'[国内企业论文作者名录](people-publications.md) · [网页版筛选 {sum(publication_counts.values())} 位论文作者]({people_url(focus=PUBLICATIONS_FOCUS)})', '',
+        ' · '.join(f'[{label}名录]({path})' for path, label, _ in PUBLICATION_INDEXES.values()), '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',
     ]
     for section, heading in SECTION_LABELS.items():
@@ -317,8 +352,10 @@ def build_people_index():
         for key, label in section_areas:
             lines.extend([f'<a id="{key}"></a>', '', f'### {label}', ''])
             lines.extend([f'[在网页筛选此方向]({people_url(key)})', ''])
-            if publication_counts[key]:
-                lines.extend([f'[查本方向 {publication_counts[key]} 位国内企业论文作者]({people_url(key, focus=PUBLICATIONS_FOCUS)})', ''])
+            for group, (_, label, focus) in PUBLICATION_INDEXES.items():
+                count = publication_counts[group, key]
+                if count:
+                    lines.extend([f'[查本方向 {count} 位{label}]({people_url(key, focus=focus)})', ''])
             for person in people:
                 if person['area'] != key or person.get('publication_profile'):
                     continue
@@ -332,7 +369,8 @@ def build_people_index():
                     lines.append(f'- [{person["title"]}](#{person["id"].lower()})')
             lines.append('')
     (ROOT / 'docs/people.md').write_text('\n'.join(lines).rstrip() + '\n')
-    build_publication_index(areas, data['teams'], people)
+    for group in PUBLICATION_INDEXES:
+        build_publication_index(areas, data['teams'], people, group)
     build_team_index(data.get('teams', {}), people)
     build_people_highlights(data.get('teams', {}), people)
     build_industry_index(areas, data.get('teams', {}), people)
