@@ -19,6 +19,62 @@
       ]
     },
     {
+      "id": "scale-airbnb-support",
+      "company": "Airbnb",
+      "name": "Airbnb Voice Support",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "在电话语音入口把用户诉求定位到自助帮助文章，必要时接入人工。",
+      "refs": [
+        {
+          "title": "Airbnb 语音客服工程文章",
+          "url": "https://airbnb.tech/ai-ml/listening-learning-and-helping-at-scale-how-machine-learning-transforms-airbnbs-voice-support-experience/"
+        }
+      ]
+    },
+    {
+      "id": "scale-airbnb-search",
+      "company": "Airbnb",
+      "name": "Airbnb Search",
+      "kind": "project",
+      "direction": "search",
+      "summary": "Airbnb 的地图界面同时展示多个图钉，线性列表的注意力位置规律无法直接照搬。",
+      "refs": [
+        {
+          "title": "Airbnb 地图搜索排序",
+          "url": "https://airbnb.tech/ai-ml/improving-search-ranking-for-maps/"
+        }
+      ]
+    },
+    {
+      "id": "scale-airbnb-chronon-tech",
+      "company": "Airbnb",
+      "name": "Chronon",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Airbnb 将批处理序列编码扩展到近实时路径，以减少当前会话事件的等待。",
+      "refs": [
+        {
+          "title": "Airbnb Chronon 近实时特征",
+          "url": "https://airbnb.tech/ai-ml/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-vosk",
+      "company": "Alpha Cephei",
+      "name": "Vosk 离线语音识别",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "离线识别工具，提供紧凑模型和流式解码 API，可在 CPU 上运行。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/alphacep/vosk-api"
+        }
+      ]
+    },
+    {
       "id": "global-aws-bedrock",
       "company": "Amazon",
       "name": "Amazon Bedrock",
@@ -51,6 +107,34 @@
       ]
     },
     {
+      "id": "scale-amazon-ads-tech",
+      "company": "Amazon",
+      "name": "Amazon Ads",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "Amazon Ads 希望保持相对稳定的商品语义表示，同时赶上随时间变化的购物兴趣。",
+      "refs": [
+        {
+          "title": "AWS Amazon Ads 技术案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/amazon-ads/"
+        }
+      ]
+    },
+    {
+      "id": "scale-aws-neptune-risk",
+      "company": "Amazon",
+      "name": "Amazon Neptune ML",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "AWS 的架构指南将交易表扩展成能表达账户和交易关系的异构图。",
+      "refs": [
+        {
+          "title": "AWS 近实时图风控架构",
+          "url": "https://docs.aws.amazon.com/solutions/near-real-time-fraud-detection-with-graph-neural-network-on-aws/"
+        }
+      ]
+    },
+    {
       "id": "global-anthropic-interpretability",
       "company": "Anthropic",
       "name": "Anthropic Interpretability",
@@ -61,6 +145,118 @@
         {
           "title": "Anthropic 可解释性团队与发布索引",
           "url": "https://www.anthropic.com/research/team/interpretability"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-research-agent",
+      "company": "Anthropic",
+      "name": "Claude 多智能体研究系统",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "Anthropic 公开了 Claude Research 的多智能体协作设计和内部对照。",
+      "refs": [
+        {
+          "title": "Anthropic 研究系统文章",
+          "url": "https://www.anthropic.com/research/multi-agent-research-system"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-contextual",
+      "company": "Anthropic",
+      "name": "Contextual Retrieval",
+      "kind": "project",
+      "direction": "rag",
+      "summary": "Anthropic 用片段解释补上被切走的背景，再对检索组合做消融。",
+      "refs": [
+        {
+          "title": "Anthropic Contextual Retrieval",
+          "url": "https://www.anthropic.com/research/contextual-retrieval"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-code",
+      "company": "Anthropic",
+      "name": "Claude Agent 工程实践",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "长任务需要保存可由新会话复核的外部状态。Anthropic 给出了用于编码任务的引导与后续执行方案。",
+      "refs": [
+        {
+          "title": "Anthropic 长时 Agent Harness",
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+        }
+      ]
+    },
+    {
+      "id": "scale-appsflyer-predictsk",
+      "company": "AppsFlyer",
+      "name": "PredictSK",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "AppsFlyer 在移动营销测量中用早期信号预测短观察窗口外的结果。",
+      "refs": [
+        {
+          "title": "AWS AppsFlyer 案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/appsflyer-sagemaker/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-beir",
+      "company": "BEIR 项目",
+      "name": "BEIR 检索评测",
+      "kind": "project",
+      "direction": "search",
+      "summary": "统一短文本检索数据加载、可替换的检索后端和评估接口，用不同来源的语料比较排序方法。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/beir-cellar/beir"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-opentelemetry",
+      "company": "CNCF",
+      "name": "OpenTelemetry",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "开源可观测性标准与 SDK，可记录推理和检索链路的追踪数据与指标。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://opentelemetry.io/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-coco-eval",
+      "company": "COCO 项目",
+      "name": "COCO API 与评价",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "为目标检测和实例分割定义结果格式、IoU 匹配以及精确率与召回率的汇总。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/cocodataset/cocoapi"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-causalml",
+      "company": "CausalML 项目",
+      "name": "CausalML Uplift",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "源自 Uber 的开源因果机器学习工具，提供提升树和观察数据效应估计。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/uber/causalml"
         }
       ]
     },
@@ -193,6 +389,62 @@
       ]
     },
     {
+      "id": "source-labs-deepspeed",
+      "company": "DeepSpeed 项目",
+      "name": "DeepSpeed",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "为大模型训练提供 ZeRO、卸载和模型状态的显存估算工具。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://www.deepspeed.ai/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-duckdb",
+      "company": "DuckDB Foundation",
+      "name": "DuckDB",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "进程内列式分析数据库，可读取 Parquet 元数据、做语料过滤与分组。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://duckdb.org/docs/stable/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-ffmpeg-audio",
+      "company": "FFmpeg 项目",
+      "name": "FFmpeg 音频处理",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "提供音频重采样、响度测量、动态处理和容器转换，可建立 ASR 之前的可重现数据流程。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://ffmpeg.org/ffmpeg-filters.html"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-gymnasium",
+      "company": "Farama Foundation",
+      "name": "Gymnasium 强化学习环境",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "提供可设种子的标准环境接口，分别标记任务终止和时间限制截断。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://gymnasium.farama.org/"
+        }
+      ]
+    },
+    {
       "id": "global-google-deepmind",
       "company": "Google",
       "name": "Google DeepMind",
@@ -225,6 +477,258 @@
       ]
     },
     {
+      "id": "applied-project-tensorflow-recommenders",
+      "company": "Google",
+      "name": "TensorFlow Recommenders",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "TensorFlow 的推荐模型库，示例覆盖双塔检索、候选排序、多任务学习和排序损失。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://www.tensorflow.org/recommenders"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-mujoco",
+      "company": "Google",
+      "name": "MuJoCo 物理仿真器",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "从 MJCF 模型描述构建刚体和关节仿真，支持 Python 控制与逐步读取状态。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/google-deepmind/mujoco"
+        }
+      ]
+    },
+    {
+      "id": "scale-google-funsearch",
+      "company": "Google",
+      "name": "FunSearch",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "DeepMind 将生成式模型和可执行的目标函数结合，用于优化数学与算法问题。",
+      "refs": [
+        {
+          "title": "Google DeepMind FunSearch",
+          "url": "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/"
+        }
+      ]
+    },
+    {
+      "id": "scale-google-ad-privacy",
+      "company": "Google",
+      "name": "Google Research 广告隐私建模",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "在隐私约束下，模型只看到某次转化的候选点击集合。",
+      "refs": [
+        {
+          "title": "Google Learning from Attribution Sets",
+          "url": "https://research.google/pubs/learning-from-attribution-sets/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-transformers",
+      "company": "Hugging Face",
+      "name": "Transformers",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "提供开源模型加载、文本生成、训练与模型导出接口。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/transformers/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-tokenizers",
+      "company": "Hugging Face",
+      "name": "Tokenizers",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "用 Rust 实现分词管线，支持训练、对齐、特殊符号与序列化。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/tokenizers/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-datasets",
+      "company": "Hugging Face",
+      "name": "Datasets",
+      "kind": "project",
+      "direction": "ml",
+      "summary": "基于 Arrow 与可迭代数据集加载、清洗和混合训练数据。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/datasets/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-safetensors",
+      "company": "Hugging Face",
+      "name": "Safetensors",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "保存张量、支持片段读取的格式，常用于交换模型权重。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/safetensors/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-peft",
+      "company": "Hugging Face",
+      "name": "PEFT",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "实现 LoRA 等参数高效微调及适配器的保存、加载与合并。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/peft/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-trl",
+      "company": "Hugging Face",
+      "name": "TRL",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "提供 SFT、DPO、GRPO 等大模型后训练方法的开源 Trainer。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://huggingface.co/docs/trl/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-lerobot",
+      "company": "Hugging Face",
+      "name": "LeRobot",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "面向机器人模仿学习的开源工具，提供多摄像头观测、关节状态与动作的共享数据格式。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://huggingface.co/docs/lerobot/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-easyocr",
+      "company": "Jaided AI",
+      "name": "EasyOCR",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "基于 PyTorch 的多语言 OCR，返回文本框、识别字符串及置信度。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/JaidedAI/EasyOCR"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-jiwer",
+      "company": "JiWER 项目",
+      "name": "JiWER 语音识别评测",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "按词或字符统计识别错误，并可输出参考与假设之间的对齐差异。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/jitsi/jiwer"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-langgraph",
+      "company": "LangChain",
+      "name": "LangGraph",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "通过状态图组织智能体工作流，并提供持久化和人工审批恢复机制。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-job-search-tech",
+      "company": "LinkedIn",
+      "name": "LinkedIn AI-Powered Job Search",
+      "kind": "project",
+      "direction": "search",
+      "summary": "把求职者的自由描述与职业、地点等结构化条件一同纳入检索系统。",
+      "refs": [
+        {
+          "title": "LinkedIn 岗位检索工程文章",
+          "url": "https://www.linkedin.com/blog/engineering/ai/building-the-next-generation-of-job-search-at-linkedin"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-follows",
+      "company": "LinkedIn",
+      "name": "LinkedIn Follows 推荐",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "关注推荐从专业档案抽取成员和创作者表征，以补足显式兴趣和互动数据。",
+      "refs": [
+        {
+          "title": "LinkedIn Follows 语义召回",
+          "url": "https://www.linkedin.com/blog/engineering/ai/rebuilding-linkedins-follows-recommendations-with-llm-based-semantic-retrieval-and-ranking"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-ads-tech",
+      "company": "LinkedIn",
+      "name": "LinkedIn Ads CTR",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "LinkedIn 记录了把浅层方案迁移到深层 CTR 预估后出现的过预测问题。",
+      "refs": [
+        {
+          "title": "LinkedIn Ads CTR 校准文章",
+          "url": "https://www.linkedin.com/blog/engineering/machine-learning/challenges-and-practical-lessons-from-building-a-deep-learning-b"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-train-platform",
+      "company": "LinkedIn",
+      "name": "LinkedIn 增量与在线训练平台",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "LinkedIn 在 Feed、职位和广告场景中验证增量训练与在线训练基础设施。",
+      "refs": [
+        {
+          "title": "LinkedIn 在线训练平台",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/incremental-and-online-training-platform-at-linkedin"
+        }
+      ]
+    },
+    {
       "id": "global-meta-fair",
       "company": "Meta",
       "name": "Fundamental AI Research（FAIR）",
@@ -253,6 +757,48 @@
         {
           "title": "SAM 2 原论文",
           "url": "https://arxiv.org/abs/2408.00714"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-faiss",
+      "company": "Meta",
+      "name": "Faiss",
+      "kind": "project",
+      "direction": "search",
+      "summary": "向量近邻检索库，提供暴力扫描、图索引、倒排和压缩索引。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://github.com/facebookresearch/faiss"
+        }
+      ]
+    },
+    {
+      "id": "scale-meta-fsdp",
+      "company": "Meta",
+      "name": "PyTorch FSDP",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Meta 团队的论文介绍了 PyTorch FSDP 在大模型数据并行中的实现。",
+      "refs": [
+        {
+          "title": "PyTorch FSDP 原论文",
+          "url": "https://arxiv.org/abs/2304.11277"
+        }
+      ]
+    },
+    {
+      "id": "scale-meta-whatsapp-alert",
+      "company": "Meta",
+      "name": "WhatsApp Scam Alert",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "Meta 公开的是 WhatsApp 可选诈骗提醒的早期设计。",
+      "refs": [
+        {
+          "title": "Meta WhatsApp Scam Alert 工程文章",
+          "url": "https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/"
         }
       ]
     },
@@ -317,6 +863,20 @@
         {
           "title": "开源仓库",
           "url": "https://github.com/microsoft/graphrag"
+        }
+      ]
+    },
+    {
+      "id": "scale-ms-deepspeed",
+      "company": "Microsoft",
+      "name": "DeepSpeed ZeRO",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Microsoft Research 将数据并行下重复保存的训练状态作为优化目标。",
+      "refs": [
+        {
+          "title": "Microsoft Research 工程介绍",
+          "url": "https://www.microsoft.com/en-us/research/blog/zero-deepspeed-new-system-optimizations-enable-training-models-with-over-100-billion-parameters/"
         }
       ]
     },
@@ -399,6 +959,62 @@
       ]
     },
     {
+      "id": "scale-nvidia-megatron",
+      "company": "NVIDIA",
+      "name": "Megatron Core",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "NVIDIA 公开了 Megatron Core 的动态上下文并行调度，用于长短样本混合的训练。",
+      "refs": [
+        {
+          "title": "NVIDIA 动态上下文并行文章",
+          "url": "https://developer.nvidia.com/blog/speeding-up-variable-length-training-with-dynamic-context-parallelism-and-nvidia-megatron-core/"
+        }
+      ]
+    },
+    {
+      "id": "scale-netflix-rec",
+      "company": "Netflix",
+      "name": "Netflix 推荐基础模型",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "推荐基础模型用来自多场景的互动，比只用于单一入口的短窗口包含更多用户行为。",
+      "refs": [
+        {
+          "title": "Netflix 推荐基础模型",
+          "url": "https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39"
+        }
+      ]
+    },
+    {
+      "id": "scale-netflix-genrec",
+      "company": "Netflix",
+      "name": "Netflix GenRec",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "Netflix 的 GenRec 公开讨论通用大模型推荐时的片库外输出、热度倾向及个性化不足。",
+      "refs": [
+        {
+          "title": "Netflix GenRec 工程文章",
+          "url": "https://netflixtechblog.com/genrec-towards-llm-native-recommendation-at-netflix-f20be6f643e3"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-ollama",
+      "company": "Ollama",
+      "name": "Ollama",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "本地模型管理与推理工具，提供生成、嵌入与结构化输出接口。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://github.com/ollama/ollama"
+        }
+      ]
+    },
+    {
       "id": "global-openai-research",
       "company": "OpenAI",
       "name": "OpenAI Research",
@@ -431,6 +1047,34 @@
       ]
     },
     {
+      "id": "scale-openai-4o",
+      "company": "OpenAI",
+      "name": "GPT-4o",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "System Card 同时说明原生多模态能力和音频输出安全评测。",
+      "refs": [
+        {
+          "title": "GPT-4o System Card",
+          "url": "https://openai.com/index/gpt-4o-system-card/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-opencv-vision",
+      "company": "OpenCV 项目",
+      "name": "OpenCV 标记与几何校准",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "提供几何变换、相机校准、图像特征与 ArUco 标记检测，用于视觉测量链路。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://docs.opencv.org/4.x/"
+        }
+      ]
+    },
+    {
       "id": "openmmlab-mmdetection",
       "company": "OpenMMLab",
       "name": "MMDetection",
@@ -445,6 +1089,510 @@
         {
           "title": "工具箱与基准论文",
           "url": "https://arxiv.org/abs/1906.07155"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-pinsage-tech",
+      "company": "Pinterest",
+      "name": "PinSage",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "把用户收藏形成的图结构用于发现内容关系，并为线上召回复用图嵌入。",
+      "refs": [
+        {
+          "title": "PinSage 原论文",
+          "url": "https://arxiv.org/abs/1806.01973"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-pinnerformer-tech",
+      "company": "Pinterest",
+      "name": "PinnerFormer",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "PinnerFormer 用最近的 Pin 互动序列学习服务于多个未来动作的用户表示。",
+      "refs": [
+        {
+          "title": "PinnerFormer 原论文",
+          "url": "https://arxiv.org/abs/2205.04507"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-transact-tech",
+      "company": "Pinterest",
+      "name": "TransAct",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "TransAct 将会话内的新用户动作接入 Pinterest 首页排序。",
+      "refs": [
+        {
+          "title": "Pinterest TransAct 原论文",
+          "url": "https://arxiv.org/abs/2306.00248"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-pytorch",
+      "company": "PyTorch Foundation",
+      "name": "PyTorch",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "覆盖张量运算、自动求导、编译与分布式训练，并提供模型导出工具。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://pytorch.org/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-torchaudio-align",
+      "company": "PyTorch 基金会",
+      "name": "TorchAudio 语音对齐",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "提供基于预训练声学模型和发音片段的文本音频强制对齐教程。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://docs.pytorch.org/audio/2.8/tutorials/forced_alignment_for_multilingual_data_tutorial.html"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-torchvision-transforms",
+      "company": "PyTorch 基金会",
+      "name": "TorchVision v2 联动变换",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "为图像、边界框与掩码提供同步变换，常用于检测和分割数据增强。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://pytorch.org/vision/stable/auto_examples/transforms/plot_transforms_getting_started.html"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-dowhy",
+      "company": "PyWhy",
+      "name": "DoWhy 因果推断",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "输入因果图与数据以识别及估计因果效应，提供安慰剂、子样本和其他稳健性检验。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://www.pywhy.org/dowhy/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-econml",
+      "company": "PyWhy",
+      "name": "EconML 异质处理效应",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "用于估计人群处理效应的工具，包含双重机器学习、因果森林和多个推断接口。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://www.pywhy.org/EconML/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-pydantic-ai",
+      "company": "Pydantic",
+      "name": "Pydantic AI",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "类型化 Agent 框架，支持工具调用、结构化输出和模型替身测试。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://ai.pydantic.dev/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-qdrant",
+      "company": "Qdrant",
+      "name": "Qdrant",
+      "kind": "project",
+      "direction": "rag",
+      "summary": "开源向量数据库，可在内存中测试过滤、混合召回和索引设计。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://qdrant.tech/documentation/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-ray-data",
+      "company": "Ray 项目",
+      "name": "Ray Data",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "依托 Ray 执行批量转换与模型推理，可由本地并行扩展到多机。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://docs.ray.io/en/latest/data/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-recommenders",
+      "company": "Recommenders 项目",
+      "name": "Recommenders",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "起源于微软的开源推荐项目，整理了协同过滤、召回排序及离线评估示例。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/recommenders-team/recommenders"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-sglang",
+      "company": "SGLang 社区",
+      "name": "SGLang",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "开源模型服务项目，覆盖并发调度、缓存复用与结构化生成。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://github.com/sgl-project/sglang"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-shap",
+      "company": "SHAP 项目",
+      "name": "SHAP TreeExplainer",
+      "kind": "project",
+      "direction": "ml",
+      "summary": "为梯度提升树等模型分解样本预测贡献，提供全局汇总和单样本解释。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://shap.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-sqlite-fts",
+      "company": "SQLite 项目",
+      "name": "SQLite FTS5",
+      "kind": "project",
+      "direction": "search",
+      "summary": "SQLite 的全文搜索模块，可离线搭建词法召回、排名和证据片段基线。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://www.sqlite.org/fts5.html"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-sentence-transformers",
+      "company": "Sentence Transformers 社区",
+      "name": "Sentence Transformers",
+      "kind": "project",
+      "direction": "rag",
+      "summary": "提供双塔嵌入、稀疏编码、交叉编码打分和相关检索示例。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://www.sbert.net/"
+        }
+      ]
+    },
+    {
+      "id": "scale-shopify-sidekick",
+      "company": "Shopify",
+      "name": "Shopify Sidekick",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "Sidekick 将商家的任务意图转成 Shopify Flow 自动化。",
+      "refs": [
+        {
+          "title": "Shopify Flow 工程文章",
+          "url": "https://shopify.engineering/fine-tuning-agent-shopify-flow"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-silero-vad",
+      "company": "Silero 项目",
+      "name": "Silero VAD",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "用于检测录音中语音片段的轻量模型，提供 PyTorch 与 ONNX 推理方式。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/snakers4/silero-vad"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-experiments",
+      "company": "Spotify",
+      "name": "Spotify 个性化与实验平台",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "增长团队试图区分本来就会行动的用户和收到消息后才可能改变行为的用户。",
+      "refs": [
+        {
+          "title": "Spotify 站内消息增量实验",
+          "url": "https://engineering.atspotify.com/2023/6/experimenting-with-machine-learning-to-target-in-app-messaging"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-genrec",
+      "company": "Spotify",
+      "name": "Spotify 生成式推荐推理",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Spotify 工程团队比较了文本化长历史与更紧凑的线上推荐表示。",
+      "refs": [
+        {
+          "title": "Spotify 生成式推荐推理工程文章",
+          "url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm"
+        }
+      ]
+    },
+    {
+      "id": "scale-stripe-radar",
+      "company": "Stripe",
+      "name": "Stripe Radar",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "Radar 利用支付网络信号对交易风险评分，并为商家提供风险决策和操作入口。",
+      "refs": [
+        {
+          "title": "Stripe Radar 工程文章",
+          "url": "https://stripe.com/blog/how-we-built-it-stripe-radar"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-pyterrier",
+      "company": "Terrier 项目",
+      "name": "PyTerrier",
+      "kind": "project",
+      "direction": "search",
+      "summary": "在 Python 中定义检索、排序和评测流水线，支持可复用索引、BM25 及检索器组合。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://pyterrier.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-tesseract",
+      "company": "Tesseract OCR 项目",
+      "name": "Tesseract OCR",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "开源文字识别引擎，可指定版面模式和语言模型，并导出文字、位置和置信度。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/tesseract-ocr/tesseract"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-deepeta",
+      "company": "Uber",
+      "name": "DeepETA",
+      "kind": "project",
+      "direction": "ml",
+      "summary": "路线系统先给出物理可解释的基础 ETA，神经模型再校正误差。",
+      "refs": [
+        {
+          "title": "Uber DeepETA 技术说明",
+          "url": "https://www.uber.com/us/en/blog/deepeta-how-uber-predicts-arrival-times/"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-michelangelo",
+      "company": "Uber",
+      "name": "Michelangelo",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Uber 的平台工程文章追踪 Michelangelo 从预测式模型到生成式场景的工具演进。",
+      "refs": [
+        {
+          "title": "Uber Michelangelo 演进",
+          "url": "https://www.uber.com/us/en/blog/from-predictive-to-generative-ai/"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-causal",
+      "company": "Uber",
+      "name": "Uber 因果推断",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "Uber 介绍用因果推断和统计工具支持产品实验及异质性分析。",
+      "refs": [
+        {
+          "title": "Uber 因果推断工程文章",
+          "url": "https://www.uber.com/ug/en/blog/causal-inference-at-uber/"
+        }
+      ]
+    },
+    {
+      "id": "scale-visa-account-score",
+      "company": "Visa",
+      "name": "Visa Account Attack Intelligence Score",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "Visa 的 VAAI Score 提供针对账户枚举异常的风险信号，供发卡方决策。",
+      "refs": [
+        {
+          "title": "Visa 官方风控披露",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.20661.html"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-catboost",
+      "company": "Yandex",
+      "name": "CatBoost",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "面向梯度提升树的开源实现，支持原生类别特征，可与独热编码基线比较。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://catboost.ai/docs/en/"
+        }
+      ]
+    },
+    {
+      "id": "source-labs-llama-cpp",
+      "company": "ggml.org",
+      "name": "llama.cpp",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "将 GGUF 模型部署到 CPU 或多种 GPU 后端，提供量化、压测、语法约束和本地 API。",
+      "refs": [
+        {
+          "title": "项目文档",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-imbalanced-learn",
+      "company": "imbalanced-learn 项目",
+      "name": "imbalanced-learn",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "为长尾类别提供采样方法和管线，把采样放进训练折以检查类别不平衡问题。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://imbalanced-learn.org/stable/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-ir-measures",
+      "company": "ir-measures 项目",
+      "name": "ir-measures",
+      "kind": "project",
+      "direction": "search",
+      "summary": "统一解析相关性标注和检索运行文件，计算 nDCG、Recall、MRR 等信息检索指标。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://ir-measur.es/en/latest/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-librosa",
+      "company": "librosa 项目",
+      "name": "librosa 音频分析",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "用于生成频谱、mel 特征和音频时间对齐的 Python 工具。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://librosa.org/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-ranx",
+      "company": "ranx 项目",
+      "name": "ranx 排序评测",
+      "kind": "project",
+      "direction": "search",
+      "summary": "针对查询和排序结果计算检索指标，支持对比多个 run 并做配对统计检验。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://amenra.github.io/ranx/"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-sklearn-text",
+      "company": "scikit-learn 项目",
+      "name": "scikit-learn 稀疏文本特征",
+      "kind": "project",
+      "direction": "search",
+      "summary": "由文本生成计数或 TF-IDF 稀疏矩阵，可调整词或字符切分、短语长度及文档频率阈值。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-sklearn-eval",
+      "company": "scikit-learn 项目",
+      "name": "scikit-learn 概率评估",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "以 PR 曲线、概率校准、Brier 分数等方法检查小概率事件预测。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-statsmodels",
+      "company": "statsmodels 项目",
+      "name": "statsmodels 实验统计",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "统计建模库，包括比例检验、功效分析、线性模型和时间序列。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://www.statsmodels.org/stable/"
         }
       ]
     },
@@ -467,6 +1615,20 @@
         {
           "title": "PagedAttention 原论文",
           "url": "https://arxiv.org/abs/2309.06180"
+        }
+      ]
+    },
+    {
+      "id": "applied-project-recbole",
+      "company": "中国人民大学",
+      "name": "RecBole 推荐算法库",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "RUCAIBox 的推荐系统研究工具，统一数据划分、候选选取、模型训练与标准指标。",
+      "refs": [
+        {
+          "title": "官方项目页",
+          "url": "https://github.com/RUCAIBox/RecBole"
         }
       ]
     },
@@ -585,6 +1747,20 @@
       ]
     },
     {
+      "id": "scale-jd-service-intent",
+      "company": "京东",
+      "name": "京东智能客服意图预测",
+      "direction": "agents",
+      "kind": "project",
+      "summary": "在客服入口利用上下文预测咨询意图并降低用户操作成本。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://jdcorporateblog.com/jds-smart-customer-service-can-predict-consumers-intentions/"
+        }
+      ]
+    },
+    {
       "id": "huawei-noah-lab",
       "company": "华为",
       "name": "诺亚方舟实验室",
@@ -663,6 +1839,48 @@
         {
           "title": "Ascend Extension 官方仓库",
           "url": "https://github.com/Ascend/pytorch"
+        }
+      ]
+    },
+    {
+      "id": "scale-huawei-autofis",
+      "company": "华为",
+      "name": "AutoFIS 特征交互选择",
+      "direction": "recsys",
+      "kind": "project",
+      "summary": "在应用市场推荐里自动筛选交叉特征，处理计算开销和噪声。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2003.11235"
+        }
+      ]
+    },
+    {
+      "id": "scale-huawei-cloudmatrix-infer",
+      "company": "华为",
+      "name": "CloudMatrix-Infer 大模型推理",
+      "direction": "infra",
+      "kind": "project",
+      "summary": "面向 Ascend 集群的 Prefill、Decode、缓存和大规模专家并行。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2506.12708"
+        }
+      ]
+    },
+    {
+      "id": "scale-huawei-epd-serve",
+      "company": "华为",
+      "name": "EPD-Serve 多模态推理",
+      "direction": "infra",
+      "kind": "project",
+      "summary": "把视觉等模态编码、Prefill 和 Decode 解耦并分别调度。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2601.11590"
         }
       ]
     },
@@ -901,6 +2119,20 @@
         {
           "title": "Seed-Prover 技术报告",
           "url": "https://arxiv.org/abs/2507.23726"
+        }
+      ]
+    },
+    {
+      "id": "scale-bytedance-ab",
+      "company": "字节跳动",
+      "name": "抖音集团在线实验平台",
+      "direction": "growth",
+      "kind": "project",
+      "summary": "支持产品实验、埋点和在线指标分析的实验基础设施。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://developer.volcengine.com/articles/7430708452902567945"
         }
       ]
     },
@@ -1857,6 +3089,104 @@
       ]
     },
     {
+      "id": "scale-mei-online-coupons",
+      "company": "美团",
+      "name": "美团单车在线发券",
+      "direction": "growth",
+      "kind": "project",
+      "summary": "联合转化预测、券面额优化和预算反馈控制。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2406.05987"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-mt-lift",
+      "company": "美团",
+      "name": "MT-LIFT 增量营销数据",
+      "direction": "growth",
+      "kind": "project",
+      "summary": "研究者公开的美团生产增长数据，用于 Uplift 评测。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://mtdjdsp.github.io/MT-LIFT/"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-eta",
+      "company": "美团",
+      "name": "美团外卖预估送达时间",
+      "direction": "ml",
+      "kind": "project",
+      "summary": "以配送各阶段耗时和实时状态形成预计送达时间。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://www.meituan.com/news/NN250825131002446"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-keeta-rsi",
+      "company": "美团",
+      "name": "Keeta 客服模型 RSI",
+      "direction": "agents",
+      "kind": "project",
+      "summary": "使用实际服务会话定位错误并构造受验证的改进反馈。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-wowservice",
+      "company": "美团",
+      "name": "LongCat Interaction WOWService",
+      "direction": "agents",
+      "kind": "project",
+      "summary": "面向多种客服场景的交互模型、持续训练与多智能体协作。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2025/11/21/LongCat-Interaction-WOWService.html"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-search-3",
+      "company": "美团",
+      "name": "美团搜索 3.0",
+      "direction": "search",
+      "kind": "project",
+      "summary": "将大语言模型语义表征融入搜索排序。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2026/08/20/01-meituan-Query-3.0.html"
+        }
+      ]
+    },
+    {
+      "id": "scale-mei-zeus",
+      "company": "美团",
+      "name": "风控规则引擎 Zeus",
+      "direction": "risk",
+      "kind": "project",
+      "summary": "用规则运行管线和性能治理支持风控策略迭代。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2020/05/14/Meituan-Security-Zeus.html"
+        }
+      ]
+    },
+    {
       "id": "tencent-ai-lab",
       "company": "腾讯",
       "name": "腾讯 AI Lab",
@@ -2025,6 +3355,20 @@
       ]
     },
     {
+      "id": "scale-tencent-wechat-related",
+      "company": "腾讯",
+      "name": "微信看一看实时相关推荐",
+      "direction": "recsys",
+      "kind": "project",
+      "summary": "从当前文章和实时行为出发召回相关文章。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://developer.cloud.tencent.com/article/1810879"
+        }
+      ]
+    },
+    {
       "id": "commerce-ant-inclusion",
       "company": "蚂蚁集团",
       "name": "inclusionAI 开放模型与智能体团队",
@@ -2157,6 +3501,34 @@
         {
           "title": "KAG 官方仓库",
           "url": "https://github.com/OpenSPG/KAG"
+        }
+      ]
+    },
+    {
+      "id": "scale-ant-antprophet",
+      "company": "蚂蚁集团",
+      "name": "支付宝 AntProphet 客服意图预测",
+      "direction": "agents",
+      "kind": "project",
+      "summary": "从访问轨迹和上下文预判客户常见意图，接入支付宝客服。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://www.ijcai.org/proceedings/2019/935"
+        }
+      ]
+    },
+    {
+      "id": "scale-ant-graphfas",
+      "company": "蚂蚁集团",
+      "name": "GraphFAS 交易图特征工程",
+      "direction": "risk",
+      "kind": "project",
+      "summary": "从工业交易网络自动生成并筛选图特征的分布式系统。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2609.08970"
         }
       ]
     },
@@ -2309,6 +3681,90 @@
         {
           "title": "GraphScope 官方文档",
           "url": "https://graphscope.io/"
+        }
+      ]
+    },
+    {
+      "id": "scale-taobao-moppr",
+      "company": "阿里巴巴",
+      "name": "淘宝搜索 MOPPR",
+      "direction": "search",
+      "kind": "project",
+      "summary": "多目标个性化商品向量召回，联合平衡相关性、曝光、点击和转化。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2210.04170"
+        }
+      ]
+    },
+    {
+      "id": "scale-taobao-pailitao",
+      "company": "阿里巴巴",
+      "name": "拍立淘多模态生成式搜索",
+      "direction": "search",
+      "kind": "project",
+      "summary": "将多种查询形态和检索意图放进同一生成式图文搜索系统。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2610.36958"
+        }
+      ]
+    },
+    {
+      "id": "scale-alibaba-cold",
+      "company": "阿里巴巴",
+      "name": "展示广告 COLD 粗排",
+      "direction": "ads",
+      "kind": "project",
+      "summary": "面向候选集到精排之间的模型效率、实时学习与实验基础设施。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2007.16122"
+        }
+      ]
+    },
+    {
+      "id": "scale-alibaba-visual-ctr",
+      "company": "阿里巴巴",
+      "name": "图搜广告视觉编码去偏",
+      "direction": "ads",
+      "kind": "project",
+      "summary": "从图像内容和反馈标签两个方向改善图搜广告 CTR。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2205.04168"
+        }
+      ]
+    },
+    {
+      "id": "scale-alibaba-alime",
+      "company": "阿里巴巴",
+      "name": "AliMe 电商客服",
+      "direction": "agents",
+      "kind": "project",
+      "summary": "用领域意图识别、对话和在线知识支持电商客户。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/1801.05032"
+        }
+      ]
+    },
+    {
+      "id": "scale-alibaba-canniuplift",
+      "company": "阿里巴巴",
+      "name": "淘宝天猫 CanniUplift",
+      "direction": "growth",
+      "kind": "project",
+      "summary": "在多商家、多种补贴共存时建模平台级增量。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2607.05242"
         }
       ]
     }
@@ -2767,6 +4223,1524 @@
           "url": "https://docs.vllm.ai/en/latest/benchmarking/cli/"
         }
       ]
+    },
+    {
+      "id": "cn-case-rocketqa-train",
+      "team": "commerce-baidu-rocketqa",
+      "title": "密集检索如何减少训练时假负例",
+      "summary": "双塔召回把文档和查询分开编码，训练信号中的假负例会直接损害首段召回。",
+      "design": "RocketQA 扩大跨批负样本池，用交叉编码器过滤疑似正例，并以额外训练数据补充检索监督。",
+      "measurement": "原论文评估 MS MARCO 和 Natural Questions 的召回及首个相关结果排名。联调时可按负样本来源统计误伤率。",
+      "constraint": "强教师提高数据准备成本。近邻文档里有大量同义或可替代答案，不能把难度与错误标签混为一谈。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2010.08191"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-baidu-click-bias",
+      "team": "commerce-baidu-ultr",
+      "title": "用真实点击日志研究搜索排序的曝光偏差",
+      "summary": "百度 ULTR 提供真实工业搜索日志，用于比较从有偏用户反馈中学习排序的算法。",
+      "design": "保留原始展示顺序、点击反馈和独立人工标注的评测部分。学习排序时可建模曝光倾向，回查高位点击对目标的影响。",
+      "measurement": "原论文比较若干无偏排序方案。复测可用人工相关性标注算 NDCG，按展示位置拆分点击与人工标签的差异。",
+      "constraint": "日志只记录已展示结果。估计倾向概率需要额外假设，新策略还要验证分布转移。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2207.03051"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-esmm-joint",
+      "team": "commerce-ali-esmm",
+      "title": "让低频转化学习覆盖整个曝光空间",
+      "summary": "购物广告的转化标签只在点击后观察到，曝光集与点击集在兴趣和排序位置上有分布差异。",
+      "design": "ESMM 共享表征，同时拟合点击概率和点击后转化的联合概率，后者由点击概率与条件转化概率相乘得到。",
+      "measurement": "论文用工业数据比较 CTR 与条件 CVR 效果。可核对条件 CVR、联合事件和预测校准三张切片。",
+      "constraint": "曝光之外的反事实仍不可直接观测。延迟成交和跨场景漏记会影响条件概率的解释。",
+      "refs": [
+        {
+          "title": "ESMM 论文",
+          "url": "https://arxiv.org/abs/1804.07931"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-mind-multi-interest",
+      "team": "commerce-ali-mind",
+      "title": "用多个向量呈现一个人的不同购物兴趣",
+      "summary": "单一用户向量容易把搜家电、买童装等独立兴趣混在一起，召回的候选覆盖不足。",
+      "design": "MIND 从用户行为序列动态路由出若干兴趣向量。训练用商品目标选相关兴趣，在线分别进行向量检索后合并候选。",
+      "measurement": "论文以淘宝数据和线上实验比较点击表现。新增兴趣向量时可额外看候选重复率和每个兴趣的覆盖。",
+      "constraint": "向量数量会线性扩大查询和合并成本，需要给冷用户留出热榜、类目或其他轻量路由。",
+      "refs": [
+        {
+          "title": "MIND 论文",
+          "url": "https://arxiv.org/abs/1904.08030"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-bst-attention",
+      "team": "commerce-ali-bst",
+      "title": "商品排序怎么用注意力读用户行为序列",
+      "summary": "淘宝推荐把近期行为当成精排输入，需要找出与候选商品最相关的交互。",
+      "design": "BST 将历史和候选商品嵌入组成序列，引入位置或时间特征，再接 Transformer 和点击预测网络。",
+      "measurement": "原论文比较离线指标与线上点击。复测可固定候选集比较序列长度、候选参与注意力与传统池化。",
+      "constraint": "排序阶段每个候选都要参与计算。序列越长、候选越多，实时延迟和显存占用越明显。",
+      "refs": [
+        {
+          "title": "BST 论文",
+          "url": "https://arxiv.org/abs/1905.06874"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-xiyan-candidates",
+      "team": "commerce-ali-xiyan",
+      "title": "企业语义表多时如何提高 SQL 生成覆盖",
+      "summary": "企业数据里同义字段多，业务问法和真实表结构之间经常隔着一层。",
+      "design": "XiYan-SQL 构建多生成器候选集合，结合表结构表征、执行反馈与候选选择得到最终 SQL。",
+      "measurement": "项目在多套 Text-to-SQL 数据集报告执行准确率。实际部署可按多表连接、聚合和歧义口径分别评测。",
+      "constraint": "执行成功不等于指标定义正确。将候选限定在只读评测环境并为高风险歧义保留人工复核。",
+      "refs": [
+        {
+          "title": "开源实现",
+          "url": "https://github.com/XGenerationLab/XiYan-SQL"
+        },
+        {
+          "title": "XiYan-SQL 论文",
+          "url": "https://arxiv.org/abs/2411.08599"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-taobao-generative-search",
+      "team": "commerce-ali-tsgr",
+      "title": "电商生成式召回如何返回合法商品候选",
+      "summary": "生成式商品检索把召回目标改写为生成语义 ID，需要同时处理语义相关性和商品价值。",
+      "design": "TSGR 把业务价值信息融入语义 ID 构建与排序，并利用商品侧结构化信息区分同一语义下不同价值的候选。",
+      "measurement": "建议在同一商品候选目录下比较关键词、向量与生成式召回的 Recall@K、无效标识率及尾延迟，并保留独立的相关性守护指标。",
+      "constraint": "每天有新增和下架商品，离线词表与线上状态需要一致。用商业价值调整检索时还要保留低价、长尾和新商品的覆盖。",
+      "refs": [
+        {
+          "title": "TSGR 论文",
+          "url": "https://arxiv.org/abs/2607.18796"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-jd-product-copy",
+      "team": "commerce-jd-copy",
+      "title": "批量生成商品文案如何控制事实漂移",
+      "summary": "京东商品文案系统用商品信息辅助生成销售描述，电商上线场景需要同时考虑效率、覆盖率和文案事实性。",
+      "design": "将结构化产品特征和历史描述做成训练信号。产品实际部署时可在生成后增加约束校验与人工抽检。",
+      "measurement": "论文报告实用系统与评估。建议做盲审并分开记录可采纳率、属性错误率和每品类人工编辑时间。",
+      "constraint": "素材结构化程度因类目而异，模特展示、品牌词和效果承诺需要不同审核口径。",
+      "refs": [
+        {
+          "title": "AI Magazine 论文与京东团队作者简介",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-jd-query-dataset",
+      "team": "commerce-jd-query",
+      "title": "商品搜索怎样切出个性化评测集",
+      "summary": "只看关键词匹配会把同一查询下不同用户的偏好压成同一种排序。JDsearch 记录工业商品搜索中的查询和用户交互。",
+      "design": "构造按用户、查询、商品行为连起来的检索样本，并在模型训练与评测里保留时间顺序。",
+      "measurement": "论文提供真实商品搜索数据与个性化基线。建议用同候选集对比不使用用户历史的轻量基线，监测 Recall@K 和 NDCG。",
+      "constraint": "公开数据改变了线上日志覆盖。注意去重同一用户相近时间的查询，避免用户行为在训练与测试间泄漏。",
+      "refs": [
+        {
+          "title": "JDsearch 论文",
+          "url": "https://arxiv.org/abs/2305.14810"
+        },
+        {
+          "title": "作者维护的数据说明和发布页",
+          "url": "https://github.com/rucliujn/JDsearch"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-jd-continuous-speech",
+      "team": "commerce-jd-voice",
+      "title": "连续语音合成如何同时建模语义和声学",
+      "summary": "JoyAI-Voice 2.0 使用连续表示做自回归语音生成，目标是保留高层内容和声音质量。",
+      "design": "双编码器把语音片段分成语义和声学表示，再融合输入自回归 Transformer。连续潜变量保留声学细节，并避免引入离散语音词表。",
+      "measurement": "技术报告比较语音生成质量。建议另按句长、语言、说话人及背景条件记录内容准确率、自然度和实时率。",
+      "constraint": "离线音质会受参考音频和采样设置影响。集成语音助手时，实时流式和用户打断还要另测。",
+      "refs": [
+        {
+          "title": "JoyAI-Voice 2.0 技术报告",
+          "url": "https://arxiv.org/abs/2610.08834"
+        },
+        {
+          "title": "京东探索研究院",
+          "url": "https://research.joyai.com/"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-coarse-search",
+      "team": "commerce-mei-coarse",
+      "title": "美团搜索粗排如何在候选数和延迟间取舍",
+      "summary": "搜索粗排站在召回和精排之间，控制下游计算量，同时要避免提前丢掉潜在高质量候选。",
+      "design": "美团公开实践从粗排模型、特征和排序优化入手。研发时可以把对精排结果的保留能力与端到端优化目标一起看。",
+      "measurement": "工程文章给出实践方式。建议固定精排长度，按查全率、候选多样性、端到端 p95 和人工相关性评估。",
+      "constraint": "只蒸馏精排可能放大原排序缺陷。热门与长尾查询的候选规模不同，阈值需要分桶。",
+      "refs": [
+        {
+          "title": "美团搜索粗排官方技术文",
+          "url": "https://tech.meituan.com/2022/08/11/Coarse-Ranking-Exploration-Practice.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-search-recommendation-transfer",
+      "team": "commerce-mei-uditsr",
+      "title": "搜索和推荐共用交互数据时怎样降低场景干扰",
+      "summary": "用户在明确查询和被动浏览下体现不同意图，完全独立的模型会损失互补信息。",
+      "design": "美团 KDD 文章介绍 UDITSR，通过搜索与推荐两个场景间的联合建模，挖掘交互数据的可迁移信号。",
+      "measurement": "原文覆盖两类任务。建议额外分开记录各域指标，再加仅使用单域数据和联合训练的对照。",
+      "constraint": "两域标签与反馈回路不同。统一特征体系时要避免使用在线服务时尚未知的跨域行为。",
+      "refs": [
+        {
+          "title": "美团 KDD 2024 技术解读",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html"
+        },
+        {
+          "title": "UDITSR 论文",
+          "url": "https://arxiv.org/abs/2407.00912"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-foundation-recommendation",
+      "team": "commerce-mei-mtfm",
+      "title": "外卖推荐怎样共享基础表征给多个场景",
+      "summary": "多场景推荐需要利用订单、曝光等共用信号，也要保留首页、频道等场景的不同目标。",
+      "design": "美团公开 MTFM 推荐基座。工程接入时可把基础表征、具体任务头与线上模型部署拆成三层核验。",
+      "measurement": "建议按场景与人群分别记录离线排序、线上订单及高峰延迟，并保留各场景独立模型作对照。",
+      "constraint": "联合训练可能让主流量压过低流量场景。迁移后的校准与版本回滚需要场景级约束。",
+      "refs": [
+        {
+          "title": "美团 MTFM 落地实践",
+          "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
+        },
+        {
+          "title": "MTFM 论文",
+          "url": "https://arxiv.org/abs/2602.11235"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-longcat-research",
+      "team": "commerce-mei-deepresearch",
+      "title": "深度搜索智能体怎样拆分检索与写报告的预算",
+      "summary": "LongCat-DeepResearch 面向需要多步搜索与证据归纳的问题，工具执行、上下文与答案组织共同决定效果。",
+      "design": "项目提供对搜索和推理链路的公开实现或模型说明。将检索调用记录、证据段落和最终回答联存，再按任务配置预算。",
+      "measurement": "建议比较命中证据条数、引用有效率、回答正确率，以及成功任务平均搜索次数。",
+      "constraint": "实时网页会变化，站点可访问性不同。复测时冻结网页快照或者记录请求日期。",
+      "refs": [
+        {
+          "title": "LongCat-DeepResearch 项目站",
+          "url": "https://meituan-longcat.github.io/LongCat-DeepResearch/"
+        },
+        {
+          "title": "LongCat-DeepResearch 技术报告",
+          "url": "https://arxiv.org/abs/2609.36071"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-note-semantic-id",
+      "team": "rednote-notellm",
+      "title": "用大模型文本表示召回小红书相似笔记",
+      "summary": "相似笔记召回需要文本语义向量能够识别内容主题与使用场景，普通词面匹配容易漏掉同类笔记。",
+      "design": "NoteLLM 研究用对比学习适配笔记向量，通过笔记文本和关联笔记训练表示，结合辅助任务增强内容表征。",
+      "measurement": "原论文在笔记召回数据和线上场景测试。对照时可加关键词检索、常规模型 embedding 和去除辅助任务三档。",
+      "constraint": "口语、图片内文字和笔记图文不一致都会影响表征。大模型表征编码成本需要和离线批量更新共同估算。",
+      "refs": [
+        {
+          "title": "ACM Web Conference NoteLLM 论文",
+          "url": "https://doi.org/10.1145/3589335.3648314"
+        },
+        {
+          "title": "NoteLLM 作者与技术原文",
+          "url": "https://arxiv.org/html/2403.01744"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-qilin-multimodal-search",
+      "team": "rednote-qilin",
+      "title": "怎样评测图文笔记的多模态检索",
+      "summary": "小红书搜索有图文内容和不同查询意图，单纯文本相关性标签难复现真实候选结构。",
+      "design": "Qilin 提供从小红书场景收集的多模态检索资料，保留查询与笔记图像、文本之间的检索配对与评测设置。",
+      "measurement": "原论文提供检索基线。建议分查询类型比较文本单塔、视觉特征和图文融合的 Recall@K、MRR。",
+      "constraint": "数据里的交互正例受平台展示影响。图像质量、OCR 质量和正负例构成需要按样本分布说明。",
+      "refs": [
+        {
+          "title": "Qilin 原论文及作者单位",
+          "url": "https://arxiv.org/html/2503.00501"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-rednote-query-tasks",
+      "team": "rednote-qp-onemodel",
+      "title": "内容社区如何把多项查询理解任务放进一套模型",
+      "summary": "一个查询在搜索入口通常要触发类目、意图、实体等多项预测。单独维护每个小模型会增加迭代与部署工作量。",
+      "design": "QP-OneModel 公开资料讨论小红书查询理解的统一训练实践。部署评估应分开看核心任务与长尾任务的共享效果。",
+      "measurement": "建议对比独立模型与共享模型的任务准确率、增量训练耗时、搜索端到端延迟及稳定性。",
+      "constraint": "共用底座的版本变化可能同时影响所有下游。上线需要任务维度的变更回归与回滚设计。",
+      "refs": [
+        {
+          "title": "QP-OneModel 原论文",
+          "url": "https://arxiv.org/abs/2602.09901"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-onerec-session",
+      "team": "kuaishou-onerec",
+      "title": "短视频推荐为什么用生成式模型合并多个阶段",
+      "summary": "多阶段推荐链路计算和维护成本高。OneRec 探索以生成式目标统一召回与排序。",
+      "design": "离线将视频映射到可学习的语义标识，编码用户历史，再生成个性化视频标识序列并用偏好信号优化。",
+      "measurement": "论文给出作者的工业实验。建议同时看推荐分发的用户时长、候选覆盖、生成失败和实际算力消耗。",
+      "constraint": "视频语义标识目录需要支持高频物料变更。生成解码策略会影响去重和多样性。",
+      "refs": [
+        {
+          "title": "快手 OneRec 技术报告",
+          "url": "https://arxiv.org/abs/2506.13695"
+        },
+        {
+          "title": "OpenOneRec 官方开源项目",
+          "url": "https://github.com/Kuaishou-OneRec/OpenOneRec"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-kuaisar-cross-behavior",
+      "team": "kuaishou-kuaisar",
+      "title": "搜索和推荐数据怎样串起会话行为",
+      "summary": "搜索与推荐同在一个视频应用中，显式查询和隐式浏览相互补充，公开数据往往只保留其中一段。",
+      "design": "KuaiSAR 公开搜索和推荐的真实交互记录，可按用户、会话和行为时间构造多场景任务。",
+      "measurement": "建议建立单域基线，比较跨域特征对新用户、搜索多的用户和推荐多的用户的不同影响。",
+      "constraint": "按时间切分时避免测试之后产生的数据进入训练特征。公开版未必涵盖生产日志真实的请求组成。",
+      "refs": [
+        {
+          "title": "KuaiSAR 作者项目主页",
+          "url": "https://kuaisar.github.io/"
+        },
+        {
+          "title": "KuaiSAR 论文",
+          "url": "https://arxiv.org/abs/2306.07705"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-recflow-phase-data",
+      "team": "kuaishou-recflow",
+      "title": "用推荐全链路候选观察召回与曝光差异",
+      "summary": "只拿曝光数据做离线训练，会漏掉被召回和排序阶段淘汰的候选。",
+      "design": "RecFlow 研究发布推荐链路数据，帮助按多个候选阶段拆解曝光偏差，检验辅助样本的作用。",
+      "measurement": "论文提供基线结果。建议记录每阶段保留率，并在共同曝光集评估排序，在不同来源集看候选覆盖。",
+      "constraint": "不同阶段数据有各自产生规则。对未曝光候选不能直接当作用户不喜欢的强负例。",
+      "refs": [
+        {
+          "title": "RecFlow 原论文",
+          "url": "https://arxiv.org/abs/2410.20868"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-oneloc-location",
+      "team": "kuaishou-oneloc",
+      "title": "本地生活推荐如何接入位置和兴趣",
+      "summary": "短视频和消费服务的地理范围不同。距离、城市供给和实时可售状态都会改变本地内容有效性。",
+      "design": "OneLoc 公开论文给出本地生活建模方法。复盘时可将地理候选约束、用户历史表示和后续排序目标分开。",
+      "measurement": "建议按城市和地理半径比较地点召回、多样性、有效消费行为与城市供给覆盖。",
+      "constraint": "GPS 可能不精确，浏览与购买发生在不同地理范围。小城市样本不能简单用大城市权重做全量推断。",
+      "refs": [
+        {
+          "title": "OneLoc 原论文",
+          "url": "https://arxiv.org/abs/2508.14646"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-monolith-real-time",
+      "team": "bytedance-monolith",
+      "title": "推荐的实时反馈怎样更新大规模稀疏特征",
+      "summary": "线上热门视频变化快，离线批量部署来不及学习新交互。Monolith 支持实时更新推荐模型的嵌入。",
+      "design": "在工业推荐场景使用可清退、可扩张的无哈希冲突嵌入表，并打通训练和服务的及时同步。",
+      "measurement": "论文报告系统设计与在线实验。建议测事件进入日志到新权重可读的时延、表增长与模型可回退性。",
+      "constraint": "训练完整性受乱序、迟到事件和特征热键影响。实时同步越频繁，带宽和故障排查成本越高。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2209.07663"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-rankmixer-hardware",
+      "team": "bytedance-rankmixer",
+      "title": "工业精排扩大容量后怎样保住算力效率",
+      "summary": "推荐精排的输入含许多结构化特征，需要让大模型式扩展在业务吞吐约束下可用。",
+      "design": "RankMixer 将异构特征组织成 token，用适合硬件执行的交互与混合操作提高计算利用率。",
+      "measurement": "原文报告 10 亿稠密参数版本的线上全量结果。作者报告保持服务成本时，总应用使用时长提升 1.08%。复测可分开看候选吞吐与尾延迟。",
+      "constraint": "参数量增长不一定代表有效吞吐降低同等幅度。要固定硬件、批大小和实际特征宽度。",
+      "refs": [
+        {
+          "title": "RankMixer 原论文",
+          "url": "https://arxiv.org/abs/2507.15551"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-lemur-multimodal-retrieval",
+      "team": "bytedance-lemur",
+      "title": "如何把视频内容表征接入推荐链路",
+      "summary": "用户交互稀疏时，短视频内容语义能辅助冷启动，但多模态表征训练和在线召回需要协调。",
+      "design": "LEMUR 的公开作者稿讨论短视频推荐如何接入多模态建模。工程上可将编码、向量索引和后续排序作为独立阶段测量。",
+      "measurement": "建议设热门和新物料切片，比较行为特征、内容特征及二者融合的召回效果、冷启动覆盖和成本。",
+      "constraint": "多模态模型可能学到素材模板与流量之间的偶然相关。内容适配评测要按时间并控制视频重复。",
+      "refs": [
+        {
+          "title": "LEMUR 原论文",
+          "url": "https://arxiv.org/abs/2511.10962"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-seed-asr-context",
+      "team": "bytedance-seed-asr",
+      "title": "有产品名和方言时怎样评测语音识别",
+      "summary": "客服和内容产品语音输入常含品牌名、地点、外语词和口音，均匀平均的 WER 容易掩盖关键字错误。",
+      "design": "Seed-ASR 公开技术报告展示多语言语音识别与上下文利用。接入产品时可分别对词表先验、背景噪声与语言切换建立评测集。",
+      "measurement": "原文报告识别指标。建议增加品牌实体命中率、相似字混淆率与流式响应时间。",
+      "constraint": "词表提示过强会引入无中生有的专有名词。线上还需要对录音权限和数据保留做管理。",
+      "refs": [
+        {
+          "title": "Seed-ASR 官方项目",
+          "url": "https://bytedancespeech.github.io/seedasr_tech_report/"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-taobao-moppr-multiobjective",
+      "team": "scale-taobao-moppr",
+      "title": "商品召回如何把相关性和成交信号一起训练",
+      "summary": "候选阶段仅优化点击，容易放进曝光偏好强但与查询匹配弱的商品。MOPPR 将相关性和后链路行为都变成召回监督。",
+      "design": "多目标训练覆盖相关性、曝光、点击与购买，并用多个相关目标构造正样本，从而改善向量召回。",
+      "measurement": "作者 28 天 A/B 相对 MGDSPR 报告交易量提升 0.96%、GMV 提升 1.29%。可另查高相关和偏个性化查询切片。",
+      "constraint": "各目标取样窗口不同。GMV 受价格和促销影响，留出相关性守护指标能避免用成交替代搜索质量。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2210.04170"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-pailitao-multimodal-generative",
+      "team": "scale-taobao-pailitao",
+      "title": "拍照购如何兼容裁图、文本和混合查询",
+      "summary": "拍立淘搜索请求可能来自裁剪后的商品图、文本或两者组合，用户也可能想找同款或相似商品。",
+      "design": "PailitaoMMSearch2.0 用统一的生成式召回模型支持不同输入和目标。在偏好优化中让采样和 Beam 解码使用的训练轨迹贴近多候选在线服务。",
+      "measurement": "作者报告线上 A/B 的商品详情页浏览、交易及 GMV。建议额外按输入模态和目标意图分桶，并同时监控首屏延迟。",
+      "constraint": "多模态召回需要对高峰请求限制图片大小和推理预算。背后的商品目录、素材质量和可售状态也会改变结果。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2610.36958"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-cold-preranking",
+      "team": "scale-alibaba-cold",
+      "title": "展示广告粗排怎样做实时训练与服务",
+      "summary": "粗排要在更大候选集上决策，模型既要保留商业目标也要服从时延和算力边界。",
+      "design": "COLD 从供粗排使用的特征组与特征交互入手，使用可在线训练和更新的服务，支持随数据变化快速迭代。",
+      "measurement": "论文比较系统上线方案和广告表现。建议固定候选集，评估精排优质候选保留率、每查询计算量及端到端收益。",
+      "constraint": "更高候选查全率可能拖慢端到端链路。在线学习还要应对反馈延迟、重复消费和错误特征回滚。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2007.16122"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-visual-ad-position-debias",
+      "team": "scale-alibaba-visual-ctr",
+      "title": "图搜广告如何减少素材编码的曝光偏差",
+      "summary": "图搜广告依赖素材视觉特征，泛用编码器看不出细部，历史展示产生的反馈也会偏向已有排序策略。",
+      "design": "作者结合 CTR 视觉编码和去偏学习，用广告任务监督训练表征，再按工业服务约束部署特征。",
+      "measurement": "原文用真实广告日志检验视觉编码。建议分位置、广告新旧与素材质量看校准、AUC 与冷启动 CTR。",
+      "constraint": "位置、高质量素材和广告出价互相关联，校正曝光后还需检查其他可能混淆因素。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2205.04168"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-alime-service-intent",
+      "team": "scale-alibaba-alime",
+      "title": "电商自助服务怎样把咨询和动作路由到一起",
+      "summary": "AliMe 助手处理购物流程中的信息查询、产品建议和操作意图，线上流量需要自动分配到合适的模块。",
+      "design": "项目将领域识别、意图分类、检索问答和对话组合，按不同需求调到知识问答或具体服务。",
+      "measurement": "论文介绍实际业务部署。建议同时监控意图准确率、自动解决率、重复咨询率及转人工等待时长。",
+      "constraint": "用户的一句话可涉及多个订单、商品和诉求，权限和账户上下文需单独确认。规则与知识变更需要回归。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/1801.05032"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-ant-prophet-service-journey",
+      "team": "scale-ant-antprophet",
+      "title": "支付宝客服怎样根据入口轨迹猜测下一问",
+      "summary": "用户进入服务之前已经做过操作和页面跳转。利用这段上下文可以把可能的问题放到问答入口前面。",
+      "design": "AntProphet 建模历史行为和当前上下文，用意图预测支持提前生成服务入口。将可用行为特征与结果反馈一起写入训练样本。",
+      "measurement": "原文介绍支付宝线上部署。建议分新用户、近期操作和多意图会话观察 Top-K 命中、误触和实际解决率。",
+      "constraint": "支付相关页面含敏感信息，应限制上下文和日志范围。预测结果用于降低操作成本，保留用户显式选择。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://www.ijcai.org/proceedings/2019/935"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-coupon-budget",
+      "team": "scale-mei-online-coupons",
+      "title": "单车会员券怎样在预算约束下实时分配",
+      "summary": "按天离线发券需要预估全天进站用户，在人流或转化意愿变化时容易出现预算执行偏差。",
+      "design": "系统先预测用户对不同券面额的转化，再按拉格朗日对偶变量为到达用户选券，用 PID 控制根据消耗进度修正预算压力。",
+      "measurement": "作者报告截至 2024 年 5 月覆盖超过 1 亿用户和 110 多座城市，估算增加约 800 万元年利润。复盘可看每日预算偏差和分城市增量。",
+      "constraint": "结果对应美团单车月卡和论文描述时间段。跨产品、跨季节时需重测转化分布和活动预算。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2406.05987"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-mt-lift-uplift-benchmark",
+      "team": "scale-mei-mt-lift",
+      "title": "效果营销为什么要以增量而非转化概率评估",
+      "summary": "高购买概率用户可能无需补贴。MT-LIFT 给了可观察干预和结果的美团增长数据，用来比较不同增量估计模型。",
+      "design": "以分配干预和未干预人群为参照学习响应差异，分别构建 T-Learner 等基线。模型分数用于决定哪些用户值得触达。",
+      "measurement": "项目给出数据及基线。建议记录 AUUC、Qini 和不同预算 Top-K 的净增量，保留不打券、随机打券对照。",
+      "constraint": "离线 Uplift 不代表新活动一定有效。策略会随着券供给、人群构成和触达规则改变，大促还会发生干扰。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://mtdjdsp.github.io/MT-LIFT/"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-delivery-eta",
+      "team": "scale-mei-eta",
+      "title": "为什么外卖 ETA 不能只预测骑手行驶时间",
+      "summary": "送达时间同时受店家出餐、取餐、骑手手上其他单和道路状况影响。平台公开了 ETA 相关输入和展示规则。",
+      "design": "把起点到终点拆为出餐、取餐和交付等阶段，依据实时状态更新预估，并处理多单配送和特殊场景。",
+      "measurement": "建议按距离、天气、取餐等待和配送时段看中位绝对误差、晚送率、过早承诺及用户展示区间覆盖。",
+      "constraint": "高峰和极端天气同时影响多个阶段，历史日志会受派单策略影响。单点误差不能替代骑手安全和用户承诺评估。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://www.meituan.com/news/NN250825131002446"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-bytedance-metrics-latency",
+      "team": "scale-bytedance-ab",
+      "title": "大规模在线实验平台怎样把计算口径和实验结论连起来",
+      "summary": "在线实验越多，重复扫日志和不一致的指标口径越容易拖慢产品迭代。",
+      "design": "抖音集团分享实验平台扩展到多个业务环节。搭建同类组件时应先定义实验单元、曝光、事件拼接和指标版本，再优化批量计算。",
+      "measurement": "建议用既有结果校验重算误差、查询延迟和增量数据延迟，另外以 A/A 观察错误报警率。",
+      "constraint": "服务端分流、端上曝光和订单回传不在同一时间，常见风险有样本比例异常、跨实验干扰和迟到事件。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://developer.volcengine.com/articles/7430708452902567945"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-wechat-related-content",
+      "team": "scale-tencent-wechat-related",
+      "title": "文章的实时相关推荐怎样用当前阅读内容",
+      "summary": "与只靠长期兴趣的首页推荐不同，文章阅读后的推荐需要理解当前文章与即时意图。",
+      "design": "微信工程文章介绍实时相关推荐。候选可通过内容理解和相关召回得到，再结合阅读反馈排序并定期更新。",
+      "measurement": "建议按主题、发布时间以及低反馈文章分桶，观察相关文章点击、覆盖与首屏加载，并人工查重复与无关素材。",
+      "constraint": "短期行为有噪声，单次误点不应永久改写长期画像。图文质量、重复内容及标题党需要独立监控。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://developer.cloud.tencent.com/article/1810879"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-autofis-appstore",
+      "team": "scale-huawei-autofis",
+      "title": "华为应用市场如何让模型自动筛选特征交叉",
+      "summary": "所有离散特征两两交互会扩大模型和计算成本，低价值交互也会引入噪声。",
+      "design": "AutoFIS 先学习各交叉项的门控并进行稀疏选择，再用选出的交互重新训练预测网络。",
+      "measurement": "原论文在华为应用市场报告与 DeepFM 的 10 天线上 A/B。建议补看新增交叉数量、训练时长、服务吞吐和分人群校准。",
+      "constraint": "进场特征可能随市场和应用变化而漂移，选中特征需要按版本治理。线上 A/B 对照只代表该业务流量。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2003.11235"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-cloudmatrix-ep320",
+      "team": "scale-huawei-cloudmatrix-infer",
+      "title": "大规模专家并行如何跨算力节点调度",
+      "summary": "大规模专家模型的路由通信、各阶段算力利用率和缓存共享会同时限制延迟。",
+      "design": "CloudMatrix-Infer 把预填充、生成和缓存独立扩缩，利用统一互连支持更大规模的专家并行，结合量化和微批流水。",
+      "measurement": "论文在 CloudMatrix384 和指定模型上测延迟与吞吐。建议补看热点专家、集群拥塞以及高峰 KV 搬运的分位数。",
+      "constraint": "结果依赖互连拓扑、专用算子和模型配置。拆分阶段需要额外关注失败恢复与节点流量不均。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2506.12708"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-epd-multimodal-stages",
+      "team": "scale-huawei-epd-serve",
+      "title": "多模态请求为什么要把编码、预填充和生成分别部署",
+      "summary": "视觉编码、长文本 Prefill 与逐 Token Decode 的算力形态不同，共享一组实例容易因长图文请求阻塞文本请求。",
+      "design": "EPD-Serve 在昇腾上解耦三个阶段，通过分布式服务通信和请求调度组织不同队列和资源配比。",
+      "measurement": "论文按不同模态配置及负载做对照。复测可比较首 Token P95、每模态吞吐、GPU 或 NPU 利用率和阶段间复制耗时。",
+      "constraint": "模态转换和缓存搬运带来额外队列，低并发时可能不划算。多阶段故障需要隔离和端到端超时处理。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2601.11590"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-didi-reinforcement-dispatch",
+      "team": "didi-dispatch",
+      "title": "派单如何兼顾眼前匹配与未来运力",
+      "summary": "单次最大化正在等待的交易可能让某些区域后续没有车，供需匹配要考虑下一时间段。",
+      "design": "滴滴论文在候选司机与订单匹配的基础上引入强化学习估计未来状态价值，综合当前收益和长时段供需。",
+      "measurement": "作者报告真实市场实验与规模化部署。建议按地区、时段和特殊天气观察应答、接驾、取消与运力公平。",
+      "constraint": "司机和乘客在同一市场内相互影响。使用普通用户级随机拆分可能有明显干扰，需要市场视角的实验设计。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://pubsonline.informs.org/doi/full/10.1287/inte.2020.1047"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-paddle-layout-parsing",
+      "team": "commerce-baidu-ocr",
+      "title": "文档 OCR 怎样同时处理版面、表格和阅读顺序",
+      "summary": "电子发票、报告或扫描表单常混有表格、图片、印章和文本。只保存识别字符会丢掉结构。",
+      "design": "PP-StructureV3 分步做版面区域定位、文本识别、表格或公式解析、阅读顺序恢复，再按页面输出结构化结果。",
+      "measurement": "论文介绍多任务评测。接业务可分别看 OCR 字错率、表格结构相似度、阅读顺序和 CPU/GPU 处理耗时。",
+      "constraint": "复杂表格合并单元格、跨页表头和低分辨率印章属于不同错误类型。下游自动填表应保留可回看原件的定位。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://www.paddleocr.ai/latest/en/version3.x/algorithm/PP-StructureV3/PP-StructureV3.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-ernie-heterogeneous-moe",
+      "team": "commerce-baidu-ernie",
+      "title": "文本和图像共享专家时怎样支撑多模态基础模型",
+      "summary": "ERNIE 4.5 公布文本与视觉语言系列模型，不同模态和任务的专家利用率影响模型效率。",
+      "design": "技术报告介绍异构 MoE 策略和跨模态联合训练，分别观察共享专家和模态相关设计对表示与计算的影响。",
+      "measurement": "报告列出文本、视觉与跨模态基准。二次评测可固定上下文预算、输入分辨率及采样方法，按语言和任务分别比较。",
+      "constraint": "大尺寸权重和动态路由的实际部署成本不能只从激活参数推导。长文和图像并发还要测缓存压力。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://ernie.baidu.com/blog/publication/ERNIE_Technical_Report.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-hunyuan-ocr-vlm",
+      "team": "tencent-hunyuan-ocr",
+      "title": "轻量 OCR 专用视觉模型怎样兼顾任务覆盖",
+      "summary": "OCR 产品常需要从同一张图完成文字提取、版面解析和字段抽取，单用大模型会增加部署成本。",
+      "design": "HunyuanOCR-1.5 提供针对 OCR 任务的轻量视觉语言模型和基准。使用任务指令区分场景文本、页面转写和结构输出。",
+      "measurement": "官方报告可用来定位 OCR 基准与推理速度。建议另测旋转、手写、低清、跨语言与复杂表格的数据切片。",
+      "constraint": "表现受缩放、图像压缩和输出格式影响。发票或身份证件仍要做字段合法性校验与关键值人工复核。",
+      "refs": [
+        {
+          "title": "HunyuanOCR 官方仓库",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanOCR"
+        },
+        {
+          "title": "HunyuanOCR 技术报告",
+          "url": "https://arxiv.org/abs/2511.19575"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-indextts-duration-emotion",
+      "team": "bilibili-indextts",
+      "title": "语音合成如何把内容、音色、时长和情绪拆开",
+      "summary": "配音和视频补录要求同一句话可以换音色和情绪，也需要和现有画面时间对齐。",
+      "design": "IndexTTS2 将参考音色与情绪控制解耦，并提供面向生成时长的模型控制，用在需要配音长度约束的场景。",
+      "measurement": "论文按音色相似度、语义识别和情绪序列评测。建议固定原句对比指定时长前后的偏差与听感。",
+      "constraint": "方言、超短参考音频和背景噪声影响音色。使用受许可的参考音频并为同意、标识和后续撤销留记录。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2506.21619"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-asearcher-tool-trace",
+      "team": "commerce-ant-asearcher",
+      "title": "浏览器型搜索智能体如何用多步工具调用获得证据",
+      "summary": "单次搜索很难完成需要跨多个网页推理的问题。ASearcher 提供可查看的搜索工具与训练方案。",
+      "design": "把搜索、浏览和答案整理纳入可重复的轨迹，按下一步证据需要生成工具请求，记录每步已有事实和缺口。",
+      "measurement": "建议测试一次查询、固定流程与智能体三档，记录事实正确率、引用可追溯率、搜索轮数和请求总成本。",
+      "constraint": "网页存在重复和失效，模型可能走向无关分支。工具调用需要限制深度和超时，真实网页结果按日期留档。",
+      "refs": [
+        {
+          "title": "ASearcher 官方仓库",
+          "url": "https://github.com/inclusionAI/ASearcher"
+        },
+        {
+          "title": "ASearcher 论文",
+          "url": "https://arxiv.org/abs/2508.07976"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-openspg-kag-logic",
+      "team": "commerce-ant-openspg",
+      "title": "结构化业务知识怎样和生成式问答结合",
+      "summary": "金融或企业流程问答要遵守生效时间、分支规则和权限，纯相似度检索难覆盖多跳关系。",
+      "design": "OpenSPG KAG 结合结构化知识表示、候选证据检索及逻辑推理，再用语言模型把结论组织成可读答案。",
+      "measurement": "建议用单跳、时效、多跳与无答案问题各设评测，比较普通向量检索和结构化混合方案的正确率及路径可核验度。",
+      "constraint": "图谱实体命名不统一、业务流程变更、模型错误抽取都会引入误差。索引版本与证据时间需要随答案返回。",
+      "refs": [
+        {
+          "title": "OpenSPG 官方仓库",
+          "url": "https://github.com/OpenSPG/openspg"
+        },
+        {
+          "title": "KAG 官方仓库",
+          "url": "https://github.com/OpenSPG/KAG"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-canniuplift-interference",
+      "team": "scale-alibaba-canniuplift",
+      "title": "补贴把订单从一个商家移到另一个时怎么计算增量",
+      "summary": "某商家的订单提升可能只是抢占同平台其他商家的流量。多个券同时使用也会让单一活动效果估得偏高。",
+      "design": "CanniUplift 在模型里引入跨商家和跨优惠干扰相关的目标，从单用户、单商家的响应扩展到平台增量口径。",
+      "measurement": "作者报告相对生产基线，线上平台增量 GMV 上升 4.08%。离线另报告加权 AUUC 和 Qini，用于拆解增量估计。",
+      "constraint": "指标的分母为论文中生产基线的增量 GMV。商家供给和券策略变化后需要重新验证替代与重复触达。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2607.05242"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-ant-graph-feature-selection",
+      "team": "scale-ant-graphfas",
+      "title": "交易图风控如何在大规模候选特征里自动筛选",
+      "summary": "交易图的邻居统计和路径模式能提供单笔流水里没有的信号。手写组合难以覆盖多跳模式，也难定期评估成本。",
+      "design": "GraphFAS 将图特征的生成和筛选放到分布式系统，自动评估来自不同结构和聚合方式的候选。",
+      "measurement": "论文给出工业交易网络的系统实验。建议以相同时间切分比较模型指标、特征运行成本和在阈值处触发的人工核查量。",
+      "constraint": "图特征要以判定时可见网络计算。历史未来边混入会泄漏结果，衍生统计的更新频率和存储需单独预算。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://arxiv.org/abs/2609.08970"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-keeta-rsi-first-failure",
+      "team": "scale-mei-keeta-rsi",
+      "title": "客服 Agent 怎么只修正会话里最早的错误",
+      "summary": "一次失败可能先出在工具、规则版本或上下文框架，之后的模型答复也可能受错误状态污染。",
+      "design": "Keeta 的流程从生产日志巡检、归因到最小反事实修复，只用当时可见信息替换首次错误决策，再通过在策略自蒸馏训练。",
+      "measurement": "工程原文提供 SFT、DPO 与在策略自蒸馏的对照。建议监测策略遵循、工具正确性、误转人工与证据不足样本。",
+      "constraint": "使用原事件时的 SOP 和权限，不把后来才获得的事实交给学生模型。工具和上游问题应进入对应的修复流程。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-wowservice-multi-agent",
+      "team": "scale-mei-wowservice",
+      "title": "客服多场景的主子智能体如何协作",
+      "summary": "外卖售前、配送和售后遵循不同知识和权限，独立流程会增加长对话的切换成本。",
+      "design": "美团 WOWService 将客服域持续预训练、微调、偏好优化和强化学习组织成流程，再用主智能体与专用子智能体分工。",
+      "measurement": "工程报告记录业务评估。建议按入口、场景切换和异常订单做对照，分别测方案合规、正确转接和尾延迟。",
+      "constraint": "主智能体分类失误会影响后续动作。交接时应带上必要的对话状态、工具结果和入口限制。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2025/11/21/LongCat-Interaction-WOWService.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-meituan-llm-ranker",
+      "team": "scale-mei-search-3",
+      "title": "大模型产生的语义表征怎样送入本地生活搜索排序",
+      "summary": "本地生活查询经常是短词或口语表达，查询实体、店铺特征和空间约束都可能影响相关性。",
+      "design": "工程文章介绍 LLM 语义表征在排序中的应用。复盘时把表示生成与在线排序分开，检查语义信号对已有相关性特征的增量价值。",
+      "measurement": "按照文章业务口径看实验，同时可用多义短词、地域约束和长尾请求三组人工相关性对照，用线上守护指标控制延迟。",
+      "constraint": "高语义分不代表门店可售或距离合适。缓存新鲜度、线上特征回滚和实时业务约束要保留独立控制。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2026/08/20/01-meituan-Query-3.0.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-zeus-feature-rule-boundary",
+      "team": "scale-mei-zeus",
+      "title": "模型评分和业务规则如何一起做风控决策",
+      "summary": "风控系统常同时读模型分数、名单、活动条件和人工决策，需要快速更新并保持可回查。",
+      "design": "美团 Zeus 文章公开风控规则编排与运行设计。连接评分模型时可将取数、规则执行、冲突处理和审计输出分别归档。",
+      "measurement": "建议离线回放历史策略，比较审批结果、误伤率、人工复核率、单请求耗时，并对每条覆盖规则输出命中解释。",
+      "constraint": "多条策略同时命中时要有稳定优先级和回滚目标。线上审计应只保留必要字段，并避免无法解释的评分触发。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://tech.meituan.com/2020/05/14/Meituan-Security-Zeus.html"
+        }
+      ]
+    },
+    {
+      "id": "cn-case-jd-service-intent-routing",
+      "team": "scale-jd-service-intent",
+      "title": "把用户可能的售后意图放到咨询入口有何收益",
+      "summary": "京东智能客服用意图预测帮助用户少走操作步骤，案例适合分析主动引导与正常对话之间的偏差。",
+      "design": "企业公开文章描述预测用户意图以改善自助客服体验。核对时把访问入口、当前用户业务状态、预测和最终选择按时间串联。",
+      "measurement": "建议测前几项意图命中、平均解决步骤、误导后用户改选及转人工。按用户首次访问和历史订单状态分组对比。",
+      "constraint": "近期订单通常提供上下文，但切换账号、代购或跨订单请求会让预测失准，需要明确用户的最终确认。",
+      "refs": [
+        {
+          "title": "作者原文",
+          "url": "https://jdcorporateblog.com/jds-smart-customer-service-can-predict-consumers-intentions/"
+        }
+      ]
+    },
+    {
+      "id": "scale-fsdp-shards",
+      "team": "scale-meta-fsdp",
+      "title": "PyTorch FSDP 怎样切分训练态",
+      "summary": "Meta 团队的论文介绍了 PyTorch FSDP 在大模型数据并行中的实现。",
+      "design": "把参数、梯度和优化器状态分片。前反向按需 all-gather 参数并在适当时释放，梯度使用 reduce-scatter 归并。",
+      "measurement": "论文比较模型规模、吞吐与 GPU 配置。迁移时可用固定全局 batch 对比 DDP 和记显存峰值。",
+      "constraint": "分片单元太细增加通信频次，太大则可能抬高峰值。保存与恢复时要明确 checkpoint 的分片格式。",
+      "refs": [
+        {
+          "title": "PyTorch FSDP 原论文",
+          "url": "https://arxiv.org/abs/2304.11277"
+        }
+      ]
+    },
+    {
+      "id": "scale-zero-memory",
+      "team": "scale-ms-deepspeed",
+      "title": "ZeRO 三个阶段分别省哪部分显存",
+      "summary": "Microsoft Research 将数据并行下重复保存的训练状态作为优化目标。",
+      "design": "三个阶段依次切分优化器状态、梯度与参数。这样能把节省显存的收益推到更多训练状态上。",
+      "measurement": "论文和工程文章以可训练模型规模、通信代价和运行速度评估。比较阶段时固定硬件、全局 batch 和精度。",
+      "constraint": "更深的分片需要更频繁通信。离线文件大小不能替代运行时峰值显存，优化器步也可能出现短时峰值。",
+      "refs": [
+        {
+          "title": "Microsoft Research 工程介绍",
+          "url": "https://www.microsoft.com/en-us/research/blog/zero-deepspeed-new-system-optimizations-enable-training-models-with-over-100-billion-parameters/"
+        }
+      ]
+    },
+    {
+      "id": "scale-megatron-dynamic-cp",
+      "team": "scale-nvidia-megatron",
+      "title": "变长样本如何避免 Context Parallel 中的长尾",
+      "summary": "NVIDIA 公开了 Megatron Core 的动态上下文并行调度，用于长短样本混合的训练。",
+      "design": "在组内按序列长度构建不同大小的上下文并行组，尽量让需要协作的 GPU 数与样本长度匹配。",
+      "measurement": "工程文章比较固定与动态配置，观察模型训练吞吐。迁移时应同时测总 tokens/s 与 rank 等待的分布。",
+      "constraint": "动态分组复杂度会提高。排查需要区分数据排列、负载不均和集合通信的耗时。",
+      "refs": [
+        {
+          "title": "NVIDIA 动态上下文并行文章",
+          "url": "https://developer.nvidia.com/blog/speeding-up-variable-length-training-with-dynamic-context-parallelism-and-nvidia-megatron-core/"
+        }
+      ]
+    },
+    {
+      "id": "scale-megatron-determinism",
+      "team": "scale-nvidia-megatron",
+      "title": "让分布式预训练的结果可重复",
+      "summary": "NVIDIA 在 Megatron Core 中记录了位级确定性训练需要控制的数值和系统差异。",
+      "design": "把随机状态、算子实现和归约次序作为约束，逐段定位相同输入在训练运行之间的数值分叉。",
+      "measurement": "工程文章用位级一致性与训练效率评估。实操可用固定小批次比较 checkpoint 哈希并记录吞吐变化。",
+      "constraint": "强确定性可能限制某些优化路径。变更集群配置或软件版本后，原先结果应重新验收。",
+      "refs": [
+        {
+          "title": "NVIDIA 位级确定性预训练",
+          "url": "https://developer.nvidia.com/blog/scale-bitwise-deterministic-pretraining-with-nvidia-megatron-core/"
+        }
+      ]
+    },
+    {
+      "id": "scale-openai-instruct",
+      "team": "global-openai-research",
+      "title": "InstructGPT 如何用人工偏好调整回答行为",
+      "summary": "从真实提示和人工示范出发，把模型的目标扩展到是否遵循用户指令。",
+      "design": "先用人工示范做监督训练，再用成对比较拟合奖励模型，最后通过强化学习优化生成策略。",
+      "measurement": "公开论文对保留提示做人工偏好比较，并检查传统任务能力。其偏好结论来自特定模型和标注方案。",
+      "constraint": "标注指南会影响行为目标。训练人群和线上用户的分布变化后，需要重新做偏好抽检和安全回归。",
+      "refs": [
+        {
+          "title": "OpenAI 原论文",
+          "url": "https://arxiv.org/abs/2203.02155"
+        }
+      ]
+    },
+    {
+      "id": "scale-openai-process-supervision",
+      "team": "global-openai-research",
+      "title": "数学推理怎样比较逐步反馈与结果反馈",
+      "summary": "OpenAI 的数学推理研究检验了过程奖励能否更好地筛选候选解答。",
+      "design": "用人工逐步标注训练过程奖励模型，对同一道题采样多条候选解答并重排。与只看最终结果的奖励方式进行比较。",
+      "measurement": "原论文以 MATH 代表性子集的解题率比较，并公开 PRM800K 标注数据。复盘时同时记录采样预算。",
+      "constraint": "生成候选的分布、题目难度与标注一致性会影响观察结果。训练和评估要隔离相同或近似题目。",
+      "refs": [
+        {
+          "title": "OpenAI 论文和数据",
+          "url": "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/"
+        }
+      ]
+    },
+    {
+      "id": "scale-openai-whisper-weak",
+      "team": "global-openai-whisper",
+      "title": "Whisper 跨数据集语音识别如何做弱监督",
+      "summary": "用大规模成对音频与文本训练，以覆盖现实录音中的口音、背景声和语言差异。",
+      "design": "将语言识别、转写和翻译组织成序列到序列任务。使用多来源语音文本对训练，并在未针对性微调的公开集合上评估。",
+      "measurement": "公开论文报告不同数据集和不同语言的 WER，并比较噪声下鲁棒性。生产回归可按语言和音频条件分组。",
+      "constraint": "静音、音乐及多人重叠可能触发幻觉或漏转。清晰语音的平均 WER 容易掩盖少数语言问题。",
+      "refs": [
+        {
+          "title": "Whisper 原论文",
+          "url": "https://arxiv.org/abs/2212.04356"
+        }
+      ]
+    },
+    {
+      "id": "scale-openai-4o-audio",
+      "team": "scale-openai-4o",
+      "title": "GPT-4o 原生音频模型的端到端评测",
+      "summary": "System Card 同时说明原生多模态能力和音频输出安全评测。",
+      "design": "在统一模型处理文本、视觉和音频的前提下，按语音输入、输出和连续交互分别评估。使用预选声音约束输出。",
+      "measurement": "系统卡报告语音响应时间与对多种风险的测评。产品接入时还应单独记录客户端采集和回放延迟。",
+      "constraint": "模型响应时间与端到端交互时延的测量边界不同。录音权限、音色与真实语料必须分开检查。",
+      "refs": [
+        {
+          "title": "GPT-4o System Card",
+          "url": "https://openai.com/index/gpt-4o-system-card/"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-multiagents",
+      "team": "scale-anthropic-research-agent",
+      "title": "到底哪些研究任务适合拆给并行子 Agent",
+      "summary": "Anthropic 公开了 Claude Research 的多智能体协作设计和内部对照。",
+      "design": "主 Agent 列出研究计划，把相互独立的信息搜集任务交给子 Agent，再汇集各分支证据并整理答案。",
+      "measurement": "原文称 Opus 4 主控和 Sonnet 4 子 Agent 在内部研究评测上相对单 Opus 4 得分提升 90.2%。同时报告较高的 Token 用量。",
+      "constraint": "任务分解收益与目标能否并行有关。共享上下文很多或高度串行的任务，要额外评估沟通和等待成本。",
+      "refs": [
+        {
+          "title": "Anthropic 研究系统文章",
+          "url": "https://www.anthropic.com/research/multi-agent-research-system"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-context-retrieval",
+      "team": "scale-anthropic-contextual",
+      "title": "切块丢上下文时怎样让 RAG 找对文档",
+      "summary": "Anthropic 用片段解释补上被切走的背景，再对检索组合做消融。",
+      "design": "对每个片段生成它在原文中的简短上下文，将其一起写入 BM25 和向量索引，召回后再重排。",
+      "measurement": "原文 top-20 片段的检索失败率由 5.7% 降至 1.9%，对应上下文化加双路检索和重排的组合。指标只衡量召回。",
+      "constraint": "片段上下文生成主要增加索引阶段消耗，重排增加查询耗时。文档更新需重新生成受影响的片段。",
+      "refs": [
+        {
+          "title": "Anthropic Contextual Retrieval",
+          "url": "https://www.anthropic.com/research/contextual-retrieval"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-harness",
+      "team": "scale-anthropic-code",
+      "title": "跨多个上下文窗口的 Agent 如何交接工程状态",
+      "summary": "长任务需要保存可由新会话复核的外部状态。Anthropic 给出了用于编码任务的引导与后续执行方案。",
+      "design": "初始化阶段创建进度和测试入口。后续 Agent 读进度、挑选小范围工作、验证后记录变更，便于下个上下文续接。",
+      "measurement": "工程文章以长时间运行的应用开发任务说明效果。接入时可增加任务成功率、回归通过率和断点恢复成功率。",
+      "constraint": "交接记录如果失真会累积错误。机器可核对的测试和版本历史应先于文本状态摘要。",
+      "refs": [
+        {
+          "title": "Anthropic 长时 Agent Harness",
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+        }
+      ]
+    },
+    {
+      "id": "scale-anthropic-sae",
+      "team": "global-anthropic-interpretability",
+      "title": "用稀疏自编码器拆解 Claude 中间表示",
+      "summary": "Anthropic 在 Claude 3 Sonnet 上研究如何从密集激活中识别可解释的特征。",
+      "design": "训练稀疏自编码器分解残差流表示，从高激活样本归纳特征含义，再通过干预特征激活观察输出变化。",
+      "measurement": "作者报告重构和稀疏性，并用样本解释及激活干预验证部分特征。",
+      "constraint": "可解释特征覆盖程度受采样、层位置和训练预算影响。解释局部特征仍要检查跨语境干预的副作用。",
+      "refs": [
+        {
+          "title": "Anthropic Scaling Monosemanticity",
+          "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+        }
+      ]
+    },
+    {
+      "id": "scale-gemini-long-context",
+      "team": "global-deepmind-gemini",
+      "title": "Gemini 1.5 如何验证不同模态的长上下文",
+      "summary": "报告展示文本、视频和音频的跨长序列能力评估。",
+      "design": "将不同模态统一输入模型，以长文定位、长视频问题和语言学习等任务分开测试。",
+      "measurement": "报告同时列检索式针测和下游任务结果，可用于对照输入长度上升时表现如何变化。",
+      "constraint": "把信息放进上下文只说明可访问范围。真实任务要按位置、证据数和需要跨段整合的难度分组。",
+      "refs": [
+        {
+          "title": "Gemini 1.5 技术报告",
+          "url": "https://arxiv.org/abs/2403.05530"
+        }
+      ]
+    },
+    {
+      "id": "scale-deepmind-funsearch",
+      "team": "scale-google-funsearch",
+      "title": "FunSearch 怎样用外部判题筛选程序候选",
+      "summary": "DeepMind 将生成式模型和可执行的目标函数结合，用于优化数学与算法问题。",
+      "design": "对保留的高分程序做提示采样，在隔离执行环境内计算题目分数，更新程序池，重复搜索。",
+      "measurement": "作者在 cap set 和在线装箱等任务展示新解或改进启发式，并给出独立可验证的判分口径。",
+      "constraint": "需要可执行且稳定的判题器。换任务时应记录探索预算，并用未参与搜索的数据评估泛化。",
+      "refs": [
+        {
+          "title": "Google DeepMind FunSearch",
+          "url": "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-inapp",
+      "team": "scale-spotify-experiments",
+      "title": "Spotify 如何评估哪些用户值得收到站内消息",
+      "summary": "增长团队试图区分本来就会行动的用户和收到消息后才可能改变行为的用户。",
+      "design": "利用随机实验构造训练数据，估计群体的干预增量，为是否推消息的策略设置阈值。",
+      "measurement": "原文先做离线策略评估，再在实验中检查处理效果。重做时可同时记录增量转化、触达量和负反馈。",
+      "constraint": "只预测转化概率会把资源分给自然转化者。评估需记录展现概率，并验证未见人群和频控策略。",
+      "refs": [
+        {
+          "title": "Spotify 站内消息增量实验",
+          "url": "https://engineering.atspotify.com/2023/6/experimenting-with-machine-learning-to-target-in-app-messaging"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-bandits",
+      "team": "scale-spotify-experiments",
+      "title": "上下文 Bandit 如何在独立 A/B 中检验",
+      "summary": "Spotify 公开区分出了个性化的分流逻辑和衡量产品改动效果的实验基础设施。",
+      "design": "推荐内层可按上下文动态分配动作。外层使用稳定随机分组比较完整策略，锁定目标及样本分析口径。",
+      "measurement": "文章解释这些系统分别解决的问题。落地可记录内层累积奖励和外层长期留存、消费时长及置信区间。",
+      "constraint": "自适应流量改变了观察数据分布。直接按每个臂的均值比较会混入分流与时间变化。",
+      "refs": [
+        {
+          "title": "Spotify 个性化与实验平台",
+          "url": "https://engineering.atspotify.com/2026/01/why-we-use-separate-tech-stacks-for-personalization-and-experimentation"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-job-search",
+      "team": "scale-linkedin-job-search-tech",
+      "title": "LinkedIn 怎样把自然语言求职意图接入检索和排序",
+      "summary": "把求职者的自由描述与职业、地点等结构化条件一同纳入检索系统。",
+      "design": "用较强 LLM 作为相关性教师，将信号蒸馏到候选召回和排序模型。用向量先召回，后续模型再细判相关性。",
+      "measurement": "公开文章介绍相关性和系统延迟目标。建议分别看召回覆盖、不合格职位误入及低频意图的排序结果。",
+      "constraint": "职位变动频繁，索引更新要有上界。语义得分不能覆盖地点、工签等硬约束。",
+      "refs": [
+        {
+          "title": "LinkedIn 岗位检索工程文章",
+          "url": "https://www.linkedin.com/blog/engineering/ai/building-the-next-generation-of-job-search-at-linkedin"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-teacher-distillation",
+      "team": "scale-linkedin-job-search-tech",
+      "title": "多个教师模型如何并行产生岗位排序训练数据",
+      "summary": "同一排序学生需要来自相关性、偏好和向量表征等不同教师的信号。",
+      "design": "用分布式推理协调异构 GPU 上的各教师，缓存可复用结果，再连续给学生训练提供数据。",
+      "measurement": "工程文章披露该流水线运行时间由原先单节点超过两天降至五小时内。这个数字对应其岗位排序训练流程。",
+      "constraint": "教师快慢不一致会产生背压。缓存键要含提示词、模型和数据版本，蒸馏标签要检查新鲜度。",
+      "refs": [
+        {
+          "title": "LinkedIn 多教师蒸馏训练",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-training-infrastructure-behind-ai-powered-job-search-eight-x-faster-multi-teacher-distillation"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-follow-rec",
+      "team": "scale-linkedin-follows",
+      "title": "LinkedIn 怎样从职业摘要找到值得关注的创作者",
+      "summary": "关注推荐从专业档案抽取成员和创作者表征，以补足显式兴趣和互动数据。",
+      "design": "将半结构化档案转成叙述式提示，用 LLM 生成表征。用 FAISS 找候选，再将高维表征经监督投影送入排序模型。",
+      "measurement": "原文交代召回索引选择和各阶段推理设计。复盘可按有无历史互动比较候选覆盖、关注率与延迟。",
+      "constraint": "用户档案缺失和过时会造成误配。对照要固定可推荐创作者集合及近邻索引精度。",
+      "refs": [
+        {
+          "title": "LinkedIn Follows 语义召回",
+          "url": "https://www.linkedin.com/blog/engineering/ai/rebuilding-linkedins-follows-recommendations-with-llm-based-semantic-retrieval-and-ranking"
+        }
+      ]
+    },
+    {
+      "id": "scale-airbnb-ivr",
+      "team": "scale-airbnb-support",
+      "title": "Airbnb 电话客服如何推荐准确的帮助文章",
+      "summary": "在电话语音入口把用户诉求定位到自助帮助文章，必要时接入人工。",
+      "design": "将问题识别、改写和语义召回串联，由语言模型重排帮助文章。对常见问题还可先播报经策划的意图复述。",
+      "measurement": "原文称向量召回最多 30 篇帮助文章，通常在 60 毫秒内完成，并采用 Precision@N 等指标。该时延只覆盖检索阶段。",
+      "constraint": "电话识别误差会级联。低置信度时应设置澄清、直接转人工或保留原始输入的路径。",
+      "refs": [
+        {
+          "title": "Airbnb 语音客服工程文章",
+          "url": "https://airbnb.tech/ai-ml/listening-learning-and-helping-at-scale-how-machine-learning-transforms-airbnbs-voice-support-experience/"
+        }
+      ]
+    },
+    {
+      "id": "scale-airbnb-map-ranking",
+      "team": "scale-airbnb-search",
+      "title": "地图搜索为什么需要不同的排名目标",
+      "summary": "Airbnb 的地图界面同时展示多个图钉，线性列表的注意力位置规律无法直接照搬。",
+      "design": "按照预订概率限制选中图钉的区间，后续实验用两档图钉显著性调节注意力分配，并比较集中展示的位置。",
+      "measurement": "工程文章在一档概率区间在线实验中报告未取消预订增加 1.7%。该数值来自指定地图策略与实验组。",
+      "constraint": "要一起检查五分评价和发现房源所需的点击。限制展示也可能减少价格带或地理范围的覆盖。",
+      "refs": [
+        {
+          "title": "Airbnb 地图搜索排序",
+          "url": "https://airbnb.tech/ai-ml/improving-search-ranking-for-maps/"
+        }
+      ]
+    },
+    {
+      "id": "scale-airbnb-chronon",
+      "team": "scale-airbnb-chronon-tech",
+      "title": "如何让最新交互即时刷新房源搜索里的用户序列表征",
+      "summary": "Airbnb 将批处理序列编码扩展到近实时路径，以减少当前会话事件的等待。",
+      "design": "Chronon 写入流式特征后发送轻量通知，近实时转换用同一个 Transformer 编码器计算新表征，并写回可供召回使用的特征。",
+      "measurement": "工程文章对比实时路径与批处理架构。建议用同一事件流检查特征新鲜度和线上、回填离线结果之差。",
+      "constraint": "迟到事件、通知重复和批流切换会造成不一致。应记录事件时间、写入时间和模型版本。",
+      "refs": [
+        {
+          "title": "Airbnb Chronon 近实时特征",
+          "url": "https://airbnb.tech/ai-ml/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon/"
+        }
+      ]
+    },
+    {
+      "id": "scale-netflix-foundation-scale",
+      "team": "scale-netflix-rec",
+      "title": "Netflix 如何用长互动序列训练共享推荐模型",
+      "summary": "推荐基础模型用来自多场景的互动，比只用于单一入口的短窗口包含更多用户行为。",
+      "design": "将播放、浏览等互动组织为序列，学习可供多个推荐任务使用的用户与条目表示，支持用任务数据微调。",
+      "measurement": "源文展示扩大参数和数据量时的相对效果趋势，并介绍直接预测、嵌入和微调的使用方式。",
+      "constraint": "历史曝光是被已有推荐系统塑造的。训练要辨别未曝光条目与曝光后不喜欢的条目。",
+      "refs": [
+        {
+          "title": "Netflix 推荐基础模型",
+          "url": "https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39"
+        }
+      ]
+    },
+    {
+      "id": "scale-netflix-genrec-catalog",
+      "team": "scale-netflix-genrec",
+      "title": "LLM 推荐怎样约束输出为真实片库条目",
+      "summary": "Netflix 的 GenRec 公开讨论通用大模型推荐时的片库外输出、热度倾向及个性化不足。",
+      "design": "将真实片库与用户偏好引入生成流程，在适合的任务上比较生成与传统排序，校验输出条目是否在可用候选集合。",
+      "measurement": "工程文章的实验按推荐设置讨论基线和效果。复盘可单列片库外率、覆盖率及用户维度的准确性。",
+      "constraint": "版权、地区和内容上下架会改变候选空间。回放应锁定请求当时的片库快照。",
+      "refs": [
+        {
+          "title": "Netflix GenRec 工程文章",
+          "url": "https://netflixtechblog.com/genrec-towards-llm-native-recommendation-at-netflix-f20be6f643e3"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-genrec-inference",
+      "team": "scale-spotify-genrec",
+      "title": "生成式音乐推荐怎样缩短用户历史提示",
+      "summary": "Spotify 工程团队比较了文本化长历史与更紧凑的线上推荐表示。",
+      "design": "先用兼容性较强的 vLLM 支撑初版，再与 NVIDIA 合作探索 TensorRT-LLM，结合更紧凑的历史表示降低推理开销。",
+      "measurement": "原文讨论端到端生成推理。对照时要分开记 prompt 长度、首 Token 延迟、生成时间和质量。",
+      "constraint": "短表示可能丢失对推荐有帮助的事件。换引擎还要做输出一致性和冷模型加载回归。",
+      "refs": [
+        {
+          "title": "Spotify 生成式推荐推理工程文章",
+          "url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-pinsage",
+      "team": "scale-pinterest-pinsage-tech",
+      "title": "在十亿级图上构建 Pin 推荐召回",
+      "summary": "把用户收藏形成的图结构用于发现内容关系，并为线上召回复用图嵌入。",
+      "design": "随机游走提取局部邻域并为邻居重要性加权，在抽样邻域上训练图卷积网络，再批量计算条目向量。",
+      "measurement": "作者用离线推荐、人类评估和线上实验比较，公开论文说明规模条件与基线设计。",
+      "constraint": "热门节点容易支配随机游走。实际验收应拆开看冷门内容与成熟内容，同时记录向量刷新频率。",
+      "refs": [
+        {
+          "title": "PinSage 原论文",
+          "url": "https://arxiv.org/abs/1806.01973"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-pinnerformer",
+      "team": "scale-pinterest-pinnerformer-tech",
+      "title": "用未来一段时间的行为训练用户表征",
+      "summary": "PinnerFormer 用最近的 Pin 互动序列学习服务于多个未来动作的用户表示。",
+      "design": "对交互历史做 Transformer 编码，训练目标预测一段未来窗口中的多项互动，而不是只预测紧接的一次。",
+      "measurement": "公开论文对比不同训练目标，并报告离线与线上指标。保存日级表征时需检查表征更新间隔对短期兴趣的影响。",
+      "constraint": "时间窗口越长，反馈结算越慢，也容易给高活动用户更大权重。训练集与测试集要按时间隔离。",
+      "refs": [
+        {
+          "title": "PinnerFormer 原论文",
+          "url": "https://arxiv.org/abs/2205.04507"
+        }
+      ]
+    },
+    {
+      "id": "scale-pinterest-transact",
+      "team": "scale-pinterest-transact-tech",
+      "title": "实时推荐排序如何接入刚发生的行为",
+      "summary": "TransAct 将会话内的新用户动作接入 Pinterest 首页排序。",
+      "design": "从最近行为序列预测会驱动排序的特征，与离线用户表征及其他排序特征结合。",
+      "measurement": "原论文区分离线排序指标和线上实验，并比较序列长度、动作和模型结构。",
+      "constraint": "交互动作突发且噪声不同。记录事件到排序特征的延迟，监控近实时数据不可用时的回退。",
+      "refs": [
+        {
+          "title": "Pinterest TransAct 原论文",
+          "url": "https://arxiv.org/abs/2306.00248"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-eta",
+      "team": "scale-uber-deepeta",
+      "title": "DeepETA 如何纠正路线引擎给出的到达时间",
+      "summary": "路线系统先给出物理可解释的基础 ETA，神经模型再校正误差。",
+      "design": "把距离、基础时间、地区、时间等特征送入神经网络，预测相对于路线系统的残差并处理不同业务段的偏差。",
+      "measurement": "文章讨论误差改善和低时延目标。应按地点、路程和高峰期拆开记录误差与延迟。",
+      "constraint": "新下单场景和事故天气容易引起分布偏移。输出值还应符合基本路线约束。",
+      "refs": [
+        {
+          "title": "Uber DeepETA 技术说明",
+          "url": "https://www.uber.com/us/en/blog/deepeta-how-uber-predicts-arrival-times/"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-feature-platform",
+      "team": "scale-uber-michelangelo",
+      "title": "如何给训练和线上预测提供一致的特征定义",
+      "summary": "Uber 的平台工程文章追踪 Michelangelo 从预测式模型到生成式场景的工具演进。",
+      "design": "用 Palette 定义和共享特征计算，分离训练样本读取与在线低延迟特征服务，并对模型生命周期形成统一入口。",
+      "measurement": "工程材料介绍共享、部署和治理流程。落地建议验证开窗和回填的 point-in-time 一致性，追踪特征服务尾延迟。",
+      "constraint": "在线和离线值一致并不能替代时间对齐。历史训练样本不可引用后来才生成的特征。",
+      "refs": [
+        {
+          "title": "Uber Michelangelo 演进",
+          "url": "https://www.uber.com/us/en/blog/from-predictive-to-generative-ai/"
+        }
+      ]
+    },
+    {
+      "id": "scale-uber-causal-uplift",
+      "team": "scale-uber-causal",
+      "title": "随机实验之外怎样找出受营销干预影响的人群",
+      "summary": "Uber 介绍用因果推断和统计工具支持产品实验及异质性分析。",
+      "design": "用处理和对照各自的反事实预测估计增量，按预估效果分层，再用实验数据复核分配策略。",
+      "measurement": "原文介绍 uplift 等方法和应用。效果验收可在保留随机流量上比较政策增量和预算利用。",
+      "constraint": "历史上有选择性的触达会带来混杂。建模前需检查处理重叠和干预是否跨组溢出。",
+      "refs": [
+        {
+          "title": "Uber 因果推断工程文章",
+          "url": "https://www.uber.com/ug/en/blog/causal-inference-at-uber/"
+        }
+      ]
+    },
+    {
+      "id": "scale-stripe-fraud",
+      "team": "scale-stripe-radar",
+      "title": "支付反欺诈如何在极不平衡标签下校验拦截",
+      "summary": "Radar 利用支付网络信号对交易风险评分，并为商家提供风险决策和操作入口。",
+      "design": "使用行为与支付特征学习风险，结合规则及人工复核，让商家按不同风险承受度选择操作。",
+      "measurement": "源文介绍模型和解释能力。复盘应在时间隔离的验证集报告不同阈值下的欺诈损失、误拦和审核成本。",
+      "constraint": "拒付标签的确认有滞后。交易分布和对抗行为在变，早期评估不能把未结算样本全当负例。",
+      "refs": [
+        {
+          "title": "Stripe Radar 工程文章",
+          "url": "https://stripe.com/blog/how-we-built-it-stripe-radar"
+        }
+      ]
+    },
+    {
+      "id": "scale-shopify-flow",
+      "team": "scale-shopify-sidekick",
+      "title": "Shopify 怎样让自然语言生成可验证的商家工作流",
+      "summary": "Sidekick 将商家的任务意图转成 Shopify Flow 自动化。",
+      "design": "从已有可运行的工作流逆向构造意图作为监督数据，改进供模型生成的 DSL，并用工具进行语法检查。",
+      "measurement": "工程文章在自己的 Flow 评测中报告相对原方案响应约 2.2 倍快、成本降低 68%，并检查语义正确性。",
+      "constraint": "规范通过不代表流程副作用符合意图。接入应保留可见的审批、权限和运行前预览。",
+      "refs": [
+        {
+          "title": "Shopify Flow 工程文章",
+          "url": "https://shopify.engineering/fine-tuning-agent-shopify-flow"
+        }
+      ]
+    },
+    {
+      "id": "scale-shopify-graphql",
+      "team": "scale-shopify-sidekick",
+      "title": "把高 Token 商家查询交给专门训练的 GraphQL 子 Agent",
+      "summary": "Shopify 将读大量 schema、文档并生成 API 查询的子任务独立出来。",
+      "design": "主模型理解商家请求并调用专项子 Agent。小模型完成查询，按人工评分规则与回放数据继续训练和评估。",
+      "measurement": "工程文章针对该任务公开生产流量回放的中位响应时间，专项模型 0.87 秒，对照前沿模型 API 6.50 秒。",
+      "constraint": "端到端收益受 schema 变动、工具权限和主模型编排影响。验收需要真实执行正确性和隔离测试。",
+      "refs": [
+        {
+          "title": "Shopify 专项开放模型",
+          "url": "https://shopify.engineering/open-model-task-experts"
+        }
+      ]
+    },
+    {
+      "id": "scale-amazon-ads-streaming",
+      "team": "scale-amazon-ads-tech",
+      "title": "站内广告如何同时使用离线商品向量和实时趋势",
+      "summary": "Amazon Ads 希望保持相对稳定的商品语义表示，同时赶上随时间变化的购物兴趣。",
+      "design": "对热商品保留本地缓存、长尾使用远程缓存，使用 Kinesis 处理实时行为。用队列优先保障近实时特征发布。",
+      "measurement": "公开材料说明在多市场的部署规模，并把 P99 毫秒级读取作为系统约束。可自行验证特征延迟和缓存命中。",
+      "constraint": "高峰突发会放大热点。不同时间窗口的趋势特征需要一致语义并考虑自动流量噪声。",
+      "refs": [
+        {
+          "title": "AWS Amazon Ads 技术案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/amazon-ads/"
+        }
+      ]
+    },
+    {
+      "id": "scale-amazon-ads-full-funnel",
+      "team": "scale-amazon-ads-tech",
+      "title": "多广告渠道怎样在共享预算下联动投放",
+      "summary": "Amazon Ads 的 Full-Funnel Campaigns 把品牌触达和购买转化放在同一个投放入口。",
+      "design": "共享一份预算和产品配置，组合赞助、展示和视频版位。在学习期内试不同素材与版位，并保留商家审阅。",
+      "measurement": "AWS 客户案例称 beta 中相对同品牌独立配置的活动，长期 ROAS 高 67%，品牌新客购买成本低 29%。",
+      "constraint": "是供应商披露的 beta 比较。长期销售有估计成分，复盘要区分新客定义、观察窗和增量验证。",
+      "refs": [
+        {
+          "title": "AWS Full-Funnel Campaigns 案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/amazon-ads-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-ads-calibration",
+      "team": "scale-linkedin-ads-tech",
+      "title": "深度广告 CTR 预估如何处理展示导致的概率偏差",
+      "summary": "LinkedIn 记录了把浅层方案迁移到深层 CTR 预估后出现的过预测问题。",
+      "design": "将位置等适合快速校准的信号放在浅塔，深塔学习复杂交互。逐步放量采集新模型决策生成的曝光数据来更新校准。",
+      "measurement": "原文报告迁移早期的过预测与逐步修正过程。重复试验应按设备、版位和新旧分布分别计算预测实际比。",
+      "constraint": "旧策略的日志无法完整描述新策略的曝光分布。校准上线前应在小流量按统一观察窗复核并准备回退。",
+      "refs": [
+        {
+          "title": "LinkedIn Ads CTR 校准文章",
+          "url": "https://www.linkedin.com/blog/engineering/machine-learning/challenges-and-practical-lessons-from-building-a-deep-learning-b"
+        }
+      ]
+    },
+    {
+      "id": "scale-linkedin-incremental-train",
+      "team": "scale-linkedin-train-platform",
+      "title": "怎么把日批量训练改成持续更新并验证收益",
+      "summary": "LinkedIn 在 Feed、职位和广告场景中验证增量训练与在线训练基础设施。",
+      "design": "基于最近窗口继续训练现有模型，记录实际在线使用的特征，并引入标准执行环境、监控和自动评估。",
+      "measurement": "文章披露各自场景的指标提升，包括广告 CTR 增加超过 4%。这一数值对应其在线模型更新场景。",
+      "constraint": "更新频率提高会增加短期噪声与回退压力。应把模型版本和流量窗口纳入追踪。",
+      "refs": [
+        {
+          "title": "LinkedIn 在线训练平台",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/incremental-and-online-training-platform-at-linkedin"
+        }
+      ]
+    },
+    {
+      "id": "scale-google-attribution-sets",
+      "team": "scale-google-ad-privacy",
+      "title": "点击与转化无法逐条配对时怎么训练预测模型",
+      "summary": "在隐私约束下，模型只看到某次转化的候选点击集合。",
+      "design": "按候选归因集合及先验构建总体损失估计量，以此训练转化预测，并分析先验估错对学习的影响。",
+      "measurement": "论文在公开实验设定比较启发式归因，特别考察候选集合变大或相互重叠时的误差。",
+      "constraint": "效果依赖集合生成机制与先验的信息量。统计训练结果不直接提供某个用户的归因结论。",
+      "refs": [
+        {
+          "title": "Google Learning from Attribution Sets",
+          "url": "https://research.google/pubs/learning-from-attribution-sets/"
+        }
+      ]
+    },
+    {
+      "id": "scale-google-ad-dp",
+      "team": "scale-google-ad-privacy",
+      "title": "广告点击样本稀疏时怎样评估差分隐私训练",
+      "summary": "Google Research 把 DP-SGD 应用于 CTR、CVR 与转化次数等不同广告目标。",
+      "design": "按隐私训练流程裁剪样本梯度、加入噪声并计算隐私预算，在同一任务上考察预测效用下降。",
+      "measurement": "论文在广告数据集比较隐私与效用的权衡。复盘要分开列目标、采样率、隐私预算和指标。",
+      "constraint": "广告标签不平衡，强裁剪和噪声可能集中影响低频人群与特征。对结算或投放需独立做可用性验证。",
+      "refs": [
+        {
+          "title": "Google Private Ad Modeling with DP-SGD",
+          "url": "https://research.google/pubs/private-ad-modeling-with-dp-sgd/"
+        }
+      ]
+    },
+    {
+      "id": "scale-appsflyer-predict-sk",
+      "team": "scale-appsflyer-predictsk",
+      "title": "移动广告早期信号怎样预测长周期效果",
+      "summary": "AppsFlyer 在移动营销测量中用早期信号预测短观察窗口外的结果。",
+      "design": "通过 PredictSK 建模，在广告标识符受限的环境下从早期活动信息形成后续价值预测，并把训练与服务放到托管平台。",
+      "measurement": "供应商案例说明预测测量的工作场景和扩展方式。复测宜按安装 cohort 对比预测与最终结算，并记录数据可用延迟。",
+      "constraint": "延迟安装、隐私规则和渠道变化会移动标签分布。长周期预测需按 cohort 定期重校准。",
+      "refs": [
+        {
+          "title": "AWS AppsFlyer 案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/appsflyer-sagemaker/"
+        }
+      ]
+    },
+    {
+      "id": "scale-aws-gnn-risk",
+      "team": "scale-aws-neptune-risk",
+      "title": "如何在交易进来时查询关系图并打风险分",
+      "summary": "AWS 的架构指南将交易表扩展成能表达账户和交易关系的异构图。",
+      "design": "用 DGL 构建与训练图模型，将 Neptune 中可用关系作为推理信号，给新交易或新节点生成风险结果。",
+      "measurement": "指南给出架构和示例流程。上线验收应对比表格模型与图模型的 PR-AUC、固定误拦率下召回和打分时延。",
+      "constraint": "示例使用的数据和运行规模有限。事件时间切分要防止未来交易边进入过去样本的推理图。",
+      "refs": [
+        {
+          "title": "AWS 近实时图风控架构",
+          "url": "https://docs.aws.amazon.com/solutions/near-real-time-fraud-detection-with-graph-neural-network-on-aws/"
+        }
+      ]
+    },
+    {
+      "id": "scale-whatsapp-local-alert",
+      "team": "scale-meta-whatsapp-alert",
+      "title": "加密聊天的诈骗提示如何在端侧运行",
+      "summary": "Meta 公开的是 WhatsApp 可选诈骗提醒的早期设计。",
+      "design": "模型随端侧功能处理本地可见的对话线索，检测到风险后向接收者提示，同时设计可验证的模型分发流程。",
+      "measurement": "文章是设计披露。验收宜按语言分别测试误报和漏报，额外记录设备性能及隐私边界。",
+      "constraint": "端侧资源和可用上下文受限。聊天内容高度敏感，模型更新架构及用户控制需单独审查。",
+      "refs": [
+        {
+          "title": "Meta WhatsApp Scam Alert 工程文章",
+          "url": "https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/"
+        }
+      ]
+    },
+    {
+      "id": "scale-visa-fraud-score",
+      "team": "scale-visa-account-score",
+      "title": "支付授权节点怎样使用异常交易风险分",
+      "summary": "Visa 的 VAAI Score 提供针对账户枚举异常的风险信号，供发卡方决策。",
+      "design": "从网络侧的历史和实时交易模式学习异常风险，将风险分带入授权决策路径，便于发卡方结合自身规则判断。",
+      "measurement": "产品披露说明了分数范围和应用位置。接入后应分离异常拦截、正常交易批准率和误拦率，按渠道检查。",
+      "constraint": "披露属于供应商材料。不同发卡方的客群、标签延迟和工作流会改变最佳阈值。",
+      "refs": [
+        {
+          "title": "Visa 官方风控披露",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.20661.html"
+        }
+      ]
+    },
+    {
+      "id": "scale-spotify-eval-funnel",
+      "team": "scale-spotify-experiments",
+      "title": "生成式功能为什么要先做离线验收再上用户实验",
+      "summary": "Spotify 工程团队公开讨论如何让 LLM 评测和产品实验共同支持迭代。",
+      "design": "离线先用可复现用例淘汰明显表现差的变体，以更少的候选进入线上实验，继续比较真实用户指标。",
+      "measurement": "文章把两种评估放在同一流程。项目验收可记录离线筛选成本、通过比例，以及进入 A/B 后的误判率。",
+      "constraint": "离线用例可能与真实请求分布不同。人工标注、裁判一致度和线上长期指标要在数轮迭代中复核。",
+      "refs": [
+        {
+          "title": "Spotify LLM 评测与线上实验",
+          "url": "https://engineering.atspotify.com/2026/5/better-experiments-with-llm-evals-a-funnel-not-a-fork"
+        }
+      ]
     }
   ],
   "labs": [
@@ -3161,6 +6135,1960 @@
         {
           "title": "vllm bench serve 参数",
           "url": "https://docs.vllm.ai/en/latest/cli/bench/serve/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-gradient-accumulation",
+      "team": "source-labs-pytorch",
+      "title": "CPU 验证梯度累积与等效大批量",
+      "summary": "比较整批更新和多个微批累积，检查 loss 取平均后梯度缩放是否正确。",
+      "environment": "Python、PyTorch CPU。使用固定种子生成 64 条回归样本。",
+      "steps": [
+        "创建只含 Linear 的回归模型，保存初始 state_dict，记录 64 样本一次反传得到的参数梯度。",
+        "重新载入同一初始权重，依次对四个 16 样本微批计算均值损失，将每个 loss 除以 4 后 backward，最后一步再更新。",
+        "另外构造 16、16、16、15 的微批，按微批样本数占总样本数缩放损失。"
+      ],
+      "check": "比较梯度和更新后的权重，验证 torch.allclose；记录未缩放时偏差。",
+      "tradeoff": "Dropout、BatchNorm 或可变长度掩码会改变可比条件，先关闭随机层再讨论等效批量。",
+      "refs": [
+        {
+          "title": "PyTorch 优化流程",
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-gloo-allreduce",
+      "team": "source-labs-pytorch",
+      "title": "用两进程 Gloo 检查 all_reduce 和 all_gather",
+      "summary": "在 CPU 上验证进程 rank、规约结果和张量形状，建立分布式通信的最小直觉。",
+      "environment": "Python、PyTorch CPU，支持 torchrun 的电脑。",
+      "steps": [
+        "写脚本读 LOCAL_RANK，通过 torch.distributed.init_process_group(\"gloo\") 建组。每个 rank 生成一个数值为 rank+1 的张量。",
+        "运行 torchrun --standalone --nproc-per-node=2 demo.py，分别调用 all_reduce 和 all_gather，再调用 destroy_process_group。",
+        "将第 1 个 rank 的一维张量改成错误长度，在调用集合通信前主动用固定形状的标志张量汇报错误。"
+      ],
+      "check": "两个 rank 的求和都得到 3，gather 恢复 [1, 2]；错误路径通过统一分支安全退出。",
+      "tradeoff": "集合通信要求参与顺序和形状协商一致。先验证 CPU 语义，GPU 带宽和 NCCL 启动成本需另测。",
+      "refs": [
+        {
+          "title": "PyTorch 分布式参考",
+          "url": "https://docs.pytorch.org/docs/stable/distributed.html"
+        },
+        {
+          "title": "torchrun 参数",
+          "url": "https://docs.pytorch.org/docs/stable/elastic/run.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ddp-uneven",
+      "team": "source-labs-pytorch",
+      "title": "重现 DistributedSampler 对无法整除样本的补齐与丢弃",
+      "summary": "观察数据规模无法被 world size 整除时的补齐、丢弃与逐轮 shuffle。",
+      "environment": "Python、PyTorch CPU。使用 id 为 0–8 的假数据。",
+      "steps": [
+        "先直接实例化两个 DistributedSampler，对每个设置 num_replicas=2、不同 rank 和相同 seed，记录各自迭代的样本 id。",
+        "分别打开和关闭 sampler 的 drop_last。比较一轮的总数、去重数和重复项。",
+        "调用 set_epoch(1)，确认新一轮顺序变化；把两个 rank 设成不同 epoch，观察错误的覆盖。"
+      ],
+      "check": "原始样本数为 9，补齐时发放 10 次、丢尾时发放 8 次，并解释 DataLoader 自己的 drop_last 还会影响批次。",
+      "tradeoff": "训练中的重复补齐可能可接受，评测统计需按唯一样本计分。",
+      "refs": [
+        {
+          "title": "DistributedSampler 文档",
+          "url": "https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.distributed.DistributedSampler"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-cpu-threads",
+      "team": "source-labs-pytorch",
+      "title": "用 torch.utils.benchmark 找到小矩阵的线程开销",
+      "summary": "控制 CPU 线程数，对比矩阵乘法或前馈层的单请求耗时。",
+      "environment": "Python、PyTorch CPU。记录 CPU 型号、PyTorch 版本和线程数。",
+      "steps": [
+        "固定种子构造两组矩阵尺寸，在 torch.utils.benchmark.Timer 中把张量放进 globals。",
+        "分别将 num_threads 设为 1、2、4，用 blocked_autorange 取得中位数和四分位距。",
+        "重复三轮且交换测量顺序，记录峰值线程数和测量时长。"
+      ],
+      "check": "输出每个形状和线程配置的耗时对照，说明至少一组配置的测量噪声。",
+      "tradeoff": "多线程有同步与资源争用成本，分别给延迟敏感小批和吞吐导向大批选配置。",
+      "refs": [
+        {
+          "title": "PyTorch benchmark.Timer",
+          "url": "https://docs.pytorch.org/docs/stable/benchmark_utils.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-onnx-dynamic-batch",
+      "team": "global-onnx-runtime",
+      "title": "导出支持动态批大小的 ONNX 模型",
+      "summary": "比较同一个小网络的 PyTorch 与 ONNX Runtime 输出，验证模型导出的形状约束。",
+      "environment": "Python、PyTorch、ONNX、ONNX Script、ONNX Runtime CPU。使用当前支持 dynamo 导出的 PyTorch。",
+      "steps": [
+        "定义含 Linear、GELU 和残差的网络，准备 batch=2 样例。用 torch.onnx.export 的 dynamo=True 和 dynamic_shapes 指定输入张量第 0 轴为 torch.export.Dim(\"batch\")。",
+        "创建 CPUExecutionProvider 的 InferenceSession，对 batch=1、4、8 的输入分别推理。",
+        "再导出一份固定轴模型，比较 batch=1 失败时的输入约束。"
+      ],
+      "check": "三档 batch 的输出形状符合预期，NumPy 与 PyTorch 数值在 FP32 容差内一致。",
+      "tradeoff": "动态维利于服务批处理，部署后端可能需要额外的 shape profile 和算子验证。",
+      "refs": [
+        {
+          "title": "PyTorch ONNX 导出",
+          "url": "https://docs.pytorch.org/docs/stable/onnx_export.html"
+        },
+        {
+          "title": "ONNX Runtime Python API",
+          "url": "https://onnxruntime.ai/docs/api/python/api_summary.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-onnx-int8",
+      "team": "global-onnx-runtime",
+      "title": "对 ONNX 全连接模型做动态 INT8 量化",
+      "summary": "在 CPU 上同时看权重体积、输出误差和推理耗时。",
+      "environment": "Python、ONNX Runtime、NumPy、ONNX、PyTorch CPU。用本地生成的 4 层 Linear 模型。",
+      "steps": [
+        "将网络导出为 FP32 ONNX，在同一固定问题规模下保存 100 组 NumPy 测试输入。",
+        "调用 onnxruntime.quantization.quantize_dynamic，将 weight_type 设为 QuantType.QInt8，并加载量化模型。",
+        "两种模型均先预热，再在相同线程配置下记录输出绝对误差、P50 延迟和文件大小。"
+      ],
+      "check": "量化图包含整数相关算子；输出数值可解释，误差与时延均按固定测试集留档。",
+      "tradeoff": "权重压缩效果与矩阵尺寸和后端有关，小模型常被量化与反量化所占的运行时成本限制。",
+      "refs": [
+        {
+          "title": "ONNX Runtime 量化文档",
+          "url": "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-tensor-slice",
+      "team": "source-labs-safetensors",
+      "title": "不加载整张权重矩阵，读取 Safetensors 的指定切片",
+      "summary": "验证切片接口和多权重文件中的键索引。",
+      "environment": "Python、PyTorch CPU、safetensors，使用随机生成的权重。",
+      "steps": [
+        "用 safetensors.torch.save_file 保存 embedding、projection 两个张量。",
+        "通过 safe_open(\"model.safetensors\", framework=\"pt\", device=\"cpu\") 查看 keys，用 get_slice(\"embedding\")[:4, :8] 只取一段。",
+        "用 get_tensor(\"embedding\") 取全量后切同一区域，比较形状、数值与两次读取的进程峰值内存。"
+      ],
+      "check": "两个切片确定一致，记录局部读取和全量读取各自触及的数据规模。",
+      "tradeoff": "切片有助于分片加载。操作系统页面缓存让单次内存和磁盘读数不可直接横向比较。",
+      "refs": [
+        {
+          "title": "Safetensors 快速上手",
+          "url": "https://huggingface.co/docs/safetensors/index"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-bytelevel-roundtrip",
+      "team": "source-labs-tokenizers",
+      "title": "用小语料训练 ByteLevel BPE 并检查中英混排",
+      "summary": "从分词训练串到编码、回解与字符偏移的验证。",
+      "environment": "Python、tokenizers。自建几十行句子，含中英文、emoji、URL 与多空格。",
+      "steps": [
+        "使用 Tokenizer(models.BPE(unk_token=\"[UNK]\")) 配置 ByteLevel pre_tokenizer 和 decoder。通过 BpeTrainer 的 initial_alphabet=pre_tokenizers.ByteLevel.alphabet() 保留字节覆盖。",
+        "用 train_from_iterator 喂训练集，分别设词表 300 和 500，保存 tokenizer JSON。",
+        "在未见语料上对比 token ids、偏移、词长分布和解码。记录多个字节 token 对应同一字符位置的样例。"
+      ],
+      "check": "未见输入能回解成预期文本，比较每 100 字的 token 数，并解释不同词表的分割差异。",
+      "tradeoff": "更大的词表可能降低序列长度，同时会增加 embedding 与输出投影参数。",
+      "refs": [
+        {
+          "title": "Tokenizers 快速上手",
+          "url": "https://huggingface.co/docs/tokenizers/main/en/quicktour"
+        },
+        {
+          "title": "BpeTrainer",
+          "url": "https://huggingface.co/docs/tokenizers/main/en/api/trainers"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-left-padding",
+      "team": "source-labs-transformers",
+      "title": "用小模型重现批量生成的左右填充差异",
+      "summary": "把同一句短提示放进有长短差异的 batch，比较首个新 token。",
+      "environment": "Python、PyTorch CPU、Transformers，下载 HuggingFaceTB/SmolLM2-135M 或另一 decoder-only 小模型。",
+      "steps": [
+        "为没有 pad_token 的 tokenizer 配置 eos_token 作为 pad_token，保留 attention_mask。用不同长度的两条提示分别单独生成，限制 max_new_tokens=5、do_sample=False。",
+        "同一请求分别左填充和右填充，调用 model.generate，按填充后的输入长度截取新 token。",
+        "对左填充和右填充的首 token 与单样本结果做比对，并记录模型和 Transformers 版本。"
+      ],
+      "check": "左填充批量结果和逐条生成达到预期一致，说明右填充在最后位置取 logits 时可能发生的变化。",
+      "tradeoff": "模型结构和生成代码版本影响具体结果。服务压测时把 padding 比例和有效 token 数都记录下来。",
+      "refs": [
+        {
+          "title": "Transformers 生成教程",
+          "url": "https://huggingface.co/docs/transformers/en/llm_tutorial"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-decoding-controls",
+      "team": "source-labs-transformers",
+      "title": "同一提示下比较贪心、top-p 与低温采样",
+      "summary": "固定模型、提示和生成长度，用 token 级输出理解采样参数。",
+      "environment": "Python、PyTorch CPU、Transformers，选 135M 级可下载模型。",
+      "steps": [
+        "固定前缀，对 do_sample=False 连续运行两次。",
+        "对 do_sample=True 运行两组相同种子温度配置，调整 top_p 并记录独特输出数和生成 token 数。",
+        "增加 return_dict_in_generate=True、output_scores=True，比较首步转换后的有效候选集合。"
+      ],
+      "check": "至少得到一张跨种子比较表，区分模型原始 logits 和经过生成处理的 scores。",
+      "tradeoff": "小模型输出质量无法代表线上模型。该实验用于隔离解码规则。",
+      "refs": [
+        {
+          "title": "生成策略",
+          "url": "https://huggingface.co/docs/transformers/en/generation_strategies"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-stream-shards",
+      "team": "source-labs-datasets",
+      "title": "验证流式数据集的顺序、缓冲 shuffle 与重播",
+      "summary": "比较带固定 seed 和不同缓冲区大小的数据流首批分布。",
+      "environment": "Python、datasets。自建 3 份 JSONL，每份 40 行，含唯一 id 和来源字段。",
+      "steps": [
+        "用 load_dataset(\"json\", data_files=[...], split=\"train\", streaming=True) 构造可迭代数据集。记录 take(10) 的 id。",
+        "从原始流分别执行 shuffle(seed=7, buffer_size=8) 和 shuffle(seed=7, buffer_size=40)，记录各自前 30 条及来源分布。",
+        "对同一配置重复读取，再用 set_epoch(1) 检查逐轮顺序。"
+      ],
+      "check": "同 seed 和同 epoch 的首批结果可重播。缓冲区扩大后的混合程度有记录。",
+      "tradeoff": "流式 shuffle 需要在取连续片段之前设置。评测抽样应防止文件顺序造成来源偏差。",
+      "refs": [
+        {
+          "title": "Datasets 流式加载",
+          "url": "https://huggingface.co/docs/datasets/en/stream"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-mix-exhaustion",
+      "team": "source-labs-datasets",
+      "title": "比较语料混合在来源耗尽时的采样策略",
+      "summary": "用两个长度不等的数据集理解 interleave_datasets 的分布和重复样本。",
+      "environment": "Python、datasets。构造 5 条 A 源样本与 30 条 B 源样本，无需下载。",
+      "steps": [
+        "将两组数据包装为 Dataset.from_list，设定 probabilities=[0.4, 0.6] 和固定 seed。",
+        "比较 first_exhausted 与 all_exhausted 的来源计数、唯一 id 数及重复项。",
+        "换三个种子重复试验，同时统计实际词数占比，保留短样本与长样本的差异。"
+      ],
+      "check": "报告两种 stopping_strategy 的总条数、重复率和 token 份额，说明名义概率与实际份额差别。",
+      "tradeoff": "小语料重复可提高特定能力的曝光，也会加剧过拟合。实际配方要把文件切分与安全合规一起验证。",
+      "refs": [
+        {
+          "title": "interleave_datasets API",
+          "url": "https://huggingface.co/docs/datasets/en/package_reference/main_classes#datasets.interleave_datasets"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-causal-mask",
+      "team": "source-labs-transformers",
+      "title": "检查因果语言模型的补齐与标签遮蔽",
+      "summary": "找出训练批里哪些 token 参与 loss，对照手算交叉熵。",
+      "environment": "Python、PyTorch CPU、Transformers，135M 级小模型与三条不同长度合成样本。",
+      "steps": [
+        "令 tokenizer.pad_token=tokenizer.eos_token（或选择已有 pad token），设置 DataCollatorForLanguageModeling(..., mlm=False) 并打印 input_ids、attention_mask、labels。",
+        "检查补齐位置的 labels 是否为 -100。如果 EOS 与 PAD 同 id，核对有效序列中的 EOS 是否被一并屏蔽。",
+        "按 attention_mask 自行实现只遮蔽 PAD 的 labels，在 next-token shift 后手算均值交叉熵并对比 model 返回的 loss。"
+      ],
+      "check": "显示每个样本的有效监督 token 数，手算 loss 与模型返回值相符，记录 EOS/PAD 共享的副作用。",
+      "tradeoff": "做 SFT 时还需明确提示部分是否进入监督。有效 token 的分母应跟训练统计一致。",
+      "refs": [
+        {
+          "title": "Transformers Data Collator",
+          "url": "https://huggingface.co/docs/transformers/en/main_classes/data_collator#transformers.DataCollatorForLanguageModeling"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-lora-merge",
+      "team": "source-labs-peft",
+      "title": "比较 LoRA 适配器独立加载和合并后的输出",
+      "summary": "从手动更新适配器到导出合并权重，验证模型交付是否保留训练结果。",
+      "environment": "Python、PyTorch CPU、Transformers、PEFT。下载 SmolLM2-135M 等小模型。",
+      "steps": [
+        "读取原模型层名称并确认目标层。使用 LoraConfig 指定同一命名的 Linear 模块，例如 q_proj、v_proj，再 get_peft_model，并打印训练参数占比。",
+        "用几条合成文本做数步优化，save_pretrained 只保存适配器。用未改动基座与 PeftModel.from_pretrained 重新加载。",
+        "在 FP32、eval、固定输入下记录 logits，再 merge_and_unload 保存合并模型，比较重载后的 logits 与适配器方案。"
+      ],
+      "check": "报告两种部署的最大绝对偏差和文件大小，确认基座通过独立加载可重复得到普通模型。",
+      "tradeoff": "独立适配器可共享基座；合并权重更便于单模型交付。量化后再合并需要单独核对支持情况。",
+      "refs": [
+        {
+          "title": "LoRA 配置",
+          "url": "https://huggingface.co/docs/peft/en/package_reference/lora"
+        },
+        {
+          "title": "PEFT 模型加载与合并",
+          "url": "https://huggingface.co/docs/peft/en/package_reference/peft_model"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-sft-loss",
+      "team": "source-labs-trl",
+      "title": "训练微型 SFT 样例并检查模板与监督 token",
+      "summary": "对十几条合成问答运行短时 SFT，抽查提示与助手答案如何进入 loss。",
+      "environment": "Python、PyTorch CPU、datasets、Transformers、TRL。选择官方卡注明聊天模板的 SmolLM2-135M-Instruct。",
+      "steps": [
+        "构造 prompt 与 completion 两列，并按 SFTTrainer 文档制作 prompt-completion dataset。对两条样例做 tokenize，打印解码、labels 与被屏蔽 token。",
+        "使用 SFTConfig(use_cpu=True, bf16=False, fp16=False, completion_only_loss=True, max_steps=8, per_device_train_batch_size=1, report_to=\"none\", output_dir=\"out\") 初始化 SFTTrainer；用当前文档的 processing_class 参数传入 tokenizer。",
+        "训练前后对固定提示执行贪心生成，保存检查点及训练损失，不提交模型到外部平台。"
+      ],
+      "check": "每条样本至少有一个助手 token 参与 loss，训练步骤全部满足有限数值，固定样例可重跑。",
+      "tradeoff": "几步训练只验证数据流正常；保留独立验证样本和固定模板有助于发现意外的全段监督。",
+      "refs": [
+        {
+          "title": "TRL SFTTrainer",
+          "url": "https://huggingface.co/docs/trl/en/sft_trainer"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-dpo-trainer",
+      "team": "source-labs-trl",
+      "title": "让 DPO 在合成偏好对上跑通一个训练回合",
+      "summary": "用 chosen/rejected 短回答理解偏好数据列、参考模型和可观测指标。",
+      "environment": "Python、PyTorch CPU、datasets、Transformers、TRL。用 135M 级小模型，准备少量合成偏好对。",
+      "steps": [
+        "以 prompt、chosen、rejected 构造偏好数据。每对回答对齐同一问题，检查 tokenizer 截断后两个回答仍有 token。",
+        "按照当前版本文档构造 DPOTrainer 与 DPOConfig，CPU 运行时显式指定 use_cpu=True、bf16=False、fp16=False、max_steps=8 和 report_to=\"none\"，设置处理器和输出目录。",
+        "记录训练前后少量未进入训练的比较对，检查日志中的 rewards/chosen、rewards/rejected 与 loss。"
+      ],
+      "check": "Trainer 完成八步，样本与偏好列可追溯；指标为有限值。报告训练对与留出对的差别。",
+      "tradeoff": "样本规模不足以做效果归因。批量训练质量评测需要覆盖短答、长答、拒答和答案等价情况。",
+      "refs": [
+        {
+          "title": "TRL DPOTrainer",
+          "url": "https://huggingface.co/docs/trl/en/dpo_trainer"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-zero-memory",
+      "team": "source-labs-deepspeed",
+      "title": "比较 ZeRO-3 模型状态的显存估算",
+      "summary": "无需训练大模型，测算参数、梯度和优化器状态在不同放置策略下的开销。",
+      "environment": "Python、PyTorch 与 DeepSpeed。使用小模型建立估计，实际训练另需匹配平台。",
+      "steps": [
+        "按内存估算文档构造小 Torch 模型，找到最大层的参数量。调用 live 估算接口，输入两个模拟 GPU 的配置。",
+        "用 cold 估算接口输入同一总参数量和最大层参数量，检查两种估算表是否对齐。",
+        "把参数总量、GPU 数量和节点数独立改变一项，对比参数卸载及优化器卸载设定的估算变化。"
+      ],
+      "check": "保留 CPU 与单卡内存两列，并解释最大层参数量导致的显存下限。",
+      "tradeoff": "估算针对模型状态。激活、临时缓冲、通信显存以及序列长度需要单独预算。",
+      "refs": [
+        {
+          "title": "DeepSpeed 内存估算",
+          "url": "https://deepspeed.readthedocs.io/en/latest/memory.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-gguf-quantize",
+      "team": "source-labs-llama-cpp",
+      "title": "在 CPU 比较同一模型的 Q4_K_M 和 Q8_0",
+      "summary": "由同一份 FP16 GGUF 生成两份量化权重，验证大小、质量代理和生成速度。",
+      "environment": "CMake/C++、llama.cpp 发布版或本地构建、可下载的小型 FP16 GGUF。记录 CPU 架构。",
+      "steps": [
+        "按官方构建文档得到 llama-quantize 与 llama-cli，把同一份 F16 GGUF 分别量化为 Q4_K_M 和 Q8_0。类似 llama-quantize model-f16.gguf model-q4.gguf Q4_K_M。",
+        "保持提示、上下文上限和生成长度一致，在 CPU 上用两种权重进行确定性生成并记录性能日志。",
+        "对合法的几条固定算术问答做人工核对，报告模型文件大小与首 token 生成耗时。"
+      ],
+      "check": "两份模型均能加载，可比较权重体积和生成 token/s。保存固定提示与答案，有时两份文本输出会相同。",
+      "tradeoff": "小题集适合比较流程和版本差异，量化带来的质量变化需要更大、更贴近业务的评测。",
+      "refs": [
+        {
+          "title": "llama-quantize 指南",
+          "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-llama-resource",
+      "team": "source-labs-llama-cpp",
+      "title": "分开测量 prompt 处理和续写生成的 CPU 吞吐",
+      "summary": "用 llama-bench 区分两阶段的计算行为，并量化线程数的影响。",
+      "environment": "llama.cpp、1 个小 GGUF 本地权重。无需独立 GPU。",
+      "steps": [
+        "运行 llama-bench -m model.gguf -p 128,512 -n 32,128 -t 1,4 -ngl 0 -r 3，保持量化权重和机器一致。",
+        "记录 prompt processing 和 token generation 两类结果。交换运行顺序再做一轮，关注热状态与后台负载。",
+        "生成一张按输入长度或输出长度拆开的表，同时保留标准差。"
+      ],
+      "check": "分别给出处理输入和生成输出的 token/s；报告最长输入和最高线程配置是否受益。",
+      "tradeoff": "Prompt 测试衡量批量计算，续写常受内存带宽影响。在线服务还需要加入排队与请求长度分布。",
+      "refs": [
+        {
+          "title": "llama-bench 参数",
+          "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-llama-schema",
+      "team": "source-labs-llama-cpp",
+      "title": "让 llama.cpp 只生成满足 Schema 的 JSON",
+      "summary": "把开源本地模型的自然语言结果接到有类型校验的固定字段。",
+      "environment": "llama.cpp、Python，下载能生成 JSON 的小型 GGUF。",
+      "steps": [
+        "从三个合成文本抽取 city、date、confidence，使用 llama-cli -m model.gguf --json-schema-file schema.json --single-turn -p \"...\" -n 128 生成输出。",
+        "保存生成的 JSON 内容，去掉控制台日志与提示，再用 Python json 和 jsonschema 校验字段类型和值域。另跑一组不加约束的同样输入。",
+        "加入一个原文缺失的字段，要求允许 null，比较格式通过率与事实正确率。"
+      ],
+      "check": "结构有效性、抽取正确性、缺失字段行为三项分别记录。",
+      "tradeoff": "语法约束保障格式。字段含义仍要由程序和人工用例校验。",
+      "refs": [
+        {
+          "title": "GBNF 与 JSON Schema 支持",
+          "url": "https://github.com/ggml-org/llama.cpp/tree/master/grammars"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ollama-keepalive",
+      "team": "source-labs-ollama",
+      "title": "在本地测 Ollama 冷加载与模型驻留",
+      "summary": "把服务启动模型的时间从提示处理和生成耗时里拆出来。",
+      "environment": "Ollama 本机服务、curl 或 Python urllib、一个小模型如 qwen2.5:0.5b。",
+      "steps": [
+        "运行 ollama pull qwen2.5:0.5b，关闭其它重模型。向 localhost:11434/api/generate 发送 {\"model\":\"qwen2.5:0.5b\",\"prompt\":\"...\",\"stream\":false,\"keep_alive\":0}。",
+        "同一个请求把 keep_alive 改为 \"5m\"，连续运行三次，留存 load_duration、prompt_eval_duration、eval_duration、eval_count。",
+        "再次请求 keep_alive:0 解除驻留，等待后验证冷加载时延。"
+      ],
+      "check": "输出冷启动和热启动的加载时间及生成 token/s，并注明总时长统计单位。",
+      "tradeoff": "驻留减少延迟，也会持续占内存。模型切换实验需分离最长上下文和权重体积。",
+      "refs": [
+        {
+          "title": "Ollama Generate API",
+          "url": "https://docs.ollama.com/api/generate"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ollama-embed",
+      "team": "source-labs-ollama",
+      "title": "用 Ollama 本地嵌入验证批查询的语义相近性",
+      "summary": "给本地 RAG 准备可重复的嵌入基线，检查一组同义句与无关句。",
+      "environment": "本机 Ollama、下载 embeddinggemma 或官方文档列出的本地嵌入模型，Python 标准库。",
+      "steps": [
+        "通过 ollama pull embeddinggemma 安装模型，在 /api/embed 发送数组形式的 input。输入含查询、同义文案、共享一两个词的假相关条目和无关条目。",
+        "检查返回维度与范数，用点积和余弦相似度分别排列。",
+        "改小请求批量，分批运行后按输入位置合并，比较结果差异。"
+      ],
+      "check": "向量数量与输入一致，记录 Top K 顺序、相关性反例和每批耗时。",
+      "tradeoff": "短句的局部效果会随语言分布变化。跨语言、数字和专有名词应分组看。",
+      "refs": [
+        {
+          "title": "Ollama Embeddings",
+          "url": "https://docs.ollama.com/capabilities/embeddings"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-radix-cache",
+      "team": "source-labs-sglang",
+      "title": "验证 SGLang Radix 缓存对共享长前缀的作用",
+      "summary": "用取消缓存的对照进程隔离共享提示对首包的影响。",
+      "environment": "Linux、CUDA GPU、一份 SGLang 支持的 0.5B–1.5B 模型。固定引擎和模型版本。",
+      "steps": [
+        "用 python -m sglang.launch_server --model-path Qwen/Qwen2.5-0.5B-Instruct --host 127.0.0.1 --port 30000 启动。生成两组长度匹配请求，一组共享长前缀，另一组从开头就不同。",
+        "首个请求完成后逐个发送，记录第一个带正文的流式消息到达时间。",
+        "重启服务加入 --disable-radix-cache，完整重复，报告四种条件的 P50 首包时间。"
+      ],
+      "check": "所有请求正确返回，在同一条件内区分预热与正式样本。用禁缓存组解释首包时延差别。",
+      "tradeoff": "缓存命中还受前缀分词位置、显存压力和调度策略影响。真实流量要留一组低命中率负载。",
+      "refs": [
+        {
+          "title": "SGLang 启动参数",
+          "url": "https://docs.sglang.io/docs/advanced_features/server_arguments"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-sglang-choice",
+      "team": "source-labs-sglang",
+      "title": "用 SGLang 跑一组受限枚举的客服路由",
+      "summary": "检查简单分类在约束式输出中的流式完整性和不可见类别处理。",
+      "environment": "Linux、受支持的 CUDA GPU、SGLang 与一份小型指令模型。",
+      "steps": [
+        "从本机启动 SGLang，按结构化输出文档向 /generate 传入 sampling_params.regex，约束为 (billing",
+        "refund",
+        "unknown)，检查是否产生额外字符。",
+        "准备相同输入的开放生成组，使用固定种子与温度，混入两条不应路由到业务类的样例。",
+        "对客户端可见的最后生成结果做枚举校验，记录每组类别准确率、格式率和 unknown 命中。"
+      ],
+      "check": "每个受限结果属于三个可选项；人工确认格式有效和类别正确分别计分。",
+      "tradeoff": "约束解码能减少无效路由输出。未知意图还依赖提示、标签设计与下游拒绝策略。",
+      "refs": [
+        {
+          "title": "SGLang 结构化输出",
+          "url": "https://docs.sglang.io/docs/advanced_features/structured_outputs"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-vllm-logprobs",
+      "team": "global-vllm",
+      "title": "读取 vLLM 提示概率与新 token 候选",
+      "summary": "用同一个 prompt 把 prompt_logprobs 和 continuation logprobs 分开记录。",
+      "environment": "Linux、vLLM 支持的 GPU，下载 0.5B–1.5B 小模型与 tokenizer。",
+      "steps": [
+        "用 vllm.LLM 加载小模型，构造 SamplingParams(temperature=0, max_tokens=4, logprobs=5, prompt_logprobs=5)，对两个相近的字符串分别推理。",
+        "打印 prompt_token_ids、prompt_logprobs 和 outputs[0].logprobs，标记首个提示 token 没有前文概率的位置。",
+        "用 tokenizer 解码每个候选，并记录续写处第一个新 token 的对数概率与候选名次。"
+      ],
+      "check": "提示和续写两类数组长度各自对应 token 长度，首 token 特殊情况有记录。",
+      "tradeoff": "不同 tokenizer、聊天模板和参数会改变概率定义。截取前 K 不代表完整分布。",
+      "refs": [
+        {
+          "title": "vLLM SamplingParams",
+          "url": "https://docs.vllm.ai/en/latest/api/vllm/sampling_params/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-vllm-shared-prefix",
+      "team": "global-vllm",
+      "title": "在 vLLM 离线引擎中验证自动前缀复用",
+      "summary": "检查重复系统提示的连续请求如何命中 KV 缓存，观察首段成本。",
+      "environment": "Linux、vLLM 支持的 GPU。选 0.5B 级模型，系统提示长度控制在上下文限制内。",
+      "steps": [
+        "先构造 LLM(..., enable_prefix_caching=True)。使用相同长文档和不同尾部问题逐条 generate，固定 SamplingParams(temperature=0, max_tokens=1)。",
+        "生成长度相近、开头不同的一组对照提示。先预热再计时，避免首个加载时间混入测量。",
+        "单独重启进程设 enable_prefix_caching=False，重复两个条件，记录输入长度、耗时与首 token。"
+      ],
+      "check": "四组数据都可回放，比较共享前缀的 P50 耗时，同时核对启用和禁用时输入及限制一致。",
+      "tradeoff": "缓存命中主要减轻预填充，与长续写总体吞吐不是同一量。回归时加入缓存淘汰场景。",
+      "refs": [
+        {
+          "title": "自动前缀缓存示例",
+          "url": "https://docs.vllm.ai/en/latest/examples/features/automatic_prefix_caching/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-vllm-lora-routing",
+      "team": "global-vllm",
+      "title": "在 vLLM 中按请求切换两份 LoRA 适配器",
+      "summary": "验证一个基座模型在两个不同适配器请求间互不串扰。",
+      "environment": "Linux、vLLM 支持的 GPU、一个小基座与两个匹配同一基座的 PEFT 适配器。可用本库 LoRA 实验产出两份快照。",
+      "steps": [
+        "把 base revision、匹配目标层、rank 写入环境记录，使用 LLM(..., enable_lora=True) 创建引擎。",
+        "分别给 generate 传入 LoRARequest(\"a\", 1, 路径A) 与 LoRARequest(\"b\", 2, 路径B)，准备不带适配器的基座对照。",
+        "对相同样例反复以 A、B、A 的顺序生成，使用固定解码，并记录每类结果与适配器 ID。"
+      ],
+      "check": "两次 A 的固定样例可重播，并能解释基座与两个适配器的输出差异。",
+      "tradeoff": "多适配器节约基座副本，适配器名、权重加载容量、版本和隔离需要纳入治理。",
+      "refs": [
+        {
+          "title": "vLLM LoRA Adapters",
+          "url": "https://docs.vllm.ai/en/latest/features/lora/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-faiss-hnsw",
+      "team": "source-labs-faiss",
+      "title": "对比 Flat 精确检索与 HNSW 的召回和延迟",
+      "summary": "用同一随机数据集建立近邻真值，改变搜索参数画出折中。",
+      "environment": "Python、NumPy、faiss-cpu，CPU。固定种子生成 20,000 个 64 维 float32 向量及 300 个查询。",
+      "steps": [
+        "用 IndexFlatL2 计算每个查询的前 10 个近邻。再构造 IndexHNSWFlat(64, 16)，保持向量与插入次序一致。",
+        "改变 hnsw.efSearch 为 16、32、64、128，在相同线程设置下分批检索。",
+        "比较 recall@10、平均时延、构建时间和索引文件大小。"
+      ],
+      "check": "每点可复查查询批大小和线程数，记录 HNSW 的 recall@10 与 Flat 精确检索基线。",
+      "tradeoff": "合成均匀数据不能代表真实 embedding 聚类。选定参数后用生产近似分布重新评测。",
+      "refs": [
+        {
+          "title": "Faiss 索引类型",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes"
+        },
+        {
+          "title": "Faiss Getting Started",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Getting-started"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-faiss-id-map",
+      "team": "source-labs-faiss",
+      "title": "给向量索引绑定业务 ID 并检查重载一致性",
+      "summary": "避免把向量内部行号误拿去查文档，复现一轮删除与恢复。",
+      "environment": "Python、NumPy、faiss-cpu，CPU。本地临时目录运行。",
+      "steps": [
+        "用 IndexIDMap2(IndexFlatIP(4)) 建索引，向量对应非连续 ID，例如 10、42、97，使用 add_with_ids。",
+        "以某个已知向量查询，确认返回对应业务 ID。用 remove_ids 删除 42，确认查询不再返回它。",
+        "write_index 保存后再 read_index，比较重载前后 ntotal、ID 顺序和距离；单独保存并重载业务元数据映射。"
+      ],
+      "check": "索引重载前后的预期查询一致，已删除文档不会被检索到。",
+      "tradeoff": "模型索引应和业务映射用版本绑定。只读取本实验生成的索引文件，校验外部文件来源。",
+      "refs": [
+        {
+          "title": "Faiss 特殊操作",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Special-operations-on-indexes"
+        },
+        {
+          "title": "Faiss 索引 I/O",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Index-IO,-cloning-and-hyper-parameter-tuning"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-qdrant-scope",
+      "team": "source-labs-qdrant",
+      "title": "在本地 Qdrant 给检索结果加业务范围过滤",
+      "summary": "模拟两个部门存储内容完全相同的文档，验证检索层的权限字段。",
+      "environment": "Python、qdrant-client，使用 QdrantClient(\":memory:\") 和合成向量。",
+      "steps": [
+        "创建四维余弦集合，插入两个部门各三条 PointStruct，payload 包含 owner 与 doc_id。",
+        "用 query_points 的 query_filter，添加 models.FieldCondition(key=\"owner\", match=models.MatchValue(value=...)) 作为强制条件。",
+        "增补第三个无权访问的 owner 查询，检查响应为空。比较无遮蔽和显式过滤的检索输出。"
+      ],
+      "check": "授权请求仅返回匹配的 owner，无匹配范围的请求返回空列表。",
+      "tradeoff": "这是在检索层验证过滤语义。实用系统的 owner 必须由服务端可信会话推导。",
+      "refs": [
+        {
+          "title": "Qdrant Filtering",
+          "url": "https://qdrant.tech/documentation/search/filtering/"
+        },
+        {
+          "title": "Python Qdrant Client",
+          "url": "https://github.com/qdrant/qdrant-client"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-qdrant-rrf",
+      "team": "source-labs-qdrant",
+      "title": "对照稀疏、稠密召回与 RRF 混合结果",
+      "summary": "使用构造向量让关键词索引与语义向量分别命中不同文档，检查排序融合。",
+      "environment": "Python、qdrant-client，内存模式。使用手工定义的稀疏词项与简单稠密向量。",
+      "steps": [
+        "创建 named dense 与 sparse 向量。为包含实体名的文档赋更高稀疏分，为同义改写赋更高余弦相似度。",
+        "用两次 query_points 分别查看 dense 和 sparse 结果，再用两路 models.Prefetch 和 models.FusionQuery(fusion=models.Fusion.RRF) 做融合。",
+        "变更每一路候选的 limit 并重新排序，比较双方 Top 3 和融合 Top 3。"
+      ],
+      "check": "返回三张名次表，指出限制单路候选时融合排序遗漏的文档。",
+      "tradeoff": "RRF 使用名次，省去各路分数尺度对齐。候选池不完整仍会限制最终召回。",
+      "refs": [
+        {
+          "title": "Qdrant 混合查询",
+          "url": "https://qdrant.tech/documentation/search/hybrid-queries/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-fts-bm25-snippets",
+      "team": "source-labs-sqlite-fts",
+      "title": "用 SQLite FTS5 生成 BM25 与原文引证基线",
+      "summary": "本机建词法索引，返回文档 id、排序和命中句附近的证据片段。",
+      "environment": "Python 3，自带 sqlite3 需包含 FTS5。用几条英文文档避免通用 tokenizer 的中文分词差异。",
+      "steps": [
+        "打开 :memory: 数据库，用 CREATE VIRTUAL TABLE docs USING fts5(title, body) 建索引，并插入有重词、同义改写和明确无关的样例。",
+        "参数绑定 MATCH 查询，按 bm25(docs, 2.0, 1.0) 从小到大排序，同时调用 snippet(docs, -1, \"[\", \"]\", \"…\", 12) 输出片段。",
+        "交换字段权重比较变化，并对无结果的同义或词形变化增加单独对照。"
+      ],
+      "check": "命中条目保留证据文本与文档 id，报告未召回的同义词和改变字段权重后的名次。",
+      "tradeoff": "词法基线便于排查证据遗漏。业务中文检索需制定分词、同义词和专有名词规约。",
+      "refs": [
+        {
+          "title": "SQLite FTS5 文档",
+          "url": "https://www.sqlite.org/fts5.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-rerank-stage",
+      "team": "source-labs-sentence-transformers",
+      "title": "用 Sentence Transformers 搭一套召回再重排的管线",
+      "summary": "检查双塔候选和 cross-encoder 排序的差异以及候选池漏召回。",
+      "environment": "Python、PyTorch CPU 与 sentence-transformers，下载 all-MiniLM-L6-v2 和 cross-encoder/ms-marco-MiniLM-L6-v2。",
+      "steps": [
+        "手工建立 40 条英文文本、8 条查询和人工标注。用 SentenceTransformer.encode_query / encode_document 获取向量，按余弦取 Top 10。",
+        "对每个查询与候选文本组成的 pair 使用 CrossEncoder.predict 批量打分，按得分重排。",
+        "同时记录首阶段 recall@10 和重排前后 MRR@5，专门人工检查未进入候选的正确文档。"
+      ],
+      "check": "展示至少一个重排让相关文档上升的样例，以及第一阶段漏召回时重排无从弥补的约束。",
+      "tradeoff": "两阶段可把较重模型用在小候选集上。候选总数、批量大小和语料语言都影响速度与效果。",
+      "refs": [
+        {
+          "title": "Sentence Transformers Retrieve & Re-Rank",
+          "url": "https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-graphrag-global",
+      "team": "microsoft-graphrag",
+      "title": "用 GraphRAG 比较局部事实与跨文档汇总",
+      "summary": "给同一小语料建立一次索引，按问题类型比较 local 与 global 查询。",
+      "environment": "Python、GraphRAG、配置兼容聊天和嵌入的模型端点；CPU 可跑索引编排，模型服务可能收费。使用自造的小文档。",
+      "steps": [
+        "graphrag init 初始化项目，将 5 个虚构公开样式的文档放入 input。按官方快速上手配置所需模型。",
+        "运行 graphrag index，记录图实体、关系和社区摘要的数量及调用开销。",
+        "用 CLI 分别尝试 --method local 与 --method global，测试精确事实、跨文件主题和语料外问题。"
+      ],
+      "check": "每个回答能映射到现有文本或报告无证据，按问题类型记录错误和 Token 时耗。",
+      "tradeoff": "图索引的构建和更新涉及模型调用。用提供相同文档的普通召回作为参照。",
+      "refs": [
+        {
+          "title": "GraphRAG 快速上手",
+          "url": "https://microsoft.github.io/graphrag/get_started/"
+        },
+        {
+          "title": "GraphRAG CLI",
+          "url": "https://microsoft.github.io/graphrag/cli/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-mcp-tools",
+      "team": "global-mcp",
+      "title": "用 MCP stdio 校验本地计算工具的输入契约",
+      "summary": "在没有大模型和凭证的环境里，跑完初始化、工具列表和参数验证。",
+      "environment": "Python、MCP Python SDK 1.x。仅使用本机 stdio，不发布外部服务。",
+      "steps": [
+        "构造 FastMCP 本地服务，使用 @mcp.tool() 暴露 add(a: int, b: int) -> int，服务通过 stdio 启动。",
+        "在客户端用 StdioServerParameters、stdio_client 与 ClientSession 建立会话，await session.initialize() 并 list_tools()。",
+        "调用 add 传入 {\"a\":2,\"b\":3}。再分别传缺参和不合法值，记录结构化错误，避免向协议标准输出打印调试内容。"
+      ],
+      "check": "合法参数得到 5，工具的输入 schema 描述 a/b，缺失参数被拒绝或报告工具错误。",
+      "tradeoff": "协议校验覆盖接口合同。真实工具还需身份、作用域和高风险调用确认。",
+      "refs": [
+        {
+          "title": "MCP SDK 1.x",
+          "url": "https://py.sdk.modelcontextprotocol.io/v1/"
+        },
+        {
+          "title": "MCP 初次连接",
+          "url": "https://py.sdk.modelcontextprotocol.io/get-started/first-steps/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-mcp-resources",
+      "team": "global-mcp",
+      "title": "用 MCP 资源模板读取可引用的本地文档",
+      "summary": "区分资源读取和工具调用，让客户端在读取响应里定位来源 URI。",
+      "environment": "Python、MCP Python SDK 1.x。用内存字典提供两篇合成文档。",
+      "steps": [
+        "用 FastMCP @mcp.resource(\"docs://article/{slug}\") 暴露文档，字典只允许明确登记的 slug。",
+        "运行 stdio 客户端，list_resource_templates 后 read_resource 读取现有 slug。再尝试缺失条目，记录异常行为。",
+        "实现客户端把资源 URI 连同内容传入后续步骤，在测试里验证两个文档的内容和 URI 不串。"
+      ],
+      "check": "可以正确返回文档内容及其 URI。未知条目没有泄露本机文件或返回其他文档。",
+      "tradeoff": "URI 是资源定位符。对文件系统的实际访问还要服务端授权和边界检查。",
+      "refs": [
+        {
+          "title": "MCP SDK 1.x",
+          "url": "https://py.sdk.modelcontextprotocol.io/v1/"
+        },
+        {
+          "title": "MCP Resources",
+          "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-langgraph-approval",
+      "team": "source-labs-langgraph",
+      "title": "用 LangGraph 中断模拟审批后恢复",
+      "summary": "让带状态的工作流在写操作前等待明确的人工决策，并验证拒绝路径。",
+      "environment": "Python、langgraph，使用 InMemorySaver 与内存日志，不调用任何真实外部工具。",
+      "steps": [
+        "实现 prepare、review、complete 三个节点。在 review 内调用 interrupt 暴露待确认内容，给 complete 增加 approval 检查。",
+        "以指定 thread_id 调用图，先验证中断返回和日志没有写入，再用 Command(resume=True) 恢复。",
+        "用另一个 thread_id 重新运行，Command(resume=False) 后验证没有执行 complete 的写入。"
+      ],
+      "check": "两条流程都可追查审批状态；确认路径新增一条日志，拒绝路径零写入。",
+      "tradeoff": "从 interrupt 恢复时节点会从头执行。审批前不能放不可重复执行的副作用。",
+      "refs": [
+        {
+          "title": "LangGraph Interrupts",
+          "url": "https://docs.langchain.com/oss/python/langgraph/interrupts"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-langgraph-reopen",
+      "team": "source-labs-langgraph",
+      "title": "检查 LangGraph 能否在进程重启后恢复两个会话",
+      "summary": "把简化工作流的节点状态写入 SQLite，验证 checkpoint 的恢复与 thread 隔离。",
+      "environment": "Python、langgraph、langgraph-checkpoint-sqlite，使用新建临时数据库。无外部模型。",
+      "steps": [
+        "使用 SqliteSaver.from_conn_string(\"checkpoints.sqlite\") 构造图，先在 thread A 和 B 各写不同状态；其中 A 遇到 interrupt 暂停。",
+        "关闭当前 checkpoint 连接并重启 Python 进程。用相同 SQLite 文件、图和 thread_id 恢复 A。",
+        "调用 get_state 或 get_state_history 检查两个 thread 的历史，开放一个新 thread 验证空状态。"
+      ],
+      "check": "A 从暂停点恢复，B 原值保持，新 thread 没有读取其他 thread 的状态。",
+      "tradeoff": "checkpoint 持久化和业务事务要分别判断。生产服务还需并发锁和跨版本状态迁移。",
+      "refs": [
+        {
+          "title": "LangGraph Persistence",
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence"
+        },
+        {
+          "title": "LangGraph Checkpoints",
+          "url": "https://reference.langchain.com/python/langgraph/checkpoints/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-pydantic-test-agent",
+      "team": "source-labs-pydantic-ai",
+      "title": "用 Pydantic AI 的模型替身测试工具选用",
+      "summary": "不调用真实模型，验证工具参数、结构化输出和工具调用次数。",
+      "environment": "Python、pydantic-ai、pytest。测试时关闭真实模型请求。",
+      "steps": [
+        "编写一个价格查询 Agent，工具从内存字典取数据，输出使用 Pydantic 结构而非自由文本。",
+        "按测试指南用 agent.override(model=TestModel(...)) 和 FunctionModel 构造固定返回，覆盖正常工具结果和缺参数触发验证错误。",
+        "通过 capture_run_messages 查看调用过程，断言工具次数、参数和最终字段。"
+      ],
+      "check": "单测可离线执行，对已知工具结果、拒绝输入和结构化输出有明确断言。",
+      "tradeoff": "替身测试适合检查工作流合同。真实模型的工具选择稳定性要用独立评测集。",
+      "refs": [
+        {
+          "title": "Pydantic AI 单测",
+          "url": "https://pydantic.dev/docs/ai/guides/testing/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-otel-trace",
+      "team": "source-labs-opentelemetry",
+      "title": "用 OpenTelemetry 追踪一次本地 RAG 的关键路径",
+      "summary": "给检索、重排、生成三个阶段分别记 span，定位最长阶段。",
+      "environment": "Python、opentelemetry-api、opentelemetry-sdk，使用内存数据和延迟模拟器。无需外部 collector。",
+      "steps": [
+        "配置 TracerProvider、SimpleSpanProcessor 与 ConsoleSpanExporter。建 qa.request 父 span，下面按调用次序建 retrieve、rerank、generate 子 span。",
+        "为每阶段记录输入条数、候选条数和结果状态，不把提示文本写入属性。",
+        "故意触发一次空检索和一次生成异常，读取输出 JSON 检查 parent_id、异常记录和状态。"
+      ],
+      "check": "输出可按 trace_id 关联一条请求，三个阶段的持续时间和失败位置可见。",
+      "tradeoff": "观测属性要低基数且可脱敏。模拟耗时用于验证埋点，真实瓶颈需以当前服务负载判断。",
+      "refs": [
+        {
+          "title": "OpenTelemetry Python 手动埋点",
+          "url": "https://opentelemetry.io/docs/languages/python/instrumentation/"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-otel-metrics",
+      "team": "source-labs-opentelemetry",
+      "title": "用 OpenTelemetry 区分请求量、故障率与耗时分布",
+      "summary": "通过同一入口指标区分吞吐和尾延迟，并检查聚合维度。",
+      "environment": "Python、opentelemetry-sdk，使用 InMemoryMetricReader 和模拟请求。",
+      "steps": [
+        "通过 MeterProvider 创建请求 Counter 和延迟 Histogram，attributes 只放 endpoint 与 status。",
+        "使用带固定统计值的 200 次请求模拟器，在两类 endpoint 注入确定的超时比例。",
+        "读 InMemoryMetricReader.get_metrics_data()，核对 count、sum 和直方图区间，比较总量与失败率是否一致。"
+      ],
+      "check": "请求分组总和为 200，按状态统计的超时数符合注入设定，聚合标签没有每请求的唯一标识。",
+      "tradeoff": "不同直方图区间影响尾延迟精度。先明确计量单位和目标 SLO，再调聚合视图。",
+      "refs": [
+        {
+          "title": "OpenTelemetry Python Metrics",
+          "url": "https://opentelemetry.io/docs/languages/python/instrumentation/#metrics"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ray-map-batches",
+      "team": "source-labs-ray-data",
+      "title": "用 Ray Data 处理带稳定 ID 的离线预测批次",
+      "summary": "对同一合成数据分别用按行与按批计算，验证数据完整与批量开销。",
+      "environment": "Python、ray[data]、NumPy，本机 CPU。",
+      "steps": [
+        "使用 ray.data.range(10000) 生成唯一 id，为每条记录构造确定性假预测。",
+        "分别用 map 写按行版本，用 map_batches(..., batch_format=\"numpy\", batch_size=128) 写向量化版本，结果附原始 id。",
+        "materialize 触发两组计算，按 id 比较输出与计时，再尝试 batch_size=512。"
+      ],
+      "check": "总条数、唯一 id 数和预测值均一致，分别报告执行时间及小大批内存预估。",
+      "tradeoff": "结果对齐靠业务 ID。分布式分批之间不要依赖隐含行顺序。",
+      "refs": [
+        {
+          "title": "Ray Data map_batches",
+          "url": "https://docs.ray.io/en/latest/data/api/doc/ray.data.Dataset.map_batches.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ray-actor-reuse",
+      "team": "source-labs-ray-data",
+      "title": "检查 Ray Data worker 是否复用模型初始化",
+      "summary": "用伪模型替代权重下载，观察 batch 调用与每个 actor 的初始化次数。",
+      "environment": "Python、ray[data]、NumPy，本机至少两核 CPU。",
+      "steps": [
+        "实现可调用 Predictor 类，在 __init__ 创建一个随机实例 ID，__call__ 读 batch 并附上实例 ID 与预测。",
+        "在 ray.data.range(4096) 上按当前版本 map_batches 的 actor 并发参数使用类方式运行，设置 batch_size=64，保证资源足够。",
+        "统计每个实例处理的批次，再把伪模型初始化改成每批创建一次，记录开销与资源占用。"
+      ],
+      "check": "至少一个实例服务多个 batch，输出行保持输入 id。初始化次数随配置改变可说明原因。",
+      "tradeoff": "真实模型应在 worker 初始化时加载，仍需考虑 worker 重启、权重缓存和显存能容纳的副本数。",
+      "refs": [
+        {
+          "title": "Ray Data 离线批推理",
+          "url": "https://docs.ray.io/en/latest/data/batch-inference.html"
+        },
+        {
+          "title": "Ray Data map_batches",
+          "url": "https://docs.ray.io/en/latest/data/api/doc/ray.data.Dataset.map_batches.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-ort-profile",
+      "team": "global-onnx-runtime",
+      "title": "用 ONNX Runtime profiling 找到 CPU 推理开销",
+      "summary": "把算子、线程和模型加载时间从一次累计延迟里拆开。",
+      "environment": "Python、ONNX Runtime CPU、一个已导出的本地 ONNX 小模型。",
+      "steps": [
+        "准备输入，用 SessionOptions.enable_profiling=True 启动 InferenceSession，运行预热和若干正式批次。",
+        "调用 end_profiling 得到 JSON。读取每个事件中的 name、cat、dur，用 Python 汇总 Node 类别中耗时最高的算子。",
+        "调整 intra_op_num_threads 或 graph_optimization_level，只改一项后重新运行并比较算子数量。"
+      ],
+      "check": "保留原始 JSON 和算子耗时表，各轮输入相同，说明加载时间与重复推理统计分开。",
+      "tradeoff": "profiling 会产生额外成本。用关闭 profiling 的独立压测确定真实 P50/P95。",
+      "refs": [
+        {
+          "title": "ONNX Runtime profiling",
+          "url": "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-checkpoint-resume",
+      "team": "source-labs-pytorch",
+      "title": "保存训练 checkpoint 后精确对齐续训",
+      "summary": "用全程运行和中途恢复两组验证权重、优化器、学习率和随机数状态。",
+      "environment": "Python、PyTorch CPU。小 MLP 和固定预先生成的回归样本。",
+      "steps": [
+        "固定种子，记录连续训练 12 步的 loss、权重和 scheduler 学习率。",
+        "另一组在第 6 步保存模型、优化器、scheduler、CPU 随机数状态、全局步与样本指针；重建对象后恢复这些状态再跑 6 步。",
+        "做一次漏保存优化器的对照，比较逐步轨迹，确认用的是这个实验自己生成的 checkpoint。"
+      ],
+      "check": "完整恢复的逐步损失、学习率和终点权重吻合；故意漏项时能从轨迹定位变化。",
+      "tradeoff": "分布式版本还需总步数、各 rank RNG 与数据流位置。保存后及时验证可恢复性。",
+      "refs": [
+        {
+          "title": "PyTorch 保存与加载",
+          "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-grpo-deterministic-reward",
+      "team": "source-labs-trl",
+      "title": "用可计算的数学小题验证 GRPO 奖励函数",
+      "summary": "把后训练奖励拆成答案正确与格式合规，先测试奖励再跑短时训练。",
+      "environment": "Python、PyTorch、datasets、TRL。正式 Trainer 使用单张支持所选模型的 GPU；奖励单测可在 CPU 跑。",
+      "steps": [
+        "创建十几道确定答案的合成加法题。按 GRPOTrainer 接口编写接收 completions 与答案列的奖励函数，先核对正确、错误、空和格式破损四类输入。",
+        "选 0.5B–1.5B 小模型，按当前 GRPOConfig 文档设定一个合法的生成组大小和批大小，关闭外部实验上报，仅训练少量步骤。",
+        "固定提示与留出样本，对比训练前后的奖励均值和格式成功率，并检查同一组 reward 是否存在方差。"
+      ],
+      "check": "CPU 单测的奖励值准确，短跑日志中 loss 与 reward 为有限值。留档说明标准化组中全同值的情形。",
+      "tradeoff": "短跑用于验证训练与奖励连通。生产奖励还需抗格式投机和跨来源题目泄漏检查。",
+      "refs": [
+        {
+          "title": "TRL GRPOTrainer",
+          "url": "https://huggingface.co/docs/trl/en/grpo_trainer"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-parquet-pruning",
+      "team": "source-labs-duckdb",
+      "title": "用 DuckDB 观察语料 Parquet 的列投影与行组裁剪",
+      "summary": "比较按时间或来源排序与不排序的文件，检查训练采样前的 I/O 成本。",
+      "environment": "Python、DuckDB，临时本地目录；使用合成语料。",
+      "steps": [
+        "在 DuckDB 建立 200,000 行假语料，带 day、source 和 body。用 COPY 导出两份 Parquet，一份按 day 排序，一份固定随机次序，并设置相同行组大小。",
+        "用 parquet_metadata 看行组的 day 最小与最大值。针对同一 day 过滤并只取 day、source 两列，查看 EXPLAIN ANALYZE。",
+        "比较两份结果行数等价，同时记录扫描和查询耗时，检查裁剪候选行组的数目。"
+      ],
+      "check": "两个文件查询结果一致，可解释排序后某些行组通过 min/max 被跳过。",
+      "tradeoff": "排序会增加构建成本。训练如果依赖随机混合，还要在下游单独控制采样次序。",
+      "refs": [
+        {
+          "title": "DuckDB Parquet 支持",
+          "url": "https://duckdb.org/docs/stable/data/parquet/overview"
+        },
+        {
+          "title": "Parquet 元数据",
+          "url": "https://duckdb.org/docs/stable/data/parquet/metadata"
+        }
+      ]
+    },
+    {
+      "id": "lab-build-gguf-perplexity",
+      "team": "source-labs-llama-cpp",
+      "title": "对照 GGUF 量化档位在固定自建语料上的困惑度",
+      "summary": "从生成个例扩展到逐 token 统计，区分量化带来的质量代理和资源节省。",
+      "environment": "llama.cpp 的 llama-perplexity、同一基座的两份 GGUF 权重、固定 UTF-8 语料。",
+      "steps": [
+        "生成或收集一份可再分发的小语料，按相同顺序保存为文本。记录模型 tokenizer 与 llama.cpp 版本。",
+        "分别用 llama-perplexity -m model.gguf -f corpus.txt -c 512 对两份权重运行，保持上下文长度与语料一致。",
+        "在不同内容主题的等量分段上复测，报告逐段困惑度与文件大小。"
+      ],
+      "check": "两次输出记录了相同 token 统计口径，结果区分某一分段内的相对差异与全局平均。",
+      "tradeoff": "困惑度表示模型对该语料的预测困难程度。下游问答与结构化输出仍需单独验证。",
+      "refs": [
+        {
+          "title": "llama-perplexity 官方工具",
+          "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-fts5-weighted-bm25",
+      "team": "source-labs-sqlite-fts",
+      "title": "SQLite FTS5 的标题权重怎样影响排序",
+      "summary": "用同一组英文商品文档，对比默认 BM25 与标题加权对查询排序的影响。",
+      "environment": "CPU。SQLite 3 启用了 FTS5，可直接用 sqlite3 命令行。",
+      "steps": [
+        "执行 CREATE VIRTUAL TABLE docs USING fts5(title, body);。写入至少 8 条文本，其中一条标题含 usb charger，另一条只在正文出现相同词。",
+        "执行 SELECT title, bm25(docs) AS score FROM docs WHERE docs MATCH 'usb charger' ORDER BY score, rowid;，记录前 3 个结果。",
+        "只把排序函数改成 bm25(docs, 5.0, 1.0)，对至少 5 个查询比较变动，并把初始排名与改动后排名保存为 CSV。"
+      ],
+      "check": "每个查询的结果集合一致，能解释至少一条排序或打分变化。用手工相关性标注比较 Hit@3，并保留并列项处理规则。",
+      "tradeoff": "加大标题权重会偏向短而相关的标题。中文需要额外的切分方案，并用真实查询复测。",
+      "refs": [
+        {
+          "title": "SQLite FTS5 的 bm25 与列权重",
+          "url": "https://sqlite.org/fts5.html#the_bm25_function"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-faiss-ivf-nprobe",
+      "team": "source-labs-faiss",
+      "title": "Faiss IVF Flat 检查分桶数与搜索预算",
+      "summary": "把向量按粗量化中心分桶，以精确 L2 为基准，比较分桶数和探测桶数对搜索的影响。",
+      "environment": "CPU。NumPy 和 faiss-cpu，约 2 万条 32 维索引向量，无需外部数据。",
+      "steps": [
+        "固定种子，生成 12,000 条训练向量、20,000 条索引向量和 200 条查询，三个集合互不重叠且使用相同生成分布，并转成 float32。",
+        "先用 IndexFlatL2(32) 在索引向量上计算 top-10 真值。以 IndexFlatL2 为量化器，构建 IndexIVFFlat(quantizer, 32, nlist, faiss.METRIC_L2)，分别使用 nlist=32 和 128；用独立训练集调用 train 后再 add 索引集合。",
+        "每个索引固定线程，改变 nprobe 为 1、8 和试验对应的 nlist。先预热，记录吞吐、平均每条查询的 top-10 交集比例与建索引耗时。"
+      ],
+      "check": "nprobe 等于 nlist 时，IVF Flat 的 top-10 与精确搜索一致，距离并列项可互换。两组报告都能定位 nlist、nprobe、耗时和召回口径。",
+      "tradeoff": "索引分桶依赖训练向量的代表性。训练集分布变动时，应重新量化并做留出对照。",
+      "refs": [
+        {
+          "title": "Faiss 索引类型和 IVF 配置",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes"
+        },
+        {
+          "title": "Faiss 训练并搜索 IVF 索引",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Getting-started"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-faiss-metric",
+      "team": "source-labs-faiss",
+      "title": "在 Faiss 检查归一化内积与余弦排序",
+      "summary": "用一组范数差异明显的向量，检验原始内积与余弦筛选对结果的影响。",
+      "environment": "CPU。NumPy 和 faiss-cpu。",
+      "steps": [
+        "准备 float32 向量 [3, 0]、[1, 1]、[0.9, 0.1] 和查询 [1, 1]，在 IndexFlatIP(2) 上记录原始内积 top-3。",
+        "复制两组矩阵后，对查询和语料分别调用 faiss.normalize_L2；新建 IndexFlatIP(2) 重复检索。用 NumPy 手算两种顺序。",
+        "把例子扩展到几条合成向量，过滤零向量，记录对模型输出进行何种归一化。"
+      ],
+      "check": "Faiss 的排序与各自 NumPy 基准一致。归一化后 [1, 1] 对查询排名第一，原始内积中 [3, 0] 排在前面。",
+      "tradeoff": "归一化会去掉范数信号，业务是否保留它取决于训练目标和检索评价。",
+      "refs": [
+        {
+          "title": "Faiss 内积、L2 与余弦距离",
+          "url": "https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-pyterrier-bm25-pl2",
+      "team": "applied-project-pyterrier",
+      "title": "用 PyTerrier 在同一索引比较 BM25 与 PL2",
+      "summary": "把词项多、词项少、无关词多的文档混在固定语料中，观察两个权重模型的排序差异。",
+      "environment": "CPU。Python、Java 和 PyTerrier，采用自建文本、小规模 queries 和 qrels。",
+      "steps": [
+        "按官方示例用 IterDictIndexer 为带 docno 和 text 的字典建索引。准备 6 个查询，每个至少标注一个相关文档。",
+        "用同一 index 创建 pt.terrier.Retriever 的 BM25 和 PL2 两个配置，将查询分别传入。",
+        "调用 pt.Experiment 比较 nDCG@5 与 MAP，另保存两个模型的每查询排名，在错例中对照文本长度。"
+      ],
+      "check": "两条流水线用完全相同的索引和 qrels，逐条报告至少两个有排序差异的查询，并能从结果表找到对应文档。",
+      "tradeoff": "小样本用来调试指标和配置；判断哪种排序更有效需要更广的标注与不同查询类型。",
+      "refs": [
+        {
+          "title": "PyTerrier 官方文档",
+          "url": "https://pyterrier.readthedocs.io/"
+        },
+        {
+          "title": "Terrier 信息检索库",
+          "url": "https://github.com/terrier-org/pyterrier"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tfidf-char-typo",
+      "team": "applied-project-sklearn-text",
+      "title": "字符 n-gram 与词 TF-IDF 对拼写误差的敏感度",
+      "summary": "构造商品型号与品牌拼写的原始查询与扰动查询对，比较检索指标和索引大小。",
+      "environment": "CPU。Python 与 scikit-learn，使用自建英文商品标题。",
+      "steps": [
+        "用约 50 条标题拟合两套 TfidfVectorizer。一套使用 analyzer=word 和 ngram_range=(1, 2)，一套使用 analyzer=char_wb 和 ngram_range=(2, 4)。",
+        "先选 20 条有目标商品的查询，再只在查询中制造大小写、连字符或漏字符变化。用各自矩阵与查询计算 cosine_similarity。",
+        "分别统计原查询和扰动查询的 Recall@5，并记录稀疏矩阵的特征数、非零数与检索耗时。"
+      ],
+      "check": "四组结果都有固定分母，至少对一个拼写变体解释两套分词表示如何影响 top-5。",
+      "tradeoff": "字符特征能覆盖部分拼写误差，也会把相似型号混在一起。可另设品牌与型号字段约束。",
+      "refs": [
+        {
+          "title": "scikit-learn 文本特征提取",
+          "url": "https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-beir-nfcorpus-baseline",
+      "team": "applied-project-beir",
+      "title": "用 BEIR 检查密集检索在跨领域语料的表现",
+      "summary": "用同一个开源编码器处理两类语料，追查领域词与问法对召回率的影响。",
+      "environment": "CPU 可使用小型编码器与固定查询子集。需要下载数据和模型，先查看数据许可。",
+      "steps": [
+        "通过 BEIR 示例的下载脚本取得 nfcorpus 和 scifact。用 GenericDataLoader 加载 test split，固定抽取的查询 ID。",
+        "采用 README 中的 SentenceBERT 与 DenseRetrievalExactSearch 双塔示例，在两套语料用相同模型、批大小和相似度。",
+        "调用 EvaluateRetrieval.evaluate 报告 nDCG@10、Recall@100。随机选相同数量漏召回查询，把问题、正例文本与实际命中结果并排读。"
+      ],
+      "check": "每套语料写下查询子集、模型 revision 和指标。漏召回表至少有两个可归类错例，例如术语匹配弱或相关证据跨句。",
+      "tradeoff": "两套数据的标注密度和任务目标不同；分数受样本难度和语料大小影响，适合定位具体失败场景。",
+      "refs": [
+        {
+          "title": "BEIR 数据集和密集检索示例",
+          "url": "https://github.com/beir-cellar/beir"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-ir-mrr-ndcg",
+      "team": "applied-project-ir-measures",
+      "title": "用三组手工标注检查 MRR 与 nDCG 的差异",
+      "summary": "构造首个命中位置相同、次要文档顺序不同的两个排序，核对指标含义。",
+      "environment": "CPU。Python 与 ir-measures。用两份手写 TREC run 文件即可。",
+      "steps": [
+        "为 3 个查询编写 qrels，为每个查询设 2 和 1 两级相关性，并写出两个排名 run。两者首个强相关位置相同，后面的弱相关文档换位。",
+        "执行 ir_measures qrels.txt run-a.txt RR@10 nDCG@10 R@10，再对 run-b.txt 重复，需要逐查询明细时使用 python API 的 iter_calc。",
+        "手工算一个查询的 RR 和折损累计增益，检查工具的小数结果。补一个全无相关结果的查询，用同样口径比较宏平均。"
+      ],
+      "check": "RR@10 对首个相关命中一致，nDCG 能反映后续等级与顺序变化；纳入零命中查询后均值使用预先定义的查询集合。",
+      "tradeoff": "指标对 qrels 等级阈值和缺失标注敏感。切换阈值或标注集时应明确记录。",
+      "refs": [
+        {
+          "title": "ir-measures CLI 与 API",
+          "url": "https://ir-measur.es/en/latest/"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-ranx-paired-significance",
+      "team": "applied-project-ranx",
+      "title": "用 ranx 比较检索改动的逐查询收益",
+      "summary": "先定位改动受益的查询，再检验汇总指标是否由少数查询驱动。",
+      "environment": "CPU。Python 与 ranx。可自建 qrels 和两份各含 30 个查询的 run。",
+      "steps": [
+        "用 Qrels 和 Run 分别装入相关性表与排名得分。对同一查询集合同时计算 ndcg@10 和 recall@10。",
+        "把查询分成品牌、型号和自然语言三组。用 compare 的配对随机化检验对比两组 run，同时保存每条查询的差值。",
+        "删除收益最大的一个查询后重跑固定流程，记录汇总变化，检查结论对极端查询的敏感度。"
+      ],
+      "check": "给出每组均值、差值最大的三条查询及随机化检验结果。两个 run 的查询集合和相关性标注完全相同。",
+      "tradeoff": "小样本的显著性受查询分布与重复试验影响。研究性切片适合发现问题，最终判断需要预先约定测试集。",
+      "refs": [
+        {
+          "title": "ranx 官方文档和用法",
+          "url": "https://amenra.github.io/ranx/"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tfrs-dual-tower",
+      "team": "applied-project-tensorflow-recommenders",
+      "title": "用 MovieLens 训练双塔召回并检查冷启动",
+      "summary": "训练用户 ID 和影片 ID 两塔，检查同一模型对已知用户与未见用户的召回表现。",
+      "environment": "CPU 足以运行小批量。TensorFlow、TensorFlow Datasets 与匹配的 TensorFlow Recommenders，使用官方 MovieLens 教程的版本组合。",
+      "steps": [
+        "运行官方检索 notebook，依次构建 user_model、movie_model、FactorizedTopK 与 BruteForce。",
+        "先留出训练用户的部分交互作为已知用户组，再按 user_id 另留整组未见用户。整个分组仅基于用户和交互时间，词表仅使用训练数据。",
+        "用同一影片候选池比较两组 Recall@10，并加入按训练期全局流行度排序的基线。"
+      ],
+      "check": "能用 BruteForce 输出固定用户的 10 个候选。两组分别写清用户数、交互数和流行度基线结果。",
+      "tradeoff": "纯 ID 双塔对新用户的区分能力有限；分组测试能为加入注册画像或上下文特征提供依据。",
+      "refs": [
+        {
+          "title": "TFRS 双塔检索教程",
+          "url": "https://www.tensorflow.org/recommenders/examples/basic_retrieval"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tfrs-ranking-split",
+      "team": "applied-project-tensorflow-recommenders",
+      "title": "评分排序的随机切分和时间切分对照",
+      "summary": "对同一评分模型比较随机切分与按时间向未来推断，检查离线分数的评测口径。",
+      "environment": "CPU。TensorFlow Recommenders、官方 MovieLens 100K 排序 notebook。",
+      "steps": [
+        "按官方教程用 user_id、movie_title 预测 user_rating，记录默认切分上的 RMSE。",
+        "保留 timestamp 字段，把交互按时间排序并用早期 80% 作训练，后 20% 作测试。重建词表和模型，保持网络、批大小与训练轮次不变。",
+        "把未来测试集按影片是否在训练数据出现分开报告，并计算全局训练均值预测的 RMSE。"
+      ],
+      "check": "输出随机划分与时间划分各自的日期范围、样本数与 RMSE。全局均值只由训练集计算。",
+      "tradeoff": "时间切分暴露真实的流行趋势变化，也可能含更多冷启动样本。两类样本分别报分便于定位。",
+      "refs": [
+        {
+          "title": "TFRS 评分排序教程",
+          "url": "https://www.tensorflow.org/recommenders/examples/basic_ranking"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tfrs-multitask-balance",
+      "team": "applied-project-tensorflow-recommenders",
+      "title": "联合训练召回与评分，比较任务权重",
+      "summary": "检查共享表示对两种目标的影响，观察把损失权重向某一头倾斜时的变化。",
+      "environment": "CPU 或单卡。TensorFlow Recommenders 与官方 MovieLens 多任务 notebook。",
+      "steps": [
+        "设置 retrieval_weight 和 rating_weight 为 1.0 与 0.0 运行一次，再用 0.0 与 1.0 运行评分基线。",
+        "将两项权重都设为 1.0，从同一随机种子初始化并重跑，保留训练和测试分割。",
+        "比较三个模型的 top-k 检索准确率、RMSE、训练损失曲线和各自的计算时长。"
+      ],
+      "check": "记录各权重组合的两项评测结果，说明哪个目标受益以及是否出现另一目标回退。",
+      "tradeoff": "损失量纲变化会改变实际权重。调权前应考虑损失归一化和每个任务的样本量。",
+      "refs": [
+        {
+          "title": "TFRS 多任务教程",
+          "url": "https://www.tensorflow.org/recommenders/examples/multitask"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tfrs-listwise-vs-pointwise",
+      "team": "applied-project-tensorflow-recommenders",
+      "title": "从单条回归到列表排序损失",
+      "summary": "对评分预测与列表损失两套训练方式，使用同一候选列表衡量顺序。",
+      "environment": "CPU 或单卡。TensorFlow Ranking、TensorFlow Recommenders 和官方 listwise notebook。",
+      "steps": [
+        "运行官方 Pointwise MSE 和 Listwise Softmax 两个模型，用相同的 MovieLens 用户与候选列表。",
+        "输出每个候选列表的预测排序及真实评分。并排记录 RMSE 与 NDCG，挑出两个 NDCG 变化显著的列表。",
+        "改变候选列表长度或固定随机种子重复采样，再验证结论是否稳定。"
+      ],
+      "check": "两个模型使用同一评估候选池，能解释一个列表中较低 RMSE 和较高 NDCG 为什么可能分别出现在不同模型。",
+      "tradeoff": "NDCG 随列表候选分布变化。线上候选来自召回器时，应使用该召回器的候选复测。",
+      "refs": [
+        {
+          "title": "TFRS 排序损失对照",
+          "url": "https://www.tensorflow.org/recommenders/examples/listwise_ranking"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-recbole-bpr-vs-pop",
+      "team": "applied-project-recbole",
+      "title": "用 RecBole 对比 BPR 与热门榜单",
+      "summary": "将隐式反馈推荐放入全量候选评估，追踪个性化模型是否仅对热门物品提升。",
+      "environment": "CPU。Python、PyTorch 与 RecBole，使用 ml-100k。",
+      "steps": [
+        "按 RecBole quick start 准备 ml-100k，写 YAML 固定 seed、时间排序或 leave-one-out 策略、评估候选模式、topk 与 metrics。",
+        "执行 python run_recbole.py --model=BPR --dataset=ml-100k --config_files=local.yaml。改为 --model=Pop 跑同一配置。",
+        "从训练集统计物品热度，分别对长尾正样本与热门正样本评估召回；至少三种不同 seed 复查 BPR。"
+      ],
+      "check": "模型共享数据切分和过滤已交互物品规则。保存 Recall@10、NDCG@10 与长尾样本规模。",
+      "tradeoff": "全候选评估和采样负例评估的数值口径不同。练习报告中固定并注明候选模式。",
+      "refs": [
+        {
+          "title": "RecBole 官方 quick start",
+          "url": "https://recbole.io/docs/get_started/quick_start.html"
+        },
+        {
+          "title": "RecBole CLI",
+          "url": "https://github.com/RUCAIBox/RecBole"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-recbole-session-gru",
+      "team": "applied-project-recbole",
+      "title": "用 GRU4Rec 检查近期行为对下一项推荐的影响",
+      "summary": "改变最大历史长度，比较短历史用户和长历史用户在同一测试协议下的预测。",
+      "environment": "CPU 可用小样本。Python、PyTorch、RecBole、ml-100k。",
+      "steps": [
+        "按 quick start 使用 GRU4Rec，建立按时间顺序的逐用户隐式行为序列，再按留最后一项配置评估。",
+        "保持训练条件一致，将 MAX_ITEM_LIST_LENGTH 分别设为 5 和 20。对不足 5 个交互的用户和长序列用户分开报分。",
+        "将同一用户历史内的时间顺序反转作为诊断，在测试副本上重算 NDCG@10，查看输出差异。"
+      ],
+      "check": "记录两份配置、总体与两个人群的 Hit@10 和 NDCG@10。原序列和诊断副本的目标项一致。",
+      "tradeoff": "最大长度会影响显存和线上特征新鲜度；诊断中的逆序输入用于解释模型的序列敏感性。",
+      "refs": [
+        {
+          "title": "RecBole Quick Start",
+          "url": "https://recbole.io/docs/get_started/quick_start.html"
+        },
+        {
+          "title": "RecBole GRU4Rec 文档",
+          "url": "https://recbole.io/docs/user_guide/model/sequential/gru4rec.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-recommenders-sar-cold",
+      "team": "applied-project-recommenders",
+      "title": "SAR 物品相似度在稀疏交互下的表现",
+      "summary": "在相同 MovieLens 切分上运行两个相似度配置，观察加入历史时间权重前的表现。",
+      "environment": "CPU。按 Recommenders 官方环境文件建环境，使用 MovieLens 小切分。",
+      "steps": [
+        "在仓库 examples/00_quick_start 查找 SAR 的 MovieLens notebook，运行其中的 SARSingleNode fit 和 recommend_k_items。",
+        "保持测试集、用户行为筛选与 top-k 固定，分别用 cooccurrence 与 jaccard 计算物品相似关系。比较热度头部和尾部物品命中。",
+        "抽查两个用户的相似物品和训练交互，检查是否推荐了训练中已看过的物品，并按设置过滤。"
+      ],
+      "check": "交付两个配置的 precision_at_k、ndcg_at_k 与覆盖率，加上至少一个可从共现记录解释的推荐样例。",
+      "tradeoff": "共现取值受物品曝光量影响；长尾切片帮助区分个性化收益与头部偏好。",
+      "refs": [
+        {
+          "title": "Recommenders 官方样例仓库",
+          "url": "https://github.com/recommenders-team/recommenders"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-paddlerec-din-history-mask",
+      "team": "commerce-ali-din",
+      "title": "用 PaddleRec DIN 样例检查历史序列掩码",
+      "summary": "跑通 CTR 训练后构造有相同历史的不同候选，检查点击概率如何受历史次序和补齐影响。",
+      "environment": "CPU。PaddleRec 兼容的 PaddlePaddle 2.x 与 Python 环境，使用 DIN 目录自带样例。",
+      "steps": [
+        "进入 models/rank/din。按官方说明执行 python -u ../../../tools/trainer.py -m config.yaml，再执行 python -u ../../../tools/infer.py -m config.yaml。",
+        "只复制推理样例，按用户历史商品、历史类目、候选商品、候选类目和标记的格式构造样本。保持真实历史相同，观察批内长度变化导致的补齐。",
+        "记录同一真实序列与同一候选的推理分数，再换同类及异类候选并比较。抽查读入的 padding mask。"
+      ],
+      "check": "训练与推理能产生有限 loss 和 AUC，同一有效历史和同一候选在相同权重下输出相近。候选与补齐分别控制。",
+      "tradeoff": "小样例用来验证链路和输入掩码；业务 CTR 需要按用户与时间拆分的留出数据。",
+      "refs": [
+        {
+          "title": "PaddleRec DIN 快速开始",
+          "url": "https://paddlerec.readthedocs.io/en/latest/models/rank/din.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-paddlerec-deepfm-fields",
+      "team": "commerce-baidu-paddlerec",
+      "title": "DeepFM 检查稀疏字段对广告 CTR 建模的贡献",
+      "summary": "运行一个广告点击率模型，屏蔽一个高频稀疏字段后比较误差。",
+      "environment": "CPU。使用 PaddleRec 官方 DeepFM 的兼容环境和随仓小样本，完整数据另行下载。",
+      "steps": [
+        "按官方 DeepFM 快速开始运行动态图 trainer 和 infer，以模型目录自带 config.yaml 做基线。",
+        "复制训练与测试样例，将某个稀疏字段统一到同一个合法默认 ID。保留标签、其余字段和数据切分。",
+        "用相同配置重训并评价。记录 AUC、交叉熵和各字段的非空覆盖率，确定实验中仅一个字段受影响。"
+      ],
+      "check": "两次训练都能加载数据、产生有效预测；报告字段处理前后差值和样本大小。",
+      "tradeoff": "字段可能和其他特征共线；单字段消融有助于定位依赖，仍需核对线上缺失率与稳定性。",
+      "refs": [
+        {
+          "title": "PaddleRec DeepFM 示例",
+          "url": "https://paddlerec.readthedocs.io/en/latest/models/rank/deepfm.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-paddlerec-esmm-probability",
+      "team": "commerce-ali-esmm",
+      "title": "从 PaddleRec ESMM 检查点击与转化概率约束",
+      "summary": "跑通两头训练后，检查预测联合概率是否等于点击率乘以点击后转化率。",
+      "environment": "CPU。用 PaddleRec ESMM 自带样例与对应 PaddlePaddle 环境。",
+      "steps": [
+        "从官方 ESMM 快速开始配置读取点击与转化标签含义，按文档从模型目录运行 trainer 与 infer。",
+        "在同一批曝光记录导出 pCTR、pCVR 和 pCTCVR，检查 pCTR 与 pCVR 均位于 0 到 1，pCTCVR 与两者乘积在浮点误差内一致。",
+        "分别对全曝光的点击率、全曝光的联合转化和点击子集的转化计算日志损失，写明每项的分母。"
+      ],
+      "check": "重跑得到一致记录数量，逐行校验联合概率约束，区分全空间和点击子集两种评测口径。",
+      "tradeoff": "上线归因窗口或标签延迟会改变不同阶段的样本定义；需要将概率统计与标签成熟时间放在一起看。",
+      "refs": [
+        {
+          "title": "PaddleRec ESMM 模型文档",
+          "url": "https://paddlerec.readthedocs.io/en/latest/models/multitask/esmm.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-dowhy-confounding",
+      "team": "applied-project-dowhy",
+      "title": "DoWhy 从已知混杂中恢复营销处理效应",
+      "summary": "合成一个历史活跃程度同时影响优惠券触达和购买的场景，核对估计值与模拟真值。",
+      "environment": "CPU。Python、NumPy、pandas 与 DoWhy，使用自建人造数据。",
+      "steps": [
+        "固定 seed 生成活动前活跃度 X。用 X 生成触达 T，再生成连续购买金额 Y = 2*T + 3*X + 噪声。",
+        "先计算两组 Y 均值差。用 DoWhy CausalModel 描述 X→T、X→Y、T→Y，识别 backdoor 集，再用 backdoor.linear_regression 估计平均效果。",
+        "调用 refute_estimate(..., method_name=\"placebo_treatment_refuter\") 检查随机替换触达后的估计，保留原估计与安慰剂结果。"
+      ],
+      "check": "用多个种子观察调整 X 后在 2 附近波动，安慰剂结果接近 0；保存绘制的因果图和分组样本数。",
+      "tradeoff": "这一验证依赖已知生成机制。历史活动数据应额外检查可能遗漏的共同原因与人群重叠。",
+      "refs": [
+        {
+          "title": "DoWhy 简单因果估计",
+          "url": "https://www.pywhy.org/dowhy/v0.11/example_notebooks/dowhy_simple_example.html"
+        },
+        {
+          "title": "安慰剂检验",
+          "url": "https://www.pywhy.org/dowhy/v0.11.1/user_guide/refuting_causal_estimates/refuting_effect_estimates/placebo_treatment.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-econml-dml-heterogeneous",
+      "team": "applied-project-econml",
+      "title": "用 EconML 找出活动效果不同的两类用户",
+      "summary": "模拟触达受到历史协变量影响的情况，检查基于交叉拟合的分组处理效应。",
+      "environment": "CPU。EconML 和 scikit-learn，准备 3,000 行合成数据。",
+      "steps": [
+        "随机生成待遇前的群体标记 X 和混杂变量 W。由 W 控制触达概率，把 X=0 的真效应设为 0.2，X=1 设为 1.0，保留生成脚本。",
+        "按 EconML DML 说明实例化 LinearDML，设置 discrete_treatment=True，给处理模型选择分类器、结果模型选择回归器。用 fit(Y, T, X=X, W=W) 训练。",
+        "对两类 X 计算 effect，记录不同随机种子下的分组均值，并与未经校正的两组均值差比较。"
+      ],
+      "check": "估计区分两组方向，报告与已知真值的差距和组内样本数。通过重跑体会小组样本不稳定。",
+      "tradeoff": "少数极端倾向得分会抬高方差。部署优惠策略前还需检验其他成本和长期留存。",
+      "refs": [
+        {
+          "title": "EconML DML 文档",
+          "url": "https://www.pywhy.org/EconML/spec/estimation/dml.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-causalml-uplift-tree",
+      "team": "applied-project-causalml",
+      "title": "用 Uplift 树画一条预算下的增量曲线",
+      "summary": "在已知处理组与对照组的合成数据上，看触达预算变化对总增量的影响。",
+      "environment": "CPU。CausalML、pandas 和 scikit-learn，使用官方随机合成示例。",
+      "steps": [
+        "按官方 notebook 用合成数据生成器创建具有不同处理效应的人群，分训练、验证两部分。运行 UpliftTreeClassifier。",
+        "在留出集按预测增量降序排序，与相同预算的随机触达比较。用 10%、30%、60% 三个预算点记录曲线，并保存随机 seed。",
+        "检查 top 人群的处理组与对照组样本数，另画官方 uplift/Qini 曲线并标记基线。"
+      ],
+      "check": "曲线与预算表可逐组重算，top 预算的人群平均增量有明确分母。至少按两种样本量重复。",
+      "tradeoff": "排序可用于试验方案；预算取舍还要把单次触达成本和负向影响一起纳入。",
+      "refs": [
+        {
+          "title": "CausalML 提升树官方样例",
+          "url": "https://causalml.readthedocs.io/en/latest/examples/uplift_trees_with_synthetic_data.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-ab-srm-proportions",
+      "team": "applied-project-statsmodels",
+      "title": "重算活动 A/B 实验的 SRM 与转化差",
+      "summary": "在合成实验日志中同时检查流量分配和业务转化，理解两条检验回答的问题。",
+      "environment": "CPU。Python、SciPy、statsmodels，可手工准备合成两组样本。",
+      "steps": [
+        "准备 3 组汇总，其中一组 1:1 分流正常，一组设置显著偏流，一组给相同流量但不同转化。记录曝光、去重用户与转化事件。",
+        "用 scipy.stats.chisquare 对处理组和对照组用户数执行 SRM 检验，期望为分配设定；用 proportions_ztest 比较两组转化率。",
+        "将同一用户的重复曝光写入模拟事件表，分别按用户和曝光汇总重算，说明随机化单位为何影响分母。"
+      ],
+      "check": "表格对三组分别显示分流诊断和转化效应。偏流组标记需先回查分配与埋点。",
+      "tradeoff": "真实实验要同时观察去重、跨设备分组和样本比预期偏移；持续看指标时需采用有明确停止规则的方案。",
+      "refs": [
+        {
+          "title": "statsmodels 比例检验",
+          "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.proportion.proportions_ztest.html"
+        },
+        {
+          "title": "SciPy 卡方检验",
+          "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chisquare.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-smote-train-fold",
+      "team": "applied-project-imbalanced-learn",
+      "title": "风控样本的 SMOTE 放在训练折内",
+      "summary": "用罕见异常二分类数据，比较按折过采样和不采样的 PR 表现，并验证测试集无数据污染。",
+      "environment": "CPU。scikit-learn、imbalanced-learn。用 make_classification 生成 1% 到 3% 正样本。",
+      "steps": [
+        "固定随机种子分出训练和测试。在训练集交叉验证 LogisticRegression，并构建 imblearn.pipeline.Pipeline 将 SMOTE 和分类器串联。",
+        "保持每折切分一致，只让 SMOTE 处理各训练折。对原始比例的测试集输出 PR-AUC 和选定阈值下的误报数。",
+        "记录测试集的索引、大小和正样本数，在各次评估确认完全相同。对至少三种随机种子报告结果区间。"
+      ],
+      "check": "测试样本数与类别比例保持不变。按上面做法可以在训练折内复查合成数量，并报告测试 PR-AUC 与误报数。",
+      "tradeoff": "SMOTE 适合连续特征，稀有类别和大量高维字段会改变邻域假设。试验应与加权损失基线并列分析。",
+      "refs": [
+        {
+          "title": "imbalanced-learn SMOTE 文档",
+          "url": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-risk-calibration",
+      "team": "applied-project-sklearn-eval",
+      "title": "用概率校准曲线核对风控分数的可靠性",
+      "summary": "分开训练、校准、测试，实测模型分数与实际异常率是否一致。",
+      "environment": "CPU。scikit-learn，选择合成小概率事件数据和 RandomForestClassifier。",
+      "steps": [
+        "使用分层三分，先用训练集拟合随机森林。保存原始测试概率，按同一分箱规则绘制 calibration_curve。",
+        "按官方校准文档在独立校准集拟合 sigmoid 与 isotonic 校准器。对三种概率使用同一测试集比较 Brier、LogLoss、PR-AUC。",
+        "输出每个概率区间的预测均值、实际发生率与样本数。额外比较 top-1% 人工复核队列的异常命中。"
+      ],
+      "check": "测试样本全程固定；各校准器的评估表带分箱计数。能指出至少一个原概率与测试事件率偏离明显的区间。",
+      "tradeoff": "正样本很少时，分箱与 isotonic 可能极不稳定。改变数据基准率时应单独复测。",
+      "refs": [
+        {
+          "title": "scikit-learn 概率校准指南",
+          "url": "https://scikit-learn.org/stable/modules/calibration.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-risk-precision-budget",
+      "team": "applied-project-sklearn-eval",
+      "title": "按审核容量选风控阈值并做留出验证",
+      "summary": "把离线打分转化为可核对的审核队列，避免在测试集直接选阈值。",
+      "environment": "CPU。scikit-learn；合成包含时间字段、风险概率与标签的事件记录。",
+      "steps": [
+        "把合成事件按时间切成阈值选择集和留出集，用 precision_recall_curve 计算选择集的候选阈值和 PR 点。",
+        "在选择集找到满足日均 100 笔容量且召回最高的阈值，固定后到留出集复算每日条数、命中数和漏报数。",
+        "模拟一天事件量翻倍，分别运行固定阈值与每天按分数取 100 的容量策略，记录两种预算下的差异。"
+      ],
+      "check": "两组策略都保持测试标签只用于评价，结果包含绝对复核量、Precision、Recall 与超额天数。",
+      "tradeoff": "固定阈值和固定容量依赖不同的运营约束；做风险决策还需纳入漏报成本与审核时间。",
+      "refs": [
+        {
+          "title": "Precision-Recall 阈值 API",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_curve.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-catboost-categorical-time",
+      "team": "applied-project-catboost",
+      "title": "CatBoost 检查类别编码与时间泄漏",
+      "summary": "用含渠道和活动 ID 的合成数据测试模型遇到未见类别时的误差，核对编码口径。",
+      "environment": "CPU。CatBoost 与 scikit-learn，使用 pandas 表格。",
+      "steps": [
+        "构造按时间变化的活动与渠道 ID，后两周设置只在测试出现的新活动。按时间划分，冻结训练数据之后再读取测试。",
+        "用 CatBoostClassifier 的 cat_features 原生处理类别，并以 OneHotEncoder(handle_unknown=\"ignore\") 加逻辑回归作基线。词表只在训练拟合。",
+        "分别对已见与未见活动计算 LogLoss 和 PR-AUC，另报每组正样本数和缺失类别。"
+      ],
+      "check": "重跑能得到两份可比较预测，未见活动状态由训练词表明确决定。所有编码依赖均在训练阶段生成。",
+      "tradeoff": "两模型差别也包含树深度与交互建模；要专门判断编码影响，可补相同模型骨架的控制实验。",
+      "refs": [
+        {
+          "title": "CatBoost Python Quick Start",
+          "url": "https://catboost.ai/docs/en/concepts/python-quickstart"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-shap-risk-drift",
+      "team": "applied-project-shap",
+      "title": "用 TreeExplainer 核对两批样本的风险特征变化",
+      "summary": "比较两个时间窗口的树模型特征贡献，区分样本分布变化与模型参数变化。",
+      "environment": "CPU。SHAP、scikit-learn 或 XGBoost，使用带日期的合成记录。",
+      "steps": [
+        "先用前段训练一个树分类器，固定模型不再更新。构建 shap.TreeExplainer，按该模型文档固定 output 口径。",
+        "用同一个解释器处理两个同量的留出时间窗口。输出每列平均绝对 SHAP、出现频率和缺失率，同时保存几行错例。",
+        "对一个样本核对基线值加各特征贡献与配置对应的模型输出，记录浮点误差是否合理。"
+      ],
+      "check": "两个窗口的比较来自同模型同解释口径，并有可定位样本和特征频次。贡献汇总与样本预测可互相核对。",
+      "tradeoff": "SHAP 值描述模型行为。高度相关的特征可能分摊贡献，解释不能直接当作因果关系。",
+      "refs": [
+        {
+          "title": "SHAP TreeExplainer 官方文档",
+          "url": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-whisper-chunk-context",
+      "team": "global-openai-whisper",
+      "title": "Whisper 比较整段转写与分段拼接",
+      "summary": "自录含长停顿和术语重复的音频，查看分段方式如何影响关键词、时间戳和重复文本。",
+      "environment": "CPU 或单卡。openai-whisper、FFmpeg，使用同一 tiny 或 base 权重和同一自录样本。",
+      "steps": [
+        "准备一段 2 到 3 分钟的授权录音与人工参考。执行 whisper full.wav --model tiny --language English --fp16 False --output_format json，先保存整段结果。",
+        "在预先标记的停顿和连续句中间导出等长 WAV 片段。保持模型、语言与解码选项一致，再逐段转写并加回起始时间。",
+        "按同一规则生成 WER 和术语命中率，另外抽查边界 5 秒内的漏词、重复词与时间戳重叠。"
+      ],
+      "check": "整段与分段使用相同参考文本。切段起点、拼接规则和至少两个有差异的边界样例可复查。",
+      "tradeoff": "自由分段可能切断词语或上下文。可在同样文本上追加带重叠区域和去重逻辑的版本。",
+      "refs": [
+        {
+          "title": "Whisper 官方 CLI",
+          "url": "https://github.com/openai/whisper"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-vosk-streaming-latency",
+      "team": "applied-project-vosk",
+      "title": "Vosk 流式识别的输入块与结果延迟",
+      "summary": "用同一 WAV 按不同块大小喂给识别器，分别记录部分结果和最终句段。",
+      "environment": "CPU。Vosk Python 包、官方小型同语言模型、16 kHz 单声道 PCM WAV。",
+      "steps": [
+        "运行 Vosk 官方安装页链接的 Python WAV 示例，确认 Model 和 KaldiRecognizer 可读完整录音。",
+        "调整读取帧大小为 1600、4000 和 8000，固定采样率。依次用 AcceptWaveform、PartialResult、Result 与 FinalResult 保存输出。",
+        "在模拟实时送入的测试中记录相对于开始送入的首次非空部分结果和最终结果时间，同时比较最终文本。"
+      ],
+      "check": "每档至少保留三次记录，包括首个部分结果、中间结果、最后文本和耗时。比较时块大小是唯一变化项。",
+      "tradeoff": "真实设备还受麦克风缓冲、设备负载与静音判断影响；离线加速运行只能作为吞吐检查。",
+      "refs": [
+        {
+          "title": "Vosk 安装和 Python 样例入口",
+          "url": "https://alphacephei.com/vosk/install"
+        },
+        {
+          "title": "Vosk 源码",
+          "url": "https://github.com/alphacep/vosk-api"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-silero-vad-threshold",
+      "team": "applied-project-silero-vad",
+      "title": "Silero VAD 对比语音阈值和边界误差",
+      "summary": "为语音前置检测标注语音区间，让召回、误报和端点偏差可复算。",
+      "environment": "CPU。silero-vad；按 README 选择 PyTorch 或 ONNX，使用 16 kHz 自录音频。",
+      "steps": [
+        "按官方最小例子调用 load_silero_vad、read_audio 与 get_speech_timestamps。录取或合成含停顿、讲话和背景声的短样本。",
+        "把时间戳输出成秒，对 threshold=0.3、0.5、0.7 三档重复推理。预先人工标注至少 10 个语音起止点。",
+        "用 20ms 帧比较无语音误报和语音漏报率，再计算起点和终点的绝对时间偏差中位数。"
+      ],
+      "check": "所有阈值共享一套参考时间戳和帧规则。报告至少一条安静和一条背景噪声中的差异。",
+      "tradeoff": "VAD 为端点控制提供信息。阈值升高通常更少保留背景声，也可能切掉低音量讲话。",
+      "refs": [
+        {
+          "title": "Silero VAD 官方样例",
+          "url": "https://github.com/snakers4/silero-vad"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-jiwer-wer-cer",
+      "team": "applied-project-jiwer",
+      "title": "用 JiWER 分解语音错误并统一文本规范",
+      "summary": "对同一批假设和参考分别报告原始评分、规范化评分和删除插入替换数量。",
+      "environment": "CPU。JiWER 4.x，使用自建中英文短句和无语音参考行。",
+      "steps": [
+        "准备英文大小写和标点差异、中文短句、以及空参考对。用 process_words 和 process_characters 保存 WER、CER 和对齐。",
+        "冻结规范化步骤，例如大小写、标点、空白和简繁处理是否启用，再对参考和假设同时处理。保存两套结果。",
+        "手工核对包含插入和删除的一句，并单列空参考上的插入数。分语种报告语料总错误数和参考长度。"
+      ],
+      "check": "原始和规范化评分都可从输入复算，删除、插入、替换之和与非空参考的总错误数对应。",
+      "tradeoff": "中文可用 CER 或定义明确的分词 WER。不同规范化会让指标含义发生变化，应保留原文与版本。",
+      "refs": [
+        {
+          "title": "JiWER 仓库及空参考规则",
+          "url": "https://github.com/jitsi/jiwer"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-librosa-mel-resolution",
+      "team": "applied-project-librosa",
+      "title": "改变 mel 特征步长，对比时间与频率分辨率",
+      "summary": "构造已知频率和起止时刻的信号，观察时频特征在窗长变化后的差别。",
+      "environment": "CPU。NumPy、librosa 与 matplotlib，无网络数据需求。",
+      "steps": [
+        "以 16 kHz 合成两条不同频率的短正弦，在指定秒数切换，插入一段静音。保留目标频率和切换时刻。",
+        "用 librosa.feature.melspectrogram 输入同一波形，比较 n_fft=512 / 1024 与 hop_length=160 / 320，固定 n_mels=64。",
+        "记录各配置形状，以相同动态范围画频谱图。读取能量跃迁所对应帧，换算回秒并与参考边界对照。"
+      ],
+      "check": "能从帧步长解释两个输出帧数。根据窗位置和 center 设置说明近似测得的切换时间。",
+      "tradeoff": "大窗提升频率分辨率也会抹平短变化；线上流式提取还需计算 look-ahead 与缓存开销。",
+      "refs": [
+        {
+          "title": "librosa mel 频谱 API",
+          "url": "https://librosa.org/doc/main/api/generated/librosa.feature.melspectrogram.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-torchaudio-ctc-alignment",
+      "team": "applied-project-torchaudio-align",
+      "title": "用 TorchAudio 给已知台词做时间对齐",
+      "summary": "用声学后验对齐录音和已知台词，观察漏写一个词后邻近区间如何漂移。",
+      "environment": "CPU。采用官方教程列出的同版本 torch 与 torchaudio 2.8；下载音频和对齐模型。",
+      "steps": [
+        "下载官方 Forced alignment for multilingual data notebook 或 Python 源码，依时序运行预处理、声学发射、分词和生成 token 区间的部分。",
+        "把教程中的一小段音频替换为授权录音及其准确文本，另做删去相邻一个单词的对照。记录采样率与语言规范化规则。",
+        "将区间转成秒并核对人工起止；对每次运行保存词区间、置信度与错误示例。"
+      ],
+      "check": "对齐起止按时间单调，落在音频总长内。两种文本对照可见遗漏区域和相邻词的定位变化。",
+      "tradeoff": "强制对齐使用已知文本，遇到录音和文本错配会产生漂移。不同版本对齐 API 需按各自教程使用。",
+      "refs": [
+        {
+          "title": "TorchAudio 2.8 多语言强制对齐",
+          "url": "https://docs.pytorch.org/audio/2.8/tutorials/forced_alignment_for_multilingual_data_tutorial.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-ffmpeg-loudness",
+      "team": "applied-project-ffmpeg-audio",
+      "title": "用 FFmpeg 保持客服录音的响度输入可比",
+      "summary": "测量前后两批音频响度和峰值，让 ASR 比较使用相同的音频处理策略。",
+      "environment": "CPU。带 loudnorm 滤镜的 FFmpeg。使用自录或获授权录音。",
+      "steps": [
+        "对输入执行 ffmpeg -i input.wav -af loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json -f null -，收集 stderr 的输入响度、真峰值和 LRA。",
+        "按官方 loudnorm 的双遍说明，把测量结果填入 measured_* 参数进行第二遍；明确输出 16 kHz 单声道 WAV。",
+        "对归一化结果重新测量，确认目标响度、峰值和录音时长。用同一 ASR 配置检查近静音样本、低音量样本和嘈杂样本的差异。"
+      ],
+      "check": "交付测量 JSON、音频时长对照与识别评分。偏离目标的短音频另列并注明原因。",
+      "tradeoff": "响度统一也会抬高背景噪声。ASR 对照要分别记录干净和嘈杂录音的表现。",
+      "refs": [
+        {
+          "title": "FFmpeg loudnorm 文档",
+          "url": "https://ffmpeg.org/ffmpeg-filters.html#loudnorm"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-sam2-point-box",
+      "team": "global-meta-sam2",
+      "title": "SAM 2 单图比较点提示与框提示",
+      "summary": "用同一图片和真值轮廓检查交互式提示的效果，记录容易粘连的邻近物体。",
+      "environment": "建议 CUDA GPU。按 SAM 2 README 安装，使用小型官方权重和自带预测 notebook。",
+      "steps": [
+        "用官方单图 predictor 对同一高清图像调用 set_image 一次。手工为目标画真值掩码。",
+        "各运行一次单正点、正点加背景负点和包围框提示。统一 multimask_output 策略，保存预测掩码及分数。",
+        "计算三套预测相对真值的 IoU。并排显示目标相邻、遮挡和细长边缘处的错误。"
+      ],
+      "check": "导出每套提示坐标、掩码与 IoU，保证同一图像坐标系和同一评估真值。",
+      "tradeoff": "交互提示质量依赖操作人员，评估时可分别约定每种方法的点击或绘制预算。",
+      "refs": [
+        {
+          "title": "SAM 2 官方图像预测示例",
+          "url": "https://github.com/facebookresearch/sam2"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-sam2-video-occlusion",
+      "team": "global-meta-sam2",
+      "title": "SAM 2 视频传播中断与重新提示",
+      "summary": "给短视频的第一帧加提示，检查物体遮挡、出画再回来时分割是否漂移。",
+      "environment": "建议 CUDA GPU。SAM 2 小型权重与短视频，按官方示例准备顺序编号 JPEG 帧。",
+      "steps": [
+        "按视频 notebook 初始化 predictor 状态，在第一帧为一个物体添加正点，调用 propagate_in_video 生成掩码。",
+        "任选至少 8 帧画真值，覆盖遮挡前、遮挡中与重新进入画面。保存每帧 IoU 与前景像素数。",
+        "在首次漂移附近加一条修正提示，重新传播并报告修正前后每帧差异。"
+      ],
+      "check": "两个传播结果共享相同真值与帧顺序。能定位首次漂移、修正位置和重新稳定的帧号。",
+      "tradeoff": "额外提示会改善部分错帧，也会增加运营标注成本。用每段视频的纠错次数记录这一差别。",
+      "refs": [
+        {
+          "title": "SAM 2 官方视频示例",
+          "url": "https://github.com/facebookresearch/sam2"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-aruco-transform",
+      "team": "applied-project-opencv-vision",
+      "title": "用 ArUco 合成图测试标记检测稳定性",
+      "summary": "将带已知角点的人工标记旋转、透视和模糊，测 ID 检出与角点误差。",
+      "environment": "CPU。带 aruco 模块的 OpenCV 4.x 和 NumPy，无需相机。",
+      "steps": [
+        "用预定义字典生成标记，放在带白色边距的图像中央。记录原始 ID 和四角坐标。",
+        "使用 getPerspectiveTransform 和 warpPerspective 构造不同倾斜度与缩放；在部分副本施加 GaussianBlur，用 ArucoDetector 检测。",
+        "把真实四角按同一变换映射，与检测四角按相同顺序比较。按变换强度统计检测率和平均角点误差。"
+      ],
+      "check": "无变换时找回正确 ID。任何未检测、错 ID 和已检测但角点偏差大的样例分别记录。",
+      "tradeoff": "合成图控制几何与模糊，实际场景还需覆盖纸张反光、运动和相机压缩。",
+      "refs": [
+        {
+          "title": "OpenCV ArUco 检测文档",
+          "url": "https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-opencv-reprojection",
+      "team": "applied-project-opencv-vision",
+      "title": "用留出的棋盘格图像检查相机校准误差",
+      "summary": "对同一相机比较训练棋盘的覆盖范围，检查中心与边缘的重投影误差。",
+      "environment": "CPU。OpenCV 与 NumPy；使用自摄棋盘图，或 OpenCV 校准教程所用样例。",
+      "steps": [
+        "收集不同姿态的至少 15 张棋盘图，用同一内角点规格运行 findChessboardCorners 和 cornerSubPix，留出靠近边缘的图像。",
+        "按教程用中央图组和视野分布更均匀的图组分别 calibrateCamera。对留出的图固定内参，使用 solvePnP 求位姿再 projectPoints。",
+        "比较留出图的平均和最大点误差，检查失效图片并展示去畸变前后的直线。"
+      ],
+      "check": "两种设置的训练样本和校验样本完全分开。报告内参、畸变系数、有效图片数与像素误差。",
+      "tradeoff": "变焦、缩放和分辨率变化会影响校准参数。边缘质量需要独立留出验证。",
+      "refs": [
+        {
+          "title": "OpenCV 相机校准教程",
+          "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-tesseract-page-segmentation",
+      "team": "applied-project-tesseract",
+      "title": "Tesseract 的版面模式如何影响票据识别",
+      "summary": "在单块正文、双栏和稀疏票据上比较版面模式，保留文本顺序和字符差异。",
+      "environment": "CPU。Tesseract 5 和对应语言包，使用自建图片避免暴露个人数据。",
+      "steps": [
+        "制作正文块、双栏和稀疏编号各三张图，记录阅读顺序、原始文本及字段键值。执行 tesseract image.png stdout -l eng --psm 3 tsv 保存初始结果。",
+        "使用 --psm 6 和 --psm 11 重复同一批样本，测试中固定图片与语言模型。按 TSV 的行列框还原行文本。",
+        "比较字符错误率与字段匹配率，抽查语序错误和低置信词。"
+      ],
+      "check": "每种版式各有三套输出、评测分母与可复查错误截图。可说明至少一个版面误排。",
+      "tradeoff": "页面模式依赖文档结构。可先分类文档，再为不同类别设置识别配置。",
+      "refs": [
+        {
+          "title": "Tesseract 命令行与 TSV 输出",
+          "url": "https://github.com/tesseract-ocr/tessdoc/blob/main/Command-Line-Usage.md"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-easyocr-bilingual",
+      "team": "applied-project-easyocr",
+      "title": "EasyOCR 对照中英混排标牌的字号变化",
+      "summary": "用自制中英双语标牌控制字号，拆开检测遗漏与文字识别错误。",
+      "environment": "CPU。EasyOCR、PyTorch、带中文与拉丁字符的字体，首次运行需下载模型。",
+      "steps": [
+        "用同一文字制作三种字号与两个不同背景的图片，另外保存每行文字框和准确文本。",
+        "创建 easyocr.Reader([\"ch_sim\", \"en\"], gpu=False)，用 readtext(detail=1) 保存框、文本和置信度。每组只改变字号或背景一项。",
+        "按框重叠匹配行，分别统计检测召回、匹配到行上的 CER，以及漏检行数量。"
+      ],
+      "check": "报告二维对照表和典型错例。匹配阈值、文本规范和失败样本的计算口径一致。",
+      "tradeoff": "小字既可能在检测阶段丢失，也可能在识别阶段出错。拆成两类有助于选择是否放大图像。",
+      "refs": [
+        {
+          "title": "EasyOCR 安装与使用",
+          "url": "https://github.com/JaidedAI/EasyOCR"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-coco-ap-iou",
+      "team": "applied-project-coco-eval",
+      "title": "用手工框重算 COCO AP50 与 AP75",
+      "summary": "构造可手算的真实框和预测框，确认框偏差、置信度排序和重复框怎样影响指标。",
+      "environment": "CPU。pycocotools 与 NumPy；自建单类别最小 JSON，含 info、images、categories 和 annotations。",
+      "steps": [
+        "制作 3 张人工样例，每张一个非 crowd 标注。按 COCO 格式填写 xywh、area、image_id 和 category_id，并手算几种预测框 IoU。",
+        "用 COCO.loadRes 读入预测列表，再依次运行 COCOeval.evaluate、accumulate、summarize。先测精确框，随后移位或增加高分重复框。",
+        "比较 AP50、AP75 与总 AP，并为每种预测改动记录置信度顺序和命中情况。"
+      ],
+      "check": "精确框控制组指标接近满分。IoU 落在 0.50 到 0.75 之间时，能定位 AP50 与 AP75 的差异来源。",
+      "tradeoff": "极小样本可用于验证格式和实现。模型评测要保留尺寸组、完整标注和类别分布。",
+      "refs": [
+        {
+          "title": "COCO 官方 API 与评价代码",
+          "url": "https://github.com/cocodataset/cocoapi"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-gym-terminated-truncated",
+      "team": "applied-project-gymnasium",
+      "title": "在 CartPole 中分清失败终止与步数截断",
+      "summary": "固定种子，运行随机策略与简单控制策略，检查时间上限和真正失败的触发情况。",
+      "environment": "CPU。Gymnasium，gym.make(\"CartPole-v1\") 无需开启渲染。",
+      "steps": [
+        "对同一预先记录的种子列表运行随机动作，每步保存 reward、terminated、truncated 和观察到的角度，两个结束条件取或来关闭回合。",
+        "再使用基于角度与角速度符号的简单控制策略，记录同样字段。另开一组环境缩短 max_episode_steps 验证截断条件。",
+        "分别统计累计回报、回合长度、达到时间限制的比率与失败率。写出训练时对 terminated 和 truncated 使用不同自举掩码的计算。"
+      ],
+      "check": "至少生成一个时间截断回合和一个任务失败回合，能从日志复核结束原因及回报。",
+      "tradeoff": "环境封装会改变时间限制。跨环境比较时应写清默认步数和新限制。",
+      "refs": [
+        {
+          "title": "Gymnasium CartPole 规格",
+          "url": "https://gymnasium.farama.org/environments/classic_control/cart_pole/"
+        },
+        {
+          "title": "Gymnasium 终止与截断说明",
+          "url": "https://gymnasium.farama.org/tutorials/gymnasium_basics/handling_time_limits/"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-mujoco-hinge-limits",
+      "team": "applied-project-mujoco",
+      "title": "MuJoCo 单摆的执行器饱和与采样周期",
+      "summary": "在纯仿真中给定相同的正弦控制，检查执行器限幅、关节响应和仿真步长。",
+      "environment": "CPU。MuJoCo Python 包和一个自建 MJCF 单摆，无需渲染。",
+      "steps": [
+        "创建一个带 hinge 关节和 capsule 几何体的悬挂连杆，配置 motor 和 ctrllimited。用 MjModel.from_xml_string 与 MjData 初始化。",
+        "将 ctrlrange 设为 -1 1，对 data.ctrl 写入幅度大于 1 的同一正弦序列，用 mj_step 跑 3 秒。记录 data.time、qpos、qvel 和 actuator_force。",
+        "固定输入的物理时钟，换用两个 timestep 重跑，再比较有无饱和时的相位、最大执行力和结束时角度。"
+      ],
+      "check": "两组仿真覆盖相同物理时长。限幅配置下执行器输出与设定范围一致；日志可定位超限请求。",
+      "tradeoff": "仿真执行器模型简化了实体电机与关节摩擦。实机参数需用独立系统辨识验证。",
+      "refs": [
+        {
+          "title": "MuJoCo Python API",
+          "url": "https://mujoco.readthedocs.io/en/stable/python.html"
+        },
+        {
+          "title": "MuJoCo 电机 MJCF 参考",
+          "url": "https://mujoco.readthedocs.io/en/stable/XMLreference.html#actuator-motor"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-lerobot-dataset-integrity",
+      "team": "applied-project-lerobot",
+      "title": "检查 LeRobot 轨迹的帧、动作和时间戳",
+      "summary": "通过一条授权公开轨迹检查照片、观测和控制标签同一时刻如何对齐。",
+      "environment": "CPU。LeRobot 与兼容的 PyTorch；官方数据工具和一个短的公开 LeRobot 数据集。",
+      "steps": [
+        "从官方指南的示例中选数据集，固定 repo 与 revision。用 LeRobotDataset API 选择单条 episode，并按指南打开帧率和字段定义。",
+        "导出逐样本索引、时间戳、动作与 observation.state，选开始、中间和结束三帧对照视频。对连续时间增量和动作维度做断言。",
+        "另选一条 episode 重复核验；如果比较有无压缩的两份帧，明确用同一解码方案和同一帧号。"
+      ],
+      "check": "写出每条轨迹的帧数、采样间隔分布和状态动作维度，能够查到最后一帧对应的记录。",
+      "tradeoff": "数据集内声明的采样率和实际传感时钟可能有偏差。复现策略前应检查设备时延与动作格式。",
+      "refs": [
+        {
+          "title": "LeRobotDataset v3 规范",
+          "url": "https://huggingface.co/docs/lerobot/lerobot-dataset-v3"
+        },
+        {
+          "title": "LeRobot 可视化等数据工具",
+          "url": "https://huggingface.co/docs/lerobot/using_dataset_tools"
+        }
+      ]
+    },
+    {
+      "id": "lab-applied-torchvision-box-augmentation",
+      "team": "applied-project-torchvision-transforms",
+      "title": "用 TorchVision 验证增强后边界框坐标",
+      "summary": "对带框自制图同时翻转和缩放，检查几何增强前后框能否正确对齐图像。",
+      "environment": "CPU。相互兼容的 PyTorch、TorchVision；用 100×200 的自制纯色图。",
+      "steps": [
+        "创建 xyxy 格式 BoundingBoxes，画出所有框并记录原始 canvas_size。按 v2 教程把图片与框交给同一个 Compose。",
+        "用 RandomHorizontalFlip(p=1) 及 Resize 执行确定性变化，另用裁剪版本观察越界框的处理和 SanitizeBoundingBoxes。",
+        "手算一个框的翻转与缩放坐标，与输出逐元素比较并重新绘制；记录裁剪后图像和框数量。"
+      ],
+      "check": "至少一个框的预测坐标与手算一致。移除无效框时，框、标签与掩码保留相同索引。",
+      "tradeoff": "数据增强要保证语义仍然合理。带文字、朝向或驾驶规则的图片可能不适合直接翻转。",
+      "refs": [
+        {
+          "title": "TorchVision v2 入门",
+          "url": "https://pytorch.org/vision/stable/auto_examples/transforms/plot_transforms_getting_started.html"
         }
       ]
     }

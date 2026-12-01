@@ -50,7 +50,9 @@ def check_technology(output, recruiting, version):
     assert len(technology['teams']) >= 100
 
     skills = {skill['id'] for skill in technology['skills']}
-    assert skills and len(skills) == len(technology['skills'])
+    assert len(skills) == len(technology['skills']) >= 100
+    assert all((ROOT / skill['practice']).is_file() for skill in technology['skills'])
+    assert {skill for job in technology['jobs'] for skill in job['skills']} == skills
     jobs = recruiting['jobs']
     assert len(technology['jobs']) == len(jobs)
     for published, job in zip(technology['jobs'], jobs):
