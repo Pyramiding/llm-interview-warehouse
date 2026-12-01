@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-motion="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按公司和方向查团队技术地图、工业案例、招聘技能与开源实战。">
+  <meta name="theme-color" content="#070b1b">
+  <meta name="site-version" content="__SITE_VERSION__">
+  <link rel="canonical" href="__SITE_URL__technology.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./styles.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./technology.css?v=__SITE_VERSION__">
+  <title>团队与技术 · 大模型面经仓库</title>
+  <script type="module" src="./technology.js?v=__SITE_VERSION__"></script>
+</head>
+<body class="technology-page" data-repo="__REPO_URL__">
+  <a class="skip-link" href="#technology-heading">跳到资料列表</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="大模型面经仓库首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-frame" d="M20 2 36 11v18L20 38 4 29V11Z"/><path d="m12 14 8-5 8 5-8 5Zm0 7 8 5 8-5m-16 7 8 5 8-5"/><path class="mark-accent" d="M20 19v14"/></svg>
+        <span class="brand-name">LLM<span class="brand-divider">/</span>INTERVIEW<span class="brand-sub">面经仓库</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="github-link" href="./#library">返回资料库</a>
+      </div>
+    </div>
+  </header>
+  <main class="page-shell technology-shell">
+    <section class="technology-hero" aria-labelledby="technology-title">
+      <div class="technology-intro">
+        <h1 id="technology-title">团队<span class="title-accent">与技术</span></h1>
+        <p>查公司项目和公开技术方案，看看岗位里提到哪些技能，再挑个开源项目动手做一遍。</p>
+      </div>
+      <nav class="technology-modules" aria-label="团队与技术模块">
+        <a data-module="teams" href="?module=teams"><strong>公司与团队技术地图</strong><span class="technology-count"></span></a>
+        <a data-module="cases" href="?module=cases"><strong>工业技术案例库</strong><span class="technology-count"></span></a>
+        <a data-module="skills" href="?module=skills"><strong>JD 技能图谱</strong><span class="technology-count"></span></a>
+        <a data-module="labs" href="?module=labs"><strong>开源实战与复现</strong><span class="technology-count"></span></a>
+      </nav>
+    </section>
+
+    <section aria-labelledby="technology-heading">
+      <div class="technology-heading">
+        <h2 id="technology-heading" tabindex="-1">公司与团队技术地图</h2>
+        <p id="technology-description"></p>
+      </div>
+      <search hidden>
+        <form class="technology-filter">
+          <div class="filter-field">
+            <label for="technology-query">关键词</label>
+            <input type="search" id="technology-query" name="q">
+          </div>
+          <div class="filter-field">
+            <label for="technology-company">公司</label>
+            <select id="technology-company" name="company"></select>
+          </div>
+          <div class="filter-field">
+            <label for="technology-direction">方向</label>
+            <select id="technology-direction" name="direction"></select>
+          </div>
+          <div class="filter-field" hidden>
+            <label for="technology-kind">条目类型</label>
+            <select id="technology-kind" name="kind"></select>
+          </div>
+          <div class="filter-field" hidden>
+            <label for="technology-type">招聘类型</label>
+            <select id="technology-type" name="job_type"></select>
+          </div>
+          <div class="filter-field" hidden>
+            <label for="technology-job-status">投递状态</label>
+            <select id="technology-job-status" name="job_status"></select>
+          </div>
+          <button type="button" class="secondary-button" id="technology-reset">清除筛选</button>
+        </form>
+      </search>
+      <p id="technology-status" role="status"></p>
+      <div id="technology-results" class="technology-results"></div>
+      <nav class="technology-pagination" id="technology-pagination" aria-label="结果分页" hidden></nav>
+      <noscript><p>可以在 GitHub 阅读四个模块的完整索引。<a href="__REPO_URL__/tree/main/docs/technology">打开技术资料目录</a></p></noscript>
+    </section>
+    <footer class="technology-footer">
+      <a id="technology-github" href="__REPO_URL__/tree/main/docs/technology">在 GitHub 阅读</a>
+      <a href="./">面经仓库首页</a>
+    </footer>
+  </main>
+  <script type="application/json" id="technology-data">__TECHNOLOGY_DATA__</script>
+</body>
+</html>

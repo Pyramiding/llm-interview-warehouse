@@ -11,6 +11,7 @@ from discussions import build_discussion_index
 from layoffs import build_layoff_index
 from people import build_people_index
 from recruiting import build_recruiting_index
+from technology import build_technology_indexes
 
 ROOT = Path(__file__).resolve().parents[1]
 AS_OF = '2026-11-20'
@@ -274,6 +275,7 @@ def build_facets(interviews, resources):
 
 def main():
     recruiting = build_recruiting_index({code for code, *_ in TOPICS})
+    build_technology_indexes(recruiting)
     build_discussion_index()
     build_layoff_index(recruiting['jobs'])
     build_people_index()

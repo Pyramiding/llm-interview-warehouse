@@ -10,6 +10,17 @@
 另有96份参考资料、414道专题题解和26道项目/手写练习。论文、文档和原帖共475个去重链接，见[来源目录](docs/source-catalog.md)。
 <!-- STATS:END -->
 
+## 团队与技术
+
+从团队做过的公开项目出发，查技术方案、相关岗位和练手项目。网页版可以按公司和方向筛选。[打开团队与技术](https://pyramiding.github.io/llm-interview-warehouse/technology.html)。
+
+| 模块 | 内容 |
+|---|---|
+| [公司与团队技术地图](docs/technology/team-map.md) | 搜广推、AI Infra、基础模型、语音与机器人等方向，附项目或团队公开资料 |
+| [工业技术案例库](docs/technology/industrial-cases.md) | 系统设计、可核对的指标及评测边界 |
+| [JD 技能图谱](docs/technology/jd-skills.md) | 从站内 JD 提取技能词，分别查看校招、社招与实习样本 |
+| [开源实战与复现](docs/technology/open-source-labs.md) | 项目环境、运行步骤、验收指标和可对照的基线 |
+
 ## 人物目录
 
 从计算理论、系统和经典机器学习一路查到大模型。每位附研究简介、个人主页或机构档案，以及一项代表作或获奖介绍。可核对的 Google Scholar 作者页另有入口。

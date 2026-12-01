@@ -16,11 +16,13 @@ from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
 from people import (FOCUS_LABELS, HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS,
                     TEAM_GROUPS, domestic_academic_teams, load_people, person_focuses)
 from recruiting import STATUS_LABELS, VERIFICATION_LABELS, load_recruiting
+from technology import technology_catalog
 
 SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
 REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
 STATIC_FILES = ('index.html', 'styles.css', 'app.js', 'core.mjs', 'effects.mjs',
-                'analytics.mjs', 'analytics-config.json', 'favicon.svg')
+                'analytics.mjs', 'analytics-config.json', 'favicon.svg',
+                'technology.html', 'technology.css', 'technology.js')
 
 
 def encoded(value):
@@ -149,6 +151,8 @@ def build(output=ROOT / '_site'):
     people_data = load_people()
     people_areas = people_data['areas']
     people_teams = people_data.get('teams', {})
+    interview_companies = {key for record in interviews for key in record['company_keys']}
+    technology = technology_catalog(recruiting, people_teams, interview_companies)
     people = [
         dict(person, kind='people', order=order, area_label=people_areas[person['area']]['label'],
              people_section=people_areas[person['area']]['section'], homepage_label=HOMEPAGE_LABELS[person['homepage_kind']],
@@ -178,7 +182,7 @@ def build(output=ROOT / '_site'):
     assert len({item['id'] for item in all_records}) == len(all_records)
     assert all(item['body'] for item in questions)
     assets = {name: (ROOT / 'site' / name).read_bytes() for name in STATIC_FILES}
-    digest = hashlib.sha256((encoded(catalog) + encoded(questions)).encode())
+    digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology)).encode())
     for name, content in sorted(assets.items()):
         digest.update(name.encode() + content)
     version = digest.hexdigest()[:12]
@@ -190,11 +194,12 @@ def build(output=ROOT / '_site'):
                     'DISCUSSION_COUNT': str(len(discussions)), 'LAYOFF_COUNT': str(len(layoffs)),
                     'PEOPLE_COUNT': str(len(people)),
                     'LAYOFF_CHECKED': layoff_data['checked'], 'LAYOFF_REDNOTE_SEARCH': REDNOTE_SEARCH_URL,
-                    'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions)}
+                    'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions),
+                    'TECHNOLOGY_DATA': script_json(technology)}
     output = Path(output)
     (output / 'data').mkdir(parents=True, exist_ok=True)
     for name, content in assets.items():
-        if name in {'index.html', 'app.js'}:
+        if name in {'index.html', 'app.js', 'technology.html'}:
             text = content.decode()
             for key, value in replacements.items():
                 text = text.replace('__' + key + '__', value)
@@ -203,9 +208,15 @@ def build(output=ROOT / '_site'):
         (output / name).write_bytes(content)
     (output / 'data/catalog.json').write_text(encoded(catalog) + '\n')
     (output / 'data/questions.json').write_text(encoded(questions) + '\n')
+    (output / 'data/technology.json').write_text(encoded(technology) + '\n')
     (output / '.nojekyll').write_text('')
     (output / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE_URL + 'sitemap.xml\n')
-    (output / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + xml_escape(SITE_URL) + '</loc></url></urlset>\n')
+    pages = (SITE_URL, SITE_URL + 'technology.html')
+    locations = ''.join(f'<url><loc>{xml_escape(url)}</loc></url>\n' for url in pages)
+    (output / 'sitemap.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + locations + '</urlset>\n')
     print(f'Built {output.name}: {len(interviews)} interviews, {len(questions)} questions, '
           f'{len(resources)} resources, {len(jobs)} jobs, {len(discussions)} discussions, '
           f'{len(layoffs)} layoff records, {len(people)} people; version {version}')

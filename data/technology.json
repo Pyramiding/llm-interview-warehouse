@@ -1,0 +1,3168 @@
+{
+  "teams": [
+    {
+      "id": "global-mcp",
+      "company": "Agentic AI Foundation",
+      "name": "Model Context Protocol",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "Anthropic 发起的开放协议，用于在模型应用与工具、数据源之间建立标准接口。MCP 后成为 Linux Foundation 旗下 Agentic AI Foundation 的项目。",
+      "refs": [
+        {
+          "title": "MCP 官方文档",
+          "url": "https://modelcontextprotocol.io/"
+        },
+        {
+          "title": "MCP 项目治理归属公告",
+          "url": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/"
+        }
+      ]
+    },
+    {
+      "id": "global-aws-bedrock",
+      "company": "Amazon",
+      "name": "Amazon Bedrock",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "AWS 的托管基础模型平台，提供统一的模型推理和调用接口。Knowledge Bases 文档单独说明检索增强与数据接入。",
+      "refs": [
+        {
+          "title": "Amazon Bedrock 官方服务概览",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html"
+        },
+        {
+          "title": "Knowledge Bases 原始文档",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+        }
+      ]
+    },
+    {
+      "id": "aws-amazon-connect",
+      "company": "Amazon",
+      "name": "Amazon Connect Customer",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "面向联络中心的公开产品。Amazon Q in Connect 用知识库回答政策和流程问题，支持带对话上下文升级给人工坐席。",
+      "refs": [
+        {
+          "title": "AWS 客服架构指南",
+          "url": "https://docs.aws.amazon.com/solutions/ai-enhanced-amazon-connect-customer-experience/"
+        }
+      ]
+    },
+    {
+      "id": "global-anthropic-interpretability",
+      "company": "Anthropic",
+      "name": "Anthropic Interpretability",
+      "kind": "team",
+      "direction": "ml",
+      "summary": "Anthropic 的模型可解释性研究团队，公开对模型内部特征、神经元和计算回路的研究。",
+      "refs": [
+        {
+          "title": "Anthropic 可解释性团队与发布索引",
+          "url": "https://www.anthropic.com/research/team/interpretability"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v3",
+      "company": "DeepSeek",
+      "name": "DeepSeek-V3",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "开源 MoE 语言模型。技术报告覆盖混合专家路由、FP8 混合精度训练与跨节点流水线通信。",
+      "refs": [
+        {
+          "title": "DeepSeek-V3 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+        },
+        {
+          "title": "技术报告",
+          "url": "https://arxiv.org/abs/2412.19437"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-r1",
+      "company": "DeepSeek",
+      "name": "DeepSeek-R1",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "研究强化学习在推理阶段的作用，公开 R1、R1-Zero 和多种蒸馏权重。",
+      "refs": [
+        {
+          "title": "DeepSeek-R1 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+        },
+        {
+          "title": "技术报告",
+          "url": "https://arxiv.org/abs/2501.12948"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4",
+      "company": "DeepSeek",
+      "name": "DeepSeek-V4",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "面向长上下文和智能体任务的语言模型。技术报告披露注意力、缓存与长序列推理设计。",
+      "refs": [
+        {
+          "title": "DeepSeek-V4 技术报告",
+          "url": "https://arxiv.org/abs/2606.19348"
+        },
+        {
+          "title": "DeepSeek-V4-Flash 模型卡",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-vl2",
+      "company": "DeepSeek",
+      "name": "DeepSeek-VL2",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "将动态切图和稀疏专家模型用于文档 OCR、视觉问答和目标定位。",
+      "refs": [
+        {
+          "title": "DeepSeek-VL2 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-VL2"
+        },
+        {
+          "title": "技术报告",
+          "url": "https://arxiv.org/abs/2412.10302"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-ocr",
+      "company": "DeepSeek",
+      "name": "DeepSeek-OCR",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "把文档页编码为视觉 token 后交给解码器转写，研究视觉压缩率与识别质量的关系。",
+      "refs": [
+        {
+          "title": "DeepSeek-OCR 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-OCR"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-deepep",
+      "company": "DeepSeek",
+      "name": "DeepEP",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "面向专家并行的通信库，提供跨 GPU 或节点的 token 分发与结果合并原语。",
+      "refs": [
+        {
+          "title": "DeepEP 官方代码及接口",
+          "url": "https://github.com/deepseek-ai/DeepEP"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-deepgemm",
+      "company": "DeepSeek",
+      "name": "DeepGEMM",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "低精度矩阵乘法内核库，包含通用与分组 GEMM 等路径，可用于分析 MoE 和量化推理的计算开销。",
+      "refs": [
+        {
+          "title": "DeepGEMM 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepGEMM"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-flashmla",
+      "company": "DeepSeek",
+      "name": "FlashMLA",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "适配 Multi-head Latent Attention 的 GPU 内核，公开解码及相关稀疏注意力实现和基准脚本。",
+      "refs": [
+        {
+          "title": "FlashMLA 官方仓库",
+          "url": "https://github.com/deepseek-ai/FlashMLA"
+        }
+      ]
+    },
+    {
+      "id": "global-google-deepmind",
+      "company": "Google",
+      "name": "Google DeepMind",
+      "kind": "lab",
+      "direction": "foundation",
+      "summary": "Google 旗下人工智能研究机构，公开的研究项目涵盖基础模型、机器学习算法和科学应用。",
+      "refs": [
+        {
+          "title": "Google DeepMind 官方研究项目",
+          "url": "https://deepmind.google/research/projects/"
+        }
+      ]
+    },
+    {
+      "id": "global-deepmind-gemini",
+      "company": "Google",
+      "name": "Gemini",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "原生多模态模型系列，官方模型卡记录各型号的输入输出模态、能力评测和使用范围。",
+      "refs": [
+        {
+          "title": "Gemini 官方模型入口",
+          "url": "https://deepmind.google/models/gemini/"
+        },
+        {
+          "title": "模型卡列表",
+          "url": "https://deepmind.google/models/model-cards/"
+        }
+      ]
+    },
+    {
+      "id": "global-meta-fair",
+      "company": "Meta",
+      "name": "Fundamental AI Research（FAIR）",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "Meta 的基础人工智能研究实验室，持续发布自监督学习、视觉、多模态等方向的研究。",
+      "refs": [
+        {
+          "title": "Meta 官方 FAIR 十周年回顾",
+          "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta/"
+        }
+      ]
+    },
+    {
+      "id": "global-meta-sam2",
+      "company": "Meta",
+      "name": "Segment Anything Model 2",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "支持提示式图像和视频分割，公开推理代码、模型权重和示例，视频推理可跟踪掩码随时间的变化。",
+      "refs": [
+        {
+          "title": "SAM 2 官方项目与示例",
+          "url": "https://github.com/facebookresearch/sam2"
+        },
+        {
+          "title": "SAM 2 原论文",
+          "url": "https://arxiv.org/abs/2408.00714"
+        }
+      ]
+    },
+    {
+      "id": "global-microsoft-research",
+      "company": "Microsoft",
+      "name": "Microsoft Research",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "微软全球研究体系，公开计算机视觉、自然语言、机器学习及计算系统的项目和论文索引。",
+      "refs": [
+        {
+          "title": "Microsoft Research 官方入口",
+          "url": "https://www.microsoft.com/en-us/research/"
+        }
+      ]
+    },
+    {
+      "id": "global-microsoft-research-asia",
+      "company": "Microsoft",
+      "name": "Microsoft Research Asia（微软亚洲研究院）",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "Microsoft Research 的亚洲地区实验室，页面列出实验室的研究方向、研究人员和项目。",
+      "refs": [
+        {
+          "title": "Microsoft Research Asia 官方实验室页",
+          "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"
+        }
+      ]
+    },
+    {
+      "id": "global-onnx-runtime",
+      "company": "Microsoft",
+      "name": "ONNX Runtime",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "微软发起的跨平台模型运行时，以 Execution Providers 适配多类执行后端，并在模型图上执行优化。",
+      "refs": [
+        {
+          "title": "ONNX Runtime 官方站",
+          "url": "https://onnxruntime.ai/"
+        },
+        {
+          "title": "Execution Providers 官方文档",
+          "url": "https://onnxruntime.ai/docs/execution-providers/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-graphrag",
+      "company": "Microsoft",
+      "name": "GraphRAG",
+      "kind": "project",
+      "direction": "rag",
+      "summary": "微软研究院的文档问答项目。从文本抽取实体和关系，汇总图社区，在查询时按问题范围组织来自多个文档的证据。",
+      "refs": [
+        {
+          "title": "Microsoft Research 项目页",
+          "url": "https://www.microsoft.com/en-us/research/project/graphrag/"
+        },
+        {
+          "title": "开源仓库",
+          "url": "https://github.com/microsoft/graphrag"
+        }
+      ]
+    },
+    {
+      "id": "minimax-01",
+      "company": "MiniMax",
+      "name": "MiniMax-01",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "围绕长上下文扩展的模型系列，官方论文介绍 Lightning Attention 与部分全注意力层的混合架构。",
+      "refs": [
+        {
+          "title": "MiniMax-01 技术报告",
+          "url": "https://arxiv.org/abs/2501.08313"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m1",
+      "company": "MiniMax",
+      "name": "MiniMax-M1",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "结合混合注意力和后训练扩展测试时计算的推理模型，仓库给出模型、推理示例和评测信息。",
+      "refs": [
+        {
+          "title": "MiniMax-M1 官方仓库",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M1"
+        },
+        {
+          "title": "M1 技术报告",
+          "url": "https://arxiv.org/abs/2506.13585"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m25",
+      "company": "MiniMax",
+      "name": "MiniMax-M2.5",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "面向代码及智能体任务的模型，发布资料列出可用权重、推理框架与公开评测。",
+      "refs": [
+        {
+          "title": "MiniMax-M2.5 官方仓库",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M2.5"
+        }
+      ]
+    },
+    {
+      "id": "minimax-speech",
+      "company": "MiniMax",
+      "name": "MiniMax-Speech",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "语音生成研究项目，公开训练架构说明、说话人编码器设计和语音自然度及稳定性实验。",
+      "refs": [
+        {
+          "title": "MiniMax-Speech 官方技术页",
+          "url": "https://minimax-ai.github.io/tts_tech_report/"
+        },
+        {
+          "title": "MiniMax-Speech 论文",
+          "url": "https://arxiv.org/abs/2505.07916"
+        }
+      ]
+    },
+    {
+      "id": "global-nvidia-tensorrt-llm",
+      "company": "NVIDIA",
+      "name": "TensorRT-LLM",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "NVIDIA 的大语言模型推理优化项目，公开量化、批调度、缓存和推理服务实现。",
+      "refs": [
+        {
+          "title": "NVIDIA TensorRT-LLM 官方仓库",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM"
+        }
+      ]
+    },
+    {
+      "id": "global-openai-research",
+      "company": "OpenAI",
+      "name": "OpenAI Research",
+      "kind": "lab",
+      "direction": "foundation",
+      "summary": "OpenAI 的研究发布入口，汇集基础模型、推理、后训练和安全评测的论文或技术报告，可按具体模型查找原始结果。",
+      "refs": [
+        {
+          "title": "OpenAI 官方研究索引",
+          "url": "https://openai.com/research/"
+        }
+      ]
+    },
+    {
+      "id": "global-openai-whisper",
+      "company": "OpenAI",
+      "name": "Whisper",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "以大规模弱监督数据训练的多语言语音模型，公开转写、语种识别和语音翻译的代码与模型权重。",
+      "refs": [
+        {
+          "title": "Whisper 官方代码与用法",
+          "url": "https://github.com/openai/whisper"
+        },
+        {
+          "title": "原论文",
+          "url": "https://arxiv.org/abs/2212.04356"
+        }
+      ]
+    },
+    {
+      "id": "openmmlab-mmdetection",
+      "company": "OpenMMLab",
+      "name": "MMDetection",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "开源检测和分割工具箱，将数据、骨干、检测头及评测封装为可组合模块，便于对照训练配置和推理开销。",
+      "refs": [
+        {
+          "title": "MMDetection 官方代码",
+          "url": "https://github.com/open-mmlab/mmdetection"
+        },
+        {
+          "title": "工具箱与基准论文",
+          "url": "https://arxiv.org/abs/1906.07155"
+        }
+      ]
+    },
+    {
+      "id": "global-vllm",
+      "company": "vLLM 社区",
+      "name": "vLLM",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "社区维护的开源大模型推理与服务框架。官方文档介绍 PagedAttention、连续批处理及多设备运行方式。",
+      "refs": [
+        {
+          "title": "vLLM 官方站",
+          "url": "https://vllm.ai/"
+        },
+        {
+          "title": "vLLM 官方项目与文档入口",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "title": "PagedAttention 原论文",
+          "url": "https://arxiv.org/abs/2309.06180"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-ai",
+      "company": "京东",
+      "name": "京东 AI Research",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "公开讲座记录的京东研究团队，研究范围包括多模态、数字人和具身智能。京东 JoyAI 模型报告提供独立的研究成果。",
+      "refs": [
+        {
+          "title": "香港中文大学（深圳）讲座与研究团队介绍",
+          "url": "https://www.cuhk.edu.cn/en/event/15524"
+        },
+        {
+          "title": "JoyAI-LLM Flash 技术报告",
+          "url": "https://arxiv.org/abs/2604.03044"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-joyai",
+      "company": "京东",
+      "name": "JoyAI-LLM Flash 大模型",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "京东公开的中等规模语言模型研究，围绕有效词元使用、模型能力及推理开销组织实验。",
+      "refs": [
+        {
+          "title": "JoyAI-LLM Flash 技术报告",
+          "url": "https://arxiv.org/abs/2604.03044"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-query",
+      "company": "京东",
+      "name": "JDsearch 个性化商品搜索数据集",
+      "kind": "project",
+      "direction": "search",
+      "summary": "京东与中国人民大学合著工作。提供真实商品查询及多种用户交互，用于研究个性化电商搜索。",
+      "refs": [
+        {
+          "title": "JDsearch 论文",
+          "url": "https://arxiv.org/abs/2305.14810"
+        },
+        {
+          "title": "作者维护的数据说明和发布页",
+          "url": "https://github.com/rucliujn/JDsearch"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-ranking",
+      "company": "京东",
+      "name": "京东电商推荐多目标排序",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "把多方面行为历史与多个排序目标纳入统一模型，论文讨论大规模电商推荐中的多目标排序实现。",
+      "refs": [
+        {
+          "title": "Deep Multifaceted Transformers 论文",
+          "url": "https://doi.org/10.1145/3340531.3412697"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-copy",
+      "company": "京东",
+      "name": "京东商品文案生成系统",
+      "kind": "project",
+      "direction": "ml",
+      "summary": "面向电商平台的自动文案生成研究，论文记录了推荐商品文案及直播辅助写作的落地。",
+      "refs": [
+        {
+          "title": "AI Magazine 论文与京东团队作者简介",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.12084"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-urban",
+      "company": "京东",
+      "name": "京东智能城市研究院人工智能实验室",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "面向交通和智慧城市的时空数据挖掘，研究包括流量预测、城市计算平台及图时空模型。",
+      "refs": [
+        {
+          "title": "京东科技城市计算团队",
+          "url": "https://urban-computing.com/index-40.htm"
+        },
+        {
+          "title": "西南交通大学报告及团队介绍",
+          "url": "https://news.swjtu.edu.cn/info/1019/103815.htm"
+        }
+      ]
+    },
+    {
+      "id": "commerce-jd-voice",
+      "company": "京东",
+      "name": "京东 JoyAI-Voice 2.0",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "京东语音生成方向公开研究，报告讨论连续表征、语义与声学联合建模和自回归语音生成。",
+      "refs": [
+        {
+          "title": "JoyAI-Voice 2.0 技术报告",
+          "url": "https://arxiv.org/abs/2610.08834"
+        },
+        {
+          "title": "京东探索研究院",
+          "url": "https://research.joyai.com/"
+        }
+      ]
+    },
+    {
+      "id": "huawei-noah-lab",
+      "company": "华为",
+      "name": "诺亚方舟实验室",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "公开技术覆盖预训练语言模型、轻量视觉与硬件友好的模型压缩，可按团队代码库查对应论文和项目。",
+      "refs": [
+        {
+          "title": "诺亚方舟预训练项目合集",
+          "url": "https://github.com/huawei-noah/Pretrained-Language-Model"
+        },
+        {
+          "title": "诺亚方舟视觉骨干合集",
+          "url": "https://github.com/huawei-noah/Efficient-AI-Backbones"
+        }
+      ]
+    },
+    {
+      "id": "huawei-pangu-weather",
+      "company": "华为",
+      "name": "盘古气象 Pangu-Weather",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "用三维神经网络预测全球气象状态，通过不同预测时长的模型生成中期预报。",
+      "refs": [
+        {
+          "title": "Nature 原论文",
+          "url": "https://doi.org/10.1038/s41586-023-06185-3"
+        },
+        {
+          "title": "作者公布的推理实现",
+          "url": "https://github.com/198808xc/Pangu-Weather"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mindspore",
+      "company": "华为",
+      "name": "昇思 MindSpore",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "开源深度学习框架，提供自动微分、动态图与静态图、训练和设备部署接口。",
+      "refs": [
+        {
+          "title": "MindSpore 官方框架",
+          "url": "https://github.com/mindspore-ai/mindspore"
+        },
+        {
+          "title": "MindSpore 文档",
+          "url": "https://www.mindspore.cn/docs/en/stable/index.html"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mindie",
+      "company": "华为",
+      "name": "昇腾 MindIE",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "昇腾模型推理软件栈，官方资料介绍大模型服务、输入输出、模型适配和部署入口。",
+      "refs": [
+        {
+          "title": "昇腾 MindIE 官方文档",
+          "url": "https://www.hiascend.com/document/detail/zh/mindie"
+        }
+      ]
+    },
+    {
+      "id": "huawei-torch-npu",
+      "company": "华为",
+      "name": "Ascend Extension for PyTorch",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "将 PyTorch 算子和设备接口接入昇腾 NPU，版本选择需同时核对 torch、torch_npu 与 CANN。",
+      "refs": [
+        {
+          "title": "Ascend Extension 官方仓库",
+          "url": "https://github.com/Ascend/pytorch"
+        }
+      ]
+    },
+    {
+      "id": "bilibili-search-recall",
+      "company": "哔哩哔哩",
+      "name": "B 站搜索推荐召回系统",
+      "kind": "project",
+      "direction": "search",
+      "summary": "公开工程实践介绍统一召回链路，覆盖文本、向量、多通道编排和索引更新。",
+      "refs": [
+        {
+          "title": "哔哩哔哩技术官方分享",
+          "url": "https://www.bilibili.com/opus/1019556520899117064"
+        }
+      ]
+    },
+    {
+      "id": "bilibili-indextts",
+      "company": "哔哩哔哩",
+      "name": "IndexTTS 语音合成",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "由 B 站人工智能平台部公开的零样本语音合成方向，研究语速、音长和情感控制。",
+      "refs": [
+        {
+          "title": "IndexTTS 官方代码",
+          "url": "https://github.com/index-tts/index-tts"
+        },
+        {
+          "title": "IndexTTS2 技术报告",
+          "url": "https://arxiv.org/abs/2506.21619"
+        }
+      ]
+    },
+    {
+      "id": "sensetime-sensenova-u1",
+      "company": "商汤",
+      "name": "SenseNova-U1",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "公开的原生多模态模型系列，将图像理解与图像生成放在一个统一架构内。",
+      "refs": [
+        {
+          "title": "SenseNova-U1 技术报告",
+          "url": "https://arxiv.org/abs/2605.12500"
+        },
+        {
+          "title": "商汤的 SenseNova-U1.5 技术公告",
+          "url": "https://sensetime.com/en/news/sensenova-u1-5-20260917-1850"
+        }
+      ]
+    },
+    {
+      "id": "sensetime-internimage",
+      "company": "商汤",
+      "name": "InternImage",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "校企联合视觉研究项目，以可变形卷积搭建可扩展的视觉骨干，覆盖分类、检测和分割。",
+      "refs": [
+        {
+          "title": "CVPR 2023 署名原文",
+          "url": "https://arxiv.org/abs/2211.05778"
+        },
+        {
+          "title": "OpenGVLab 项目仓库",
+          "url": "https://github.com/OpenGVLab/InternImage"
+        }
+      ]
+    },
+    {
+      "id": "sensetime-sensenova-si",
+      "company": "商汤",
+      "name": "SenseNova-SI",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "公开空间智能研究项目，面向视觉场景中的空间理解和推理，团队仓库提供模型与评测入口。",
+      "refs": [
+        {
+          "title": "OpenSenseNova 官方项目",
+          "url": "https://github.com/OpenSenseNova/SenseNova-SI"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seed",
+      "company": "字节跳动",
+      "name": "Seed 基础模型团队",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "字节跳动的基础模型研究团队，公开语言、视觉、语音和推理方向的研究与模型。",
+      "refs": [
+        {
+          "title": "Seed 官方研究站",
+          "url": "https://seed.bytedance.com/en/"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-douyin-search",
+      "company": "字节跳动",
+      "name": "抖音搜索排序",
+      "kind": "team",
+      "direction": "search",
+      "summary": "公开研究与技术履历可查的抖音搜索排序方向，涉及生成式检索与召回、排序统一建模。",
+      "refs": [
+        {
+          "title": "抖音搜索排序研究者公开主页",
+          "url": "https://shikangwu.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-monolith",
+      "company": "字节跳动",
+      "name": "Monolith 实时推荐框架",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "面向稀疏、高动态特征的嵌入存储与在线训练，论文说明曾用于 BytePlus Recommend。",
+      "refs": [
+        {
+          "title": "字节跳动 Monolith 官方仓库",
+          "url": "https://github.com/bytedance/monolith"
+        },
+        {
+          "title": "Monolith 技术论文",
+          "url": "https://arxiv.org/abs/2209.07663"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-rankmixer",
+      "company": "字节跳动",
+      "name": "RankMixer 工业精排",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "用特征 Token 组织异构输入，通过混合与逐 Token 变换扩展大规模排序模型。",
+      "refs": [
+        {
+          "title": "RankMixer 原论文",
+          "url": "https://arxiv.org/abs/2507.15551"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-douyin-sequence",
+      "company": "字节跳动",
+      "name": "抖音万级行为序列建模（10K）",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "研究抖音推荐如何端到端利用万级用户交互历史，同时控制训练和在线计算。",
+      "refs": [
+        {
+          "title": "Make It Long, Keep It Fast 原论文",
+          "url": "https://arxiv.org/abs/2511.06077"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-lemur",
+      "company": "字节跳动",
+      "name": "LEMUR 多模态推荐",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "联合训练原始视频图文内容编码与推荐模型，研究多模态信号怎样提升个性化推荐。",
+      "refs": [
+        {
+          "title": "LEMUR 原论文",
+          "url": "https://arxiv.org/abs/2511.10962"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seed-asr",
+      "company": "字节跳动",
+      "name": "Seed-ASR 语音识别",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "大模型语音识别，公开的技术报告关注多样化语音、场景上下文及识别准确率。",
+      "refs": [
+        {
+          "title": "Seed-ASR 官方项目",
+          "url": "https://bytedancespeech.github.io/seedasr_tech_report/"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seed-coder",
+      "company": "字节跳动",
+      "name": "Seed-Coder 代码模型",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "公开基础、指令和推理版本，技术报告讨论让代码模型参与构建训练数据。",
+      "refs": [
+        {
+          "title": "Seed-Coder 官方仓库",
+          "url": "https://github.com/ByteDance-Seed/Seed-Coder"
+        },
+        {
+          "title": "Seed-Coder 论文",
+          "url": "https://arxiv.org/abs/2506.03524"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seedance",
+      "company": "字节跳动",
+      "name": "Seedance 视频生成",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "面向文生视频和图生视频，公开技术报告覆盖视频数据、质量评估、后训练及加速。",
+      "refs": [
+        {
+          "title": "Seedance 官方发布",
+          "url": "https://seed.bytedance.com/en/seedance"
+        },
+        {
+          "title": "Seedance 1.0 技术报告",
+          "url": "https://arxiv.org/abs/2506.09113"
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seed-prover",
+      "company": "字节跳动",
+      "name": "Seed-Prover 自动定理证明",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "将语言模型的长程推理与形式化证明验证结合，用 Lean 检验生成的证明。",
+      "refs": [
+        {
+          "title": "Seed-Prover 官方仓库",
+          "url": "https://github.com/ByteDance-Seed/Seed-Prover"
+        },
+        {
+          "title": "Seed-Prover 技术报告",
+          "url": "https://arxiv.org/abs/2507.23726"
+        }
+      ]
+    },
+    {
+      "id": "unitree-sdk2",
+      "company": "宇树科技",
+      "name": "Unitree SDK2",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "宇树机器人软件开发工具，公开基于 DDS 的通信、状态订阅和控制接口。",
+      "refs": [
+        {
+          "title": "Unitree SDK2 官方仓库",
+          "url": "https://github.com/unitreerobotics/unitree_sdk2"
+        }
+      ]
+    },
+    {
+      "id": "unitree-rl-lab",
+      "company": "宇树科技",
+      "name": "Unitree RL Lab",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "基于 Isaac Lab 的机器人强化学习代码库，提供训练、回放与部署适配入口。",
+      "refs": [
+        {
+          "title": "Unitree RL Lab 官方仓库",
+          "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+        }
+      ]
+    },
+    {
+      "id": "unitree-mujoco",
+      "company": "宇树科技",
+      "name": "Unitree MuJoCo",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "用于机器人控制开发的仿真环境，通过 SDK2 通信方式对接仿真状态和控制节点。",
+      "refs": [
+        {
+          "title": "Unitree MuJoCo 官方仓库",
+          "url": "https://github.com/unitreerobotics/unitree_mujoco"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-zipformer",
+      "company": "小米",
+      "name": "Zipformer",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "采用多时间分辨率编码器与下采样的识别模型。ICLR 论文作者署名为小米，Icefall 提供公开训练配方。",
+      "refs": [
+        {
+          "title": "Zipformer ICLR 原论文",
+          "url": "https://arxiv.org/abs/2310.11230"
+        },
+        {
+          "title": "Icefall 开源训练配置",
+          "url": "https://github.com/k2-fsa/icefall/tree/master/egs/librispeech/ASR/zipformer"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-mimo-audio",
+      "company": "小米",
+      "name": "MiMo-Audio",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "小米公开的音频语言模型，技术报告涵盖少样本音频任务、语音理解及生成。",
+      "refs": [
+        {
+          "title": "MiMo-Audio 官方仓库",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Audio"
+        },
+        {
+          "title": "技术报告",
+          "url": "https://arxiv.org/abs/2512.23808"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-mimo-v2-flash",
+      "company": "小米",
+      "name": "MiMo-V2-Flash",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "面向推理、编码和智能体任务的语言模型，技术报告讨论混合滑窗注意力和多 token 预测。",
+      "refs": [
+        {
+          "title": "MiMo-V2-Flash 官方仓库",
+          "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash"
+        },
+        {
+          "title": "技术报告",
+          "url": "https://arxiv.org/abs/2601.02780"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-robotics-0",
+      "company": "小米",
+      "name": "Xiaomi-Robotics-0",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "公开的机器人视觉语言动作模型，研究如何在实际执行中连接视觉观察、语言任务和动作生成。",
+      "refs": [
+        {
+          "title": "小米机器人研究官方项目",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+        },
+        {
+          "title": "Xiaomi-Robotics-0 技术报告",
+          "url": "https://arxiv.org/abs/2602.12684"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-unidrivevla",
+      "company": "小米",
+      "name": "UniDriveVLA",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "将视觉语言理解、感知与规划连接为自动驾驶研究模型，开放代码和评测入口。",
+      "refs": [
+        {
+          "title": "UniDriveVLA 官方仓库",
+          "url": "https://github.com/xiaomi-research/UniDriveVLA"
+        },
+        {
+          "title": "UniDriveVLA 论文",
+          "url": "https://arxiv.org/abs/2604.02190"
+        }
+      ]
+    },
+    {
+      "id": "rednote-hi-lab",
+      "company": "小红书",
+      "name": "小红书 hi lab",
+      "kind": "lab",
+      "direction": "foundation",
+      "summary": "小红书公开基础模型研发团队，论文作者可见该实验室机构署名。",
+      "refs": [
+        {
+          "title": "红薯 hi lab 开源组织",
+          "url": "https://github.com/rednote-hilab"
+        },
+        {
+          "title": "Multimodal OCR 作者及机构署名",
+          "url": "https://arxiv.org/html/2603.13032"
+        }
+      ]
+    },
+    {
+      "id": "rednote-qilin",
+      "company": "小红书",
+      "name": "Qilin 多模态搜索数据",
+      "kind": "project",
+      "direction": "search",
+      "summary": "小红书与清华大学合作整理多模态搜索和推荐会话数据，支持图文与视频检索研究。",
+      "refs": [
+        {
+          "title": "Qilin 原论文及作者单位",
+          "url": "https://arxiv.org/html/2503.00501"
+        }
+      ]
+    },
+    {
+      "id": "rednote-notellm",
+      "company": "小红书",
+      "name": "NoteLLM 笔记召回",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "使用语言模型对笔记进行可检索表示学习，研究大模型怎样融入已有笔记召回流程。",
+      "refs": [
+        {
+          "title": "ACM Web Conference NoteLLM 论文",
+          "url": "https://doi.org/10.1145/3589335.3648314"
+        },
+        {
+          "title": "NoteLLM 作者与技术原文",
+          "url": "https://arxiv.org/html/2403.01744"
+        }
+      ]
+    },
+    {
+      "id": "rednote-qp-onemodel",
+      "company": "小红书",
+      "name": "QP-OneModel 查询理解",
+      "kind": "project",
+      "direction": "search",
+      "summary": "使用统一生成式架构处理多个查询理解目标，为搜索改写、意图识别和排序提供语义信息。",
+      "refs": [
+        {
+          "title": "QP-OneModel 原论文",
+          "url": "https://arxiv.org/abs/2602.09901"
+        }
+      ]
+    },
+    {
+      "id": "rednote-onemodel",
+      "company": "小红书",
+      "name": "OneModel 多场景统一精排",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "联合使用内容推荐、广告和商家服务交互历史，进行跨场景的多目标排序。",
+      "refs": [
+        {
+          "title": "OneModel 技术报告",
+          "url": "https://arxiv.org/abs/2608.18606"
+        }
+      ]
+    },
+    {
+      "id": "rednote-redone",
+      "company": "小红书",
+      "name": "RedOne 社区域后训练",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "研究社区问答、搜索和内容理解中的领域后训练，公开数据构建、对齐和评测方法。",
+      "refs": [
+        {
+          "title": "ACL Industry Track RedOne 2.0",
+          "url": "https://aclanthology.org/2026.acl-industry.90/"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-onerec",
+      "company": "快手",
+      "name": "OneRec 生成式推荐",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "将候选召回和排序统一为序列生成，探索端到端优化和与线上策略的衔接。",
+      "refs": [
+        {
+          "title": "快手 OneRec 技术报告",
+          "url": "https://arxiv.org/abs/2506.13695"
+        },
+        {
+          "title": "OpenOneRec 官方开源项目",
+          "url": "https://github.com/Kuaishou-OneRec/OpenOneRec"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kuaiformer",
+      "company": "快手",
+      "name": "KuaiFormer 多兴趣召回",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "用 Transformer 预测用户下一步动作，结合近期行为和多种兴趣表示做候选召回。",
+      "refs": [
+        {
+          "title": "KuaiFormer 原论文",
+          "url": "https://arxiv.org/abs/2411.10057"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kuaisar",
+      "company": "快手",
+      "name": "KuaiSAR 搜索与推荐数据",
+      "kind": "project",
+      "direction": "search",
+      "summary": "从快手短视频产品整理同一用户在搜索和推荐间的行为日志，用于研究不同入口的兴趣迁移。",
+      "refs": [
+        {
+          "title": "KuaiSAR 作者项目主页",
+          "url": "https://kuaisar.github.io/"
+        },
+        {
+          "title": "KuaiSAR 论文",
+          "url": "https://arxiv.org/abs/2306.07705"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kuairec",
+      "company": "快手",
+      "name": "KuaiRec 高覆盖推荐数据",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "快手与高校合作整理高覆盖度用户—短视频交互数据，用于分析观测缺失对离线评估的影响。",
+      "refs": [
+        {
+          "title": "KuaiRec 作者官方代码与数据索引",
+          "url": "https://github.com/chongminggao/KuaiRec"
+        },
+        {
+          "title": "KuaiRec 论文",
+          "url": "https://arxiv.org/abs/2202.10842"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-recflow",
+      "company": "快手",
+      "name": "RecFlow 推荐全链路数据",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "公开工业推荐各流转阶段的数据，用于比较不同训练环节与最终推荐表现。",
+      "refs": [
+        {
+          "title": "RecFlow 原论文",
+          "url": "https://arxiv.org/abs/2410.20868"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-oneloc",
+      "company": "快手",
+      "name": "OneLoc 本地生活推荐",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "将地理邻近、行为序列和候选商家位置放入生成式推荐，针对本地生活场景设计。",
+      "refs": [
+        {
+          "title": "OneLoc 原论文",
+          "url": "https://arxiv.org/abs/2508.14646"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kling",
+      "company": "快手",
+      "name": "可灵 AI",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "快手发布的视觉生成产品与模型，支持图像、视频生成及多镜头创作。",
+      "refs": [
+        {
+          "title": "可灵 AI 官方站",
+          "url": "https://klingai.com/"
+        },
+        {
+          "title": "快手发布可灵 3.0",
+          "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kat",
+      "company": "快手",
+      "name": "KAT-Coder 代码智能体",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "研究软件工程任务中的代码修改、工具调用与编程智能体，公开技术报告及应用信息。",
+      "refs": [
+        {
+          "title": "KwaiPilot KAT-Coder 官方仓库",
+          "url": "https://github.com/Kwaipilot/KAT-Coder"
+        },
+        {
+          "title": "KAT-Coder-V2 技术报告",
+          "url": "https://arxiv.org/abs/2603.27703"
+        }
+      ]
+    },
+    {
+      "id": "commerce-trip-tripgenie",
+      "company": "携程集团",
+      "name": "Trip.com TripGenie 旅行助手",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "Trip.com 面向用户的旅行规划与问答项目，官方公开资料提供行程生成、推荐和服务交互的产品入口。",
+      "refs": [
+        {
+          "title": "Trip.com 产品发布",
+          "url": "https://www.trip.com/newsroom/introducing-tripgenie-groundbreaking-ai-travel-assistant/"
+        },
+        {
+          "title": "TripGenie 官方产品入口",
+          "url": "https://www.trip.com/tripgenie/"
+        }
+      ]
+    },
+    {
+      "id": "commerce-trip-apollo",
+      "company": "携程集团",
+      "name": "携程起源的 Apollo 配置中心",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "Apollo 由携程发起，面向分布式应用统一管理和发布配置，可用于在线服务的环境隔离、灰度及回滚设计。",
+      "refs": [
+        {
+          "title": "Apollo 官方仓库",
+          "url": "https://github.com/apolloconfig/apollo"
+        },
+        {
+          "title": "Apollo 官方文档",
+          "url": "https://www.apolloconfig.com/"
+        }
+      ]
+    },
+    {
+      "id": "agibot-world",
+      "company": "智元机器人",
+      "name": "AgiBot World",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "面向具身操作学习的开放数据项目。公开真实机器人操作片段、任务和数据格式。",
+      "refs": [
+        {
+          "title": "AgiBot World 官方项目站点",
+          "url": "https://agibot-world.com/"
+        },
+        {
+          "title": "AgiBot 研究主页",
+          "url": "https://www.agibot.com/research"
+        }
+      ]
+    },
+    {
+      "id": "agibot-genie-envisioner",
+      "company": "智元机器人",
+      "name": "Genie Envisioner",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "智元的机器人世界模型项目，连接视频预测与动作建模，用于探索动作条件下的场景演化。",
+      "refs": [
+        {
+          "title": "Genie Envisioner 官方项目页",
+          "url": "https://genie-envisioner.github.io/"
+        },
+        {
+          "title": "Genie-Envisioner-V1 仓库",
+          "url": "https://github.com/AgibotTech/Genie-Envisioner-V1"
+        }
+      ]
+    },
+    {
+      "id": "agibot-go1",
+      "company": "智元机器人",
+      "name": "Genie Operator-1",
+      "kind": "project",
+      "direction": "robotics",
+      "summary": "机器人操作模型，与 AgiBot World 数据体系配套。官方模型卡列出预训练权重、运行环境和任务接口。",
+      "refs": [
+        {
+          "title": "GO-1 公开模型卡",
+          "url": "https://huggingface.co/agibot-world/GO-1"
+        }
+      ]
+    },
+    {
+      "id": "zhipu-glm5",
+      "company": "智谱",
+      "name": "GLM-5",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "面向软件工程和长任务智能体的大语言模型。官方公开权重、部署配置与代码和智能体评测。",
+      "refs": [
+        {
+          "title": "GLM-5 官方仓库",
+          "url": "https://github.com/zai-org/GLM-5"
+        },
+        {
+          "title": "GLM-5 技术报告",
+          "url": "https://arxiv.org/abs/2602.15763"
+        }
+      ]
+    },
+    {
+      "id": "zhipu-cogvideox",
+      "company": "智谱",
+      "name": "CogVideoX",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "文本驱动视频生成模型，使用面向视频的 VAE 压缩时空数据，再在隐空间用专家 Transformer 做扩散生成。",
+      "refs": [
+        {
+          "title": "CogVideo 官方仓库",
+          "url": "https://github.com/zai-org/CogVideo"
+        },
+        {
+          "title": "CogVideoX 原论文",
+          "url": "https://arxiv.org/abs/2408.06072"
+        }
+      ]
+    },
+    {
+      "id": "zhipu-open-autoglm",
+      "company": "智谱",
+      "name": "Open-AutoGLM",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "公开手机界面操作智能体代码，用屏幕观察和动作序列连接视觉语言模型与 Android 设备。",
+      "refs": [
+        {
+          "title": "Open-AutoGLM 官方仓库",
+          "url": "https://github.com/zai-org/Open-AutoGLM"
+        }
+      ]
+    },
+    {
+      "id": "zhipu-glm-asr",
+      "company": "智谱",
+      "name": "GLM-ASR-Nano",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "开源语音转写模型，模型卡记录接入方式、支持语言和针对语音识别的模型说明。",
+      "refs": [
+        {
+          "title": "GLM-ASR-Nano 官方模型卡",
+          "url": "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k2",
+      "company": "月之暗面",
+      "name": "Kimi K2",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "开源 MoE 模型。项目公开工具调用和智能体任务方面的训练、评测以及部署建议。",
+      "refs": [
+        {
+          "title": "Kimi K2 官方仓库",
+          "url": "https://github.com/MoonshotAI/Kimi-K2"
+        },
+        {
+          "title": "Kimi K2 技术报告",
+          "url": "https://arxiv.org/abs/2507.20534"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k25",
+      "company": "月之暗面",
+      "name": "Kimi K2.5",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "公开视觉智能体模型，支持视觉输入、编码和长任务工作流，技术报告另介绍并行智能体任务。",
+      "refs": [
+        {
+          "title": "Kimi K2.5 官方仓库",
+          "url": "https://github.com/MoonshotAI/Kimi-K2.5"
+        },
+        {
+          "title": "Kimi K2.5 技术报告",
+          "url": "https://arxiv.org/abs/2602.02276"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-linear",
+      "company": "月之暗面",
+      "name": "Kimi Linear",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "混合线性注意力与常规注意力的架构研究，可对照序列长度、缓存开销和长上下文质量。",
+      "refs": [
+        {
+          "title": "Kimi Linear 官方仓库",
+          "url": "https://github.com/MoonshotAI/Kimi-Linear"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-audio",
+      "company": "月之暗面",
+      "name": "Kimi-Audio",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "音频理解、生成和对话模型。技术报告涵盖音频分词、生成模型训练与多项音频任务评估。",
+      "refs": [
+        {
+          "title": "Kimi-Audio 官方仓库",
+          "url": "https://github.com/MoonshotAI/Kimi-Audio"
+        },
+        {
+          "title": "Kimi-Audio 技术报告",
+          "url": "https://arxiv.org/abs/2504.18425"
+        }
+      ]
+    },
+    {
+      "id": "didi-dispatch",
+      "company": "滴滴",
+      "name": "网约车派单强化学习",
+      "kind": "project",
+      "direction": "ml",
+      "summary": "用强化学习估计司机后续接单价值，在网约车派单中权衡即时收益和未来供给。",
+      "refs": [
+        {
+          "title": "INFORMS 滴滴派单论文",
+          "url": "https://doi.org/10.1287/inte.2020.1047"
+        }
+      ]
+    },
+    {
+      "id": "didi-profillm",
+      "company": "滴滴",
+      "name": "ProfiLLM 出行画像",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "将用户轨迹提炼为可解释的出行偏好，用下游调度效果筛选画像并更新策略。",
+      "refs": [
+        {
+          "title": "滴滴与港科大（广州）作者项目",
+          "url": "https://profillm.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-search",
+      "company": "百度",
+      "name": "百度搜索科学团队",
+      "kind": "team",
+      "direction": "search",
+      "summary": "公开研究覆盖网页检索、学习排序、偏差校正、问答及搜索数据集。团队论文记录预训练检索模型如何适配大规模搜索。",
+      "refs": [
+        {
+          "title": "百度搜索科学主页",
+          "url": "https://searchscience.baidu.com/"
+        },
+        {
+          "title": "网页排序论文",
+          "url": "https://arxiv.org/abs/2105.11108"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-rocketqa",
+      "company": "百度",
+      "name": "百度 RocketQA 密集检索",
+      "kind": "project",
+      "direction": "search",
+      "summary": "通过跨批次负例、去噪难负例和数据增强改善开放域问答中的段落检索。公开了系列模型与使用示例。",
+      "refs": [
+        {
+          "title": "RocketQA 官方仓库",
+          "url": "https://github.com/PaddlePaddle/RocketQA"
+        },
+        {
+          "title": "RocketQA 原论文",
+          "url": "https://arxiv.org/abs/2010.08191"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-ultr",
+      "company": "百度",
+      "name": "百度 ULTR 无偏学习排序数据集",
+      "kind": "project",
+      "direction": "search",
+      "summary": "从百度搜索的点击与展示日志构建公开排序研究数据，用于研究位置偏差与无偏学习排序。",
+      "refs": [
+        {
+          "title": "百度搜索科学数据页",
+          "url": "https://searchscience.baidu.com/dataset.html"
+        },
+        {
+          "title": "Baidu-ULTR 论文",
+          "url": "https://arxiv.org/abs/2207.03051"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-mobius",
+      "company": "百度",
+      "name": "百度凤巢 MOBIUS 搜索广告召回",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "围绕搜索词与广告的候选匹配，把历史用户交互与神经候选检索用于搜索广告召回。",
+      "refs": [
+        {
+          "title": "MOBIUS 论文",
+          "url": "https://arxiv.org/abs/2409.03449"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-ernie",
+      "company": "百度",
+      "name": "百度 ERNIE 大模型研发",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "公开 ERNIE 4.5 系列权重和 ERNIEKit 开发工具。项目说明涵盖模型选型、推理、微调和部署。",
+      "refs": [
+        {
+          "title": "ERNIE 与 ERNIEKit 官方仓库",
+          "url": "https://github.com/PaddlePaddle/ERNIE"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-ocr",
+      "company": "百度",
+      "name": "百度飞桨 PaddleOCR",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "开源文字识别与文档解析项目，提供 OCR、文档结构化与多语言模型，适合验证复杂页面的提取质量。",
+      "refs": [
+        {
+          "title": "PaddleOCR 官方仓库",
+          "url": "https://github.com/PaddlePaddle/PaddleOCR"
+        },
+        {
+          "title": "PaddleOCR 3.0 技术报告",
+          "url": "https://arxiv.org/abs/2507.05595"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-speech",
+      "company": "百度",
+      "name": "百度飞桨 PaddleSpeech",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "开源语音识别、语音合成及相关流水线，提供预训练模型和训练推理示例。",
+      "refs": [
+        {
+          "title": "PaddleSpeech 官方仓库",
+          "url": "https://github.com/PaddlePaddle/PaddleSpeech"
+        }
+      ]
+    },
+    {
+      "id": "commerce-baidu-paddlerec",
+      "company": "百度",
+      "name": "百度飞桨 PaddleRec",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "提供推荐和点击率预估模型及示例，适合在相同数据上比较基础模型、特征交互和序列建模。",
+      "refs": [
+        {
+          "title": "PaddleRec 官方仓库",
+          "url": "https://github.com/PaddlePaddle/PaddleRec"
+        }
+      ]
+    },
+    {
+      "id": "zhihu-feed",
+      "company": "知乎",
+      "name": "知乎首页推荐与排序",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "历史公开技术分享介绍知乎首页多阶段推荐、信息流排序和统一推荐架构。",
+      "refs": [
+        {
+          "title": "知乎首页推荐团队负责人公开讲座",
+          "url": "https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664"
+        },
+        {
+          "title": "知乎推荐系统实践与重构演讲",
+          "url": "https://time.geekbang.org/dailylesson/detail/100022913"
+        }
+      ]
+    },
+    {
+      "id": "iflytek-spark-audio",
+      "company": "科大讯飞",
+      "name": "讯飞 Spark-Audio",
+      "kind": "project",
+      "direction": "speech",
+      "summary": "将多语言识别、语音翻译与音频理解统一到语音输入、文本输出的基础模型。",
+      "refs": [
+        {
+          "title": "科大讯飞研究院技术页",
+          "url": "https://iflytekresearch.iflytek.com/technology/model_54LEIhi6ous7HS7MWk"
+        },
+        {
+          "title": "Spark-Audio 1.0 技术报告与团队署名",
+          "url": "https://arxiv.org/html/2610.31292v1"
+        }
+      ]
+    },
+    {
+      "id": "iflytek-spark-api",
+      "company": "科大讯飞",
+      "name": "星火认知大模型 API",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "讯飞面向开发者的大模型接口。官方文档说明模型接入、请求响应和应用鉴权方式。",
+      "refs": [
+        {
+          "title": "讯飞开放平台星火文档",
+          "url": "https://www.xfyun.cn/doc/spark/Web.html"
+        }
+      ]
+    },
+    {
+      "id": "netease-fuxi",
+      "company": "网易",
+      "name": "网易伏羲实验室",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "关注游戏 AI、强化学习和虚拟人，公开游戏智能体、决策算法与仿真平台成果。",
+      "refs": [
+        {
+          "title": "网易伏羲实验室官方站",
+          "url": "https://fuxi.netease.com/laboratory"
+        },
+        {
+          "title": "网易伏羲强化学习团队论文",
+          "url": "https://neteasefuxirl.github.io/publications/"
+        }
+      ]
+    },
+    {
+      "id": "netease-melo",
+      "company": "网易",
+      "name": "网易云音乐 Melo",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "用大模型编排音乐检索、目录和偏好工具，控制候选筛选和工具失效后的重试。",
+      "refs": [
+        {
+          "title": "Melo 生产系统报告",
+          "url": "https://arxiv.org/abs/2607.23718"
+        }
+      ]
+    },
+    {
+      "id": "netease-youdao-ziyue",
+      "company": "网易",
+      "name": "网易有道子曰教育模型",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "面向中文教育场景，其中 Confucius3-Math 报告聚焦中小学数学推理。",
+      "refs": [
+        {
+          "title": "网易有道官网",
+          "url": "https://www.youdao.com/"
+        },
+        {
+          "title": "Confucius3-Math 原论文",
+          "url": "https://arxiv.org/abs/2506.18330"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-coarse",
+      "company": "美团",
+      "name": "美团搜索粗排实践",
+      "kind": "project",
+      "direction": "search",
+      "summary": "美团技术团队记录搜索粗排从简单模型到向量检索、交叉特征和端到端模型的演进，涵盖线上性能与效果的取舍。",
+      "refs": [
+        {
+          "title": "美团搜索粗排官方技术文",
+          "url": "https://tech.meituan.com/2022/08/11/Coarse-Ranking-Exploration-Practice.html"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-mtgr",
+      "company": "美团",
+      "name": "美团外卖 MTGR 生成式推荐",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "面向美团外卖首页排序的生成式推荐框架，公开文章说明行为序列、计算规模与工程落地。",
+      "refs": [
+        {
+          "title": "美团 MTGR 落地实践",
+          "url": "https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html"
+        },
+        {
+          "title": "MTGR 论文",
+          "url": "https://arxiv.org/abs/2505.18654"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-mtfm",
+      "company": "美团",
+      "name": "美团外卖 MTFM 推荐基座",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "美团统一推荐基座在外卖多业务场景的落地工作。可以对照同一基础模型如何扩展到不同任务及数据分布。",
+      "refs": [
+        {
+          "title": "美团 MTFM 落地实践",
+          "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
+        },
+        {
+          "title": "MTFM 论文",
+          "url": "https://arxiv.org/abs/2602.11235"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-longcat",
+      "company": "美团",
+      "name": "美团 LongCat 大模型团队",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "公开基础模型、推理、多模态模型和评测集。团队开源站可核对各模型报告和可用权重。",
+      "refs": [
+        {
+          "title": "美团 LongCat 开源组织",
+          "url": "https://github.com/meituan-longcat"
+        },
+        {
+          "title": "LongCat-Flash 技术报告",
+          "url": "https://arxiv.org/abs/2509.01322"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-deepresearch",
+      "company": "美团",
+      "name": "LongCat-DeepResearch 深度搜索",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "面向深度研究任务的搜索智能体项目，公开模型和评测资料，覆盖多轮搜索与资料综合。",
+      "refs": [
+        {
+          "title": "LongCat-DeepResearch 项目站",
+          "url": "https://meituan-longcat.github.io/LongCat-DeepResearch/"
+        },
+        {
+          "title": "LongCat-DeepResearch 技术报告",
+          "url": "https://arxiv.org/abs/2609.36071"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-uditsr",
+      "company": "美团",
+      "name": "美团 UDITSR 搜索推荐联合建模",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "联合学习搜索和推荐中的两类用户意图，用查询信号和推荐交互互补。该研究由美团和高校、科研院所共同完成。",
+      "refs": [
+        {
+          "title": "美团 KDD 2024 技术解读",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html"
+        },
+        {
+          "title": "UDITSR 论文",
+          "url": "https://arxiv.org/abs/2407.00912"
+        }
+      ]
+    },
+    {
+      "id": "commerce-mei-state",
+      "company": "美团",
+      "name": "美团 STATE 在线实验估计",
+      "kind": "project",
+      "direction": "growth",
+      "summary": "美团与南京大学合作研究重尾指标下的平均处理效应估计，用于减少在线对照实验中的方差。",
+      "refs": [
+        {
+          "title": "美团 KDD 2024 技术解读",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html"
+        },
+        {
+          "title": "STATE 论文",
+          "url": "https://arxiv.org/abs/2407.16337"
+        }
+      ]
+    },
+    {
+      "id": "tencent-ai-lab",
+      "company": "腾讯",
+      "name": "腾讯 AI Lab",
+      "kind": "lab",
+      "direction": "ml",
+      "summary": "公开论文与研究项目涉及机器学习、自然语言处理、视觉和语音。按公开研究署名收录。",
+      "refs": [
+        {
+          "title": "腾讯 AI Lab 官方站",
+          "url": "https://ailab.tencent.com/"
+        }
+      ]
+    },
+    {
+      "id": "tencent-ads-ml",
+      "company": "腾讯",
+      "name": "腾讯广告算法",
+      "kind": "team",
+      "direction": "ads",
+      "summary": "研究广告排序、点击与转化预测及多场景推荐，行业论文与竞赛报告有腾讯广告署名。",
+      "refs": [
+        {
+          "title": "腾讯广告官网",
+          "url": "https://e.qq.com/ads/"
+        },
+        {
+          "title": "腾讯广告算法大赛官方报告",
+          "url": "https://arxiv.org/html/2604.04976"
+        }
+      ]
+    },
+    {
+      "id": "tencent-pcg-ple",
+      "company": "腾讯",
+      "name": "腾讯 PCG 多任务推荐 PLE",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "腾讯内容平台的多任务排序研究，分别组织任务专用专家和共享专家，缓解任务间负迁移。",
+      "refs": [
+        {
+          "title": "ACM RecSys PLE 会议信息",
+          "url": "https://recsys.acm.org/recsys20/session-4/"
+        },
+        {
+          "title": "PLE 论文",
+          "url": "https://doi.org/10.1145/3383313.3412236"
+        }
+      ]
+    },
+    {
+      "id": "tencent-lfm4ads",
+      "company": "腾讯",
+      "name": "LFM4Ads 广告基础模型",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "用广告预训练模型生成用户、广告及交互表征，并在下游广告排序中按场景迁移。",
+      "refs": [
+        {
+          "title": "LFM4Ads 原论文",
+          "url": "https://arxiv.org/abs/2508.14948"
+        }
+      ]
+    },
+    {
+      "id": "tencent-taac",
+      "company": "腾讯",
+      "name": "腾讯广告算法大赛 TencentGR",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "使用匿名化腾讯广告日志构建多模态推荐数据集，含曝光、点击和转化等事件。",
+      "refs": [
+        {
+          "title": "腾讯广告算法大赛官方基线",
+          "url": "https://github.com/TencentAdvertisingAlgorithmCompetition/baseline_2025"
+        },
+        {
+          "title": "TencentGR 竞赛技术报告",
+          "url": "https://arxiv.org/abs/2604.04976"
+        }
+      ]
+    },
+    {
+      "id": "tencent-wechat-vision",
+      "company": "腾讯",
+      "name": "微信视觉",
+      "kind": "team",
+      "direction": "vision",
+      "summary": "微信视觉公开发布面向图像、视频和文本的表征、理解与感知模型。",
+      "refs": [
+        {
+          "title": "微信视觉公开项目署名",
+          "url": "https://tencent.github.io/WeMM-Embedding/"
+        }
+      ]
+    },
+    {
+      "id": "tencent-wemm",
+      "company": "腾讯",
+      "name": "WeMM-Embedding 多模态检索",
+      "kind": "project",
+      "direction": "search",
+      "summary": "将图像、视频和文本编码为同一空间的向量，支持跨模态相似度计算和检索。",
+      "refs": [
+        {
+          "title": "微信视觉 WeMM-Embedding 官方项目",
+          "url": "https://github.com/Tencent/WeMM-Embedding"
+        },
+        {
+          "title": "WeMM-Embedding 技术报告",
+          "url": "https://arxiv.org/abs/2608.24053"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hunyuan",
+      "company": "腾讯",
+      "name": "腾讯混元",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "研究和发布语言、视觉、多模态和生成式基础模型，公开模型与技术报告。",
+      "refs": [
+        {
+          "title": "腾讯混元官网",
+          "url": "https://hunyuan.tencent.com/"
+        },
+        {
+          "title": "腾讯混元开源组织",
+          "url": "https://github.com/Tencent-Hunyuan"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hunyuan-ocr",
+      "company": "腾讯",
+      "name": "HunyuanOCR",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "将文字检测、转录、文档解析和键值抽取整合到视觉语言模型。",
+      "refs": [
+        {
+          "title": "HunyuanOCR 官方仓库",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanOCR"
+        },
+        {
+          "title": "HunyuanOCR 技术报告",
+          "url": "https://arxiv.org/abs/2511.19575"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hunyuan3d",
+      "company": "腾讯",
+      "name": "Hunyuan3D 2.0",
+      "kind": "project",
+      "direction": "vision",
+      "summary": "用扩散模型生成网格形状与纹理，关注高分辨率三维内容生成。",
+      "refs": [
+        {
+          "title": "Hunyuan3D 2.0 官方仓库",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2"
+        },
+        {
+          "title": "Hunyuan3D 2.0 技术报告",
+          "url": "https://arxiv.org/abs/2501.12202"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-inclusion",
+      "company": "蚂蚁集团",
+      "name": "inclusionAI 开放模型与智能体团队",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "蚂蚁开源组织发布百灵系列、推理模型、智能体工具和技术报告。具体研究可从各项目公开的作者及公司署名核对。",
+      "refs": [
+        {
+          "title": "inclusionAI 官方组织",
+          "url": "https://github.com/inclusionAI"
+        },
+        {
+          "title": "Ling 官方模型仓库",
+          "url": "https://github.com/inclusionAI/Ling"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-aworld",
+      "company": "蚂蚁集团",
+      "name": "AWorld 智能体框架",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "提供智能体执行、工具调用与评测能力。适合研究同一任务如何在不同推理后端和工具组合上复用。",
+      "refs": [
+        {
+          "title": "AWorld 官方仓库",
+          "url": "https://github.com/inclusionAI/AWorld"
+        },
+        {
+          "title": "AWorld 论文",
+          "url": "https://arxiv.org/abs/2508.09889"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-asearcher",
+      "company": "蚂蚁集团",
+      "name": "ASearcher 搜索智能体",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "围绕搜索智能体的训练与评估，提供公开研究材料。可观察检索工具调用、长程搜索与结果质量如何共同考量。",
+      "refs": [
+        {
+          "title": "ASearcher 官方仓库",
+          "url": "https://github.com/inclusionAI/ASearcher"
+        },
+        {
+          "title": "ASearcher 论文",
+          "url": "https://arxiv.org/abs/2508.07976"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-llada",
+      "company": "蚂蚁集团",
+      "name": "LLaDA2.X 扩散语言模型",
+      "kind": "project",
+      "direction": "foundation",
+      "summary": "蚂蚁 inclusionAI 的扩散语言模型系列，提供技术报告、权重或演示入口。可以比较迭代式去噪生成与自回归生成的成本和质量。",
+      "refs": [
+        {
+          "title": "LLaDA2.X 官方仓库",
+          "url": "https://github.com/inclusionAI/LLaDA2.X"
+        },
+        {
+          "title": "LLaDA 2.1 论文",
+          "url": "https://arxiv.org/abs/2602.08676"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-gem",
+      "company": "蚂蚁集团",
+      "name": "支付宝 GEM 异质图风控",
+      "kind": "project",
+      "direction": "risk",
+      "summary": "基于账号与设备等多类交互关系建模，研究如何识别支付宝恶意账号与共享行为模式。",
+      "refs": [
+        {
+          "title": "GEM 原论文",
+          "url": "https://arxiv.org/abs/2002.12307"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-scql",
+      "company": "蚂蚁集团",
+      "name": "隐语 SCQL 多方协作查询",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "隐语项目的安全协作查询系统，以 SQL 接口表达多方查询并根据配置控制结果可见范围。",
+      "refs": [
+        {
+          "title": "SCQL 官方仓库",
+          "url": "https://github.com/secretflow/scql"
+        },
+        {
+          "title": "隐语官方组织",
+          "url": "https://github.com/secretflow"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-agl",
+      "company": "蚂蚁集团",
+      "name": "蚂蚁 AGL 工业图学习",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "开源图学习方案，覆盖图样本处理及图神经网络训练。可借此研究数据结构和采样流程如何接上训练。",
+      "refs": [
+        {
+          "title": "Ant Graph Learning 官方仓库",
+          "url": "https://github.com/TuGraph-family/TuGraph-AntGraphLearning"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ant-openspg",
+      "company": "蚂蚁集团",
+      "name": "OpenSPG 与 KAG 知识增强",
+      "kind": "project",
+      "direction": "rag",
+      "summary": "蚂蚁集团与 OpenKG 合作开源的可编程知识图谱引擎。KAG 在此基础上组织知识建模及检索推理。",
+      "refs": [
+        {
+          "title": "OpenSPG 官方仓库",
+          "url": "https://github.com/OpenSPG/openspg"
+        },
+        {
+          "title": "KAG 官方仓库",
+          "url": "https://github.com/OpenSPG/KAG"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-qwen",
+      "company": "阿里巴巴",
+      "name": "通义千问团队",
+      "kind": "team",
+      "direction": "foundation",
+      "summary": "发布千问开放权重模型与技术报告，覆盖稠密和混合专家模型及下游推理。公开报告可核对团队署名、训练阶段和评测设置。",
+      "refs": [
+        {
+          "title": "Qwen3 官方仓库",
+          "url": "https://github.com/QwenLM/Qwen3"
+        },
+        {
+          "title": "Qwen3 技术报告",
+          "url": "https://arxiv.org/abs/2505.09388"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-tsgr",
+      "company": "阿里巴巴",
+      "name": "淘宝搜索 TSGR 生成式召回",
+      "kind": "project",
+      "direction": "search",
+      "summary": "围绕淘宝商品搜索的生成式召回。论文解释查询到商品表示的生成式检索及其与已有检索系统的配合。",
+      "refs": [
+        {
+          "title": "TSGR 论文",
+          "url": "https://arxiv.org/abs/2607.18796"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-din",
+      "company": "阿里巴巴",
+      "name": "阿里展示广告 DIN 兴趣建模",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "根据候选广告激活用户历史中相关行为，形成候选感知的兴趣表示并预测点击率。原论文记录阿里展示广告应用。",
+      "refs": [
+        {
+          "title": "DIN 论文",
+          "url": "https://arxiv.org/abs/1706.06978"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-sim",
+      "company": "阿里巴巴",
+      "name": "阿里展示广告 SIM 长序列兴趣",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "使用检索机制从长期行为序列中筛选与候选广告相关的行为，再交给更精细的兴趣模型。",
+      "refs": [
+        {
+          "title": "SIM 论文",
+          "url": "https://arxiv.org/abs/2006.05639"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-esmm",
+      "company": "阿里巴巴",
+      "name": "ESMM 点击后转化率建模",
+      "kind": "project",
+      "direction": "ads",
+      "summary": "以整个曝光空间联合学习点击率和点击后转化链路，研究样本选择偏差与稀疏转化标签。",
+      "refs": [
+        {
+          "title": "ESMM 论文",
+          "url": "https://arxiv.org/abs/1804.07931"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-mind",
+      "company": "阿里巴巴",
+      "name": "天猫 MIND 多兴趣召回",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "用动态路由把历史行为概括为多个兴趣向量，再用多个兴趣检索候选商品，覆盖单兴趣召回容易遗漏的偏好。",
+      "refs": [
+        {
+          "title": "MIND 论文",
+          "url": "https://arxiv.org/abs/1904.08030"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-bst",
+      "company": "阿里巴巴",
+      "name": "阿里电商推荐 BST 序列排序",
+      "kind": "project",
+      "direction": "recsys",
+      "summary": "在电商推荐排序中用 Transformer 建模行为序列与商品之间的联系。可与基于池化兴趣表示的排序对照。",
+      "refs": [
+        {
+          "title": "BST 论文",
+          "url": "https://arxiv.org/abs/1905.06874"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-easyrec",
+      "company": "阿里巴巴",
+      "name": "阿里云 PAI EasyRec 推荐框架",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "面向推荐检索与排序的开源训练框架，提供数据输入、特征表达、模型配置、训练和导出示例。",
+      "refs": [
+        {
+          "title": "阿里巴巴 EasyRec 仓库",
+          "url": "https://github.com/alibaba/EasyRec"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-xiyan",
+      "company": "阿里巴巴",
+      "name": "阿里析言 XiYan-SQL",
+      "kind": "project",
+      "direction": "agents",
+      "summary": "面向自然语言到 SQL 的开源项目。论文使用多个生成器提高候选多样性，再用修复与选择模块处理候选。",
+      "refs": [
+        {
+          "title": "开源实现",
+          "url": "https://github.com/XGenerationLab/XiYan-SQL"
+        },
+        {
+          "title": "XiYan-SQL 论文",
+          "url": "https://arxiv.org/abs/2411.08599"
+        }
+      ]
+    },
+    {
+      "id": "commerce-ali-graphscope",
+      "company": "阿里巴巴",
+      "name": "GraphScope 图计算平台",
+      "kind": "project",
+      "direction": "infra",
+      "summary": "以统一的 Python 接口使用图查询、图分析与图学习，项目提供单机和分布式使用方式。",
+      "refs": [
+        {
+          "title": "阿里巴巴 GraphScope 官方仓库",
+          "url": "https://github.com/alibaba/GraphScope"
+        },
+        {
+          "title": "GraphScope 官方文档",
+          "url": "https://graphscope.io/"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "commerce-case-din",
+      "team": "commerce-ali-din",
+      "title": "展示广告如何匹配用户兴趣",
+      "summary": "阿里展示广告系统希望从同一用户的多类历史行为中提取与当前候选广告相关的信号。",
+      "design": "对每个候选广告单独给历史行为加权，再聚合成兴趣表示，与其他离散或连续特征一起用于点击率预测。",
+      "measurement": "按相同曝光样本比较 AUC 和概率校准。进入线上实验后，分别观察点击率、曝光质量及服务时延。",
+      "constraint": "候选变多会增加逐候选兴趣计算开销。需要限定历史长度、保证训练与线上特征一致，并观察长尾广告的校准表现。",
+      "refs": [
+        {
+          "title": "DIN 原论文与工业应用",
+          "url": "https://arxiv.org/abs/1706.06978"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-sim",
+      "team": "commerce-ali-sim",
+      "title": "长期行为序列中的广告点击预测",
+      "summary": "用户积累的历史行为很长。最近几次行为覆盖即时兴趣，却可能遗漏更早发生的相关行为。",
+      "design": "先按候选广告相关性从长期历史检索小集合，再在保留的行为上训练更细的点击率兴趣模型。",
+      "measurement": "复盘时把候选相关性、保留条数、端到端 AUC 和服务时延放到同一张结果表。单独检查稀疏历史用户和长序列用户。",
+      "constraint": "两阶段需要额外读取或维护历史索引。动态热点和候选表征变化会带来更新成本，粗筛错误也会传到精排。",
+      "refs": [
+        {
+          "title": "SIM 原论文",
+          "url": "https://arxiv.org/abs/2006.05639"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-websearch",
+      "team": "commerce-baidu-search",
+      "title": "预训练语义模型在网页搜索的召回与排序",
+      "summary": "百度公开了大规模网页搜索的语义召回和排序方法。两篇论文分别讨论候选覆盖和更细粒度的查询网页相关性。",
+      "design": "召回阶段用预训练语义编码器解决查询与文档表面的词汇差异。排序论文再调整预训练和在线排序设计，以适应长网页和低时延要求。",
+      "measurement": "两篇论文均记录离线或线上评估。复盘可把召回 Recall@K 和精排 NDCG@K 分开计算，同时查看长尾查询和延迟分位数。",
+      "constraint": "网页库规模大，双侧编码、索引更新和长文档处理都有开销。召回与排序需要各自权衡成本，分阶段定位效果回退。",
+      "refs": [
+        {
+          "title": "百度网页搜索召回原论文",
+          "url": "https://arxiv.org/abs/2106.03373"
+        },
+        {
+          "title": "百度网页搜索排序原论文",
+          "url": "https://arxiv.org/abs/2105.11108"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-mobius",
+      "team": "commerce-baidu-mobius",
+      "title": "搜索广告召回怎样结合相关性和点击信号",
+      "summary": "百度搜索广告采用逐层筛选。MOBIUS 讨论在候选匹配阶段引入点击信号，以改善只按语义相关性产生的候选集。",
+      "design": "论文用主动学习缓解匹配层点击历史不足，并用近似近邻搜索提高广告候选检索效率。候选进入后续相关性和业务排序。",
+      "measurement": "对照候选覆盖、语义相关性、点击率、CPM 和 ROI。按查询流量档位观察相关性护栏及近似检索延迟。",
+      "constraint": "召回层受计算和响应时限限制。点击数据来自历史展示，存在选择偏差，收益指标需与相关性约束一起评估。",
+      "refs": [
+        {
+          "title": "MOBIUS 原论文",
+          "url": "https://arxiv.org/abs/2409.03449"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-gem",
+      "team": "commerce-ant-gem",
+      "title": "用账号和设备关系识别恶意账号",
+      "summary": "支付宝研究将账号和设备联系起来，在逐账号属性以外加入关系信号，用于恶意账号识别。",
+      "design": "GEM 用异质图表示账号与设备，分别聚合同类节点的关系，再以注意力学习不同类型节点对分类的贡献。",
+      "measurement": "可按时间切分数据，在固定人工复核预算下比较召回率和误报率。保留跨时段结果，并检查哪些关系类型产生收益。",
+      "constraint": "设备共享可能出现在正常家庭、客服或线下业务，关系不能直接等同于欺诈标签。线上还需处理数据延迟和不断变化的图结构。",
+      "refs": [
+        {
+          "title": "GEM 原论文",
+          "url": "https://arxiv.org/abs/2002.12307"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-jd-ranking",
+      "team": "commerce-jd-ranking",
+      "title": "电商推荐如何同时训练多个排序目标",
+      "summary": "京东论文展示了将多方面用户行为纳入电商推荐多目标排序的框架。适合复盘目标之间怎样共享信息。",
+      "design": "将多方面历史行为编码为可交互的表示，用 Transformer 建模行为与候选的联系，并在共享网络上学习多个任务。",
+      "measurement": "对每个目标单独列出离线 AUC、校准和线上变化。以简化基线重测共享模块收益，并观察某个目标改善时另一个目标是否下降。",
+      "constraint": "点击和购买的标签到达时间不同，共享特征也可能造成目标冲突。长序列的在线读取和推理开销需要分别检查。",
+      "refs": [
+        {
+          "title": "Deep Multifaceted Transformers 出版记录",
+          "url": "https://doi.org/10.1145/3340531.3412697"
+        },
+        {
+          "title": "作者论文列表",
+          "url": "https://guyulongcs.github.io/publications/"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-mtgr",
+      "team": "commerce-mei-mtgr",
+      "title": "外卖首页从深度排序转到生成式推荐",
+      "summary": "美团将更强的行为序列建模引入外卖首页排序，公开记录了模型扩展和线上资源之间的取舍。",
+      "design": "在 HSTU 思路上改造生成式排序，按交易相关目标训练。工程侧分别优化训练与在线推理，再在外卖核心入口分阶段放量。",
+      "measurement": "美团技术团队报告在其外卖首页、相对该文基准模型的结果中，离线 CTCVR GAUC 增加 2.88 个百分点，线上首页列表订单量增加 1.22%。",
+      "constraint": "模型前向 FLOPs 与线上实际资源不是同一指标。评估部署成本时应分别记录候选规模、硬件利用率、缓存和端到端时延。",
+      "refs": [
+        {
+          "title": "美团官方落地、指标与基线说明",
+          "url": "https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html"
+        },
+        {
+          "title": "CIKM 论文",
+          "url": "https://arxiv.org/abs/2505.18654"
+        }
+      ]
+    },
+    {
+      "id": "commerce-case-state",
+      "team": "commerce-mei-state",
+      "title": "重尾指标下的增长实验和方差缩减",
+      "summary": "订单金额等业务指标可能受少数极端样本影响。STATE 处理这种重尾分布下的平均处理效应估计。",
+      "design": "用 Student t 分布拟合重尾指标，将稳健分布假设与机器学习结合，并通过变分 EM 估计处理效应。",
+      "measurement": "使用 A/A 检查误报率和区间覆盖，再对同样样本规模的 A/B 对比估计方差、功效及耗时。分别记录大额交易与常规用户的结果。",
+      "constraint": "离群点可能是真实交易，不宜仅为得到显著结果而移除。需要保留业务解释、随机分流口径与原始总体指标。",
+      "refs": [
+        {
+          "title": "STATE 论文",
+          "url": "https://arxiv.org/abs/2407.16337"
+        },
+        {
+          "title": "美团 KDD 2024 论文解读",
+          "url": "https://tech.meituan.com/2024/07/26/KDD-2024.html"
+        }
+      ]
+    },
+    {
+      "id": "douyin-long-sequence-cost",
+      "team": "bytedance-douyin-sequence",
+      "title": "抖音推荐怎样让万级行为历史进入排序",
+      "summary": "为短视频完播预测扩展行为序列，避免训练和在线计算成本都随历史长度增长。",
+      "design": "训练阶段随机采样序列长度并保留相应的最近行为，按批控制总 Token 数。推理读取 10K 长度，使用针对候选的注意力将历史压缩成排序模型可用的表征。",
+      "measurement": "论文以固定 2K Token 为基准。10K 推理方案的离线完播 AUC 提升为 +0.23%，约获得完整 10K 训练增益的八成，训练计算约为后者的三分之一。线上实验报告完播 AUC 提升 +0.17%。",
+      "constraint": "保留近邻行为有利于捕获时效性，但可能降低对久远兴趣的覆盖。做消融时同时记录离线完播 AUC、线上延时、历史覆盖率和训练成本。",
+      "refs": [
+        {
+          "title": "抖音长序列技术报告 §4.3–§4.5",
+          "url": "https://arxiv.org/html/2511.06077"
+        }
+      ]
+    },
+    {
+      "id": "tencent-ple-task-conflict",
+      "team": "tencent-pcg-ple",
+      "title": "腾讯内容推荐中怎样缓解观看次数和时长的目标冲突",
+      "summary": "在一套排序模型里同时优化多个目标时，针对某个任务的改进可能损害其他任务表现。",
+      "design": "将任务专用专家和共享专家分层，各任务通过门控分配信息，逐层学习任务之间如何共享特征。离线分别比较任务强负相关、一般相关及不同任务数量的组合。",
+      "measurement": "ACM RecSys 2020 议程披露，相对于当时先进多任务模型，腾讯内容推荐线上观看次数增加 2.23%，观看时长增加 1.84%。论文也使用约 10 亿样本的数据做离线对比。",
+      "constraint": "分层专家与门控增加模型复杂度。判断是否采用时分别复核每个任务、长尾用户和推理成本，避免由聚合指标掩盖局部退化。",
+      "refs": [
+        {
+          "title": "ACM RecSys 2020 PLE 技术与上线结果",
+          "url": "https://recsys.acm.org/recsys20/session-4/"
+        },
+        {
+          "title": "原始 PLE 论文",
+          "url": "https://doi.org/10.1145/3383313.3412236"
+        }
+      ]
+    },
+    {
+      "id": "tencent-lfm-cross-surface",
+      "team": "tencent-lfm4ads",
+      "title": "腾讯广告怎样跨场景迁移预训练表征",
+      "summary": "朋友圈、视频号和其他广告场景需要复用大规模预训练中的知识，同时保持独立的线上排序服务。",
+      "design": "从上游模型提取用户、广告和二者的交互表征。下游按场景选择将表征作为特征、组件或模型初始化的一部分，减少排序服务对上游实时推理的依赖。",
+      "measurement": "最新版报告称自 2024 年第四季度部署以来已支持十余次生产上线，报告的平台整体 GMV 提升为 2.45%。同时提供在 KuaiRand-1K 上的离线实验。",
+      "constraint": "共享预训练信号需应对场景目标差异、表征更新与过期。公开 GMV 为论文所述上线汇总，离线数据验证与单场景因果增益需分开解读。",
+      "refs": [
+        {
+          "title": "LFM4Ads 最新论文及部署摘要",
+          "url": "https://arxiv.org/abs/2508.14948"
+        },
+        {
+          "title": "LFM4Ads 方法与评测设置",
+          "url": "https://arxiv.org/html/2508.14948"
+        }
+      ]
+    },
+    {
+      "id": "kuaishou-kuaiformer-retrieval",
+      "team": "kuaishou-kuaiformer",
+      "title": "快手短视频用下一步行为预测做多兴趣召回",
+      "summary": "需要从海量视频候选中挑出一小批供精排使用，同时兼顾用户最近和长期的多种兴趣。",
+      "design": "用 Transformer 学习用户行为序列并预测下一步动作，得到多个兴趣向量，从索引中并行召回不同兴趣下的候选。线上链路还需要维护兴趣信号的实时性。",
+      "measurement": "技术报告公开了离线召回对比和线上落地评估。论文记录该模型自 2024 年 5 月用于快手短视频推荐，并报告平均每日使用时长提高。阅读时同时看召回表现和在线结果。",
+      "constraint": "增加兴趣向量数量可覆盖更多候选，也会放大多路检索、排序和去重开销。关注各兴趣分支的新增命中量及端到端耗时。",
+      "refs": [
+        {
+          "title": "KuaiFormer 论文中的工业部署与评测",
+          "url": "https://arxiv.org/html/2411.10057v1"
+        }
+      ]
+    },
+    {
+      "id": "rednote-onemodel-streams",
+      "team": "rednote-onemodel",
+      "title": "小红书如何在一个排序模型中处理内容、广告和商家服务",
+      "summary": "用户在内容推荐、广告和商家服务中产生的交互可以相互补充，三个场景的优化目标和服务时延要求各不相同。",
+      "design": "在共享模型中编码多个场景的行为序列，保留分场景目标并在训练早期隔离梯度。在线通过预取用户特征和复用用户侧计算控制开销。",
+      "measurement": "公开报告使用随机分流的线上 A/B 与离线 AUC 对比。在商家推荐场景，曝光 PV 下降 0.9513%，DGMV 提升 1.1867%。论文另外报告点击 AUC 较在线基线提升 +0.3%。",
+      "constraint": "共享模型的场景损失可能发生梯度干扰。曝光减少时须结合订单、成交额和分场景转化率理解结果，避免把单一指标当成跨场景结论。",
+      "refs": [
+        {
+          "title": "OneModel 技术报告与线上 A/B 表格",
+          "url": "https://arxiv.org/html/2608.18606v1"
+        }
+      ]
+    },
+    {
+      "id": "bilibili-multichannel-recall",
+      "team": "bilibili-search-recall",
+      "title": "B 站的搜索推荐多通道召回怎样统一编排",
+      "summary": "搜索与信息流推荐共用可编排的召回基础设施，在文本、向量和关联系统之间分配时延预算。",
+      "design": "由合并服务以轻量 DAG 编排查询、分片结果合并、过滤及多路融合。索引层使用天级或小时级基准和实时增量，并定期对增量做快照以减少重启回放。",
+      "measurement": "官方工程分享给出服务分层与索引更新方案。可按文档设计验收：对比多路召回的请求耗时、索引新鲜度及重启回放时长，并在同一流量条件下观察候选召回率。文章无这些指标统一线上结果。",
+      "constraint": "索引增量越积越长会拉长重启，影响扩容。提高快照频率会消耗计算与存储，将新鲜度、扩容时间和维护成本一起评估。",
+      "refs": [
+        {
+          "title": "哔哩哔哩技术：多通道召回、索引构建与更新",
+          "url": "https://www.bilibili.com/opus/1019556520899117064"
+        }
+      ]
+    },
+    {
+      "id": "netease-melo-tool-recovery",
+      "team": "netease-melo",
+      "title": "网易云音乐如何给音乐推荐智能体增加故障恢复",
+      "summary": "音乐推荐的用户请求可能含有歧义实体、模糊偏好或多个相互冲突的要求，工具链失败会影响整份歌单。",
+      "design": "用状态图组织搜索、目录查询、偏好和候选筛选。检索或工具失败时，把具体失败原因交还规划步骤，放宽或调整约束后重试。",
+      "measurement": "公开一轮约一个月的随机线上 A/B。新增 Muse Mix 的实验组，相对原有歌单入口组合，主要歌单留存指标提升超过 2 个百分点，核心互动指标提升超过 1 分钟。口径汇总多个歌单入口。",
+      "constraint": "多步骤检索和重试会增加时延。应区分工具错误恢复、歌曲实体识别和总耗时，分别记录重试触发次数及收敛情况。",
+      "refs": [
+        {
+          "title": "Melo 技术报告的线上试验和故障恢复消融",
+          "url": "https://arxiv.org/html/2607.23718v1"
+        }
+      ]
+    },
+    {
+      "id": "didi-profillm-reward-validation",
+      "team": "didi-profillm",
+      "title": "滴滴如何用下游实验验证用户画像对派单的价值",
+      "summary": "把难以直接用于派单的出行轨迹归纳成候选画像，并用可观测的调度目标验证画像质量。",
+      "design": "生成多个候选画像后，以轻量下游代理估计调度价值，根据评价迭代画像，并构造偏好对用于模型学习。",
+      "measurement": "项目报告将模拟与生产数据分开发布。14 天交叉时段线上 A/B 报告 GMV +0.47%、完成率 +0.33%。模拟 GMV 的变化另按实验城市报告。",
+      "constraint": "同一城市的供需与时段会相互影响。交叉时段实验需要匹配时段，线上结果只能对应实验所覆盖的分流方式和城市。",
+      "refs": [
+        {
+          "title": "滴滴与港科大（广州）项目页及实验结果",
+          "url": "https://profillm.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "case-deepseek-v3-training",
+      "team": "deepseek-v3",
+      "title": "DeepSeek-V3 的低精度分布式训练",
+      "summary": "公开技术报告展示为什么大规模 MoE 训练需要同时处理专家路由、矩阵乘法和跨节点通信。",
+      "design": "报告使用 FP8 混合精度训练，并以专家并行和流水线调度将部分通信与计算重叠。不同算子仍按数值稳定性要求选用精度。",
+      "measurement": "报告给出的正式训练消耗为 278.8 万 H800 GPU 小时，覆盖预训练、上下文扩展和后训练。横向评估应统一 GPU 型号，以及训练数据规模和所含阶段。",
+      "constraint": "这一核算口径排除了此前的架构、算法与数据探索成本。硬件采购、集群利用率与后续服务开销是独立变量。",
+      "refs": [
+        {
+          "title": "DeepSeek-V3 原始报告",
+          "url": "https://arxiv.org/abs/2412.19437"
+        },
+        {
+          "title": "官方仓库中的训练数据和核算说明",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+        }
+      ]
+    },
+    {
+      "id": "case-huawei-pangu-forecast",
+      "team": "huawei-pangu-weather",
+      "title": "盘古气象的中期全球天气预报",
+      "summary": "用再分析数据训练预测模型，展示如何把大规模时空数据用于业务相关的科学预测。",
+      "design": "使用三维地球特定 Transformer 建模气压层和地表变量，按目标时效逐步组合不同时间跨度的预测模型。",
+      "measurement": "在固定初始场和预报时效下比较全球气象变量的误差与相关系数，台风路径用位置误差独立评估。论文给出与 ECMWF IFS 的确定性对比。",
+      "constraint": "再分析数据上的对比依赖初始场、网格、变量及评测时间段。实际气象服务还需要数据同化、实时观测和不确定性管理。",
+      "refs": [
+        {
+          "title": "Nature 原文",
+          "url": "https://doi.org/10.1038/s41586-023-06185-3"
+        },
+        {
+          "title": "作者的推理代码",
+          "url": "https://github.com/198808xc/Pangu-Weather"
+        }
+      ]
+    },
+    {
+      "id": "case-xiaomi-zipformer-asr",
+      "team": "xiaomi-zipformer",
+      "title": "Zipformer 的语音识别效率",
+      "summary": "从语音编码器切入，展示长音频识别如何在字词错误率、模型大小和计算开销之间取舍。",
+      "design": "多尺度编码器堆栈在不同帧率处理特征，减少在长序列上持续维持高时间分辨率的计算。",
+      "measurement": "ICLR 论文比较 LibriSpeech、AISHELL-1 与 WenetSpeech 上的 WER 或 CER，并报告参数量和计算量。部署时可在同一音频集上同时记录实时率。",
+      "constraint": "训练集、解码策略和硬件会改变对比。离线识别的吞吐与流式首字时延是两项独立指标。",
+      "refs": [
+        {
+          "title": "ICLR 论文与实验表",
+          "url": "https://arxiv.org/html/2310.11230"
+        },
+        {
+          "title": "Icefall 官方配方",
+          "url": "https://github.com/k2-fsa/icefall/tree/master/egs/librispeech/ASR/zipformer"
+        }
+      ]
+    },
+    {
+      "id": "case-zhipu-cogvideox-video",
+      "team": "zhipu-cogvideox",
+      "title": "CogVideoX 的文本到视频生成",
+      "summary": "公开模型展示如何把长视频压缩为可训练的时空表征，并保持结果和提示语一致。",
+      "design": "使用三维 VAE 压缩视频时空维度，在压缩空间中用专家 Transformer 做扩散建模。训练流程包含随分辨率变化的配置。",
+      "measurement": "原报告给出 VBench 的动作、场景、动态程度、多个对象与外观风格等维度。复核时固定分辨率、帧数、随机种子和采样步数后比较。",
+      "constraint": "自动打分覆盖有限。物体长期一致性、人像动作及视觉伪影仍需单独查看，显存和时延随视频长度变化。",
+      "refs": [
+        {
+          "title": "CogVideoX 原论文及评测",
+          "url": "https://arxiv.org/html/2408.06072"
+        },
+        {
+          "title": "智谱项目代码",
+          "url": "https://github.com/zai-org/CogVideo"
+        }
+      ]
+    },
+    {
+      "id": "case-kimi-parallel-research",
+      "team": "moonshot-kimi-k25",
+      "title": "Kimi K2.5 的并行研究任务调度",
+      "summary": "报告用多源研究任务检验并行智能体是否能在保持完成度的同时缩短任务关键路径。",
+      "design": "主智能体动态拆分可独立完成的子任务，给各工作单元分配上下文，再合并结果供主智能体验证。",
+      "measurement": "技术报告同时给出关键步骤、任务表现和实测时间。在 WideSearch 达到目标表现的特定对照中，报告称所需时间约为单智能体的 1/3 至 1/4.5。",
+      "constraint": "结论依赖可并行任务比例、工具限流和延迟。评估时固定任务、工具和预算，并记录总调用量及返工。",
+      "refs": [
+        {
+          "title": "Kimi K2.5 技术报告",
+          "url": "https://arxiv.org/html/2602.02276"
+        },
+        {
+          "title": "官方模型与发布说明",
+          "url": "https://github.com/MoonshotAI/Kimi-K2.5"
+        }
+      ]
+    },
+    {
+      "id": "case-minimax-speech-quality",
+      "team": "minimax-speech",
+      "title": "MiniMax-Speech 的多语言语音生成评测",
+      "summary": "公开报告用多语言语音合成说明如何同时评估文本准确性、说话人一致性与听感。",
+      "design": "在语音生成模型中引入可学习的说话人编码器，用条件表征明确区分声音风格和文本信息。",
+      "measurement": "以报告指定语种和测试集对齐比较字词识别错误率、说话人相似度及主观听测。分开记录长文本中漏字、重复及中断。",
+      "constraint": "主观评测依赖听测样本和环境，跨模型对比需控制版本、音频采样和提示文本。只能按报告所示语种和样本解释结果。",
+      "refs": [
+        {
+          "title": "MiniMax-Speech 技术报告",
+          "url": "https://arxiv.org/abs/2505.07916"
+        },
+        {
+          "title": "官方报告页面及试听样例",
+          "url": "https://minimax-ai.github.io/tts_tech_report/"
+        }
+      ]
+    },
+    {
+      "id": "case-agibot-data-policies",
+      "team": "agibot-world",
+      "title": "AgiBot World 真实操作数据如何支撑策略学习",
+      "summary": "公开数据与论文展示具身操作任务从实机采集、标准化存储到策略评估的环节。",
+      "design": "统一多路观测、动作和任务说明，构建涵盖不同操作条件的演示片段，再以任务和场景切分检查策略迁移。",
+      "measurement": "按任务统计成功次数和总试次数，使用固定成功判据。评测基线时记录每个数据子集与策略的对应关系，论文提供任务及基线说明。",
+      "constraint": "任务成功率取决于机械臂、工具和环境设置。离线数据回放可验证格式和时序，新的真实硬件需另做部署评估。",
+      "refs": [
+        {
+          "title": "AgiBot World Colosseo 技术报告",
+          "url": "https://arxiv.org/abs/2503.06669"
+        },
+        {
+          "title": "智元研究入口",
+          "url": "https://www.agibot.com/research"
+        }
+      ]
+    },
+    {
+      "id": "case-evergent-connect",
+      "team": "aws-amazon-connect",
+      "title": "订阅客服如何接入账单、订单与人工坐席",
+      "summary": "Evergent 把订阅生命周期数据接入联络中心，在客服工作流中展示订单、付款和历史互动。",
+      "design": "Amazon Connect 统一受理。系统从订阅记录取上下文，由 Lex 识别意图，再由 Bedrock 生成与问题相关的回复。AWS 的参考架构另展示了携带上下文的人工接管流程。",
+      "measurement": "供应商客户案例援引 Evergent 的结果，平均处理时长约降 40%，解决时长最高降 50%。两个指标分别衡量一次受理工作量和完整问题解决周期。",
+      "constraint": "数字覆盖工作台合并和引入生成式能力的整体改造。公开材料未给出独立的模型对照组。实际设计还要校验订阅者身份、账单权限与人工接管条件。",
+      "refs": [
+        {
+          "title": "Evergent 客户案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/evergent-case-study/"
+        },
+        {
+          "title": "联络中心参考架构",
+          "url": "https://docs.aws.amazon.com/solutions/ai-enhanced-amazon-connect-customer-experience/"
+        }
+      ]
+    },
+    {
+      "id": "case-graph-rag-global",
+      "team": "microsoft-graphrag",
+      "title": "企业知识库怎么回答需要读完整个语料的问题",
+      "summary": "GraphRAG 研究把传统检索擅长的局部事实问答，扩展到需要跨文档归纳主题的全局问题。",
+      "design": "先抽取实体和关系并划分社区，为每个社区生成摘要。查询时从社区摘要分别形成中间答案，再对中间答案做归并和汇总。",
+      "measurement": "原论文把 GraphRAG 与朴素向量检索基线在全局问题上比较，报告答案覆盖度与多样性的相对表现。实测时可以用同一批局部问题和全局问题分别评价。",
+      "constraint": "索引需要模型调用，增加更新成本。实体抽取容易合并同名对象，摘要会压缩细节。复盘时记录索引和查询开销，逐条回查答案引证。",
+      "refs": [
+        {
+          "title": "原论文与实验设置",
+          "url": "https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/"
+        },
+        {
+          "title": "研究团队工程介绍",
+          "url": "https://www.microsoft.com/en-us/research/blog/graphrag-new-tool-for-complex-data-discovery-now-on-github/"
+        }
+      ]
+    },
+    {
+      "id": "case-vllm-paged-attention",
+      "team": "global-vllm",
+      "title": "vLLM 怎样管理在线生成中的 KV Cache",
+      "summary": "不同请求的输入和输出长度不一致。持续生成时，按最大长度预留连续 KV 空间会压低可并发批大小。",
+      "design": "PagedAttention 把 KV Cache 按块管理，借助块表把逻辑位置映射到非连续物理块；可共享的前缀复用已有块。",
+      "measurement": "论文在报告指定模型和工作负载的条件下比较吞吐与延迟。服务回归时固定输入输出长度，另测首 Token 延迟和稳态生成延迟。",
+      "constraint": "排队、长尾与请求峰值要单独测。实际吞吐会随 GPU、并发、请求长度和软件版本变化。",
+      "refs": [
+        {
+          "title": "PagedAttention 原论文",
+          "url": "https://arxiv.org/abs/2309.06180"
+        },
+        {
+          "title": "在线基准文档",
+          "url": "https://docs.vllm.ai/en/latest/benchmarking/cli/"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "commerce-lab-easyrec",
+      "team": "commerce-ali-easyrec",
+      "title": "EasyRec 本地点击率样例",
+      "summary": "用官方本地教程的数据和模型配置完成一次从 CSV 到模型评估的闭环。",
+      "environment": "使用 Linux 容器隔离依赖。EasyRec 0.8.8 本地文档的演示组合为 Python 3.6.8 和 TensorFlow 1.12.0，分支、样例和配置按同一版本使用。",
+      "steps": [
+        "从本地教程获取 Avazu CTR 示例的训练、测试 CSV 和配置，检查标签字段及各列顺序。",
+        "把配置中的训练、测试和模型输出路径指向本地目录。按教程执行 python -m easy_rec.python.train_eval，并传入 --pipeline_config_path 指向该配置。",
+        "记录固定测试集的 AUC、训练耗时和模型产物。固定划分和随机种子后，修改一项模型配置，再对照重跑一次。"
+      ],
+      "check": "评估日志包含测试集 AUC，输出目录有检查点，两次对照读取同一测试集。保留命令、依赖版本与运行日志。",
+      "tradeoff": "官方示例使用较早的 TensorFlow。较新环境可以采用其他受支持的实现，但比较时需保持同一数据和指标。",
+      "refs": [
+        {
+          "title": "EasyRec 本地教程",
+          "url": "https://easyrec.readthedocs.io/en/latest/quick_start/local_tutorial.html"
+        },
+        {
+          "title": "训练配置与入口",
+          "url": "https://easyrec.readthedocs.io/en/latest/train.html"
+        }
+      ]
+    },
+    {
+      "id": "commerce-lab-rocketqa",
+      "team": "commerce-baidu-rocketqa",
+      "title": "RocketQA 小语料召回对照",
+      "summary": "用公开预训练编码器，比较语义召回与 BM25 对同义替换和长尾问题的覆盖。",
+      "environment": "安装官方 README 支持的 Python 与 PaddlePaddle 2.x，在独立环境运行 RocketQA。CPU 模式用 use_cuda=False，首次运行需要下载模型。",
+      "steps": [
+        "准备包含明确答案的 30 段英文文本、10 个问题及人工标注的相关段落，保存固定语料和标注。",
+        "按官方 README 安装 RocketQA。使用公开的英文检索模型分别调用 encode_query 和 encode_para，计算内积并生成前五个候选。",
+        "用同一语料运行 BM25。逐题记录两种方法前五条的排序与正文，将同义改写问题单独汇总。"
+      ],
+      "check": "两个方法都输出每个问题的前五条和 Recall@5。保留至少两题失败例和语言模型选择，以便复查。",
+      "tradeoff": "小语料精确打分适合检查基础正确性。大语料上线还要评估 ANN 索引、内存、更新频率和高并发时延。",
+      "refs": [
+        {
+          "title": "RocketQA 官方安装、模型与 API",
+          "url": "https://github.com/PaddlePaddle/RocketQA"
+        },
+        {
+          "title": "RocketQA 训练方法原论文",
+          "url": "https://arxiv.org/abs/2010.08191"
+        }
+      ]
+    },
+    {
+      "id": "commerce-lab-paddleocr",
+      "team": "commerce-baidu-ocr",
+      "title": "PaddleOCR 文档预处理对照",
+      "summary": "用同一批普通、旋转和不平整的中文页验证预处理模块及端到端精度。",
+      "environment": "PaddleOCR 3.x 与该版本文档指定的 PaddlePaddle。CPU 可以用于小样本，两组实验使用同一运行设备及模型。",
+      "steps": [
+        "准备 12 张自己生成的页面截图，混入横竖版、旋转和轻微透视变形，转录参考文本。",
+        "按官方快速开始运行 OCR 流水线，保存识别文本、检测框、模型配置与耗时。",
+        "在相同图片上只变更文档方向分类或矫正开关中的一项，逐页比较字符错误率、空结果和端到端耗时。"
+      ],
+      "check": "普通页和变形页均有可对照结果，保存最差的三张图片和配置。分别报告每类页面的字符错误率。",
+      "tradeoff": "预处理往往能改善异常页面，但会增加每页开销，也可能误改正常输入。是否启用取决于输入分布。",
+      "refs": [
+        {
+          "title": "PaddleOCR 3.x 快速开始",
+          "url": "https://www.paddleocr.ai/main/en/quick_start.html"
+        },
+        {
+          "title": "PaddleOCR 官方仓库",
+          "url": "https://github.com/PaddlePaddle/PaddleOCR"
+        }
+      ]
+    },
+    {
+      "id": "commerce-lab-jdsearch",
+      "team": "commerce-jd-query",
+      "title": "JDsearch 个性化商品搜索对照",
+      "summary": "对比一个文本召回基线和利用历史交互的简单重排，观察同词不同用户的候选变化。",
+      "environment": "Python 虚拟环境与论文作者发布的数据。按 README 下载可用文件，完整训练以外可以选择固定小样本。",
+      "steps": [
+        "按作者 README 检查商品、搜索查询和用户历史关联字段，并选取一个固定的查询样本。",
+        "用商品文本建立 BM25 基线。对同一候选列表，用查询前已存在的用户行为构造重排分数，并保留拆分规则以复核泄漏。",
+        "在同一测试查询上比较 Recall@10 与 NDCG@10，给出至少一个同样查询词因历史不同而返回不同排序的例子。"
+      ],
+      "check": "保留固定查询 ID、相关性标签口径、两种排序的结果和失败例。用户行为仅来自对应曝光之前。",
+      "tradeoff": "点击、购买等信号的可靠性和稀疏度不同。公开数据离线表现适合对照模型，不代表任何在线业务的转化变化。",
+      "refs": [
+        {
+          "title": "作者维护的数据和说明",
+          "url": "https://github.com/rucliujn/JDsearch"
+        },
+        {
+          "title": "SIGIR JDsearch 论文",
+          "url": "https://arxiv.org/abs/2305.14810"
+        }
+      ]
+    },
+    {
+      "id": "commerce-lab-scql",
+      "team": "commerce-ant-scql",
+      "title": "SCQL 多方 SQL 小样例",
+      "summary": "用两方合成数据验证聚合查询的结果与允许披露的范围。",
+      "environment": "Docker 与 Docker Compose。选择同一 SCQL 发行标签的容器和开源演示，先运行教程中的示例数据。",
+      "steps": [
+        "从官方发布页选择带 opencore-demo 的版本，按同一标签的教程启动演示并确认参与方与服务正常。",
+        "在两方分别准备包含连接键的合成数据。使用教程的权限配置方法允许必要的连接和汇总，按配置的聚合阈值准备足够样本。",
+        "执行双方连接后的计数与金额分组汇总。用同一批合成数据在本地执行等价 SQL，将允许返回的聚合结果逐组对照。"
+      ],
+      "check": "允许返回的聚合与明文基准一致。保留权限配置、查询文本和执行日志，并用一个未授权输出验证拒绝行为。",
+      "tradeoff": "多方执行需要通信并依赖策略配置，运行开销与各方数据规模和连接命中率相关。实验使用合成数据便于逐项核对。",
+      "refs": [
+        {
+          "title": "SCQL 官方项目和指南入口",
+          "url": "https://github.com/secretflow/scql"
+        },
+        {
+          "title": "SCQL 官方版本和开源演示",
+          "url": "https://github.com/secretflow/scql/releases"
+        }
+      ]
+    },
+    {
+      "id": "repro-kuairec-offline",
+      "team": "kuaishou-kuairec",
+      "title": "用 KuaiRec 比较热门基线与随机召回",
+      "summary": "在高覆盖用户—短视频测试数据上离线比较两个简单推荐基线。",
+      "environment": "Python 3.11、pandas、NumPy，普通 CPU 即可。先读取部分 CSV 确认列和体积，完整实验建议使用 8 GB 或以上内存。",
+      "steps": [
+        "从项目 README 下载 KuaiRec 2.0，解压后确认 data/big_matrix.csv 与 data/small_matrix.csv。保留数据版本并记录采样种子。",
+        "读取 user_id、video_id、watch_ratio，以 big_matrix 统计视频交互次数，生成热门排序。用固定随机种子生成随机对照。",
+        "在 small_matrix 中按用户评测。剔除与训练集重复的用户—视频对，固定候选范围。以 watch_ratio >= 1 为自定义观看阈值，计算 Recall@10 和 NDCG@10，并报告有效用户数及样本覆盖率。",
+        "再次运行时固定随机种子，换一个观看阈值做敏感性对照。"
+      ],
+      "check": "输出两条基线的同口径 Recall@10、NDCG@10 和有效用户数。每个指标在 [0, 1] 内，重复运行得到相同结果。",
+      "tradeoff": "观看比例可大于 1，自定义阈值衡量的是播放比例。高覆盖矩阵便于对照，结果受候选范围和筛选规则影响。",
+      "refs": [
+        {
+          "title": "KuaiRec 下载入口、字段字典与基线说明",
+          "url": "https://github.com/chongminggao/KuaiRec"
+        },
+        {
+          "title": "KuaiRec 原论文",
+          "url": "https://arxiv.org/abs/2202.10842"
+        }
+      ]
+    },
+    {
+      "id": "repro-wemm-retrieval",
+      "team": "tencent-wemm",
+      "title": "用 WeMM-Embedding-2B 跑图文相似度检索",
+      "summary": "使用微信视觉的公开图文例子，编码一张图像和两段字幕，再比较相似度。",
+      "environment": "Python、支持 BF16 的 NVIDIA GPU 与 PyTorch CUDA 环境。模型依赖使用官方示例的 transformers==5.2.0 和 qwen-vl-utils==0.0.14。",
+      "steps": [
+        "克隆 https://github.com/Tencent/WeMM-Embedding 。按 README 安装依赖：pip install torch transformers==5.2.0 \"qwen-vl-utils==0.0.14\" 。",
+        "按 README Quick Start 加载 tencent/WeMM-Embedding-2B，用官方公开的图像和文本示例运行 encode。记下所用模型版本。",
+        "对图片向量和文本向量执行 L2 归一化并做向量点积。用同样流程换一个公开图片和两段自编描述复测。"
+      ],
+      "check": "官方例的图片向量形状为 (1, 2048)。检查每个向量有限且范数接近 1，输出两条相似度分数及排序。用自建带标签的小样本记录 Recall@K。",
+      "tradeoff": "高分仅表示向量相似。评测结果依赖题材、图片尺寸与预处理版本，替换模型尺寸时要重新计时再比较。",
+      "refs": [
+        {
+          "title": "WeMM-Embedding 官方运行与依赖说明",
+          "url": "https://github.com/Tencent/WeMM-Embedding"
+        },
+        {
+          "title": "WeMM-Embedding-2B 权重",
+          "url": "https://huggingface.co/tencent/WeMM-Embedding-2B"
+        }
+      ]
+    },
+    {
+      "id": "repro-indextts2-demo",
+      "team": "bilibili-indextts",
+      "title": "运行 IndexTTS2 官方语音合成示例",
+      "summary": "使用项目自带参考音频与自编中文短句，检查语音输出和情绪条件。",
+      "environment": "按官方仓库使用 Git LFS、uv 与 NVIDIA GPU 环境，保留充足磁盘下载公开模型权重。先通过 tools/gpu_check.py 确认运行条件。",
+      "steps": [
+        "克隆 https://github.com/index-tts/index-tts.git，进入仓库后运行 git lfs pull 和 uv sync --all-extras。",
+        "使用官方建议的 Hugging Face CLI 下载：hf download IndexTeam/IndexTTS-2 --local-dir=checkpoints_2。",
+        "运行 uv run tools/gpu_check.py，再运行 uv run webui.py --version 2 --model_dir ./checkpoints_2。用官方示例参考音频合成两次同一句短文本，一次启用情绪条件。"
+      ],
+      "check": "导出两份可正常解码的 WAV，记录采样率、时长和输出文件大小。听检文本是否完整，并记录有无明显截断或杂音。",
+      "tradeoff": "FP16 或 CUDA 优化会改变延时、显存和数值输出。比较不同推理设置时固定参考音频和文本。",
+      "refs": [
+        {
+          "title": "IndexTTS 官方安装、权重下载与启动命令",
+          "url": "https://github.com/index-tts/index-tts"
+        },
+        {
+          "title": "IndexTTS2 模型权重",
+          "url": "https://huggingface.co/IndexTeam/IndexTTS-2"
+        }
+      ]
+    },
+    {
+      "id": "repro-seed-coder-func",
+      "team": "bytedance-seed-coder",
+      "title": "用 Seed-Coder 8B 评测几道短函数题",
+      "summary": "从公开指令权重生成短函数，并用自建单元测试核对正确性和边界行为。",
+      "environment": "Python 与 PyTorch CUDA 环境，按官方 Transformers 示例加载模型。BF16 使用支持该精度且能装载 8B 权重的 GPU，有条件可用多卡 device_map。",
+      "steps": [
+        "打开 ByteDance-Seed/Seed-Coder README 的 Transformers 小节，安装 PyTorch 与 Transformers，填入模型 ByteDance-Seed/Seed-Coder-8B-Instruct。",
+        "用官方对话模板输入自编的短函数规格，例如稳定去重、合并闭区间及多键排序。固定生成长度并关闭采样，保存模型原始输出。",
+        "从输出中提取函数，在本地隔离测试目录用自建样例和边界用例验证。记录能执行和通过全部测试的题数，单独统计格式错误。"
+      ],
+      "check": "至少三道题，每道题保存输入提示、输出函数和测试结果。固定参数重新运行时可对比输出和通过率。",
+      "tradeoff": "几道自编题适合做回归和了解运行流程。推理框架、提示模板和最大生成长度会明显影响输出。",
+      "refs": [
+        {
+          "title": "Seed-Coder 官方 Transformers 示例",
+          "url": "https://github.com/ByteDance-Seed/Seed-Coder"
+        },
+        {
+          "title": "Seed-Coder-8B-Instruct 公开权重",
+          "url": "https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Instruct"
+        }
+      ]
+    },
+    {
+      "id": "repro-hunyuan-ocr-doc",
+      "team": "tencent-hunyuan-ocr",
+      "title": "运行 HunyuanOCR-1.5 单页文档解析",
+      "summary": "用统一推理文档的 vLLM 本地路径，解析自制的标题、表格与数值小票。",
+      "environment": "Linux、Python 3.12、支持官方统一推理环境的 CUDA 13 GPU、uv 与项目文档指定 vLLM 版本。设备环境不同可按官方页面选择独立配置。",
+      "steps": [
+        "克隆 https://github.com/Tencent-Hunyuan/HunyuanOCR，使用 docs/inference/inference.md 安装统一推理依赖。",
+        "下载权重：hf download tencent/HunyuanOCR --local-dir ./HunyuanOCR --exclude \"v1.0/*\"。运行 MODEL_PATH=./HunyuanOCR GPU=0 PORT=8000 bash inference/vLLM/serve.sh，并访问本地 127.0.0.1:8000/v1/models 检查模型就绪。",
+        "自制 document.png 含中文标题和 2×2 表格。运行 python inference/vLLM/infer_vllm_client.py --image ./document.png --task-type doc_parse --model tencent/HunyuanOCR --port 8000 --max-tokens 4096。"
+      ],
+      "check": "保存模型输出、图片与人工参考文本。核对标题、数字和四个表格单元格是否齐全，并记录首轮耗时和输出长度。",
+      "tradeoff": "解析任务的输出长度和图像分辨率影响延时与显存。比较推理后端或加速方案时固定权重版本、输入和解码参数。",
+      "refs": [
+        {
+          "title": "HunyuanOCR 官方代码与本地运行示例",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanOCR"
+        },
+        {
+          "title": "官方统一推理指南",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanOCR/blob/main/docs/inference/inference.md"
+        }
+      ]
+    },
+    {
+      "id": "lab-deepseek-r1-ollama",
+      "team": "deepseek-r1",
+      "title": "在本地运行 DeepSeek-R1 1.5B 蒸馏版",
+      "summary": "用小模型跑一个可核对输出的本地推理实验，记录首轮和预热后的生成速度。",
+      "environment": "装有 Ollama 的 Linux、macOS 或 Windows。CPU 模式可用于短提示测试，首次下载需要联网。",
+      "steps": [
+        "按 Ollama 官方安装页安装并启动服务。Linux 手动启动时在一个终端运行 ollama serve。",
+        "在另一个终端运行 ollama pull deepseek-r1:1.5b，确认所需模型下载完成。",
+        "运行 ollama run deepseek-r1:1.5b --verbose，输入「把 17、31、8、13 从小到大排序，最终输出 JSON 数组」。",
+        "退出后用相同提示再运行一次。保存模型标识、生成长度和 verbose 输出的 eval rate，区分下载或加载时间与推理时间。"
+      ],
+      "check": "模型应返回持续生成的内容，正确最终结果是 [8,13,17,31]。核对两次输出并记录实际速度。",
+      "tradeoff": "蒸馏小模型适合低成本联通和格式测试。做速度对比时固定模型标识、量化、输入、输出长度和硬件。",
+      "refs": [
+        {
+          "title": "DeepSeek-R1 官方项目及蒸馏说明",
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+        },
+        {
+          "title": "Ollama 模型标签与运行方法",
+          "url": "https://ollama.com/library/deepseek-r1:1.5b"
+        },
+        {
+          "title": "Ollama 官方安装页",
+          "url": "https://ollama.com/download"
+        }
+      ]
+    },
+    {
+      "id": "lab-zipformer-cpu-asr",
+      "team": "xiaomi-zipformer",
+      "title": "用 Zipformer 在 CPU 转写配套示例音频",
+      "summary": "从公开的 ONNX 权重和测试音频出发，跑一遍离线转写。",
+      "environment": "Linux 或 macOS，按 Sherpa-ONNX 文档选择 CPU 版 CLI 或源码构建。准备 small-en 公开模型包。",
+      "steps": [
+        "按官方安装说明构建 sherpa-onnx，确认生成 build/bin/sherpa-onnx-offline。",
+        "从 Zipformer 模型页下载并解压 sherpa-onnx-zipformer-small-en-2023-06-26 模型包，保留 tokens.txt、三份模型文件和 test_wavs。",
+        "执行 ./build/bin/sherpa-onnx-offline --tokens=./sherpa-onnx-zipformer-small-en-2023-06-26/tokens.txt --encoder=./sherpa-onnx-zipformer-small-en-2023-06-26/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-zipformer-small-en-2023-06-26/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-zipformer-small-en-2023-06-26/joiner-epoch-99-avg-1.int8.onnx ./sherpa-onnx-zipformer-small-en-2023-06-26/test_wavs/0.wav。",
+        "先与公开示例转写核对，再比较模型包内其他音频的结果、耗时和音频时长。"
+      ],
+      "check": "CLI 应输出对应音频的英文转写。用耗时除以音频时长报告实时率，并记下线程数。",
+      "tradeoff": "模型包对应英语离线识别。对比量化影响时固定音频、解码方法和线程设置。",
+      "refs": [
+        {
+          "title": "Sherpa-ONNX 小型 Zipformer 文件与 CLI 示例",
+          "url": "https://k2-fsa.github.io/sherpa/onnx/pretrained_models/offline-transducer/zipformer-transducer-models.html"
+        },
+        {
+          "title": "Sherpa-ONNX 开源代码",
+          "url": "https://github.com/k2-fsa/sherpa-onnx"
+        }
+      ]
+    },
+    {
+      "id": "lab-mindspore-mnist-cpu",
+      "team": "huawei-mindspore",
+      "title": "用 MindSpore 在 CPU 训练 MNIST",
+      "summary": "走完数据读取、梯度计算、训练日志、模型保存和重载预测。",
+      "environment": "Linux x86-64 CPU。采用 MindSpore 官方安装页为本机选择兼容的 Python 和 CPU 版本。首次需下载 MNIST。",
+      "steps": [
+        "新建 Python 虚拟环境。按官方安装选择器安装 CPU 环境，再运行 pip install download。",
+        "按官方 Quick Start 顺序运行数据下载和 MnistDataset、datapipe、网络、损失函数和优化器示例。",
+        "运行示例训练及测试循环，记录训练损失、测试准确率和运行时间。",
+        "运行 save_checkpoint 与 load_checkpoint 示例，确认生成 model.ckpt。用同一测试样本对比存盘前后的预测。"
+      ],
+      "check": "训练打印 loss 和 test accuracy，模型文件能加载，在同一输入上再次输出预测标签。",
+      "tradeoff": "这是框架基本流程实验。评估硬件或框架性能时需要固定网络、种子和批量大小，再区分首轮编译和稳定运行时间。",
+      "refs": [
+        {
+          "title": "MindSpore 训练、测试与重载官方教程",
+          "url": "https://www.mindspore.cn/tutorials/en/stable/beginner/quick_start.html"
+        },
+        {
+          "title": "MindSpore 安装选择器",
+          "url": "https://www.mindspore.cn/install"
+        }
+      ]
+    },
+    {
+      "id": "lab-unitree-go2-mujoco",
+      "team": "unitree-mujoco",
+      "title": "在本机 MuJoCo 起 Go2 仿真并读取状态",
+      "summary": "用官方 Python 仿真与测试程序验证本机 DDS 通信和状态回传。",
+      "environment": "Ubuntu 桌面环境、Python 虚拟环境、MuJoCo、unitree_sdk2_python 及其文档要求的 CycloneDDS。",
+      "steps": [
+        "克隆 unitreerobotics/unitree_mujoco 与 unitreerobotics/unitree_sdk2_python，按两仓 README 安装 Python SDK 和仿真依赖。",
+        "进入 unitree_mujoco/simulate_python，按 config.py 选择 Go2 并使用 README 给出的本机仿真 DDS 配置。",
+        "在该目录运行 python3 ./unitree_mujoco.py，等 Go2 仿真窗口启动。",
+        "在第二个终端从 simulate_python 目录运行 python3 ./test/test_unitree_sdk2.py，查看模拟位姿及状态数据。"
+      ],
+      "check": "仿真窗口展示 Go2 场景，测试进程持续打印模拟机器人状态。比对时间戳、关节数量及项目配置。",
+      "tradeoff": "结果可用于验证本机接口和状态传输。仿真步长、渲染和物理参数会影响时序与轨迹。",
+      "refs": [
+        {
+          "title": "Unitree MuJoCo 官方 Python 示例",
+          "url": "https://github.com/unitreerobotics/unitree_mujoco"
+        },
+        {
+          "title": "Unitree SDK2 Python 安装与接口",
+          "url": "https://github.com/unitreerobotics/unitree_sdk2_python"
+        }
+      ]
+    },
+    {
+      "id": "lab-mmdet-rtmdet-cpu",
+      "team": "openmmlab-mmdetection",
+      "title": "在 CPU 跑一次 RTMDet-tiny 目标检测",
+      "summary": "用固定配置、权重和图片做检测推理，观察可视化结果。",
+      "environment": "Linux x86-64、Python 虚拟环境、CPU 版 PyTorch。使用 MMDetection 3.3.0 及官方兼容表中的 MMEngine 与 MMCV。",
+      "steps": [
+        "按 MMDetection 官方 Get Started 安装 CPU 版 PyTorch、MMEngine 和带算子的兼容 MMCV。克隆 MMDetection 3.3.0 并在仓库根目录完成可编辑安装。",
+        "运行 mim download mmdet --config rtmdet_tiny_8xb32-300e_coco --dest .，取得配置脚本和 checkpoint。",
+        "从仓库根目录执行 python demo/image_demo.py demo/demo.jpg rtmdet_tiny_8xb32-300e_coco.py --weights rtmdet_tiny_8xb32-300e_coco_20220902_112414-78e30dcc.pth --device cpu。",
+        "打开程序输出目录，检查示例图片上的类别、置信度和框的位置。"
+      ],
+      "check": "运行结束后应生成可视化和预测结果。改变分数阈值时记录检测框数量和置信度变化。",
+      "tradeoff": "一次示例只能验证推理接口。测精度需按固定 COCO 切分评估，测性能需固定尺寸、预热和线程数。",
+      "refs": [
+        {
+          "title": "MMDetection 3.3.0 官方安装及 CPU 示例",
+          "url": "https://mmdetection.readthedocs.io/en/stable/get_started.html"
+        },
+        {
+          "title": "MMDetection 推理输出说明",
+          "url": "https://mmdetection.readthedocs.io/en/stable/user_guides/inference.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-vllm-serving-latency",
+      "team": "global-vllm",
+      "title": "用 vLLM 比较两档并发下的延迟与吞吐",
+      "summary": "固定模型和请求长度，用合成请求测首 Token 延迟、请求吞吐和输出 Token 吞吐。",
+      "environment": "Linux，单张受所选 vLLM 版本支持的 CUDA GPU。固定 vLLM 与模型版本。下载 Qwen/Qwen2.5-0.5B-Instruct 权重。",
+      "steps": [
+        "按官方 Quickstart 安装 vLLM，运行 vllm serve Qwen/Qwen2.5-0.5B-Instruct --host 127.0.0.1，确认本机服务启动。",
+        "运行 vllm bench serve --model Qwen/Qwen2.5-0.5B-Instruct --dataset-name random --random-input-len 256 --random-output-len 128 --num-prompts 100 --max-concurrency 1 --ignore-eos --seed 42。",
+        "将 --max-concurrency 改为 16，其余参数保持一致。先预热，再将两档各重复三次。"
+      ],
+      "check": "确认整批无失败请求。记录吞吐、首 Token 延迟 P50/P99 和输出 Token 吞吐，检查并发上升时尾延迟如何变化。",
+      "tradeoff": "合成请求适合控制长度和负载。换成实际流量前，补长短请求混合、突发到达以及相同前缀重用三类测试。",
+      "refs": [
+        {
+          "title": "vLLM Quickstart",
+          "url": "https://docs.vllm.ai/en/latest/getting_started/quickstart/"
+        },
+        {
+          "title": "vllm bench serve 参数",
+          "url": "https://docs.vllm.ai/en/latest/cli/bench/serve/"
+        }
+      ]
+    }
+  ]
+}

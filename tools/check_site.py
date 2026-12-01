@@ -6,6 +6,7 @@ import re
 import tempfile
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 from build_site import ROOT, STATIC_FILES, build, script_json
 from people import FOCUS_LABELS, domestic_academic_teams, load_people, person_focuses
@@ -40,6 +41,45 @@ class PageParser(HTMLParser):
             self.json_id = None
 
 
+def check_technology(output, recruiting, version):
+    technology = json.loads((output / 'data/technology.json').read_text())
+    source = json.loads((ROOT / 'data/technology.json').read_text())
+    for section in ('teams', 'cases', 'labs'):
+        assert technology[section] == source[section], section
+    assert set(technology['modules']) == {'teams', 'cases', 'skills', 'labs'}
+    assert len(technology['teams']) >= 100
+
+    skills = {skill['id'] for skill in technology['skills']}
+    assert skills and len(skills) == len(technology['skills'])
+    jobs = recruiting['jobs']
+    assert len(technology['jobs']) == len(jobs)
+    for published, job in zip(technology['jobs'], jobs):
+        for field, original in (('id', 'id'), ('title', 'title'), ('company', 'company_key'),
+                                ('type', 'job_type'), ('direction', 'direction'), ('status', 'job_status')):
+            assert published[field] == job[original], (job['id'], field)
+        assert set(published['skills']) <= skills, job['id']
+        assert len(published['skills']) == len(set(published['skills'])), job['id']
+
+    page = (output / 'technology.html').read_text()
+    parser = PageParser()
+    parser.feed(page)
+    assert len(parser.ids) == len(set(parser.ids)), 'Duplicate technology HTML IDs'
+    assert {'technology-data', 'technology-status', 'technology-results'} <= set(parser.ids)
+    payload = parser.embedded['technology-data']
+    assert '<' not in payload and json.loads(payload) == technology
+    assert not re.search(r'__[A-Z_]+__', page), 'Unresolved technology placeholder'
+
+    asset_paths = set()
+    for asset in parser.assets:
+        url = urlsplit(asset)
+        assert not url.scheme and not url.netloc and url.path.startswith('./'), asset
+        path = url.path[2:]
+        assert (output / path).is_file(), asset
+        assert parse_qs(url.query).get('v') == [version], asset
+        asset_paths.add(path)
+    assert {'technology.css', 'technology.js'} <= asset_paths
+
+
 def main():
     output = ROOT / '_site'
     catalog = json.loads((output / 'data/catalog.json').read_text())
@@ -65,6 +105,7 @@ def main():
     for source, published in zip(recruiting['jobs'], jobs):
         assert all(published[key] == value for key, value in source.items()), source['id']
     assert catalog['job_channels'] == recruiting['channels']
+    check_technology(output, recruiting, catalog['version'])
     discussion_data = json.loads((ROOT / 'data/discussions.json').read_text())
     assert catalog['discussion_categories'] == discussion_data['categories']
     assert len(catalog['discussions']) == len(discussion_data['discussions'])
