@@ -185,7 +185,7 @@ function renderCommand() {
   }
   commandHits = matches.slice(0, 8);
   commandIndex = 0;
-  $('#command-status').textContent = (terms.length ? '找到 ' + matches.length + ' 条资料' + (matches.length > 8 ? '，显示前8条' : '') : '最近收录 · 输入关键词搜索全部资料') + (commandQuestionsUnavailable && !questions ? '；题解暂未载入' : '');
+  $('#command-status').textContent = (terms.length ? '找到 ' + matches.length + ' 条资料' + (matches.length > 8 ? '，显示前8条' : '') : '最近收录的面经 · 输入关键词查面经、题解、岗位或人物') + (commandQuestionsUnavailable && !questions ? '；题解暂未载入' : '');
   $('#command-results').innerHTML = commandHits.length ? commandHits.map((record, index) => '<button role="option" tabindex="-1" id="command-hit-' + index + '" class="command-hit" aria-selected="' + (index === 0) + '" data-command-index="' + index + '" data-command-record="' + esc(record.id) + '"><span class="command-kind kind-' + record.kind + '">' + icon(VIEW_ICONS[record.kind]) + '</span><span class="command-hit-copy"><strong>' + esc(record.title) + '</strong><small>' + esc(record.id + ' · ' + VIEW_NAMES[record.kind] + ' · ' + (record.area_label || record.chapter || record.companies?.slice(0, 2).join(' / ') || record.platform)) + '</small></span>' + icon('chevron') + '</button>').join('') : '<p class="command-empty">换个姓名、公司名或技术词再试。</p>';
   syncCommandSelection();
 }

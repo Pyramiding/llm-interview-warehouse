@@ -25,7 +25,9 @@ REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
 STATIC_FILES = ('index.html', 'styles.css', 'app.js', 'core.mjs', 'effects.mjs',
                 'analytics.mjs', 'analytics-config.json', 'favicon.svg',
                 'technology.html', 'technology.css', 'technology.js',
-                'preparation.html', 'preparation.js', 'career.html', 'career.css', 'career.js')
+                'preparation.html', 'preparation.js', 'career.html', 'career.css', 'career.js', 'hub.mjs')
+HUB_PAGES = ('technology.html', 'preparation.html', 'career.html')
+VERSIONED_SCRIPTS = ('app.js', 'technology.js', 'preparation.js', 'career.js')
 
 
 def encoded(value):
@@ -132,6 +134,13 @@ def job_records(recruiting):
     return records
 
 
+def hub_header(template, active):
+    for page in HUB_PAGES:
+        key = Path(page).stem.upper()
+        template = template.replace(f'__CURRENT_{key}__', ' aria-current="page"' if page == active else '')
+    return template
+
+
 def build(output=ROOT / '_site'):
     stats = read_json(ROOT / 'data/stats.json')
     specialties = read_json(ROOT / 'data/specialties.json')
@@ -187,7 +196,9 @@ def build(output=ROOT / '_site'):
     assert len({item['id'] for item in all_records}) == len(all_records)
     assert all(item['body'] for item in questions)
     assets = {name: (ROOT / 'site' / name).read_bytes() for name in STATIC_FILES}
+    header_template = (ROOT / 'site/hub-header.html').read_text()
     digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology) + encoded(preparation) + encoded(career)).encode())
+    digest.update(header_template.encode())
     for name, content in sorted(assets.items()):
         digest.update(name.encode() + content)
     version = digest.hexdigest()[:12]
@@ -205,8 +216,10 @@ def build(output=ROOT / '_site'):
     output = Path(output)
     (output / 'data').mkdir(parents=True, exist_ok=True)
     for name, content in assets.items():
-        if name in {'index.html', 'app.js', 'technology.html', 'preparation.html', 'career.html'}:
+        if name in ('index.html', *HUB_PAGES, *VERSIONED_SCRIPTS):
             text = content.decode()
+            if name in HUB_PAGES:
+                text = text.replace('__HUB_HEADER__', hub_header(header_template, name))
             for key, value in replacements.items():
                 text = text.replace('__' + key + '__', value)
             assert not re.search(r'__[A-Z_]+__', text), 'Unresolved HTML placeholder'

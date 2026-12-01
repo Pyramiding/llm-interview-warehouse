@@ -698,3 +698,94 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.hub-header .header-inner {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  padding-block: .35rem;
+}
+
+.hub-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem;
+  min-inline-size: 0;
+}
+
+.hub-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  padding-inline: .75rem;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: .8125rem;
+  text-underline-offset: .25em;
+}
+
+.hub-nav a:hover,
+.hub-nav a[aria-current="page"] {
+  color: var(--accent);
+  background: var(--accent-dim);
+  text-decoration: underline;
+}
+
+.technology-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+}
+
+.technology-card h3 a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 46%, transparent);
+  text-underline-offset: .2em;
+}
+
+.technology-card h3 a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.prep-mock-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  margin-block-start: .7rem;
+}
+
+#technology-heading, #technology-result-meta, #technology-results, #preparation-content, #career-heading, #career-results {
+  scroll-margin-block-start: 5.5rem;
+}
+
+@media (max-width: 760px) {
+  .hub-header .header-inner {
+    padding-block: .55rem;
+  }
+
+  .hub-nav {
+    flex-basis: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hub-nav a {
+    min-inline-size: 0;
+    padding-inline: .25rem;
+    text-align: center;
+    font-size: .75rem;
+  }
+
+  #technology-heading, #technology-result-meta, #technology-results, #preparation-content, #career-heading, #career-results {
+    scroll-margin-block-start: 7.25rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .hub-nav a[aria-current="page"] { outline: 1px solid LinkText; }
+}

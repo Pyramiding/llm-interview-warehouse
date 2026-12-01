@@ -1,3 +1,5 @@
+import {applyStoredTheme, revealHubResult} from './hub.mjs?v=__SITE_VERSION__';
+
 const $ = selector => document.querySelector(selector);
 const data = JSON.parse($('#career-data').textContent);
 const params = new URLSearchParams(location.search);
@@ -400,10 +402,7 @@ document.title = title + ' · 大模型面经仓库';
 $('#career-heading').textContent = title;
 $('#career-description').textContent = description;
 $('#career-github').href = repo + '/blob/main/docs/career/' + filename + '.md';
-try {
-  if (localStorage.getItem('llm-interview-warehouse:theme') === 'light') {
-    document.documentElement.dataset.theme = 'light';
-    $('meta[name="theme-color"]').content = '#f2f5ff';
-  }
-} catch { /* The default theme also works without storage. */ }
+applyStoredTheme();
 render(Math.max(1, Number.parseInt(params.get('page'), 10) || 1));
+const detailRecords = module === 'benchmarks' ? data.benchmarks : module === 'portfolio' ? data.projects : [];
+if (detailRecords.some(row => row.id === params.get('record'))) revealHubResult(results);

@@ -223,10 +223,10 @@ test('layoffs share recruiting companies and preserve event links', async ({page
   await expect(page.getByRole('heading', {name: '该公司暂无收录'})).toBeVisible();
 });
 
-test('global search finds archived JDs and links to company interviews', async ({page}) => {
+test('catalog search finds archived JDs and links to company interviews', async ({page}) => {
   await ready(page);
   await page.keyboard.press('ControlOrMeta+k');
-  await page.getByRole('combobox', {name: '全站搜索'}).fill('JOB023');
+  await page.getByRole('combobox', {name: '资料搜索', exact: true}).fill('JOB023');
   await page.getByRole('option', {name: /JOB023/}).click();
   const jd = page.getByRole('dialog');
   await expect(page).toHaveURL(/view=jobs&record=JOB023/);
@@ -259,8 +259,8 @@ test('discussion board filters, bookmarks and restores a shared thread', async (
   await expect(page.getByLabel('话题分类')).toHaveValue('infra');
   await expect(page.getByLabel('平台', {exact: true})).toHaveValue('V2EX');
   await reader.getByRole('button', {name: '关闭详情'}).click();
-  await page.getByRole('button', {name: '打开全站搜索'}).click();
-  await page.getByRole('combobox', {name: '全站搜索'}).fill('DISC002');
+  await page.getByRole('button', {name: '打开资料搜索', exact: true}).click();
+  await page.getByRole('combobox', {name: '资料搜索', exact: true}).fill('DISC002');
   await page.getByRole('option', {name: /DISC002/}).click();
   await expect(reader.getByRole('heading', {name: /Gemini 4 Neon 写代码/})).toBeVisible();
 });
@@ -586,11 +586,13 @@ test('company shortcuts and direction cards lead to the correct collection', asy
   await expect(page.locator('.record-card').first()).toBeVisible();
 });
 
-test('global keyboard search crosses content types and opens a shareable answer', async ({page}) => {
+test('keyboard catalog search crosses content types and opens a shareable answer', async ({page}) => {
   await ready(page);
   await page.keyboard.press('ControlOrMeta+k');
-  await expect(page.locator('#command-dialog')).toBeVisible();
-  const search = page.getByRole('combobox', {name: '全站搜索', exact: true});
+  const command = page.getByRole('dialog', {name: '资料搜索', exact: true});
+  await expect(command).toBeVisible();
+  await expect(command.getByRole('button', {name: '关闭资料搜索', exact: true})).toBeVisible();
+  const search = page.getByRole('combobox', {name: '资料搜索', exact: true});
   await search.fill('R05');
   await expect(page.locator('.command-hit').first()).toHaveAttribute('data-command-record', 'R05');
   await search.press('Enter');
@@ -608,7 +610,7 @@ test('global keyboard search crosses content types and opens a shareable answer'
   await expect(page.locator('#detail-kicker')).toContainText('面经');
 });
 
-test('compact reading preferences persist and empty global search can be dismissed', async ({page}) => {
+test('compact reading preferences persist and empty catalog search can be dismissed', async ({page}) => {
   await ready(page);
   await page.locator('#layout-compact').click();
   await page.reload();
@@ -616,7 +618,7 @@ test('compact reading preferences persist and empty global search can be dismiss
   await expect(page.locator('#layout-compact')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('.record-card')).toHaveCount(12);
   await page.locator('#command-open').click();
-  const search = page.getByRole('combobox', {name: '全站搜索', exact: true});
+  const search = page.getByRole('combobox', {name: '资料搜索', exact: true});
   await search.fill('no-record-matches-this-123456');
   await expect(page.locator('.command-empty')).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);

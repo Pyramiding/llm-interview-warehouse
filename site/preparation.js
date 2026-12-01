@@ -1,3 +1,5 @@
+import {applyStoredTheme, revealHubResult} from './hub.mjs?v=__SITE_VERSION__';
+
 const data = JSON.parse(document.querySelector('#preparation-data').textContent);
 const form = document.querySelector('#preparation-filter');
 const content = document.querySelector('#preparation-content');
@@ -138,6 +140,10 @@ function render(matches) {
   const heading = node('div', undefined, 'technology-heading prep-heading');
   heading.append(node('h2', directionLabel + ' · ' + stageLabel), node('p', route.goal));
   if (job) heading.append(node('p', '所选 JD · ' + data.companies[job.company] + ' · ' + job.title, 'prep-job-caption'));
+  const mock = link('按方向练模拟面试',
+    href('./career.html', {module: 'mock', direction: selected.direction, mode: selected.stage}, '#career-heading'));
+  mock.className = 'topic-link prep-mock-link';
+  heading.append(mock);
   const grid = node('div', undefined, 'prep-grid');
   grid.append(
     card('准备清单', list(route[selected.stage], 'ol')),
@@ -176,11 +182,7 @@ form.addEventListener('change', () => {
   history.replaceState(null, '', '?' + new URLSearchParams(selected) + location.hash);
   render(matches);
 });
-try {
-  if (localStorage.getItem('llm-interview-warehouse:theme') === 'light') {
-    document.documentElement.dataset.theme = 'light';
-    document.querySelector('meta[name="theme-color"]').content = '#f2f5ff';
-  }
-} catch { /* The default theme works without local storage. */ }
+applyStoredTheme();
 form.closest('search').hidden = false;
 render(updateSelections(requestedJob?.company || query.get('company'), requestedJob?.id));
+if (requestedJob && controls.job.value === requestedJob.id) revealHubResult(content);

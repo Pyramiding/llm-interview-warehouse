@@ -1,3 +1,5 @@
+import {applyStoredTheme, revealHubResult} from './hub.mjs?v=__SITE_VERSION__';
+
 const $ = selector => document.querySelector(selector);
 const data = JSON.parse($('#technology-data').textContent);
 const params = new URLSearchParams(location.search);
@@ -143,7 +145,11 @@ function card(row) {
     badge.dataset.state = state;
     meta.append(badge);
   }
-  article.append(meta, element('h3', row.name || row.title), element('p', row.summary));
+  const title = row.name || row.title;
+  const heading = element('h3');
+  if (recordId === row.id) heading.textContent = title;
+  else heading.append(anchor(title, moduleLink(module, row.id) + '#technology-result-meta'));
+  article.append(meta, heading, element('p', row.summary));
   if (module === 'cases') {
     article.append(detailList([['方案', row.design], ['评价', row.measurement], ['落地约束', row.constraint]]));
   }
@@ -287,6 +293,9 @@ function showSkills(selected, tokens) {
 
 function render(currentPage = 1) {
   const selected = filters();
+  const showList = $('#technology-show-list');
+  showList.hidden = !recordId || module === 'skills';
+  showList.href = '?' + new URLSearchParams({module}) + '#technology-heading';
   const tokens = normalize(selected.get('q') || '').split(/\s+/).filter(Boolean);
   if (module === 'skills') showSkills(selected, tokens);
   else showRecords(selected, tokens, currentPage);
@@ -360,10 +369,7 @@ function initialize() {
   render(page);
 }
 
-try {
-  if (localStorage.getItem('llm-interview-warehouse:theme') === 'light') {
-    document.documentElement.dataset.theme = 'light';
-    $('meta[name="theme-color"]').content = '#f2f5ff';
-  }
-} catch { /* The default theme also works without local storage. */ }
+applyStoredTheme();
 initialize();
+const firstCard = results.querySelector('[data-record]');
+if (recordId && firstCard?.dataset.record === recordId) revealHubResult($('#technology-result-meta'));

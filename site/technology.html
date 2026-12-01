@@ -15,22 +15,12 @@
 </head>
 <body class="technology-page" data-repo="__REPO_URL__">
   <a class="skip-link" href="#technology-heading">跳到资料列表</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="./" aria-label="大模型面经仓库首页">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-frame" d="M20 2 36 11v18L20 38 4 29V11Z"/><path d="m12 14 8-5 8 5-8 5Zm0 7 8 5 8-5m-16 7 8 5 8-5"/><path class="mark-accent" d="M20 19v14"/></svg>
-        <span class="brand-name">LLM<span class="brand-divider">/</span>INTERVIEW<span class="brand-sub">面经仓库</span></span>
-      </a>
-      <div class="header-actions">
-        <a class="github-link" href="./#library">返回资料库</a>
-      </div>
-    </div>
-  </header>
+  __HUB_HEADER__
   <main class="page-shell technology-shell">
     <section class="technology-hero" aria-labelledby="technology-title">
       <div class="technology-intro">
         <h1 id="technology-title">团队<span class="title-accent">与技术</span></h1>
-        <p>查公司项目和公开技术方案，看看岗位里提到哪些技能，再挑个开源项目动手做一遍。</p>
+        <p>查团队、论文和技术案例。做实验前，可以先看看别人的实跑结果。</p>
       </div>
       <nav class="technology-modules" aria-label="团队与技术模块">
         <a data-module="teams" href="?module=teams"><strong>公司与团队技术地图</strong><span class="technology-count"></span></a>
@@ -80,7 +70,10 @@
           <button type="button" class="secondary-button" id="technology-reset">清除筛选</button>
         </form>
       </search>
-      <p id="technology-status" role="status"></p>
+      <div class="technology-result-meta" id="technology-result-meta">
+        <p id="technology-status" role="status"></p>
+        <a id="technology-show-list" class="topic-link" href="?" hidden>返回列表</a>
+      </div>
       <div id="technology-results" class="technology-results"></div>
       <nav class="technology-pagination" id="technology-pagination" aria-label="结果分页" hidden></nav>
       <noscript><p>可以在 GitHub 阅读完整索引。<a href="__REPO_URL__/tree/main/docs/technology">打开技术资料目录</a></p></noscript>

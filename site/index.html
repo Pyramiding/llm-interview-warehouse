@@ -56,13 +56,9 @@
         <a href="#explore">按方向</a>
         <button type="button" id="nav-companies">按公司</button>
         <a class="jobs-entry" href="?view=jobs#library">找岗位</a>
-        <a class="layoffs-entry" data-library-view="layoffs" href="?view=layoffs#library">裁员动态</a>
-        <a class="discussions-entry" data-library-view="discussions" href="?view=discussions#library">话题区</a>
-        <a data-library-view="people" href="?view=people#library">人物目录</a>
-        <a class="technology-entry" href="./technology.html">团队与技术</a>
       </nav>
       <div class="header-actions">
-        <button class="command-trigger" id="command-open" aria-label="打开全站搜索" aria-haspopup="dialog" disabled><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜索全部资料</span><kbd id="command-shortcut">⌘ K</kbd></button>
+        <button class="command-trigger" id="command-open" aria-label="打开资料搜索" aria-haspopup="dialog" disabled><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜索资料</span><kbd id="command-shortcut">⌘ K</kbd></button>
         <button class="icon-button" id="motion-toggle" aria-label="开启动效" title="开启动效" hidden><svg class="icon motion-on" aria-hidden="true"><use href="#i-motion"/></svg><svg class="icon motion-off" aria-hidden="true"><use href="#i-motion-paused"/></svg></button>
         <button class="icon-button" id="theme-toggle" aria-label="切换浅色模式" title="切换明暗模式"><svg class="icon"><use href="#i-sun"/></svg></button>
         <a class="github-link" href="__REPO_URL__" aria-label="在GitHub查看仓库" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg><span>GitHub</span><svg class="icon icon-small" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -74,13 +70,21 @@
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
         <h1 id="page-title">大模型<span class="title-accent">面试资料库</span></h1>
-        <p class="hero-description">按公司和方向找面经、练面试题，查校招与社招岗位。</p>
+        <p class="hero-description">按公司和方向查面经、练题、找岗位。看中一条 JD，可以直接打开对应的备战路线。</p>
         <div class="hero-actions">
           <a class="primary-button" href="./#library" id="start-browsing"><svg class="icon icon-small" aria-hidden="true"><use href="#i-search"/></svg>查面经</a>
           <a class="secondary-button jobs-entry" href="?view=jobs#library"><svg class="icon icon-small" aria-hidden="true"><use href="#i-briefcase"/></svg>找岗位</a>
-          <a class="secondary-button discussions-entry" data-library-view="discussions" href="?view=discussions#library"><svg class="icon icon-small" aria-hidden="true"><use href="#i-chat"/></svg>逛话题</a>
+          <a class="secondary-button preparation-entry" href="./preparation.html"><svg class="icon icon-small" aria-hidden="true"><use href="#i-code"/></svg>岗位备战</a>
         </div>
-        <p class="update-note"><a class="technology-entry" href="./technology.html">团队与技术 ↗</a> <span aria-hidden="true">·</span> <a href="./career.html">面试实战与选型</a> <span aria-hidden="true">·</span> <a href="./career.html?module=competitions">算法竞赛</a> <span aria-hidden="true">·</span> 面经更新于 <time datetime="__AS_OF__">__AS_OF__</time></p>
+        <nav class="home-shortcuts" aria-label="专题入口">
+          <a class="technology-entry" href="./technology.html">团队与技术 ↗</a>
+          <a href="./career.html">面试实战与选型</a>
+          <a href="./career.html?module=competitions">算法竞赛</a>
+          <a data-library-view="people" href="?view=people#library">人物目录</a>
+          <a class="discussions-entry" data-library-view="discussions" href="?view=discussions#library">逛话题</a>
+          <a class="layoffs-entry" data-library-view="layoffs" href="?view=layoffs#library">裁员动态</a>
+        </nav>
+        <p class="update-note">面经更新于 <time datetime="__AS_OF__">__AS_OF__</time></p>
       </div>
       <div class="hero-visual">
         <svg class="hero-network" viewBox="0 0 460 176" fill="none" aria-hidden="true">
@@ -144,7 +148,7 @@
       <button class="library-tab" id="tab-discussions" role="tab" aria-selected="false" aria-controls="results" tabindex="-1" data-view="discussions"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>话题区<span>__DISCUSSION_COUNT__</span></button>
       <button class="library-tab" id="tab-people" role="tab" aria-selected="false" aria-controls="results" tabindex="-1" data-view="people"><svg class="icon" aria-hidden="true"><use href="#i-nodes"/></svg>人物目录<span>__PEOPLE_COUNT__</span></button>
       </div>
-      <button class="saved-toggle" id="saved-toggle" aria-pressed="false" title="收藏保存在当前浏览器"><svg class="icon"><use href="#i-bookmark"/></svg><span>我的收藏</span><span class="saved-count" id="saved-count">0</span></button>
+      <button class="saved-toggle" id="saved-toggle" aria-pressed="false" aria-label="我的收藏" title="收藏保存在当前浏览器"><svg class="icon"><use href="#i-bookmark"/></svg><span>我的收藏</span><span class="saved-count" id="saved-count">0</span></button>
     </div>
 
     <div class="workspace">
@@ -267,11 +271,16 @@
     </div>
   </dialog>
   <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title">
-    <h2 id="command-title" class="sr-only">全站搜索</h2>
-    <div class="command-input-row"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="command-input" type="search" role="combobox" aria-label="全站搜索" aria-controls="command-results" aria-expanded="true" aria-autocomplete="list" placeholder="搜姓名、面经、题解或岗位…" maxlength="200" autocomplete="off"><button class="icon-button" id="command-close" aria-label="关闭全站搜索"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <h2 id="command-title" class="sr-only">资料搜索</h2>
+    <div class="command-input-row"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="command-input" type="search" role="combobox" aria-label="资料搜索" aria-controls="command-results" aria-expanded="true" aria-autocomplete="list" placeholder="搜姓名、面经、题解或岗位…" maxlength="200" autocomplete="off"><button class="icon-button" id="command-close" aria-label="关闭资料搜索"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
     <div class="command-suggestions" aria-label="常用搜索"><span>试试</span><button data-command-query="CUDA">CUDA</button><button data-command-query="RAG">RAG</button><button data-command-query="DPO">DPO</button><button data-command-query="Agent">Agent</button></div>
+    <nav class="command-shortcuts" aria-label="其他栏目">
+      <a href="./technology.html">查团队、案例与实验</a>
+      <a href="./preparation.html">岗位备战</a>
+      <a href="./career.html?module=competitions">查竞赛</a>
+    </nav>
     <p id="command-status" class="command-status" role="status" aria-live="polite"></p>
-    <div id="command-results" class="command-results" role="listbox" aria-label="全站搜索结果"></div>
+    <div id="command-results" class="command-results" role="listbox" aria-label="资料搜索结果"></div>
     <footer class="command-footer"><span><kbd>↑</kbd><kbd>↓</kbd>选择 <kbd>Enter</kbd>阅读</span><span><kbd>Esc</kbd>关闭</span></footer>
   </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
