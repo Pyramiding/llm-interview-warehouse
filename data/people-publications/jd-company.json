@@ -531,10 +531,43 @@
       "id": "PPL1233"
     },
     {
-      "name": "Junbo Zhang",
+      "name": "张钧波 Junbo Zhang",
       "author": "A5100778479",
       "work": "W2910892140",
-      "id": "PPL1234"
+      "id": "PPL1234",
+      "aliases": [
+        "Junbo Zhang"
+      ],
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "homepage": "https://zhangjunbo.org/",
+      "homepage_kind": "professional",
+      "scholar": "sQpMBqsAAAAJ",
+      "internet_profile": {
+        "team": "jd-company",
+        "summary": "研究时空数据挖掘与城市预测。该论文分别建模短期变化、周期性和长期趋势，用于预测不同城市区域的人群流动。研究在加入京东前开展。",
+        "credit": "本人中文页列为京东智能城市研究院人工智能实验室主任。西南交通大学报道独立记录其京东时空智能技术报告。",
+        "url": "https://zhangjunbo.org/chinese_bio/",
+        "sources": [
+          {
+            "title": "Deep Spatio-Temporal Residual Networks for Citywide Crowd Flows Prediction",
+            "url": "https://arxiv.org/abs/1610.00081"
+          },
+          {
+            "title": "西南交通大学：释放城市数据要素价值、驱动时空智能",
+            "url": "https://news.swjtu.edu.cn/info/1019/103815.htm"
+          },
+          {
+            "title": "微软研究院的 AAAI 论文版本",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/ST-ResNet-AAAI17-Zhang.pdf"
+          },
+          {
+            "title": "Junbo Zhang 学术档案核对",
+            "url": "https://www.newx.sg/scholar/sQpMBqsAAAAJ"
+          }
+        ]
+      }
     },
     {
       "name": "Li Shen",
@@ -675,10 +708,39 @@
       "id": "PPL1257"
     },
     {
-      "name": "Yu Zheng",
+      "name": "郑宇 Yu Zheng",
       "author": "A5100681023",
       "work": "W2910892140",
-      "id": "PPL1258"
+      "id": "PPL1258",
+      "aliases": [
+        "Yu Zheng"
+      ],
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "homepage": "https://urban-computing.com/yuzheng",
+      "homepage_kind": "professional",
+      "scholar": "juUcdgYAAAAJ",
+      "internet_profile": {
+        "team": "jd-company",
+        "summary": "研究城市计算与时空数据挖掘。这篇综述梳理了城市数据采集、跨源融合和时空建模，与他加入京东后开展的城市 AI 应用有延续关系。",
+        "credit": "南京大学讲座公告列其为京东集团副总裁和京东智能城市研究院院长。个人主页列出京东集团与京东科技的相关角色。",
+        "url": "https://ai.nju.edu.cn/97/c1/c17811a300993/page.htm",
+        "sources": [
+          {
+            "title": "Urban Computing: Concepts, Methodologies, and Applications",
+            "url": "https://doi.org/10.1145/2629592"
+          },
+          {
+            "title": "京东科技城市计算团队及 Google Scholar 链接",
+            "url": "https://urban-computing.com/yuzheng"
+          },
+          {
+            "title": "时空残差网络预测城市人群流动论文",
+            "url": "https://arxiv.org/abs/1610.00081"
+          }
+        ]
+      }
     },
     {
       "name": "Yuhao Cheng",

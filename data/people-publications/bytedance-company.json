@@ -246,12 +246,6 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tsc.2023.3280447"
     },
-    "W4384111857": {
-      "title": "Secrets of RLHF in Large Language Models Part I: PPO",
-      "year": 2023,
-      "area": "training-alignment",
-      "url": "https://arxiv.org/abs/2307.04964"
-    },
     "W4385473851": {
       "title": "Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models",
       "year": 2023,
@@ -705,12 +699,6 @@
       "id": "PPL1001"
     },
     {
-      "name": "Wensen Cheng",
-      "author": "A5083217607",
-      "work": "W4384111857",
-      "id": "PPL1002"
-    },
-    {
       "name": "Wentao Chen",
       "author": "A5100686410",
       "work": "W4390961147",
@@ -811,12 +799,6 @@
       "author": "A5101051966",
       "work": "W4406457474",
       "id": "PPL1019"
-    },
-    {
-      "name": "Yan Liu",
-      "author": "A5100642945",
-      "work": "W4384111857",
-      "id": "PPL1020"
     },
     {
       "name": "Yang Xiao",
@@ -975,12 +957,6 @@
       "id": "PPL1046"
     },
     {
-      "name": "Zhangyue Yin",
-      "author": "A5083955516",
-      "work": "W4384111857",
-      "id": "PPL1047"
-    },
-    {
       "name": "Zhe Li",
       "author": "A5066555330",
       "work": "W4312141192",
@@ -1071,12 +1047,6 @@
       "id": "PPL912"
     },
     {
-      "name": "Binghai Wang",
-      "author": "A5112223450",
-      "work": "W4384111857",
-      "id": "PPL913"
-    },
-    {
       "name": "Binghong Wu",
       "author": "A5036758849",
       "work": "W4395022471",
@@ -1113,10 +1083,35 @@
       "id": "PPL919"
     },
     {
-      "name": "Changhu Wang",
+      "name": "王长虎 Changhu Wang",
       "author": "A5055085354",
       "work": "W3115390238",
-      "id": "PPL920"
+      "id": "PPL920",
+      "aliases": [
+        "Changhu Wang"
+      ],
+      "homepage": "https://changhu.wang/",
+      "homepage_kind": "professional",
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "曾负责字节跳动视觉技术，研究视频理解和视觉识别。参与 TransTrack，用 Transformer 融合当前帧的检测结果与先前帧的目标信息，实现多目标跟踪。",
+        "credit": "复旦大学 2018 年讲座资料列为字节跳动人工智能实验室总监。本人主页记载担任该职时间为 2017 年 3 月至 2021 年 1 月。",
+        "url": "https://cs.fudan.edu.cn/1b/94/c24259a269204/page.htm",
+        "sources": [
+          {
+            "title": "TransTrack: Multiple Object Tracking with Transformer",
+            "url": "https://arxiv.org/abs/2012.15460"
+          },
+          {
+            "title": "本人学术主页与字节跳动任职履历",
+            "url": "https://changhu.wang/"
+          },
+          {
+            "title": "TransTrack 作者与跟踪方法原文",
+            "url": "https://arxiv.org/html/2012.15460"
+          }
+        ]
+      }
     },
     {
       "name": "Chen Fang",
@@ -1365,12 +1360,6 @@
       "id": "PPL961"
     },
     {
-      "name": "Lu Chen",
-      "author": "A5101046520",
-      "work": "W4384111857",
-      "id": "PPL962"
-    },
-    {
       "name": "Mengyi Zhao",
       "author": "A5076389894",
       "work": "W4386721467",
@@ -1425,12 +1414,6 @@
       "id": "PPL971"
     },
     {
-      "name": "Qi Zhang",
-      "author": "A5100360194",
-      "work": "W4384111857",
-      "id": "PPL972"
-    },
-    {
       "name": "Qian He",
       "author": "A5100746961",
       "work": "W4221143397",
@@ -1441,12 +1424,6 @@
       "author": "A5101625225",
       "work": "W2946233956",
       "id": "PPL974"
-    },
-    {
-      "name": "Qin Liu",
-      "author": "A5100611326",
-      "work": "W4384111857",
-      "id": "PPL975"
     },
     {
       "name": "Qinglei Wang",
@@ -1461,18 +1438,6 @@
       "id": "PPL977"
     },
     {
-      "name": "Rongxiang Weng",
-      "author": "A5081667345",
-      "work": "W4384111857",
-      "id": "PPL978"
-    },
-    {
-      "name": "Rui Zheng",
-      "author": "A5103144065",
-      "work": "W4384111857",
-      "id": "PPL979"
-    },
-    {
       "name": "Ruipu Luo",
       "author": "A5101328302",
       "work": "W7128773051",
@@ -1485,22 +1450,10 @@
       "id": "PPL981"
     },
     {
-      "name": "Senjie Jin",
-      "author": "A5108893565",
-      "work": "W4384111857",
-      "id": "PPL982"
-    },
-    {
       "name": "Shanchuan Lin",
       "author": "A5048135392",
       "work": "W4392090197",
       "id": "PPL983"
-    },
-    {
-      "name": "Shihan Dou",
-      "author": "A5083173421",
-      "work": "W4384111857",
-      "id": "PPL984"
     },
     {
       "name": "Shizun Wang",
@@ -1579,12 +1532,6 @@
       "author": "A5100317994",
       "work": "W4226345037",
       "id": "PPL997"
-    },
-    {
-      "name": "Wei Shen",
-      "author": "A5101436769",
-      "work": "W4384111857",
-      "id": "PPL998"
     },
     {
       "name": "Weimin Wang",
@@ -1767,12 +1714,6 @@
       "id": "PPL4282"
     },
     {
-      "name": "Limao Xiong",
-      "author": "A5060618975",
-      "work": "W4384111857",
-      "id": "PPL4283"
-    },
-    {
       "name": "Liming Jiang",
       "author": "https://dblp.org/pid/67/8628-1",
       "work": "https://dblp.org/rec/journals/corr/abs-2503-08664",
@@ -1802,12 +1743,6 @@
       "author": "A5108889598",
       "work": "W4415135960",
       "id": "PPL4288"
-    },
-    {
-      "name": "Nuo Xu",
-      "author": "A5002213285",
-      "work": "W4384111857",
-      "id": "PPL4289"
     },
     {
       "name": "Pan Xie",
@@ -1895,22 +1830,10 @@
       "id": "PPL4303"
     },
     {
-      "name": "Songyang Gao",
-      "author": "A5050969774",
-      "work": "W4384111857",
-      "id": "PPL4304"
-    },
-    {
       "name": "Tianfeng Liu",
       "author": "A5007433652",
       "work": "W4226353404",
       "id": "PPL4305"
-    },
-    {
-      "name": "Tianxiang Sun",
-      "author": "A5058308999",
-      "work": "W4384111857",
-      "id": "PPL4306"
     },
     {
       "name": "Wanqing Li",
@@ -2061,12 +1984,6 @@
       "author": "https://dblp.org/pid/279/5881-2",
       "work": "https://dblp.org/rec/journals/corr/abs-2608-07055",
       "id": "PPL4331"
-    },
-    {
-      "name": "Yuhao Zhou",
-      "author": "A5053105889",
-      "work": "W4384111857",
-      "id": "PPL4332"
     },
     {
       "name": "Zejun Ma",

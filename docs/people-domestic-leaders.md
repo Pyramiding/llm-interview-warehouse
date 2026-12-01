@@ -2,9 +2,9 @@
 
 [网页版查人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders#library) · [人物总目录](people.md) · [领军人物与新一代](people-highlights.md)
 
-收录 34 位，附研究方向、代表作和有公开出处的履历。
+收录 35 位，附研究方向、代表作和有公开出处的履历。
 
-[姚顺雨 Shunyu Yao](#ppl032) · [唐杰 Jie Tang](#ppl050) · [杨植麟 Zhilin Yang](#ppl053) · [林俊旸 Junyang Lin](#ppl054) · [周靖人 Jingren Zhou](#ppl055) · [郭达雅 Daya Guo](#ppl056) · [梁文锋 Liang Wenfeng](#ppl057) · [周志华 Zhi-Hua Zhou](#ppl094) · [白帅 Shuai Bai](#ppl117) · [吴永辉 Yonghui Wu](#ppl124) · [冯佳时 Jiashi Feng](#ppl125) · [闫俊杰 Junjie Yan](#ppl148) · [徐灿 Can Xu](#ppl155) · [吴华 Hua Wu](#ppl160) · [王海峰 Haifeng Wang](#ppl161) · [罗福莉 Fuli Luo](#ppl191) · [叶杰平 Jieping Ye](#ppl207) · [孙剑 Jian Sun](#ppl208) · [李航 Hang Li](#ppl258) · [朱杰明 Jieming Zhu](#ppl269) · [郭嘉丰 Jiafeng Guo](#ppl316) · [Guorui Zhou](#ppl320) · [田奇 Qi Tian](#ppl374) · [王井东 Jingdong Wang](#ppl375) · [王晓刚 Xiaogang Wang](#ppl387) · [代季峰 Jifeng Dai](#ppl388) · [林达华 Dahua Lin](#ppl392) · [杨强 Qiang Yang](#ppl407) · [刘挺 Ting Liu](#ppl422) · [程明明 Ming-Ming Cheng](#ppl424) · [钱彦旻 Yanmin Qian](#ppl426) · [谢磊 Lei Xie](#ppl427) · [黄萱菁 Xuanjing Huang](#ppl428) · [汤晓鸥 Xiaoou Tang](#ppl6143)
+[姚顺雨 Shunyu Yao](#ppl032) · [唐杰 Jie Tang](#ppl050) · [杨植麟 Zhilin Yang](#ppl053) · [林俊旸 Junyang Lin](#ppl054) · [周靖人 Jingren Zhou](#ppl055) · [郭达雅 Daya Guo](#ppl056) · [梁文锋 Liang Wenfeng](#ppl057) · [周志华 Zhi-Hua Zhou](#ppl094) · [白帅 Shuai Bai](#ppl117) · [吴永辉 Yonghui Wu](#ppl124) · [冯佳时 Jiashi Feng](#ppl125) · [闫俊杰 Junjie Yan](#ppl148) · [徐灿 Can Xu](#ppl155) · [吴华 Hua Wu](#ppl160) · [王海峰 Haifeng Wang](#ppl161) · [罗福莉 Fuli Luo](#ppl191) · [叶杰平 Jieping Ye](#ppl207) · [孙剑 Jian Sun](#ppl208) · [李航 Hang Li](#ppl258) · [朱杰明 Jieming Zhu](#ppl269) · [郭嘉丰 Jiafeng Guo](#ppl316) · [Guorui Zhou](#ppl320) · [田奇 Qi Tian](#ppl374) · [王井东 Jingdong Wang](#ppl375) · [王晓刚 Xiaogang Wang](#ppl387) · [代季峰 Jifeng Dai](#ppl388) · [林达华 Dahua Lin](#ppl392) · [杨强 Qiang Yang](#ppl407) · [刘挺 Ting Liu](#ppl422) · [程明明 Ming-Ming Cheng](#ppl424) · [钱彦旻 Yanmin Qian](#ppl426) · [谢磊 Lei Xie](#ppl427) · [黄萱菁 Xuanjing Huang](#ppl428) · [汤晓鸥 Xiaoou Tang](#ppl6143) · [孙天祥 Tianxiang Sun](#ppl4306)
 
 <a id="ppl032"></a>
 
@@ -751,3 +751,26 @@ RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io
 - **2001 年** · 创建香港中文大学多媒体实验室 MMLab。 [出处](https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/)
 - **2014 年** · 与合作者在 CVPR 发表 DeepID 人脸表示论文。 [出处](https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html)
 - **2023 年** · 香港中文大学发布纪念资料，回顾其在计算机视觉研究和人才培养方面的工作。 [出处](https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/)
+
+<a id="ppl4306"></a>
+
+## 孙天祥 Tianxiang Sun
+
+指令微调、对齐与推理 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL4306#library) · [个人主页](https://txsun1997.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=puHFkM0AAAAJ) · [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html)
+
+### 研究方向
+
+研究语言模型后训练与强化学习，也探索模型即服务场景中的无梯度调优，以及将语言与知识图谱联合编码的预训练方法。
+
+### 主要代表作
+
+- 联合编码词语和知识图谱上下文，在同一表示中融入语言和结构知识。 [CoLAKE · Contextualized Language and Knowledge Embedding](https://aclanthology.org/2020.coling-main.327/)
+- 在只可访问模型 API 的条件下，使用无梯度优化调节连续提示词。 [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html)
+- 复旦团队的中英双语对话模型，公开模型研发路线与工具增强实践。 [MOSS · An Open Conversational Large Language Model](https://link.springer.com/article/10.1007/s11633-024-1502-8)
+
+### 履历亮点
+
+- **2019—2024 年** · 在复旦大学自然语言处理实验室读博，个人主页记录 2024 年取得博士学位。 [出处](https://txsun1997.github.io/)
+- **2022 年** · 以第一作者在 ICML 发表面向语言模型即服务的 Black-Box Tuning。 [出处](https://proceedings.mlr.press/v162/sun22e.html)
+- **2023 年** · 复旦大学的公开采访回顾其主导研发 MOSS，并记录 2 月开放测试。 [出处](https://news.fudan.edu.cn/2024/0221/c2860a139278/page.htm)
+- **2026 年 7 月** · 据《每日经济新闻》报道，加入百度并出任基础模型研发部负责人。 [出处](https://www.nbd.com.cn/articles/2026-07-01/4444314.html)

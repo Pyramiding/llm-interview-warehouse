@@ -2,13 +2,21 @@
 
 [网页版按机构和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library) · [人物总目录](people.md) · [机构索引](people-by-team.md)
 
-收录 2382 位公开论文作者，覆盖 50 所国内高校和科研院所。
+收录 2398 位公开论文作者，覆盖 50 所国内高校和科研院所。
 
 依据 [OpenAlex](https://openalex.org/) 的逐作者机构记录和论文来源整理。每条保留一篇代表作及其出版年份，机构对应论文发表时的署名。同名、单位拼接和联合机构的可疑匹配经筛除。方向依据所附论文归类，可能只覆盖个人研究的一部分。
 
 每位均有学术作者页和论文原文入口。个人主页和 Google Scholar 按已核对的链接收录。
 
-[清华大学（141）](#publications-tsinghua-university) · [北京大学（134）](#publications-peking-university) · [浙江大学（132）](#publications-zhejiang-university) · [上海交通大学（122）](#publications-sjtu-university) · [复旦大学（103）](#publications-fudan-university) · [中国科学技术大学（110）](#publications-ustc-university) · [南京大学（98）](#publications-nju-university) · [中国人民大学（88）](#publications-ruc-university) · [哈尔滨工业大学（85）](#publications-hit-university) · [中国科学院大学（82）](#publications-ucas) · [中国科学院自动化研究所（73）](#publications-casia) · [中国科学院计算技术研究所（52）](#publications-ict-cas) · [上海人工智能实验室（71）](#publications-shanghai-ai) · [北京航空航天大学（68）](#publications-buaa-university) · [北京邮电大学（62）](#publications-bupt-university) · [华中科技大学（63）](#publications-hust-university) · [武汉大学（61）](#publications-wuhan-university) · [中山大学（50）](#publications-sysu-university) · [电子科技大学（45）](#publications-uestc-university) · [香港中文大学（53）](#publications-cuhk-university) · [香港科技大学（42）](#publications-hkust-university) · [香港大学（40）](#publications-hku-university) · [香港城市大学（33）](#publications-cityu-university) · [香港理工大学（33）](#publications-polyu-university) · [华东师范大学（28）](#publications-ecnu-university) · [北京理工大学（26）](#publications-bit-university) · [西安电子科技大学（26）](#publications-xidian-university) · [厦门大学（25）](#publications-xmu-university) · [华南理工大学（26）](#publications-scut-university) · [西安交通大学（24）](#publications-xjtu-university) · [大连理工大学（23）](#publications-dalian-university) · [同济大学（23）](#publications-tongji-university) · [南方科技大学（21）](#publications-sustech-university) · [鹏城实验室（22）](#publications-pcl) · [山东大学（21）](#publications-sdu-university) · [南开大学（23）](#publications-nankai-university) · [西北工业大学（23）](#publications-nwpu-university) · [东南大学（21）](#publications-seu-university) · [上海科技大学（20）](#publications-shanghaitech-university) · [西湖大学（18）](#publications-westlake-university) · [香港科技大学（广州）（20）](#publications-hkust-guangzhou) · [香港中文大学（深圳）（20）](#publications-cuhk-shenzhen) · [澳门大学（16）](#publications-macau-university) · [深圳大学（20）](#publications-szu-university) · [天津大学（20）](#publications-tianjin-university) · [四川大学（16）](#publications-scu-university) · [中南大学（16）](#publications-csu-university) · [杭州电子科技大学（17）](#publications-hdu-university) · [南京理工大学（18）](#publications-njust-university) · [澳门科技大学（8）](#publications-must-university)
+[复旦大学（119）](#publications-fudan-university) · [清华大学（141）](#publications-tsinghua-university) · [北京大学（134）](#publications-peking-university) · [浙江大学（132）](#publications-zhejiang-university) · [上海交通大学（122）](#publications-sjtu-university) · [中国科学技术大学（110）](#publications-ustc-university) · [南京大学（98）](#publications-nju-university) · [中国人民大学（88）](#publications-ruc-university) · [哈尔滨工业大学（85）](#publications-hit-university) · [中国科学院大学（82）](#publications-ucas) · [中国科学院自动化研究所（73）](#publications-casia) · [中国科学院计算技术研究所（52）](#publications-ict-cas) · [上海人工智能实验室（71）](#publications-shanghai-ai) · [北京航空航天大学（68）](#publications-buaa-university) · [北京邮电大学（62）](#publications-bupt-university) · [华中科技大学（63）](#publications-hust-university) · [武汉大学（61）](#publications-wuhan-university) · [中山大学（50）](#publications-sysu-university) · [电子科技大学（45）](#publications-uestc-university) · [香港中文大学（53）](#publications-cuhk-university) · [香港科技大学（42）](#publications-hkust-university) · [香港大学（40）](#publications-hku-university) · [香港城市大学（33）](#publications-cityu-university) · [香港理工大学（33）](#publications-polyu-university) · [华东师范大学（28）](#publications-ecnu-university) · [北京理工大学（26）](#publications-bit-university) · [西安电子科技大学（26）](#publications-xidian-university) · [厦门大学（25）](#publications-xmu-university) · [华南理工大学（26）](#publications-scut-university) · [西安交通大学（24）](#publications-xjtu-university) · [大连理工大学（23）](#publications-dalian-university) · [同济大学（23）](#publications-tongji-university) · [南方科技大学（21）](#publications-sustech-university) · [鹏城实验室（22）](#publications-pcl) · [山东大学（21）](#publications-sdu-university) · [南开大学（23）](#publications-nankai-university) · [西北工业大学（23）](#publications-nwpu-university) · [东南大学（21）](#publications-seu-university) · [上海科技大学（20）](#publications-shanghaitech-university) · [西湖大学（18）](#publications-westlake-university) · [香港科技大学（广州）（20）](#publications-hkust-guangzhou) · [香港中文大学（深圳）（20）](#publications-cuhk-shenzhen) · [澳门大学（16）](#publications-macau-university) · [深圳大学（20）](#publications-szu-university) · [天津大学（20）](#publications-tianjin-university) · [四川大学（16）](#publications-scu-university) · [中南大学（16）](#publications-csu-university) · [杭州电子科技大学（17）](#publications-hdu-university) · [南京理工大学（18）](#publications-njust-university) · [澳门科技大学（8）](#publications-must-university)
+
+<a id="publications-fudan-university"></a>
+
+## 复旦大学（119 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-university&people_focus=domestic-academia#library)
+
+[在 GitHub 查看作者名单](people-academia-part-1.md#publications-fudan-university)
 
 <a id="publications-tsinghua-university"></a>
 
@@ -32,7 +40,7 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zhejiang-university&people_focus=domestic-academia#library)
 
-[在 GitHub 查看作者名单](people-academia-part-1.md#publications-zhejiang-university)
+[在 GitHub 查看作者名单](people-academia-part-2.md#publications-zhejiang-university)
 
 <a id="publications-sjtu-university"></a>
 
@@ -41,14 +49,6 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sjtu-university&people_focus=domestic-academia#library)
 
 [在 GitHub 查看作者名单](people-academia-part-2.md#publications-sjtu-university)
-
-<a id="publications-fudan-university"></a>
-
-## 复旦大学（103 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-university&people_focus=domestic-academia#library)
-
-[在 GitHub 查看作者名单](people-academia-part-2.md#publications-fudan-university)
 
 <a id="publications-ustc-university"></a>
 

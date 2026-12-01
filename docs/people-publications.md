@@ -2,13 +2,13 @@
 
 [网页版按公司和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-publications#library) · [人物总目录](people.md) · [公司和实验室索引](people-by-team.md)
 
-收录 2317 位公开论文作者，覆盖 36 家国内企业。
+收录 2300 位公开论文作者，覆盖 36 家国内企业。
 
 机构出处采用 [OpenAlex](https://openalex.org/) 的逐人论文署名，或 [DBLP](https://dblp.org/) 人物档案记载的主要机构。DBLP 条目的机构和代表作各有独立出处，论文方向按所附作品归类。
 
 每位均有学术作者页和论文原文入口。个人站及已核对的 Google Scholar 链接见总目录中的人物条目。
 
-[阿里巴巴 / Alibaba（273）](#publications-alibaba-company) · [百度 / Baidu（226）](#publications-baidu-company) · [腾讯 / Tencent（254）](#publications-tencent-company) · [字节跳动 / ByteDance（234）](#publications-bytedance-company) · [华为 / Huawei（167）](#publications-huawei-company) · [蚂蚁集团 / Ant Group（127）](#publications-ant-company) · [京东 / JD.com（83）](#publications-jd-company) · [美团 / Meituan（104）](#publications-meituan-company) · [快手 / Kuaishou（98）](#publications-kuaishou-company) · [小红书 / RedNote（64）](#publications-rednote) · [网易 / NetEase（61）](#publications-netease-company) · [商汤科技（65）](#publications-sensetime) · [旷视科技 / Megvii Research（53）](#publications-megvii) · [小米 / Xiaomi（76）](#publications-xiaomi-company) · [科大讯飞 / iFLYTEK（67）](#publications-iflytek-company) · [地平线（42）](#publications-horizon) · [海康威视（40）](#publications-hikvision) · [DeepSeek（48）](#publications-deepseek) · [智谱（Z.ai / GLM）（31）](#publications-glm) · [月之暗面 / Kimi（12）](#publications-kimi) · [MiniMax（18）](#publications-minimax) · [阶跃星辰（45）](#publications-stepfun) · [百川智能（32）](#publications-baichuan) · [小鹏 / 小鹏机器人（23）](#publications-xpeng) · [大疆 / DJI（1）](#publications-dji-company) · [寒武纪 / Cambricon（1）](#publications-cambricon-company) · [中国移动 / China Mobile（12）](#publications-chinamobile-company) · [浪潮 / Inspur（9）](#publications-inspur-company) · [vivo AI Lab / 蓝心（6）](#publications-vivo) · [中国电信 / China Telecom（11）](#publications-chinatelecom-company) · [哔哩哔哩 / IndexTeam（2）](#publications-bilibili) · [联想 / Lenovo（10）](#publications-lenovo-company) · [滴滴 / DiDi AI Labs（9）](#publications-didi) · [OPPO（5）](#publications-oppo-company) · [中国联通 / China Unicom（2）](#publications-chinaunicom-company) · [中国平安 / Ping An（6）](#publications-pingan-company)
+[阿里巴巴 / Alibaba（273）](#publications-alibaba-company) · [百度 / Baidu（226）](#publications-baidu-company) · [腾讯 / Tencent（254）](#publications-tencent-company) · [字节跳动 / ByteDance（217）](#publications-bytedance-company) · [华为 / Huawei（167）](#publications-huawei-company) · [蚂蚁集团 / Ant Group（127）](#publications-ant-company) · [京东 / JD.com（83）](#publications-jd-company) · [美团 / Meituan（104）](#publications-meituan-company) · [快手 / Kuaishou（98）](#publications-kuaishou-company) · [小红书 / RedNote（64）](#publications-rednote) · [网易 / NetEase（61）](#publications-netease-company) · [商汤科技（65）](#publications-sensetime) · [旷视科技 / Megvii Research（53）](#publications-megvii) · [小米 / Xiaomi（76）](#publications-xiaomi-company) · [科大讯飞 / iFLYTEK（67）](#publications-iflytek-company) · [地平线（42）](#publications-horizon) · [海康威视（40）](#publications-hikvision) · [DeepSeek（48）](#publications-deepseek) · [智谱（Z.ai / GLM）（31）](#publications-glm) · [月之暗面 / Kimi（12）](#publications-kimi) · [MiniMax（18）](#publications-minimax) · [阶跃星辰（45）](#publications-stepfun) · [百川智能（32）](#publications-baichuan) · [小鹏 / 小鹏机器人（23）](#publications-xpeng) · [大疆 / DJI（1）](#publications-dji-company) · [寒武纪 / Cambricon（1）](#publications-cambricon-company) · [中国移动 / China Mobile（12）](#publications-chinamobile-company) · [浪潮 / Inspur（9）](#publications-inspur-company) · [vivo AI Lab / 蓝心（6）](#publications-vivo) · [中国电信 / China Telecom（11）](#publications-chinatelecom-company) · [哔哩哔哩 / IndexTeam（2）](#publications-bilibili) · [联想 / Lenovo（10）](#publications-lenovo-company) · [滴滴 / DiDi AI Labs（9）](#publications-didi) · [OPPO（5）](#publications-oppo-company) · [中国联通 / China Unicom（2）](#publications-chinaunicom-company) · [中国平安 / Ping An（6）](#publications-pingan-company)
 
 <a id="publications-alibaba-company"></a>
 
@@ -36,7 +36,7 @@
 
 <a id="publications-bytedance-company"></a>
 
-## 字节跳动 / ByteDance（234 位）
+## 字节跳动 / ByteDance（217 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-publications#library)
 

@@ -923,6 +923,66 @@
       "label": "香港中文大学 / 多媒体实验室",
       "url": "https://mmlab.ie.cuhk.edu.hk/",
       "group": "academic-domestic"
+    },
+    "alibaba-company": {
+      "label": "阿里巴巴 / Alibaba",
+      "url": "https://www.alibabagroup.com/",
+      "group": "domestic"
+    },
+    "ant-company": {
+      "label": "蚂蚁集团 / Ant Group",
+      "url": "https://www.antgroup.com/",
+      "group": "domestic"
+    },
+    "baidu-company": {
+      "label": "百度 / Baidu",
+      "url": "https://research.baidu.com/",
+      "group": "domestic"
+    },
+    "bytedance-company": {
+      "label": "字节跳动 / ByteDance",
+      "url": "https://www.bytedance.com/",
+      "group": "domestic"
+    },
+    "jd-company": {
+      "label": "京东 / JD.com",
+      "url": "https://www.jd.com/",
+      "group": "domestic"
+    },
+    "kuaishou-company": {
+      "label": "快手 / Kuaishou",
+      "url": "https://www.kuaishou.com/",
+      "group": "domestic"
+    },
+    "meituan-company": {
+      "label": "美团 / Meituan",
+      "url": "https://tech.meituan.com/",
+      "group": "domestic"
+    },
+    "netease-company": {
+      "label": "网易 / NetEase",
+      "url": "https://www.netease.com/",
+      "group": "domestic"
+    },
+    "qihoo-ai": {
+      "label": "三六零 / 360 AI",
+      "group": "domestic",
+      "url": "https://research.360.cn/"
+    },
+    "tencent-company": {
+      "label": "腾讯 / Tencent",
+      "url": "https://www.tencent.com/",
+      "group": "domestic"
+    },
+    "trip-travel-ai": {
+      "label": "携程集团 / 旅行搜索与智能体",
+      "group": "domestic",
+      "url": "https://www.trip.com/newsroom/introducing-tripgenie-groundbreaking-ai-travel-assistant/"
+    },
+    "xiaomi-company": {
+      "label": "小米 / Xiaomi",
+      "url": "https://www.mi.com/",
+      "group": "domestic"
     }
   },
   "people": [
@@ -4714,7 +4774,7 @@
       "id": "PPL170",
       "title": "何晓冬 Xiaodong He",
       "area": "multimodal-models",
-      "homepage_kind": "institution",
+      "homepage_kind": "professional",
       "url": "https://ee.washington.edu/people/xiaodong-he/",
       "keywords": [
         "JoyAI",
@@ -4729,6 +4789,26 @@
           "credit": "在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。",
           "url": "https://www.cuhk.edu.cn/en/event/15524"
         }
+      },
+      "internet_profile": {
+        "team": "jd-company",
+        "summary": "研究机器学习、跨模态理解和对话。京东 JoyAI-LLM Flash 技术报告列为通信作者。其在微软期间也署名用点击数据训练网页搜索语义模型的 DSSM 工作。",
+        "credit": "香港中文大学（深圳）讲座师资介绍列为京东集团高级副总裁、京东 AI 研究负责人。JoyAI 报告与微软出版页各自保留相应时期的研究记录。",
+        "url": "https://www.cuhk.edu.cn/en/event/15524",
+        "sources": [
+          {
+            "title": "JoyAI-LLM Flash: Advancing Mid-Scale LLMs with Token Efficiency",
+            "url": "https://arxiv.org/abs/2604.03044"
+          },
+          {
+            "title": "华盛顿大学教师介绍",
+            "url": "https://ee.washington.edu/people/xiaodong-he/"
+          },
+          {
+            "title": "微软研究院：Learning Deep Structured Semantic Models for Web Search Using Clickthrough Data",
+            "url": "https://www.microsoft.com/en-us/research/publication/learning-deep-structured-semantic-models-for-web-search-using-clickthrough-data/"
+          }
+        ]
       }
     },
     {
@@ -8720,7 +8800,7 @@
       "id": "PPL331",
       "title": "Ruidong Han",
       "area": "recommender-systems",
-      "homepage_kind": "bibliography",
+      "homepage_kind": "professional",
       "url": "https://dblp1.uni-trier.de/pid/225/2691.html",
       "keywords": [
         "外卖推荐",
@@ -8738,6 +8818,30 @@
             "recommender-systems"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "meituan-company",
+        "summary": "作为 MTGR 第一作者介绍外卖首页的生成式排序框架。后续署名研究 MTFM 讨论美团如何把推荐基座用于不同业务场景。",
+        "credit": "MTGR 论文首页列其为美团作者。美团官方团队文章记录该框架的外卖推荐落地，并有 CIKM 独立出版记录。",
+        "url": "https://arxiv.org/pdf/2505.18654",
+        "sources": [
+          {
+            "title": "MTGR: Industrial-Scale Generative Recommendation Framework in Meituan",
+            "url": "https://arxiv.org/abs/2505.18654"
+          },
+          {
+            "title": "美团生成式推荐落地记录",
+            "url": "https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html"
+          },
+          {
+            "title": "CIKM 2025 论文出版索引",
+            "url": "https://dblp.org/rec/conf/cikm/HanYCJJ0MHLJHZY25.html"
+          },
+          {
+            "title": "MTFM 多业务推荐基座合著论文",
+            "url": "https://arxiv.org/abs/2602.11235"
+          }
+        ]
       }
     },
     {
@@ -8765,6 +8869,30 @@
             "recommender-systems"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "meituan-company",
+        "summary": "参与美团外卖首页的生成式推荐框架 MTGR，个人论文列表也记录了电商查询改写和对话模型工作。",
+        "credit": "个人履历记载 2021—2023 年在淘宝搜索排序团队、2023—2026 年在美团外卖首页推荐团队。后加入 Meta。MTGR 首页记录其美团署名。",
+        "url": "https://arxiv.org/pdf/2505.18654",
+        "sources": [
+          {
+            "title": "MTGR: Industrial-Scale Generative Recommendation Framework in Meituan",
+            "url": "https://arxiv.org/abs/2505.18654"
+          },
+          {
+            "title": "个人履历及论文列表",
+            "url": "https://csyhhu.github.io/"
+          },
+          {
+            "title": "美团技术团队：MTGR 落地实践",
+            "url": "https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html"
+          },
+          {
+            "title": "CIKM 2025 论文出版记录",
+            "url": "https://dblp.org/rec/conf/cikm/HanYCJJ0MHLJHZY25.html"
+          }
+        ]
       }
     },
     {
@@ -8850,6 +8978,22 @@
             "graph-learning-and-mining"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "ant-company",
+        "summary": "研究图机器学习与风控。其署名的 DASFAA 论文从随时间变化的交易关系和属性识别异常交易，可用于理解动态交易图与跨时段建模。",
+        "credit": "个人履历记载自 2019 年起在蚂蚁集团开展图机器学习研究。DASFAA 论文首页亦署名蚂蚁集团。",
+        "url": "https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf",
+        "sources": [
+          {
+            "title": "个人主页与 Google Scholar 链接",
+            "url": "https://librahu.github.io/"
+          },
+          {
+            "title": "DBLP 作者和 DASFAA 发表记录",
+            "url": "https://dblp.org/pid/150/1977.html"
+          }
+        ]
       }
     },
     {
@@ -9075,9 +9219,9 @@
     },
     {
       "id": "PPL344",
-      "title": "Chaochao Chen",
+      "title": "陈超超 Chaochao Chen",
       "area": "graph-learning-and-mining",
-      "homepage_kind": "personal",
+      "homepage_kind": "professional",
       "url": "https://sites.google.com/site/ccchomepage/",
       "keywords": [
         "图学习",
@@ -9099,6 +9243,33 @@
             "graph-learning-and-mining"
           ]
         }
+      },
+      "aliases": [
+        "Chaochao Chen"
+      ],
+      "internet_profile": {
+        "team": "ant-company",
+        "summary": "研究图学习、联邦学习及金融风控。参与支付宝恶意账号检测研究，将不同类型的账号及其关联关系放在同一张异质图中建模。",
+        "credit": "浙江大学及个人主页列为浙大教师。个人履历回溯了此前在蚂蚁金服任职的经历，代表论文保存有当时的蚂蚁署名。",
+        "url": "https://arxiv.org/pdf/2002.12307",
+        "sources": [
+          {
+            "title": "Heterogeneous Graph Neural Networks for Malicious Account Detection",
+            "url": "https://arxiv.org/abs/2002.12307"
+          },
+          {
+            "title": "浙江大学教师主页",
+            "url": "https://person.zju.edu.cn/zjuccc"
+          },
+          {
+            "title": "金融大脑 2.0：当金融遇到可信人工智能",
+            "url": "https://academic.hep.com.cn/fitee/CN/10.1631/FITEE.2200039"
+          },
+          {
+            "title": "DBLP 作者资料",
+            "url": "https://dblp.uni-trier.de/pid/26/1492-1.html"
+          }
+        ]
       }
     },
     {
@@ -9257,6 +9428,26 @@
             "recommender-systems"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "研究抖音搜索排序、生成式搜索和推荐模型。MSN 用外部记忆和稀疏激活扩大推荐模型容量，LEMUR 研究从原始多模态数据端到端训练推荐模型。",
+        "credit": "本人主页记录 2023 年 12 月加入抖音搜索排序团队，2026 年起担任排序方向技术负责人，此前在百度搜索工作。",
+        "url": "https://shikangwu.github.io/",
+        "sources": [
+          {
+            "title": "MSN: A Memory-based Sparse Activation Scaling Framework",
+            "url": "https://arxiv.org/abs/2602.07526"
+          },
+          {
+            "title": "LEMUR 多模态推荐论文",
+            "url": "https://arxiv.org/abs/2511.10962"
+          },
+          {
+            "title": "KDD 2026 会议",
+            "url": "https://kdd2026.kdd.org/"
+          }
+        ]
       }
     },
     {
@@ -9295,6 +9486,26 @@
             "computational-advertising"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "研究搜索排序和统一推荐。参与 MDL，用分词式表示建模多个场景和目标，也参与开源推荐实验工具 RecBole。",
+        "credit": "本人公开履历记录抖音搜索工程经历和此前阿里妈妈广告算法工作，并列出 MDL 等论文。",
+        "url": "https://shanleimu.github.io/",
+        "sources": [
+          {
+            "title": "MDL: A Unified Multi-Distribution Learner",
+            "url": "https://arxiv.org/abs/2602.07520"
+          },
+          {
+            "title": "RecBole 项目团队与贡献者",
+            "url": "https://www.recbole.io/about.html"
+          },
+          {
+            "title": "RecBole · CIKM 论文",
+            "url": "https://doi.org/10.1145/3459637.3482016"
+          }
+        ]
       }
     },
     {
@@ -9400,6 +9611,26 @@
             "recommender-systems"
           ]
         }
+      },
+      "internet_profile": {
+        "team": "tencent-company",
+        "summary": "研究计算广告、用户兴趣建模及大规模推荐排序。RankUp 探索提高广告推荐模型表征的有效秩。",
+        "credit": "个人主页列为腾讯研究科学家，研究推荐系统和计算广告，并列出此前在 Yahoo Labs 的经历。",
+        "url": "https://junwei-pan.github.io/",
+        "sources": [
+          {
+            "title": "RankUp: Towards High-rank Representations for Large Scale Advertising Recommender Systems",
+            "url": "https://arxiv.org/abs/2604.17878"
+          },
+          {
+            "title": "Ads Recommendation in a Collapsed and Entangled World 论文",
+            "url": "https://arxiv.org/abs/2403.00793"
+          },
+          {
+            "title": "RankUp 论文原文与作者署名",
+            "url": "https://arxiv.org/pdf/2604.17878"
+          }
+        ]
       }
     },
     {
@@ -10000,6 +10231,29 @@
             "natural-language-processing"
           ]
         }
+      },
+      "related_areas": [
+        "retrieval-agents-evaluation"
+      ],
+      "internet_profile": {
+        "team": "tencent-company",
+        "summary": "早期研究神经机器翻译，后续工作涉及陪伴型智能体、强化学习和社会认知评估。RLVER 用可验证的情绪信号训练对话智能体。",
+        "credit": "个人主页介绍其在腾讯混元多模态部门负责数字人算法团队。WMT20 论文另记录其在腾讯 AI Lab 的机器翻译工作。",
+        "url": "https://tuzhaopeng.github.io/",
+        "sources": [
+          {
+            "title": "RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents",
+            "url": "https://arxiv.org/abs/2507.03112"
+          },
+          {
+            "title": "腾讯 AI Lab WMT20 对话机器翻译论文",
+            "url": "https://aclanthology.org/2020.wmt-1.60/"
+          },
+          {
+            "title": "神经机器翻译覆盖建模 · ACL 论文",
+            "url": "https://aclanthology.org/P16-1008/"
+          }
+        ]
       }
     },
     {
@@ -11633,6 +11887,602 @@
       "leadership": {
         "credit": "创办香港中文大学多媒体实验室，带领计算机视觉研究。",
         "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
+      }
+    },
+    {
+      "id": "PPL4306",
+      "title": "孙天祥 Tianxiang Sun",
+      "area": "training-alignment",
+      "homepage_kind": "personal",
+      "url": "https://txsun1997.github.io/",
+      "keywords": [
+        "百度 BMU",
+        "MOSS",
+        "模型后训练",
+        "Black-Box Tuning",
+        "CoLAKE"
+      ],
+      "summary": "研究大语言模型后训练、强化学习与高效适配。曾于复旦大学主导开源对话模型 MOSS 的研发。",
+      "evidence_label": "Black-Box Tuning for Language-Model-as-a-Service",
+      "evidence_url": "https://proceedings.mlr.press/v162/sun22e.html",
+      "scholar_url": "https://scholar.google.com/citations?user=puHFkM0AAAAJ",
+      "related_areas": [
+        "model-architecture",
+        "natural-language-processing"
+      ],
+      "affiliations": {
+        "fudan-nlp": {
+          "credit": "2019—2024 年在复旦大学自然语言处理实验室读博，参加 Fudan NLP Group 的 PPO 论文。",
+          "url": "https://arxiv.org/html/2307.04964"
+        }
+      },
+      "leadership": {
+        "credit": "2026 年 7 月的公开报道列为百度基础模型研发部负责人。",
+        "url": "https://m.thepaper.cn/newsDetail_forward_33495914"
+      },
+      "new_generation": true,
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究语言模型后训练和强化学习，也做过无梯度提示词优化、知识增强预训练和开源对话模型。复旦大学采访记载他在读博期间主导 MOSS 的研发。",
+        "credit": "2026 年 7 月，澎湃新闻和《每日经济新闻》报道孙天祥加入百度，任基础模型研发部（BMU）负责人，并进入百度模型委员会（BMC）。",
+        "url": "https://m.thepaper.cn/newsDetail_forward_33495914",
+        "sources": [
+          {
+            "title": "Black-Box Tuning for Language-Model-as-a-Service",
+            "url": "https://proceedings.mlr.press/v162/sun22e.html"
+          },
+          {
+            "title": "《每日经济新闻》任职报道",
+            "url": "https://www.nbd.com.cn/articles/2026-07-01/4444314.html"
+          },
+          {
+            "title": "复旦大学对 MOSS 和读博经历的访谈",
+            "url": "https://news.fudan.edu.cn/2024/0221/c2860a139278/page.htm"
+          },
+          {
+            "title": "OpenMOSS 项目仓库与作者名单",
+            "url": "https://github.com/OpenMOSS/MOSS"
+          },
+          {
+            "title": "CoLAKE · COLING 2020",
+            "url": "https://aclanthology.org/2020.coling-main.327/"
+          },
+          {
+            "title": "PPO 合作论文的原始机构署名",
+            "url": "https://arxiv.org/html/2307.04964"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6144",
+      "title": "贾磊",
+      "area": "multimodal-models",
+      "homepage_kind": "professional",
+      "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202611/t20261113_263210.html",
+      "keywords": [
+        "多模态与具身模型",
+        "百度 / Baidu"
+      ],
+      "summary": "百度应用模型研发部的公开项目涉及业务模型调优、长文本推理和表情驱动的视频生成。2026 年百度世界大会上，贾磊发布了文心闪电深度思考和文心一镜微表情两款应用模型。",
+      "evidence_label": "文心闪电深度思考与文心一镜 · 千帆模型说明",
+      "evidence_url": "https://cloud.baidu.com/article/9990664",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "百度应用模型研发部的公开项目涉及业务模型调优、长文本推理和表情驱动的视频生成。2026 年百度世界大会上，贾磊发布了文心闪电深度思考和文心一镜微表情两款应用模型。",
+        "credit": "2025 年 11 月公开报道记载百度设立应用模型研发部并由贾磊负责，2026 年百度世界大会报道仍以该身份介绍其发布应用模型。",
+        "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202611/t20261113_263210.html",
+        "sources": [
+          {
+            "title": "文心闪电深度思考与文心一镜 · 千帆模型说明",
+            "url": "https://cloud.baidu.com/article/9990664"
+          },
+          {
+            "title": "《每日经济新闻》关于研发组织调整的报道",
+            "url": "https://finance.sina.com.cn/jjxw/2025-11-25/doc-infyrrrs5443475.shtml"
+          },
+          {
+            "title": "百度人才官网介绍应用模型研发部职责",
+            "url": "https://talent.baidu.com/jobs/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6145",
+      "title": "彭敏龙 Minlong Peng",
+      "area": "natural-language-processing",
+      "homepage_kind": "personal",
+      "url": "https://v-mipeng.github.io/",
+      "keywords": [
+        "自然语言处理（NLP）",
+        "百度 / Baidu"
+      ],
+      "summary": "研究稳健自然语言处理、实体识别和文本表示。NormNet 用名词短语归一化研究模型面对同义表述时的稳健性。",
+      "evidence_label": "NormNet: Normalize Noun Phrases for More Robust NLP",
+      "evidence_url": "https://aclanthology.org/2023.findings-acl.136/",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究稳健自然语言处理、实体识别和文本表示。NormNet 用名词短语归一化研究模型面对同义表述时的稳健性。",
+        "credit": "个人履历列出 2016—2021 年复旦大学博士阶段及 2021 年进入百度认知计算实验室的算法工作。NormNet 作者当时署名百度研究院。",
+        "url": "https://v-mipeng.github.io/",
+        "sources": [
+          {
+            "title": "NormNet: Normalize Noun Phrases for More Robust NLP",
+            "url": "https://aclanthology.org/2023.findings-acl.136/"
+          },
+          {
+            "title": "ACL 论文原文中的百度认知计算实验室署名",
+            "url": "https://aclanthology.org/2023.findings-acl.136.pdf"
+          },
+          {
+            "title": "厦门大学学术报告中的姓名及科研经历",
+            "url": "https://cdmc.xmu.edu.cn/info/1002/2113.htm"
+          },
+          {
+            "title": "复旦阶段的实体识别论文",
+            "url": "https://aclanthology.org/2020.findings-emnlp.60/"
+          }
+        ]
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=ugZ0lVQAAAAJ"
+    },
+    {
+      "id": "PPL6146",
+      "title": "Suqi Cheng",
+      "area": "information-retrieval",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/69/8319.html",
+      "keywords": [
+        "搜索与信息检索",
+        "百度 / Baidu"
+      ],
+      "summary": "研究学习排序与网页查询理解，也在推荐和广告场景工作过。参与基于 ERNIE 的大规模网页语义检索。",
+      "evidence_label": "Pre-trained Language Model for Web-scale Retrieval in Baidu Search",
+      "evidence_url": "https://arxiv.org/abs/2106.03373",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究学习排序与网页查询理解，也在推荐和广告场景工作过。参与基于 ERNIE 的大规模网页语义检索。",
+        "credit": "百度搜索科学团队官方成员介绍列出搜索排序研发经历，并列其曾在腾讯做新闻推荐、在 360 做用户建模和广告策略优化。",
+        "url": "https://searchscience.baidu.com/team.html",
+        "sources": [
+          {
+            "title": "Pre-trained Language Model for Web-scale Retrieval in Baidu Search",
+            "url": "https://arxiv.org/abs/2106.03373"
+          },
+          {
+            "title": "KDD 网页检索论文署名",
+            "url": "https://arxiv.org/pdf/2106.03373"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6147",
+      "title": "冷大炜 Dawei Leng",
+      "area": "multimodal-models",
+      "homepage_kind": "professional",
+      "url": "https://ml-summit.org/speaker/991?uid=c1047",
+      "keywords": [
+        "多模态与具身模型",
+        "三六零 / 360 AI"
+      ],
+      "summary": "研究图文跨模态学习、开放词表视觉识别和多模态模型。FG-CLIP 面向细粒度的图文对齐和检索。",
+      "evidence_label": "FG-CLIP: Fine-Grained Visual and Textual Alignment",
+      "evidence_url": "https://proceedings.mlr.press/v267/xie25k.html",
+      "internet_profile": {
+        "team": "qihoo-ai",
+        "summary": "研究图文跨模态学习、开放词表视觉识别和多模态模型。FG-CLIP 面向细粒度的图文对齐和检索。",
+        "credit": "360 人工智能研究院团队页列其为多模态模型方向负责人，并记录研究院副院长经历。",
+        "url": "https://research.360.cn/about",
+        "sources": [
+          {
+            "title": "FG-CLIP: Fine-Grained Visual and Textual Alignment",
+            "url": "https://proceedings.mlr.press/v267/xie25k.html"
+          },
+          {
+            "title": "2025 全球机器学习技术大会报告与讲者介绍",
+            "url": "https://ml-summit.org/speaker/991?uid=c1047"
+          },
+          {
+            "title": "360 团队公开的 FG-CLIP 项目",
+            "url": "https://github.com/360CVGroup/FG-CLIP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6148",
+      "title": "程博 Bo Cheng",
+      "area": "computer-vision",
+      "homepage_kind": "bibliography",
+      "url": "https://dblp.org/pid/05/2700-16.html",
+      "keywords": [
+        "计算机视觉",
+        "三六零 / 360 AI"
+      ],
+      "summary": "研究可控图像与视频生成编辑。RevealLayer 针对遮挡关系恢复图像的可见和隐藏图层，支持分层编辑。",
+      "evidence_label": "RevealLayer: Disentangling Hidden and Visible Layers via Occlusion-Aware Image Decomposition",
+      "evidence_url": "https://proceedings.mlr.press/v306/wang26lc.html",
+      "internet_profile": {
+        "team": "qihoo-ai",
+        "summary": "研究可控图像与视频生成编辑。RevealLayer 针对遮挡关系恢复图像的可见和隐藏图层，支持分层编辑。",
+        "credit": "360 人工智能研究院团队页列其为多模态生成组负责人。论文项目页将其单独标为 360 AI Research 作者。",
+        "url": "https://research.360.cn/about",
+        "sources": [
+          {
+            "title": "RevealLayer: Disentangling Hidden and Visible Layers via Occlusion-Aware Image Decomposition",
+            "url": "https://proceedings.mlr.press/v306/wang26lc.html"
+          },
+          {
+            "title": "研究团队项目页上的作者单位",
+            "url": "https://360cvgroup.github.io/RevealLayer/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6149",
+      "title": "罗智凌 Zhiling Luo",
+      "area": "natural-language-processing",
+      "homepage_kind": "professional",
+      "url": "https://www.bruceluo.net/",
+      "keywords": [
+        "自然语言处理（NLP）",
+        "阿里巴巴 / Alibaba"
+      ],
+      "summary": "曾在阿里云做代码与推理模型及智能体研究。作为析言 XiYan-SQL 论文通信作者之一，研究怎样生成多个候选 SQL 并作校验与选择。",
+      "evidence_label": "A Preview of XiYan-SQL: A Multi-Generator Ensemble Framework for Text-to-SQL",
+      "evidence_url": "https://arxiv.org/abs/2411.08599",
+      "internet_profile": {
+        "team": "alibaba-company",
+        "summary": "曾在阿里云做代码与推理模型及智能体研究。作为析言 XiYan-SQL 论文通信作者之一，研究怎样生成多个候选 SQL 并作校验与选择。",
+        "credit": "个人履历列为前阿里云飞天实验室算法研究员，并注明参与析言研发。析言论文正文列出阿里巴巴集团的单位署名。",
+        "url": "https://arxiv.org/html/2411.08599",
+        "sources": [
+          {
+            "title": "A Preview of XiYan-SQL: A Multi-Generator Ensemble Framework for Text-to-SQL",
+            "url": "https://arxiv.org/abs/2411.08599"
+          },
+          {
+            "title": "个人履历与阿里研发工作",
+            "url": "https://www.bruceluo.net/"
+          },
+          {
+            "title": "XiYan-SQL 项目仓库",
+            "url": "https://github.com/XGenerationLab/XiYan-SQL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6150",
+      "title": "王树森 Shusen Wang",
+      "area": "recommender-systems",
+      "homepage_kind": "personal",
+      "url": "https://wangshusen.github.io/",
+      "keywords": [
+        "推荐系统",
+        "小红书 / RedNote"
+      ],
+      "summary": "研究机器学习、强化学习和推荐系统。2022 年在中国人民大学报告小红书搜索引擎中的机器学习经验，报告讨论检索与排序等环节。",
+      "evidence_label": "小红书搜索引擎（中国人民大学高瓴人工智能学院学术讲座）",
+      "evidence_url": "https://ai.ruc.edu.cn/xsjz/20220426003.html",
+      "internet_profile": {
+        "team": "rednote",
+        "summary": "研究机器学习、强化学习和推荐系统。2022 年在中国人民大学报告小红书搜索引擎中的机器学习经验，报告讨论检索与排序等环节。",
+        "credit": "中国人民大学 2022 年讲座资料记载，当时在小红书担任算法工程师和基础模型团队负责人。",
+        "url": "https://ai.ruc.edu.cn/xsjz/20220426003.html",
+        "sources": [
+          {
+            "title": "个人学术主页与公开研究发表记录",
+            "url": "https://wangshusen.github.io/"
+          },
+          {
+            "title": "个人学术履历",
+            "url": "https://wangshusen.github.io/cv/ShusenWang.pdf"
+          }
+        ]
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=HAf4pEoAAAAJ"
+    },
+    {
+      "id": "PPL6151",
+      "title": "Junjie Zhou",
+      "area": "information-retrieval",
+      "homepage_kind": "developer",
+      "url": "https://github.com/JUNJIE99",
+      "keywords": [
+        "搜索与信息检索",
+        "腾讯 / Tencent"
+      ],
+      "summary": "研究微信视觉多模态表征与检索。参与 WeMM-Embedding，通过多阶段训练让图像、视频和文本可以在统一表征空间中比较相关性。",
+      "evidence_label": "WeMM-Embedding: WeChat Multi-Modal Embedding Technical Report",
+      "evidence_url": "https://arxiv.org/abs/2608.24053",
+      "internet_profile": {
+        "team": "tencent-company",
+        "summary": "研究微信视觉多模态表征与检索。参与 WeMM-Embedding，通过多阶段训练让图像、视频和文本可以在统一表征空间中比较相关性。",
+        "credit": "微信视觉项目页列为核心贡献者，报告署名 WeChat Vision、Tencent Inc.。",
+        "url": "https://tencent.github.io/WeMM-Embedding/",
+        "sources": [
+          {
+            "title": "WeMM-Embedding: WeChat Multi-Modal Embedding Technical Report",
+            "url": "https://arxiv.org/abs/2608.24053"
+          },
+          {
+            "title": "个人 GitHub 技术主页，公开列为微信研究员",
+            "url": "https://github.com/JUNJIE99"
+          },
+          {
+            "title": "技术报告作者与机构署名",
+            "url": "https://arxiv.org/html/2608.24053"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6152",
+      "title": "汪政",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "professional",
+      "url": "https://aicon.infoq.cn/2026/beijing/speaker/10935",
+      "keywords": [
+        "RAG、智能体与评测",
+        "携程集团 / 旅行搜索与智能体"
+      ],
+      "summary": "负责企业差旅数据和 AI 技术。公开演讲议程介绍 AgentONE 如何把差旅规则、实时库存、个人偏好和审批约束注入检索与工具调用，生成可执行的行程方案。",
+      "evidence_label": "差旅 Agent 的业务语义、偏好图谱与上下文工程实践",
+      "evidence_url": "https://aicon.infoq.cn/2026/beijing/speaker/10935",
+      "internet_profile": {
+        "team": "trip-travel-ai",
+        "summary": "负责企业差旅数据和 AI 技术。公开演讲议程介绍 AgentONE 如何把差旅规则、实时库存、个人偏好和审批约束注入检索与工具调用，生成可执行的行程方案。",
+        "credit": "携程商旅官网列为携程商旅 CIO、数据中心及 AI 创新负责人。",
+        "url": "https://ct.ctrip.com/thinktanks/10051",
+        "sources": [
+          {
+            "title": "差旅 Agent 的业务语义、偏好图谱与上下文工程实践",
+            "url": "https://aicon.infoq.cn/2026/beijing/speaker/10935"
+          },
+          {
+            "title": "携程商旅对外公开的算法机制说明",
+            "url": "https://pages.c-ctrip.com/wxsb/310105117481904230015.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6153",
+      "title": "Amy Wei",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "professional",
+      "url": "https://www.webintravel.com/ai-multimodality-the-human-heart-amy-wei-on-designing-for-the-golden-age-of-travel/",
+      "keywords": [
+        "RAG、智能体与评测",
+        "携程集团 / 旅行搜索与智能体"
+      ],
+      "summary": "负责 TripGenie 的产品落地，将大模型对话与酒店、机票、行程推荐及可预订资源结合，公开讨论了多模态旅行助理及其搜索和预订交互。",
+      "evidence_label": "TripGenie 旅行规划与预订助手",
+      "evidence_url": "https://www.trip.com/newsroom/introducing-tripgenie-groundbreaking-ai-travel-assistant/",
+      "internet_profile": {
+        "team": "trip-travel-ai",
+        "summary": "负责 TripGenie 的产品落地，将大模型对话与酒店、机票、行程推荐及可预订资源结合，公开讨论了多模态旅行助理及其搜索和预订交互。",
+        "credit": "Trip.com 官方发布资料列为高级产品总监及 TripGenie 产品负责人。",
+        "url": "https://www.trip.com/newsroom/introducing-tripgenie-groundbreaking-ai-travel-assistant/",
+        "sources": [
+          {
+            "title": "WiT Japan & North Asia 2025 本人公开演讲与职务介绍",
+            "url": "https://www.webintravel.com/ai-multimodality-the-human-heart-amy-wei-on-designing-for-the-golden-age-of-travel/"
+          },
+          {
+            "title": "Trip.com 官方 TripGenie 功能更新",
+            "url": "https://www.trip.com/newsroom/tripgenie-new-features-2/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6154",
+      "title": "Jingchen Shu",
+      "area": "speech-and-audio",
+      "homepage_kind": "professional",
+      "url": "https://cn.linkedin.com/in/jingchen-shu-aa1785107",
+      "keywords": [
+        "语音与音频",
+        "哔哩哔哩 / IndexTeam"
+      ],
+      "summary": "参与哔哩哔哩 IndexTTS 系列。IndexTTS2 在自回归合成中控制音频时长，并把情绪表达与说话人表征分别建模。",
+      "evidence_label": "IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech",
+      "evidence_url": "https://arxiv.org/abs/2506.21619",
+      "internet_profile": {
+        "team": "bilibili",
+        "summary": "参与哔哩哔哩 IndexTTS 系列。IndexTTS2 在自回归合成中控制音频时长，并把情绪表达与说话人表征分别建模。",
+        "credit": "IndexTTS2 作者署名哔哩哔哩人工智能平台部，本人公开职业档案也列为哔哩哔哩集团。",
+        "url": "https://arxiv.org/html/2506.21619",
+        "sources": [
+          {
+            "title": "IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech",
+            "url": "https://arxiv.org/abs/2506.21619"
+          },
+          {
+            "title": "IndexTTS2 项目页、作者与音频案例",
+            "url": "https://index-tts.github.io/index-tts2.github.io/"
+          },
+          {
+            "title": "本人公开职业档案",
+            "url": "https://cn.linkedin.com/in/jingchen-shu-aa1785107"
+          },
+          {
+            "title": "初代 IndexTTS 工业语音合成报告",
+            "url": "https://arxiv.org/abs/2502.05512"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6155",
+      "title": "Shijia Wang",
+      "area": "recommender-systems",
+      "homepage_kind": "professional",
+      "url": "https://orcid.org/0000-0001-9170-1889",
+      "keywords": [
+        "推荐系统",
+        "网易 / NetEase"
+      ],
+      "summary": "研究在线音乐推荐和基于大模型的选曲。作为 Melo 第一作者，介绍如何结合音乐检索、工具编排和故障重试，把抽象的听歌偏好转成可执行的歌单建议。",
+      "evidence_label": "Melo: A Production LLM-Powered Music Recommendation Agent",
+      "evidence_url": "https://arxiv.org/abs/2607.23718",
+      "internet_profile": {
+        "team": "netease-company",
+        "summary": "研究在线音乐推荐和基于大模型的选曲。作为 Melo 第一作者，介绍如何结合音乐检索、工具编排和故障重试，把抽象的听歌偏好转成可执行的歌单建议。",
+        "credit": "Melo 原文列为网易云音乐作者。另参与 KDD 2025 的情绪感知音乐推荐研究。",
+        "url": "https://arxiv.org/html/2607.23718",
+        "sources": [
+          {
+            "title": "Melo: A Production LLM-Powered Music Recommendation Agent",
+            "url": "https://arxiv.org/abs/2607.23718"
+          },
+          {
+            "title": "ORCID 学术身份，由 KDD 音乐推荐论文交叉确认",
+            "url": "https://orcid.org/0000-0001-9170-1889"
+          },
+          {
+            "title": "KDD 2025 情绪感知音乐推荐论文及作者 ORCID",
+            "url": "https://dblp.uni-trier.de/rec/conf/kdd/WangOZXRPLL25.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6156",
+      "title": "Yincen Qu",
+      "area": "retrieval-agents-evaluation",
+      "homepage_kind": "bibliography",
+      "url": "https://aclanthology.org/people/yincen-qu/",
+      "keywords": [
+        "RAG、智能体与评测",
+        "携程集团 / 旅行搜索与智能体"
+      ],
+      "summary": "研究旅行规划生成与可用性评测。TripScore 将人类专家对现实约束的判断纳入细粒度奖励模型，帮助评估和改进行程规划。",
+      "evidence_label": "TripScore: Aligning LLMs for Real-World Travel Planning via Expert-Calibrated Reward",
+      "evidence_url": "https://aclanthology.org/2026.emnlp-industry.62/",
+      "internet_profile": {
+        "team": "trip-travel-ai",
+        "summary": "研究旅行规划生成与可用性评测。TripScore 将人类专家对现实约束的判断纳入细粒度奖励模型，帮助评估和改进行程规划。",
+        "credit": "TripScore 原文将第一作者明确署名 Trip.com Group。该文也列入 EMNLP 2026 工业论文正式议程。",
+        "url": "https://arxiv.org/html/2510.09011",
+        "sources": [
+          {
+            "title": "TripScore: Aligning LLMs for Real-World Travel Planning via Expert-Calibrated Reward",
+            "url": "https://aclanthology.org/2026.emnlp-industry.62/"
+          },
+          {
+            "title": "ACL Anthology 个人论文索引",
+            "url": "https://aclanthology.org/people/yincen-qu/"
+          },
+          {
+            "title": "EMNLP 工业论文完整议程",
+            "url": "https://2026.emnlp.org/program/ind_papers/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6157",
+      "title": "李大海 Dahai Li",
+      "area": "information-retrieval",
+      "homepage_kind": "professional",
+      "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202506/t20250616_207827.html",
+      "keywords": [
+        "搜索与信息检索",
+        "知乎 / 推荐技术"
+      ],
+      "summary": "任知乎 CTO 期间推动搜索和智能社区研发，曾公开解释站内搜索如何将传统相关性与深度语义特征用于召回和排序。之后转向面壁智能的模型研发与应用管理。",
+      "evidence_label": "知乎搜索与社区智能化技术实践",
+      "evidence_url": "https://segmentfault.com/a/1190000046054434",
+      "internet_profile": {
+        "team": "zhihu-recsys",
+        "summary": "任知乎 CTO 期间推动搜索和智能社区研发，曾公开解释站内搜索如何将传统相关性与深度语义特征用于召回和排序。之后转向面壁智能的模型研发与应用管理。",
+        "credit": "2018 年出任知乎 CTO，2023 年出任面壁智能 CEO，2024 年转为知乎非执行董事。技术访谈与科技创新主管部门报道交叉印证。",
+        "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202506/t20250616_207827.html",
+        "sources": [
+          {
+            "title": "知乎搜索与社区智能化技术实践",
+            "url": "https://segmentfault.com/a/1190000046054434"
+          },
+          {
+            "title": "知乎公司公告的任职变化报道",
+            "url": "https://www.bjnews.com.cn/detail/1717591615129422.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6158",
+      "title": "Tianheng Cheng",
+      "area": "multimodal-models",
+      "homepage_kind": "developer",
+      "url": "https://github.com/wondervictor",
+      "keywords": [
+        "多模态与具身模型",
+        "字节跳动 / ByteDance"
+      ],
+      "summary": "研究多模态基础模型和开放词汇感知。署名 Seed1.5-VL 技术报告，早期参与提出 YOLO-World，用图文表征支持文本指定目标类别。",
+      "evidence_label": "Seed1.5-VL Technical Report",
+      "evidence_url": "https://arxiv.org/abs/2505.07062",
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "研究多模态基础模型和开放词汇感知。署名 Seed1.5-VL 技术报告，早期参与提出 YOLO-World，用图文表征支持文本指定目标类别。",
+        "credit": "本人公开技术主页列为字节跳动 Seed 研究员。Seed 团队发布的视觉语言技术报告将其列入作者名单。",
+        "url": "https://github.com/wondervictor",
+        "sources": [
+          {
+            "title": "Seed1.5-VL Technical Report",
+            "url": "https://arxiv.org/abs/2505.07062"
+          },
+          {
+            "title": "ByteDance Seed 官方论文页",
+            "url": "https://seed.bytedance.com/en/public_papers/seed1-5-vl-technical-report"
+          },
+          {
+            "title": "YOLO-World 开放词汇实时检测论文",
+            "url": "https://arxiv.org/abs/2401.17270"
+          }
+        ]
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=PH8rJHYAAAAJ"
+    },
+    {
+      "id": "PPL6159",
+      "title": "张正友 Zhengyou Zhang",
+      "area": "computer-vision",
+      "homepage_kind": "professional",
+      "url": "https://phys.swjtu.edu.cn/info/1038/47101.htm",
+      "keywords": [
+        "计算机视觉",
+        "腾讯 / Tencent"
+      ],
+      "summary": "研究相机标定、三维视觉和机器人。其相机标定论文利用不同视角拍摄的平面图案估计相机参数，这项工作发表于其微软研究院阶段。",
+      "evidence_label": "A Flexible New Technique for Camera Calibration",
+      "evidence_url": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/",
+      "internet_profile": {
+        "team": "tencent-company",
+        "summary": "研究相机标定、三维视觉和机器人。其相机标定论文利用不同视角拍摄的平面图案估计相机参数，这项工作发表于其微软研究院阶段。",
+        "credit": "西南交通大学讲座资料列其为腾讯 Robotics X 实验室负责人，并记录其早期微软研究院经历。",
+        "url": "https://phys.swjtu.edu.cn/info/1038/47101.htm",
+        "sources": [
+          {
+            "title": "A Flexible New Technique for Camera Calibration",
+            "url": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/"
+          },
+          {
+            "title": "科学网报道腾讯研究员任命",
+            "url": "https://news.sciencenet.cn/htmlnews/2021/1/451660.shtm"
+          },
+          {
+            "title": "腾讯云开发者社区刊载其机器人技术分享",
+            "url": "https://developer.cloud.tencent.com.cn/article/1360401"
+          }
+        ]
       }
     }
   ]

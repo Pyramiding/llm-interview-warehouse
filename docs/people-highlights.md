@@ -8,7 +8,7 @@
 
 <a id="new-generation"></a>
 
-## 新一代大模型人物（72 位）
+## 新一代大模型人物（73 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=new-generation#library)
 
@@ -84,6 +84,7 @@
 - **[Yutao Sun](people.md#ppl253)**。《RetNet》第一作者，研究把训练时的并行计算与推理时的递归状态结合，用不同实现形式减少解码开销。 [个人主页](https://sunyt32.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=apGDooYAAAAJ) · [Retentive Network](https://arxiv.org/abs/2307.08621) · [Microsoft Research](people-by-team.md#team-microsoft)
 - **[Haoran Wei](people.md#ppl254)**。《DeepSeek-OCR》第一作者，研究把长文本渲染为图像后如何用更少的视觉 Token 编码，以比较压缩率与识别效果。 [个人开发主页](https://huggingface.co/HaoranWei) · [DeepSeek-OCR](https://arxiv.org/abs/2510.18234) · [DeepSeek](people-by-team.md#team-deepseek)
 - **[Peitian Zhang](people.md#ppl255)**。参与智源 FlagEmbedding，署名 C-Pack，研究通用中文语义向量和可复现的检索基准。 [学术作者页](https://aclanthology.org/people/peitian-zhang/) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597) · [北京智源人工智能研究院](people-by-team.md#team-baai)
+- **[孙天祥 Tianxiang Sun](people.md#ppl4306)**。研究大语言模型后训练、强化学习与高效适配。曾于复旦大学主导开源对话模型 MOSS 的研发。 [个人主页](https://txsun1997.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=puHFkM0AAAAJ) · [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html) · [复旦大学 / FudanNLP](people-by-team.md#team-fudan-nlp) / [百度 / Baidu](people-by-team.md#team-baidu-company)
 
 <a id="nineties"></a>
 
@@ -109,7 +110,7 @@
 
 <a id="leaders"></a>
 
-## AI 领军人物（60 位）
+## AI 领军人物（61 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=leaders#library)
 
@@ -173,3 +174,4 @@
 - **[胡渊鸣 Yuanming Hu](people.md#ppl238)**。发起 Taichi 图形语言项目，创建太极图形相关研发团队。 [个人主页](https://yuanming.taichi.graphics/) · [Google Scholar](https://scholar.google.com/citations?user=MEHV_tIAAAAJ) · [Taichi 论文](https://doi.org/10.1145/3355089.3356506) · [角色出处](https://iiis.tsinghua.edu.cn/info/1148/4451.htm) · [太极图形 / Taichi Graphics](people-by-team.md#team-taichi)
 - **[Zhe Gan](people.md#ppl245)**。个人主页公开在 Apple Foundation Models 带领多模态研究与产品研发工作。 [个人主页](https://zhegan27.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E64XWyMAAAAJ) · [MM1 技术报告](https://arxiv.org/abs/2403.09611) · [角色出处](https://zhegan27.github.io/) · [Apple Machine Learning Research](people-by-team.md#team-apple) / [Microsoft Research](people-by-team.md#team-microsoft)
 - **[汤晓鸥 Xiaoou Tang](people.md#ppl6143)**。创办香港中文大学多媒体实验室，带领计算机视觉研究。 [机构人物页](https://research.cuhk.edu.hk/en/persons/xiaoou-tang/) · [DeepID 人脸表示论文](https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html) · [角色出处](https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/) · [香港中文大学 / 多媒体实验室](people-by-team.md#team-cuhk-mmlab)
+- **[孙天祥 Tianxiang Sun](people.md#ppl4306)**。2026 年 7 月的公开报道列为百度基础模型研发部负责人。 [个人主页](https://txsun1997.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=puHFkM0AAAAJ) · [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html) · [角色出处](https://m.thepaper.cn/newsDetail_forward_33495914) · [复旦大学 / FudanNLP](people-by-team.md#team-fudan-nlp) / [百度 / Baidu](people-by-team.md#team-baidu-company)

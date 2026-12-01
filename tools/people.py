@@ -31,6 +31,7 @@ PUBLICATIONS_FOCUS = 'domestic-publications'
 OVERSEAS_PUBLICATIONS_FOCUS = 'international-publications'
 OVERSEAS_ACADEMIC_FOCUS = 'international-academia'
 DOMESTIC_LEADERS_FOCUS = 'domestic-leaders'
+DOMESTIC_INTERNET_FOCUS = 'domestic-internet'
 PUBLICATION_INDEXES = {
     'domestic': ('people-publications.md', '国内企业论文作者', PUBLICATIONS_FOCUS),
     ACADEMIC_TEAM_GROUP: ('people-academia.md', '国内学术论文作者', ACADEMIC_FOCUS),
@@ -51,6 +52,7 @@ FOCUS_LABELS = {
     OVERSEAS_PUBLICATIONS_FOCUS: '海外企业 · 论文作者',
     OVERSEAS_ACADEMIC_FOCUS: TEAM_GROUPS[OVERSEAS_ACADEMIC_GROUP],
     DOMESTIC_LEADERS_FOCUS: '国内领军人物',
+    DOMESTIC_INTERNET_FOCUS: '国内互联网人物',
 }
 INDUSTRY_AREAS = (
     'information-retrieval', 'computational-advertising', 'recommender-systems',
@@ -91,7 +93,7 @@ def load_publication_people(areas, teams, directory, group):
                 author_url = f'https://openalex.org/{author}'
                 affiliation = {
                     'credit': f'{year} 年论文署名机构为 {organization["label"]}。',
-                    'url': f'https://openalex.org/{work_id}',
+                    'url': work.get('affiliation_url', f'https://openalex.org/{work_id}'),
                 }
             else:
                 assert re.fullmatch(DBLP_AUTHOR, author), f'Invalid DBLP author URL: {author}'
@@ -104,7 +106,7 @@ def load_publication_people(areas, teams, directory, group):
                 affiliation['industry_areas'] = [area]
             profile = {
                 'id': row['id'], 'title': row['name'], 'area': area,
-                'homepage_kind': 'personal' if row.get('homepage') else 'bibliography',
+                'homepage_kind': row.get('homepage_kind', 'personal') if row.get('homepage') else 'bibliography',
                 'url': row.get('homepage', author_url), 'keywords': [areas[area]['label']],
                 'summary': f'{year} 年署名《{title}》。', 'evidence_label': title, 'evidence_url': work['url'],
                 'affiliations': {team: affiliation}, 'publication_profile': True,
@@ -113,6 +115,9 @@ def load_publication_people(areas, teams, directory, group):
                 profile['author_url'] = author_url
             if row.get('scholar'):
                 profile['scholar_url'] = f'https://scholar.google.com/citations?user={row["scholar"]}'
+            for field in ('related_areas', 'aliases', 'internet_profile'):
+                if field in row:
+                    profile[field] = row[field]
             profiles.append(profile)
     return sorted(profiles, key=lambda person: int(person['id'][3:]))
 
@@ -157,6 +162,22 @@ def load_people():
         if 'leadership' in person:
             role = person['leadership']
             assert role['credit'].strip() and is_https(role['url']), f'Missing leadership source: {key}'
+        if 'internet_profile' in person:
+            profile = person['internet_profile']
+            team = profile['team']
+            assert teams[team]['group'] == 'domestic', f'Invalid internet company: {key}'
+            assert profile['summary'].strip() and profile['credit'].strip() and is_https(profile['url']), (
+                f'Missing research or company evidence: {key}'
+            )
+            sources = profile['sources']
+            assert len(sources) >= 2 and len({source['url'] for source in sources}) == len(sources), (
+                f'Missing or duplicate sources: {key}'
+            )
+            for source in sources:
+                assert source['title'].strip() and is_https(source['url']), f'Invalid supporting source: {key}'
+            person.setdefault('affiliations', {}).setdefault(team, {
+                'credit': profile['credit'], 'url': profile['url'],
+            })
         if key in profiles:
             profile = profiles.pop(key)
             groups = {teams[team]['group'] for team in person.get('affiliations', {})}
@@ -208,11 +229,15 @@ def person_focuses(person, teams):
     if any(affiliation.get('industry_areas') for affiliation in person.get('affiliations', {}).values()):
         focuses.append(INDUSTRY_FOCUS)
     groups = {teams[key]['group'] for key in person.get('affiliations', {})}
+    primary_group = next((teams[key]['group'] for key in person.get('affiliations', {})), None)
     for group, (_, _, focus) in PUBLICATION_INDEXES.items():
-        if group in groups and (person.get('publication_profile') or group in {ACADEMIC_TEAM_GROUP, OVERSEAS_ACADEMIC_GROUP}):
+        if group in groups and (group in {ACADEMIC_TEAM_GROUP, OVERSEAS_ACADEMIC_GROUP} or
+                                (person.get('publication_profile') and group == primary_group)):
             focuses.append(focus)
     if person.get('leader_profile'):
         focuses.append(DOMESTIC_LEADERS_FOCUS)
+    if person.get('internet_profile'):
+        focuses.append(DOMESTIC_INTERNET_FOCUS)
     return focuses
 
 
@@ -259,6 +284,32 @@ def build_domestic_leaders_index(areas, people):
         lines.extend(f'- **{event["period"]}** · {event["description"]} [出处]({event["url"]})' for event in profile['career'])
         lines.append('')
     (ROOT / 'docs/people-domestic-leaders.md').write_text('\n'.join(lines).rstrip() + '\n')
+
+
+def build_domestic_internet_index(teams, people):
+    grouped = {}
+    for person in people:
+        profile = person.get('internet_profile')
+        if profile:
+            grouped.setdefault(profile['team'], []).append(person)
+    lines = [
+        '# 国内互联网人物', '',
+        f'[网页版按公司和方向查人物]({people_url(focus=DOMESTIC_INTERNET_FOCUS)}) · [人物总目录](people.md) · [公司索引](people-by-team.md)', '',
+        '条目附可回查的论文、项目和公开履历。公司关系按出处注明任职、实习或项目署名。', '',
+        ' · '.join(f'[{teams[key]["label"]}](#internet-{key})' for key in grouped), '',
+    ]
+    for key, rows in grouped.items():
+        lines.extend([f'<a id="internet-{key}"></a>', '', f'## {teams[key]["label"]}（{len(rows)} 位）', '',
+                      f'[在网页筛选]({people_url(team=key, focus=DOMESTIC_INTERNET_FOCUS)})', ''])
+        for person in rows:
+            profile = person['internet_profile']
+            filters = urlencode({'view': 'people', 'people_focus': DOMESTIC_INTERNET_FOCUS, 'record': person['id']})
+            lines.extend([f'<a id="{person["id"].lower()}"></a>', '', f'### {person["title"]}', '',
+                          f'{profile["summary"]} [网页版档案]({SITE_URL}?{filters}#library)', '',
+                          f'{profile["credit"]} [公司经历出处]({profile["url"]})', '',
+                          person_links(person), '',
+                          ' · '.join(f'[{source["title"]}]({source["url"]})' for source in profile['sources']), ''])
+    (ROOT / 'docs/people-domestic-internet.md').write_text('\n'.join(lines).rstrip() + '\n')
 
 
 def build_publication_index(areas, teams, people, group):
@@ -337,7 +388,7 @@ def build_publication_index(areas, teams, people, group):
 def build_team_index(teams, people):
     lines = [
         '# 按公司或实验室查人物', '',
-        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [海外企业论文作者](people-overseas-industry.md) · [海外学术论文作者](people-overseas-academia.md) · [领军人物与新一代](people-highlights.md)', '',
+        f'[打开网页版]({people_url()}) · [按研究方向](people.md) · [国内互联网人物](people-domestic-internet.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [海外企业论文作者](people-overseas-industry.md) · [海外学术论文作者](people-overseas-academia.md) · [领军人物与新一代](people-highlights.md)', '',
         ' · '.join(f'[{label}](#teams-{group})' for group, label in TEAM_GROUPS.items()
                    if any(team['group'] == group for team in teams.values())), '',
         '名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。', '',
@@ -357,11 +408,18 @@ def build_team_index(teams, people):
             rows = [(person, person['affiliations'][key]) for person in people if key in person.get('affiliations', {})]
             lines.extend([f'<a id="team-{key}"></a>', '', f'### {team["label"]}（{len(rows)} 位）', '',
                           f'[在网页筛选]({people_url(team=key)}) · [团队官网或项目]({team["url"]})', ''])
-            publication_count = sum(bool(person.get('publication_profile')) for person, _ in rows)
+            publication_count = sum(
+                bool(person.get('publication_profile')) and next(iter(person['affiliations'])) == key
+                for person, _ in rows
+            )
             if publication_count:
                 path, _, _ = PUBLICATION_INDEXES[group]
                 lines.extend([f'[查本机构 {publication_count} 位论文作者]({path}#publications-{key})', ''])
             for person, affiliation in rows:
+                if person.get('internet_profile', {}).get('team') == key:
+                    link = f'people-domestic-internet.md#{person["id"].lower()}'
+                    lines.append(f'- **[{person["title"]}]({link})** · 公开履历与代表作')
+                    continue
                 if person.get('publication_profile'):
                     continue
                 name = f'[{person["title"]}](people.md#{person["id"].lower()})'
@@ -448,6 +506,7 @@ def build_people_index():
         f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
         f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
         f'[国内领军人物详档](people-domestic-leaders.md) · [网页版查详情]({people_url(focus=DOMESTIC_LEADERS_FOCUS)})', '',
+        f'[国内互联网人物](people-domestic-internet.md) · [网页版按公司和研究方向筛选]({people_url(focus=DOMESTIC_INTERNET_FOCUS)})', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
         ' · '.join(f'[{label}名录]({path})' for path, label, _ in PUBLICATION_INDEXES.values()), '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',
@@ -473,7 +532,14 @@ def build_people_index():
             if related:
                 lines.extend(['', '**跨领域人物**', ''])
                 for person in related:
-                    lines.append(f'- [{person["title"]}](#{person["id"].lower()})')
+                    anchor = f'#{person["id"].lower()}'
+                    if person.get('publication_profile'):
+                        if person.get('internet_profile'):
+                            anchor = 'people-domestic-internet.md' + anchor
+                        else:
+                            filters = urlencode({'view': 'people', 'record': person['id']})
+                            anchor = f'{SITE_URL}?{filters}#library'
+                    lines.append(f'- [{person["title"]}]({anchor})')
             lines.append('')
     (ROOT / 'docs/people.md').write_text('\n'.join(lines).rstrip() + '\n')
     for group in PUBLICATION_INDEXES:
@@ -481,4 +547,5 @@ def build_people_index():
     build_team_index(data.get('teams', {}), people)
     build_people_highlights(data.get('teams', {}), people)
     build_domestic_leaders_index(areas, people)
+    build_domestic_internet_index(data.get('teams', {}), people)
     build_industry_index(areas, data.get('teams', {}), people)

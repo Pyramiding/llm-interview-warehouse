@@ -375,10 +375,35 @@
       "id": "PPL1394"
     },
     {
-      "name": "Yan Gao",
+      "name": "高龑 Yan Gao",
       "author": "A5134781614",
       "work": "W7151295397",
-      "id": "PPL1395"
+      "id": "PPL1395",
+      "aliases": [
+        "Yan Gao"
+      ],
+      "homepage": "https://qcon.infoq.cn/2025/shanghai/presentation/6702",
+      "homepage_kind": "professional",
+      "internet_profile": {
+        "team": "rednote",
+        "summary": "研究生成式搜索、推荐与内容理解。参与 NoteLLM，把生成式语言模型训练成可以输出笔记检索表征的模型，也在公开演讲中介绍了“问一问”AI 搜索的问答与检索演进。",
+        "credit": "2025 年 QCon 上海会议资料列为小红书 AI 搜索负责人。NoteLLM 论文作者署名小红书。",
+        "url": "https://qcon.infoq.cn/2025/shanghai/presentation/6702",
+        "sources": [
+          {
+            "title": "NoteLLM: A Retrievable Large Language Model for Note Recommendation",
+            "url": "https://doi.org/10.1145/3589335.3648314"
+          },
+          {
+            "title": "NoteLLM 作者与机构署名",
+            "url": "https://arxiv.org/html/2403.01744"
+          },
+          {
+            "title": "AICon 上海 2024：大模型在小红书搜索和推荐的应用",
+            "url": "https://aicon.infoq.cn/2024/shanghai/presentation/6006"
+          }
+        ]
+      }
     },
     {
       "name": "Yanhua Huang",

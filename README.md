@@ -22,6 +22,8 @@
 
 [国内领军人物详档](docs/people-domestic-leaders.md) · [网页版查看研究方向、代表作和履历](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders#library)
 
+[国内互联网人物](docs/people-domestic-internet.md) · [网页版按公司和研究方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet#library)
+
 传统方向人物索引 [搜索与信息检索](docs/people.md#information-retrieval) · [计算广告](docs/people.md#computational-advertising) · [推荐系统](docs/people.md#recommender-systems) · [自然语言处理](docs/people.md#natural-language-processing) · [计算机视觉](docs/people.md#computer-vision) · [语音与音频](docs/people.md#speech-and-audio) · [图学习与数据挖掘](docs/people.md#graph-learning-and-mining)
 
 [国内公司传统 AI 人物](docs/people-domestic-industry.md) · [网页版按公司和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-industry#library)

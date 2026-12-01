@@ -432,7 +432,32 @@
       "name": "Jiangxia Cao",
       "author": "A5017144784",
       "work": "W4402386928",
-      "id": "PPL1337"
+      "id": "PPL1337",
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "homepage": "https://dblp.org/pid/261/9841.html",
+      "homepage_kind": "bibliography",
+      "internet_profile": {
+        "team": "kuaishou-company",
+        "summary": "参与快手直播和短视频推荐研究。KuaiFormer 把多兴趣召回重写为下一步行为预测；Moment&Cross 研究跨场景信号如何用于实时点击率预测。",
+        "credit": "KuaiFormer 与 Moment&Cross 论文均署名快手，指向不同的召回与点击率预测工作。",
+        "url": "https://arxiv.org/html/2411.10057v1",
+        "sources": [
+          {
+            "title": "KuaiFormer: Transformer-Based Retrieval at Kuaishou",
+            "url": "https://arxiv.org/abs/2411.10057"
+          },
+          {
+            "title": "DBLP 个人论文索引",
+            "url": "https://dblp.org/pid/261/9841.html"
+          },
+          {
+            "title": "Moment&Cross：快手直播跨域实时点击预测",
+            "url": "https://arxiv.org/html/2408.05709"
+          }
+        ]
+      }
     },
     {
       "name": "Jiaxin Deng",
@@ -465,10 +490,35 @@
       "id": "PPL1342"
     },
     {
-      "name": "Peng Jiang",
+      "name": "江鹏 Peng Jiang",
       "author": "A5001339397",
       "work": "W3195061894",
-      "id": "PPL1343"
+      "id": "PPL1343",
+      "aliases": [
+        "Peng Jiang"
+      ],
+      "homepage": "https://aicon.infoq.cn/2019/beijing/presentation/2165",
+      "homepage_kind": "professional",
+      "internet_profile": {
+        "team": "kuaishou-company",
+        "summary": "曾负责快手短视频推荐算法。参与 KuaiRec，将高覆盖度的真实交互数据用于比较不同推荐策略及离线评测方法。",
+        "credit": "AICon 北京 2019 列为快手推荐算法负责人，覆盖主 App 和极速版。KuaiRec 发表时署名快手。",
+        "url": "https://aicon.infoq.cn/2019/beijing/presentation/2165",
+        "sources": [
+          {
+            "title": "KuaiRec: A Fully-observed Dataset and Insights for Evaluating Recommender Systems",
+            "url": "https://arxiv.org/abs/2202.10842"
+          },
+          {
+            "title": "KuaiRec 原文，列出作者和快手机构署名",
+            "url": "https://arxiv.org/html/2202.10842"
+          },
+          {
+            "title": "KuaiRec 官方数据与代码",
+            "url": "https://github.com/chongminggao/KuaiRec"
+          }
+        ]
+      }
     },
     {
       "name": "Pengfei Wan",
@@ -621,10 +671,39 @@
       "id": "PPL1368"
     },
     {
-      "name": "Zhongyuan Wang",
+      "name": "王仲远 Zhongyuan Wang",
       "author": "A5100741750",
       "work": "W3196790170",
-      "id": "PPL1369"
+      "id": "PPL1369",
+      "aliases": [
+        "Zhongyuan Wang"
+      ],
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "homepage": "https://www.wangzhongyuan.com/",
+      "homepage_kind": "professional",
+      "scholar": "4XVJrRAAAAAJ",
+      "internet_profile": {
+        "team": "meituan-company",
+        "summary": "研究知识图谱、短文本理解和搜索。早期参与微软概念图研究，后在美团介绍把生活服务知识图谱用于搜索、推荐和问答的实践。",
+        "credit": "美团 2018 年技术博客注明当时任 AI 平台部 NLP 中心负责人和大众点评搜索智能中心负责人。智源后续资料记录其离开美团后的履历。",
+        "url": "https://tech.meituan.com/2018/11/01/meituan-ai-nlp.html",
+        "sources": [
+          {
+            "title": "Short Text Conceptualization Using a Probabilistic Knowledgebase",
+            "url": "https://ijcai.org/proceedings/2011/388"
+          },
+          {
+            "title": "智源研究院院长交接与历史履历",
+            "url": "https://hub.baai.ac.cn/view/34881"
+          },
+          {
+            "title": "Zhongyuan Wang 学术档案核对",
+            "url": "https://newx.sg/scholar/4XVJrRAAAAAJ"
+          }
+        ]
+      }
     },
     {
       "name": "Ziyi Meng",
@@ -876,7 +955,36 @@
       "name": "Yanan Niu",
       "author": "A5011274334",
       "work": "W4392120712",
-      "id": "PPL4774"
+      "id": "PPL4774",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "homepage": "https://dblp.org/pid/295/9751.html",
+      "homepage_kind": "bibliography",
+      "internet_profile": {
+        "team": "kuaishou-company",
+        "summary": "参与快手站内搜索与推荐的数据研究。KuaiSAR 记录用户在信息流与站内搜索之间的切换，以分析两个场景间的兴趣转移和关联。",
+        "credit": "KuaiSAR 原文将该作者明确列为快手科技。另一篇实时直播推荐工作也署名快手。",
+        "url": "https://arxiv.org/html/2306.07705",
+        "sources": [
+          {
+            "title": "KuaiSAR: A Unified Search and Recommendation Dataset",
+            "url": "https://arxiv.org/abs/2306.07705"
+          },
+          {
+            "title": "DBLP 个人论文索引",
+            "url": "https://dblp.org/pid/295/9751.html"
+          },
+          {
+            "title": "KuaiSAR 作者项目页与数据结构",
+            "url": "https://kuaisar.github.io/"
+          },
+          {
+            "title": "快手直播推荐实时数据流论文",
+            "url": "https://arxiv.org/abs/2402.14399"
+          }
+        ]
+      }
     },
     {
       "name": "Yewen Li",

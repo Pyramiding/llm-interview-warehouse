@@ -6,7 +6,7 @@
 
 [搜索与信息检索](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-industry#library) · [计算广告](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-industry#library) · [推荐系统](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-industry#library) · [自然语言处理（NLP）](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-industry#library) · [计算机视觉](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-industry#library) · [语音与音频](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-industry#library) · [图学习与数据挖掘](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-industry#library)
 
-[DeepSeek](#industry-deepseek) · [字节跳动 Seed](#industry-seed) · [智谱（Z.ai / GLM）](#industry-glm) · [MiniMax](#industry-minimax) · [商汤科技](#industry-sensetime) · [阶跃星辰](#industry-stepfun) · [百川智能](#industry-baichuan) · [京东 / JD AI Research](#industry-jd) · [小红书 / RedNote](#industry-rednote) · [哔哩哔哩 / IndexTeam](#industry-bilibili) · [滴滴 / DiDi AI Labs](#industry-didi) · [旷视科技 / Megvii Research](#industry-megvii) · [vivo AI Lab / 蓝心](#industry-vivo) · [阿里巴巴 / 搜索、广告与推荐](#industry-alibaba-research) · [百度 / 网页搜索](#industry-baidu-search) · [百度 / 视觉与机器翻译](#industry-baidu-research) · [华为诺亚方舟实验室](#industry-huawei-noah) · [美团 / 搜索、推荐与增长](#industry-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#industry-ant-graph) · [科大讯飞 / 语音与音频](#industry-iflytek-speech) · [阿里巴巴达摩院](#industry-alibaba-damo) · [腾讯 / 微信 AI](#industry-wechat-ai) · [腾讯 AI Lab](#industry-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#industry-oppo) · [地平线](#industry-horizon) · [Momenta](#industry-momenta) · [小鹏 / 小鹏机器人](#industry-xpeng) · [海康威视](#industry-hikvision) · [网易游戏 / 网易伏羲](#industry-netease-games) · [知乎 / 推荐技术](#industry-zhihu-recsys) · [小米 / 语音与音频](#industry-xiaomi-speech) · [微众银行 / FATE](#industry-webank) · [字节跳动 / 抖音搜索与推荐](#industry-bytedance-recsys) · [腾讯 / 平台与内容事业群](#industry-tencent-pcg) · [腾讯广告](#industry-tencent-ads) · [快手 / 搜索与推荐](#industry-kuaishou-recsys) · [网易云音乐](#industry-netease-cloud-music) · [腾讯 / 微信视觉](#industry-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#industry-bilibili-recsys) · [阿里巴巴 / Alibaba](#industry-alibaba-company) · [蚂蚁集团 / Ant Group](#industry-ant-company) · [百度 / Baidu](#industry-baidu-company) · [字节跳动 / ByteDance](#industry-bytedance-company) · [中国移动 / China Mobile](#industry-chinamobile-company) · [中国电信 / China Telecom](#industry-chinatelecom-company) · [中国联通 / China Unicom](#industry-chinaunicom-company) · [华为 / Huawei](#industry-huawei-company) · [科大讯飞 / iFLYTEK](#industry-iflytek-company) · [浪潮 / Inspur](#industry-inspur-company) · [京东 / JD.com](#industry-jd-company) · [快手 / Kuaishou](#industry-kuaishou-company) · [联想 / Lenovo](#industry-lenovo-company) · [美团 / Meituan](#industry-meituan-company) · [网易 / NetEase](#industry-netease-company) · [OPPO](#industry-oppo-company) · [中国平安 / Ping An](#industry-pingan-company) · [腾讯 / Tencent](#industry-tencent-company) · [小米 / Xiaomi](#industry-xiaomi-company)
+[DeepSeek](#industry-deepseek) · [字节跳动 Seed](#industry-seed) · [智谱（Z.ai / GLM）](#industry-glm) · [MiniMax](#industry-minimax) · [商汤科技](#industry-sensetime) · [阶跃星辰](#industry-stepfun) · [百川智能](#industry-baichuan) · [京东 / JD AI Research](#industry-jd) · [小红书 / RedNote](#industry-rednote) · [哔哩哔哩 / IndexTeam](#industry-bilibili) · [滴滴 / DiDi AI Labs](#industry-didi) · [旷视科技 / Megvii Research](#industry-megvii) · [vivo AI Lab / 蓝心](#industry-vivo) · [阿里巴巴 / 搜索、广告与推荐](#industry-alibaba-research) · [百度 / 网页搜索](#industry-baidu-search) · [百度 / 视觉与机器翻译](#industry-baidu-research) · [华为诺亚方舟实验室](#industry-huawei-noah) · [美团 / 搜索、推荐与增长](#industry-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#industry-ant-graph) · [科大讯飞 / 语音与音频](#industry-iflytek-speech) · [阿里巴巴达摩院](#industry-alibaba-damo) · [腾讯 / 微信 AI](#industry-wechat-ai) · [腾讯 AI Lab](#industry-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#industry-oppo) · [地平线](#industry-horizon) · [Momenta](#industry-momenta) · [小鹏 / 小鹏机器人](#industry-xpeng) · [海康威视](#industry-hikvision) · [网易游戏 / 网易伏羲](#industry-netease-games) · [知乎 / 推荐技术](#industry-zhihu-recsys) · [小米 / 语音与音频](#industry-xiaomi-speech) · [微众银行 / FATE](#industry-webank) · [字节跳动 / 抖音搜索与推荐](#industry-bytedance-recsys) · [腾讯 / 平台与内容事业群](#industry-tencent-pcg) · [腾讯广告](#industry-tencent-ads) · [快手 / 搜索与推荐](#industry-kuaishou-recsys) · [网易云音乐](#industry-netease-cloud-music) · [腾讯 / 微信视觉](#industry-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#industry-bilibili-recsys) · [阿里巴巴 / Alibaba](#industry-alibaba-company) · [蚂蚁集团 / Ant Group](#industry-ant-company) · [百度 / Baidu](#industry-baidu-company) · [字节跳动 / ByteDance](#industry-bytedance-company) · [京东 / JD.com](#industry-jd-company) · [快手 / Kuaishou](#industry-kuaishou-company) · [美团 / Meituan](#industry-meituan-company) · [网易 / NetEase](#industry-netease-company) · [腾讯 / Tencent](#industry-tencent-company) · [小米 / Xiaomi](#industry-xiaomi-company) · [中国移动 / China Mobile](#industry-chinamobile-company) · [中国电信 / China Telecom](#industry-chinatelecom-company) · [中国联通 / China Unicom](#industry-chinaunicom-company) · [华为 / Huawei](#industry-huawei-company) · [科大讯飞 / iFLYTEK](#industry-iflytek-company) · [浪潮 / Inspur](#industry-inspur-company) · [联想 / Lenovo](#industry-lenovo-company) · [OPPO](#industry-oppo-company) · [中国平安 / Ping An](#industry-pingan-company)
 
 <a id="industry-deepseek"></a>
 
@@ -205,7 +205,7 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-search-recsys&people_focus=domestic-industry#library)
 
-- **[Ruidong Han](people.md#ppl331)**（推荐系统）。美团外卖推荐团队署名论文，技术博客说明业务场景。 [学术作者页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [公司或项目出处](https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html)
+- **[Ruidong Han](people.md#ppl331)**（推荐系统）。美团外卖推荐团队署名论文，技术博客说明业务场景。 [职业主页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [公司或项目出处](https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html)
 - **[Shangyu Chen](people.md#ppl332)**（推荐系统）。个人履历注明曾任美团外卖首页推荐和淘宝搜索排序算法工程师。 [个人主页](https://csyhhu.github.io/) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
 - **[Xiang Li](people.md#ppl345)**（推荐系统、搜索与信息检索）。美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/40/1491-67.html) · [Unified Dual-Intent Translation for Joint Modeling of Search and Recommendation](https://arxiv.org/abs/2407.00912) · [公司或项目出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
 - **[Wei Lin](people.md#ppl346)**（图学习与数据挖掘）。美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/99/2649-22.html) · [Decision Focused Causal Learning for Direct Counterfactual Marketing Optimization](https://arxiv.org/abs/2407.13664) · [公司或项目出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
@@ -220,7 +220,7 @@
 
 - **[胡斌斌 Binbin Hu](people.md#ppl335)**（图学习与数据挖掘）。个人主页注明自 2019 年起在蚂蚁集团开展图机器学习研究。 [个人主页](https://librahu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=a70Jt9oAAAAJ) · [Unsupervised Fraud Transaction Detection on Dynamic Attributed Networks](https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf)
 - **[Ziqi Liu](people.md#ppl336)**（图学习与数据挖掘）。个人主页注明自 2017 年起在蚂蚁集团工作，主页列出 CIKM 论文。 [个人主页](https://sites.google.com/site/ziqilau/ziqi-liu) · [Google Scholar](https://scholar.google.com/citations?user=4NYzqlcAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307)
-- **[Chaochao Chen](people.md#ppl344)**（图学习与数据挖掘）。论文署名记录蚂蚁金服经历，后任浙江大学教师。 [个人主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307) · [公司或项目出处](https://arxiv.org/pdf/2002.12307)
+- **[陈超超 Chaochao Chen](people.md#ppl344)**（图学习与数据挖掘）。论文署名记录蚂蚁金服经历，后任浙江大学教师。 [职业主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307) · [公司或项目出处](https://arxiv.org/pdf/2002.12307)
 
 <a id="industry-iflytek-speech"></a>
 
@@ -445,6 +445,60 @@
 [在网页查本公司 125 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-industry#library)
 
 
+<a id="industry-jd-company"></a>
+
+## 京东 / JD.com
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 55 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-kuaishou-company"></a>
+
+## 快手 / Kuaishou
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 80 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-meituan-company"></a>
+
+## 美团 / Meituan
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 77 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-netease-company"></a>
+
+## 网易 / NetEase
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 54 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-tencent-company"></a>
+
+## 腾讯 / Tencent
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 151 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
+
+
+<a id="industry-xiaomi-company"></a>
+
+## 小米 / Xiaomi
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)
+
+[在网页查本公司 44 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)
+
+
 <a id="industry-chinamobile-company"></a>
 
 ## 中国移动 / China Mobile
@@ -499,24 +553,6 @@
 [在网页查本公司 5 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=inspur-company&people_focus=domestic-industry#library)
 
 
-<a id="industry-jd-company"></a>
-
-## 京东 / JD.com
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 55 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company&people_focus=domestic-industry#library)
-
-
-<a id="industry-kuaishou-company"></a>
-
-## 快手 / Kuaishou
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 80 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company&people_focus=domestic-industry#library)
-
-
 <a id="industry-lenovo-company"></a>
 
 ## 联想 / Lenovo
@@ -524,24 +560,6 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenovo-company&people_focus=domestic-industry#library)
 
 [在网页查本公司 4 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenovo-company&people_focus=domestic-industry#library)
-
-
-<a id="industry-meituan-company"></a>
-
-## 美团 / Meituan
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 77 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company&people_focus=domestic-industry#library)
-
-
-<a id="industry-netease-company"></a>
-
-## 网易 / NetEase
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 54 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company&people_focus=domestic-industry#library)
 
 
 <a id="industry-oppo-company"></a>
@@ -560,21 +578,3 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pingan-company&people_focus=domestic-industry#library)
 
 [在网页查本公司 4 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pingan-company&people_focus=domestic-industry#library)
-
-
-<a id="industry-tencent-company"></a>
-
-## 腾讯 / Tencent
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 151 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company&people_focus=domestic-industry#library)
-
-
-<a id="industry-xiaomi-company"></a>
-
-## 小米 / Xiaomi
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)
-
-[在网页查本公司 44 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company&people_focus=domestic-industry#library)

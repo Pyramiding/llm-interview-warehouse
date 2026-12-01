@@ -447,6 +447,24 @@ test('domestic leadership profiles can be found by a representative work and exp
   await expect(profile.getByRole('heading', {name: /汤晓鸥/})).toBeVisible();
 });
 
+test('the domestic company directory finds Sun Tianxiang by Chinese name and retains sourced roles', async ({page}) => {
+  await ready(page, '/?view=people&people_team=baidu-company&people_focus=domestic-internet&q=%E5%AD%99%E5%A4%A9%E7%A5%A5#library');
+  await expect(page.getByRole('combobox', {name: '人物专题'})).toHaveValue('domestic-internet');
+  await expect(page.locator('.person-card')).toHaveCount(1);
+  await page.getByRole('heading', {name: /孙天祥/}).getByRole('button').click();
+  const profile = page.getByRole('dialog');
+  await expect(profile.getByRole('heading', {name: '公司经历与来源'})).toBeVisible();
+  await expect(profile.getByRole('link', {name: '公司经历出处'}))
+    .toHaveAttribute('href', 'https://m.thepaper.cn/newsDetail_forward_33495914');
+  await expect(profile.getByRole('link', {name: '复旦大学对 MOSS 和读博经历的访谈'}))
+    .toHaveAttribute('href', /^https:\/\/news\.fudan\.edu\.cn\//);
+  await expect(profile.getByRole('link', {name: /Google Scholar/}))
+    .toHaveAttribute('href', 'https://scholar.google.com/citations?user=puHFkM0AAAAJ');
+  await expect(profile.getByRole('link', {name: '百度 / Baidu', exact: true})).toBeVisible();
+  await expect(profile.getByRole('link', {name: /字节跳动/})).toHaveCount(0);
+  await expect(page).toHaveURL(/record=PPL4306/);
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

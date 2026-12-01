@@ -360,7 +360,32 @@
       "name": "Jian Luan",
       "author": "A5054843960",
       "work": "W4414900360",
-      "id": "PPL1519"
+      "id": "PPL1519",
+      "related_areas": [
+        "speech-and-audio"
+      ],
+      "homepage": "https://aclanthology.org/people/jian-luan/",
+      "homepage_kind": "bibliography",
+      "internet_profile": {
+        "team": "xiaomi-company",
+        "summary": "研究语音翻译和语音交互。IWSLT 技术报告覆盖离线语音翻译、同声传译及语音到语音翻译。",
+        "credit": "IWSLT 2023 原论文把他列为小米 AI Lab 作者，且列于小米 MiMo 公开技术报告。以公开署名记录工作经历。",
+        "url": "https://aclanthology.org/2023.iwslt-1.39.pdf",
+        "sources": [
+          {
+            "title": "The Xiaomi AI Lab’s Speech Translation Systems for IWSLT 2023",
+            "url": "https://aclanthology.org/2023.iwslt-1.39/"
+          },
+          {
+            "title": "小米 MiMo-V2-Flash 官方技术报告",
+            "url": "https://raw.githubusercontent.com/XiaomiMiMo/MiMo-V2-Flash/main/paper.pdf"
+          },
+          {
+            "title": "DBLP 独立作者档案",
+            "url": "https://dblp.org/pid/61/3233-1.html"
+          }
+        ]
+      }
     },
     {
       "name": "Jianyu Wei",

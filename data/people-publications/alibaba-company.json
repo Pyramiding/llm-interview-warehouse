@@ -837,10 +837,43 @@
       "id": "PPL461"
     },
     {
-      "name": "Fei Huang",
+      "name": "黄非 Fei Huang",
       "author": "A5101488344",
       "work": "W4417252869",
-      "id": "PPL462"
+      "id": "PPL462",
+      "aliases": [
+        "Fei Huang"
+      ],
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "homepage": "https://sites.google.com/view/fei-huang",
+      "homepage_kind": "professional",
+      "scholar": "7udAEzMAAAAJ",
+      "internet_profile": {
+        "team": "alibaba-company",
+        "summary": "长期研究机器翻译和自然语言处理。在阿里带队研发 AliNLP，参与 PLUG、AliceMind 和千问等工作。首份 Qwen 技术报告列他为署名作者。",
+        "credit": "个人履历列出阿里达摩院工作。2026 年大会资料记载他曾任通义自然语言智能实验室负责人兼阿里云副总裁，并写明其后在荣耀任职。",
+        "url": "https://ml-summit.org/speaker/242?uid=c1048",
+        "sources": [
+          {
+            "title": "Qwen Technical Report",
+            "url": "https://arxiv.org/abs/2309.16609"
+          },
+          {
+            "title": "阿里云官方存档 Qwen Technical Report",
+            "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf"
+          },
+          {
+            "title": "技术大会讲者英文履历",
+            "url": "https://ml-summit.org/speaker/242?lang=en&uid=c1048"
+          },
+          {
+            "title": "Fei Huang 学术档案核对",
+            "url": "https://newx.sg/scholar/7udAEzMAAAAJ"
+          }
+        ]
+      }
     },
     {
       "name": "Fei Sun",
@@ -1455,10 +1488,43 @@
       "id": "PPL564"
     },
     {
-      "name": "Yaliang Li",
+      "name": "李亚亮 Yaliang Li",
       "author": "A5046576694",
       "work": "W4396571402",
-      "id": "PPL565"
+      "id": "PPL565",
+      "aliases": [
+        "Yaliang Li"
+      ],
+      "related_areas": [
+        "retrieval-agents-evaluation"
+      ],
+      "homepage": "https://sites.google.com/site/yaliangli/",
+      "homepage_kind": "professional",
+      "scholar": "CCPBcdYAAAAJ",
+      "internet_profile": {
+        "team": "alibaba-company",
+        "summary": "研究多智能体系统、联邦学习与图学习。AgentScope 论文讨论如何运行并管理大量语言模型智能体。另署名 EasyFGL，该团队工作获 KDD 2022 应用数据科学方向最佳论文奖。",
+        "credit": "本人履历记载 2018 年加入阿里，列出目前主页所记载的通义实验室及此前达摩院经历，并将工作地点标为 Bellevue。KDD 公布的名单独立核实论文作者。",
+        "url": "https://sites.google.com/site/yaliangli/",
+        "sources": [
+          {
+            "title": "Very Large-Scale Multi-Agent Simulation in AgentScope",
+            "url": "https://arxiv.org/abs/2407.17789"
+          },
+          {
+            "title": "DBLP 作者与其他论文",
+            "url": "https://dblp.org/pid/127/6999.html"
+          },
+          {
+            "title": "KDD 2022 官方奖项名单与 EasyFGL 作者",
+            "url": "https://www.kdd.org/awards/view/2022-sigkdd-best-paper-award-winners"
+          },
+          {
+            "title": "人大合作者资料的中英文姓名对应",
+            "url": "https://academiconnection.github.io/ruc_gsai_faculty_network/ruc_gsai_weizhewei_network/"
+          }
+        ]
+      }
     },
     {
       "name": "Yan Zhang",

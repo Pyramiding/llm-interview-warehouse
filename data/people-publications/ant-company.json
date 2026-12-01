@@ -531,10 +531,47 @@
       "id": "PPL1174"
     },
     {
-      "name": "Jùn Zhou",
+      "name": "周俊 Jun Zhou",
       "author": "A5101920723",
       "work": "W2808716093",
-      "id": "PPL1175"
+      "id": "PPL1175",
+      "aliases": [
+        "Jùn Zhou"
+      ],
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "homepage": "https://ml-summit.org/speaker/1251?lang=en&uid=c1048",
+      "homepage_kind": "professional",
+      "scholar": "mCVvloEAAAAJ",
+      "internet_profile": {
+        "team": "ant-company",
+        "summary": "长期参与金融风控和个性化推荐的工业应用。署名研究覆盖金融 AI 的隐私、解释和风险管理，以及支付宝恶意账号的异质图检测。",
+        "credit": "2026 年技术大会列为蚂蚁集团副总裁。金融大脑论文的作者名和单位可在期刊主页对照。",
+        "url": "https://ml-summit.org/speaker/1251?lang=en&uid=c1048",
+        "sources": [
+          {
+            "title": "Financial Brain 2.0: When Finance Meets Trustworthy AI",
+            "url": "https://academic.hep.com.cn/fitee/CN/10.1631/FITEE.2200039"
+          },
+          {
+            "title": "异质图恶意账号检测论文",
+            "url": "https://arxiv.org/abs/2002.12307"
+          },
+          {
+            "title": "异质图恶意账号检测首页的单位署名",
+            "url": "https://arxiv.org/pdf/2002.12307"
+          },
+          {
+            "title": "Jun Zhou 学术档案核对",
+            "url": "https://newx.sg/scholar/mCVvloEAAAAJ"
+          },
+          {
+            "title": "DBLP 作者与蚂蚁机构记录",
+            "url": "https://dblp.org/pid/99/3847-11.html"
+          }
+        ]
+      }
     },
     {
       "name": "Ka Leong Cheng",

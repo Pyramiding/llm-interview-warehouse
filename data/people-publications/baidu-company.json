@@ -780,7 +780,33 @@
       "name": "Haoyi Xiong",
       "author": "A5081254155",
       "work": "W4401943272",
-      "id": "PPL635"
+      "id": "PPL635",
+      "related_areas": [
+        "inference-systems"
+      ],
+      "homepage": "https://xhyccc.github.io/",
+      "homepage_kind": "personal",
+      "scholar": "f_Kcie0AAAAJ",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究模型服务系统、分布式学习及搜索推荐计算平台。JIZHI 报告介绍百度的在线模型服务及其大规模推理部署。",
+        "credit": "个人履历公开列出百度工程研究经历。个人论文集与 KDD 档案均确认参与 JIZHI。",
+        "url": "https://xhyccc.github.io/",
+        "sources": [
+          {
+            "title": "JIZHI: A Fast and Cost-Effective Model-As-a-Service System for Web-Scale Online Inference at Baidu",
+            "url": "https://arxiv.org/abs/2106.01674"
+          },
+          {
+            "title": "KDD 会议收录论文列表",
+            "url": "https://kdd.org/kdd2021/accepted-papers/"
+          },
+          {
+            "title": "计算机科学国家重点实验室报告",
+            "url": "https://lcs.ios.ac.cn/2021/12/3081/"
+          }
+        ]
+      }
     },
     {
       "name": "Hassan Kianinejad",
@@ -864,7 +890,29 @@
       "name": "Jing Liu",
       "author": "A5100375105",
       "work": "W4389921502",
-      "id": "PPL649"
+      "id": "PPL649",
+      "related_areas": [
+        "natural-language-processing"
+      ],
+      "homepage": "https://legendarydan.github.io/",
+      "homepage_kind": "personal",
+      "scholar": "_NtB74oAAAAJ",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究机器阅读理解、信息检索和大模型后训练。参与构建从真实网页搜索与问答业务中来的中文阅读理解数据集 DuReader。",
+        "credit": "个人主页列出 2017 年加入百度及在百度从事后训练与深度搜索研发的经历。DuReader 原文为百度作者署名。",
+        "url": "https://legendarydan.github.io/",
+        "sources": [
+          {
+            "title": "DuReader: a Chinese Machine Reading Comprehension Dataset from Real-world Applications",
+            "url": "https://aclanthology.org/W18-2605/"
+          },
+          {
+            "title": "百度公开的基准与复现仓库",
+            "url": "https://github.com/baidu/DuReader"
+          }
+        ]
+      }
     },
     {
       "name": "Jing Wang",
@@ -1080,7 +1128,33 @@
       "name": "Shuaiqiang Wang",
       "author": "A5050255638",
       "work": "W4393277515",
-      "id": "PPL685"
+      "id": "PPL685",
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "homepage": "https://dblp.org/pid/16/1524.html",
+      "homepage_kind": "bibliography",
+      "scholar": "8SbYYcIAAAAJ",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究搜索排序和工业信息检索。参与百度无偏排序数据集 Baidu-ULTR 的建设，用于分析点击反馈中的展示偏差。",
+        "credit": "百度搜索科学团队官方简介记载其负责搜索排序策略相关工作，并列出此前在京东从事推荐研发的经历。",
+        "url": "https://searchscience.baidu.com/team.html",
+        "sources": [
+          {
+            "title": "A Large Scale Search Dataset for Unbiased Learning to Rank",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/07f560092a0edceabf55af32a40eaee3-Abstract.html"
+          },
+          {
+            "title": "DBLP 独立作者档案",
+            "url": "https://dblp.org/pid/16/1524.html"
+          },
+          {
+            "title": "百度-ULTR 官方数据页",
+            "url": "https://searchscience.baidu.com/dataset_ultr.html"
+          }
+        ]
+      }
     },
     {
       "name": "Shuangli Li",
@@ -1341,10 +1415,35 @@
       "id": "PPL728"
     },
     {
-      "name": "Yiding Liu",
+      "name": "刘亦丁 Yiding Liu",
       "author": "A5101677601",
       "work": "W4389893572",
-      "id": "PPL729"
+      "id": "PPL729",
+      "aliases": [
+        "Yiding Liu"
+      ],
+      "related_areas": [
+        "information-retrieval"
+      ],
+      "homepage": "https://liuyiding.net/",
+      "homepage_kind": "professional",
+      "scholar": "c7oiMdIAAAAJ",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究大规模信息检索与语言模型。百度网页检索工作描述了预训练语义匹配、两塔编码及候选文档索引如何结合。",
+        "credit": "个人主页和百度搜索科学团队名录均记录其早期在百度搜索担任研发工程师。角色按公开履历记载。",
+        "url": "https://searchscience.baidu.com/team.html",
+        "sources": [
+          {
+            "title": "Pre-trained Language Model for Web-scale Retrieval in Baidu Search",
+            "url": "https://arxiv.org/abs/2106.03373"
+          },
+          {
+            "title": "作者个人论文页面",
+            "url": "https://liuyiding.net/publication/liu-2021-pre/"
+          }
+        ]
+      }
     },
     {
       "name": "Ying Cao",
@@ -1647,10 +1746,34 @@
       "id": "PPL4461"
     },
     {
-      "name": "Mingming Sun",
+      "name": "孙明明 Mingming Sun",
       "author": "A5103150619",
       "work": "W3010969086",
-      "id": "PPL4462"
+      "id": "PPL4462",
+      "aliases": [
+        "Mingming Sun"
+      ],
+      "related_areas": [
+        "graph-learning-and-mining"
+      ],
+      "homepage": "https://www.bimsa.cn/zh-CN/detail/MingmingSun.html",
+      "homepage_kind": "professional",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究自然语言处理、认知计算与知识推理。代表作把可微的表示学习与规则推理结合，用于大规模知识图谱。",
+        "credit": "北京雁栖湖应用数学研究院公开履历列出其 2012—2024 年在百度和百度研究院的研究工作，并注明曾任百度认知计算实验室负责人。",
+        "url": "https://www.bimsa.cn/zh-CN/detail/MingmingSun.html",
+        "sources": [
+          {
+            "title": "Differentiable Neuro-Symbolic Reasoning on Large-Scale Knowledge Graphs",
+            "url": "https://bimsa.net/doc/publication/4170.pdf"
+          },
+          {
+            "title": "认知计算实验室的 ACL 合作论文",
+            "url": "https://aclanthology.org/2023.findings-acl.136/"
+          }
+        ]
+      }
     },
     {
       "name": "Minyue Jiang",
@@ -1833,10 +1956,43 @@
       "id": "PPL4492"
     },
     {
-      "name": "Yanjun Ma",
+      "name": "马艳军 Yanjun Ma",
       "author": "A5047724561",
       "work": "W4416060568",
-      "id": "PPL4493"
+      "id": "PPL4493",
+      "aliases": [
+        "Yanjun Ma"
+      ],
+      "related_areas": [
+        "speech-and-audio"
+      ],
+      "homepage": "https://www.yanjunma.org/",
+      "homepage_kind": "professional",
+      "scholar": "Q0wdSd8AAAAJ",
+      "internet_profile": {
+        "team": "baidu-company",
+        "summary": "研究计算语言学和深度学习框架，参与建设飞桨 NLP、OCR 与语音工具。PaddleSpeech 汇集了语音识别、合成等任务。",
+        "credit": "个人主页列出百度研究员及飞桨工具研发经历，NAACL 原文记载该项目的百度作者署名。",
+        "url": "https://www.yanjunma.org/",
+        "sources": [
+          {
+            "title": "PaddleSpeech: An Easy-to-Use All-in-One Speech Toolkit",
+            "url": "https://aclanthology.org/2022.naacl-demo.12/"
+          },
+          {
+            "title": "PaddleSpeech 官方项目",
+            "url": "https://github.com/PaddlePaddle/PaddleSpeech"
+          },
+          {
+            "title": "PaddleNLP 官方项目",
+            "url": "https://github.com/PaddlePaddle/PaddleNLP"
+          },
+          {
+            "title": "中国计算机学会讲者简介",
+            "url": "https://www.ccf.org.cn/c/2019-09-24/669152.shtml"
+          }
+        ]
+      }
     },
     {
       "name": "Yanwu Xu",

@@ -45,6 +45,7 @@ export function normalize(value) {
 export function searchableText(record) {
   const profile = record.kind === 'people'
     ? [record.area_label, record.evidence_label, record.leadership?.credit, record.leader_profile?.research,
+      record.internet_profile?.summary, record.internet_profile?.credit,
       ...(record.leader_profile?.works ?? []).map(work => work.title),
       ...(record.related_area_labels ?? []), ...(record.aliases ?? []), ...record.keywords, ...(record.team_names ?? [])]
     : [];

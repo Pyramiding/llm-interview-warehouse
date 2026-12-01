@@ -1,6 +1,6 @@
 # 按公司或实验室查人物
 
-[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [海外企业论文作者](people-overseas-industry.md) · [海外学术论文作者](people-overseas-academia.md) · [领军人物与新一代](people-highlights.md)
+[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [国内互联网人物](people-domestic-internet.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [海外企业论文作者](people-overseas-industry.md) · [海外学术论文作者](people-overseas-academia.md) · [领军人物与新一代](people-highlights.md)
 
 [国内 AI 公司与实验室](#teams-domestic) · [国内高校与科研院所](#teams-academic-domestic) · [海外 AI 公司与实验室](#teams-international) · [海外高校与科研院所](#teams-academic-international)
 
@@ -12,7 +12,7 @@
 
 ## 国内 AI 公司与实验室
 
-[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research) · [百度 / 网页搜索](#team-baidu-search) · [百度 / 视觉与机器翻译](#team-baidu-research) · [华为诺亚方舟实验室](#team-huawei-noah) · [美团 / 搜索、推荐与增长](#team-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#team-ant-graph) · [科大讯飞 / 语音与音频](#team-iflytek-speech) · [阿里巴巴达摩院](#team-alibaba-damo) · [腾讯 / 微信 AI](#team-wechat-ai) · [腾讯 AI Lab](#team-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#team-oppo) · [地平线](#team-horizon) · [Momenta](#team-momenta) · [小鹏 / 小鹏机器人](#team-xpeng) · [海康威视](#team-hikvision) · [网易游戏 / 网易伏羲](#team-netease-games) · [知乎 / 推荐技术](#team-zhihu-recsys) · [小米 / 语音与音频](#team-xiaomi-speech) · [微众银行 / FATE](#team-webank) · [字节跳动 / 抖音搜索与推荐](#team-bytedance-recsys) · [腾讯 / 平台与内容事业群](#team-tencent-pcg) · [腾讯广告](#team-tencent-ads) · [快手 / 搜索与推荐](#team-kuaishou-recsys) · [网易云音乐](#team-netease-cloud-music) · [腾讯 / 微信视觉](#team-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#team-bilibili-recsys) · [阿里巴巴 / Alibaba](#team-alibaba-company) · [蚂蚁集团 / Ant Group](#team-ant-company) · [百度 / Baidu](#team-baidu-company) · [字节跳动 / ByteDance](#team-bytedance-company) · [寒武纪 / Cambricon](#team-cambricon-company) · [中国移动 / China Mobile](#team-chinamobile-company) · [中国电信 / China Telecom](#team-chinatelecom-company) · [中国联通 / China Unicom](#team-chinaunicom-company) · [大疆 / DJI](#team-dji-company) · [华为 / Huawei](#team-huawei-company) · [科大讯飞 / iFLYTEK](#team-iflytek-company) · [浪潮 / Inspur](#team-inspur-company) · [京东 / JD.com](#team-jd-company) · [快手 / Kuaishou](#team-kuaishou-company) · [联想 / Lenovo](#team-lenovo-company) · [美团 / Meituan](#team-meituan-company) · [网易 / NetEase](#team-netease-company) · [OPPO](#team-oppo-company) · [中国平安 / Ping An](#team-pingan-company) · [腾讯 / Tencent](#team-tencent-company) · [小米 / Xiaomi](#team-xiaomi-company)
+[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research) · [百度 / 网页搜索](#team-baidu-search) · [百度 / 视觉与机器翻译](#team-baidu-research) · [华为诺亚方舟实验室](#team-huawei-noah) · [美团 / 搜索、推荐与增长](#team-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#team-ant-graph) · [科大讯飞 / 语音与音频](#team-iflytek-speech) · [阿里巴巴达摩院](#team-alibaba-damo) · [腾讯 / 微信 AI](#team-wechat-ai) · [腾讯 AI Lab](#team-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#team-oppo) · [地平线](#team-horizon) · [Momenta](#team-momenta) · [小鹏 / 小鹏机器人](#team-xpeng) · [海康威视](#team-hikvision) · [网易游戏 / 网易伏羲](#team-netease-games) · [知乎 / 推荐技术](#team-zhihu-recsys) · [小米 / 语音与音频](#team-xiaomi-speech) · [微众银行 / FATE](#team-webank) · [字节跳动 / 抖音搜索与推荐](#team-bytedance-recsys) · [腾讯 / 平台与内容事业群](#team-tencent-pcg) · [腾讯广告](#team-tencent-ads) · [快手 / 搜索与推荐](#team-kuaishou-recsys) · [网易云音乐](#team-netease-cloud-music) · [腾讯 / 微信视觉](#team-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#team-bilibili-recsys) · [阿里巴巴 / Alibaba](#team-alibaba-company) · [蚂蚁集团 / Ant Group](#team-ant-company) · [百度 / Baidu](#team-baidu-company) · [字节跳动 / ByteDance](#team-bytedance-company) · [京东 / JD.com](#team-jd-company) · [快手 / Kuaishou](#team-kuaishou-company) · [美团 / Meituan](#team-meituan-company) · [网易 / NetEase](#team-netease-company) · [三六零 / 360 AI](#team-qihoo-ai) · [腾讯 / Tencent](#team-tencent-company) · [携程集团 / 旅行搜索与智能体](#team-trip-travel-ai) · [小米 / Xiaomi](#team-xiaomi-company) · [寒武纪 / Cambricon](#team-cambricon-company) · [中国移动 / China Mobile](#team-chinamobile-company) · [中国电信 / China Telecom](#team-chinatelecom-company) · [中国联通 / China Unicom](#team-chinaunicom-company) · [大疆 / DJI](#team-dji-company) · [华为 / Huawei](#team-huawei-company) · [科大讯飞 / iFLYTEK](#team-iflytek-company) · [浪潮 / Inspur](#team-inspur-company) · [联想 / Lenovo](#team-lenovo-company) · [OPPO](#team-oppo-company) · [中国平安 / Ping An](#team-pingan-company)
 
 <a id="team-deepseek"></a>
 
@@ -263,7 +263,7 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd#library) · [团队官网或项目](https://github.com/jd-opensource)
 
-- **[何晓冬 Xiaodong He](people.md#ppl170)** · 在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。 [机构人物页](https://ee.washington.edu/people/xiaodong-he/) · [JoyAI-LLM Flash](https://arxiv.org/abs/2604.03044) · [团队或任职出处](https://www.cuhk.edu.cn/en/event/15524)
+- **[何晓冬 Xiaodong He](people.md#ppl170)** · 在公开学术报告中介绍京东研究团队的数字人和具身智能工作，署名 JoyAI-LLM Flash。 [职业主页](https://ee.washington.edu/people/xiaodong-he/) · [JoyAI-LLM Flash](https://arxiv.org/abs/2604.03044) · [团队或任职出处](https://www.cuhk.edu.cn/en/event/15524)
 - **[梅涛 Tao Mei](people.md#ppl209)** · 个人主页记载曾负责京东 AI 研究和多媒体研发。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
 - **[殷大伟 Dawei Yin](people.md#ppl328)** · 个人主页记载曾负责京东推荐工程。 [个人主页](https://www.yindawei.com/) · [Google Scholar](https://scholar.google.com/citations?user=GuQ9bpAAAAAJ) · [Pre-trained Language Model based Ranking in Baidu Search](https://arxiv.org/abs/2105.11108)
 - **[Yulong Gu](people.md#ppl333)** · 个人履历注明 2017–2020 年在京东数据科学实验室从事电商推荐。 [个人主页](https://guyulongcs.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=_p_9y7wAAAAJ) · [Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems](https://doi.org/10.1145/3340531.3412697) · [团队或任职出处](https://guyulongcs.github.io/bio/)
@@ -290,7 +290,7 @@
 
 <a id="team-rednote"></a>
 
-### 小红书 / RedNote（69 位）
+### 小红书 / RedNote（70 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote#library) · [团队官网或项目](https://github.com/rednote-hilab)
 
@@ -301,16 +301,19 @@
 - **[Yao Hu](people.md#ppl359)** · QP-OneModel 署名小红书，OneModel 技术报告另列为团队负责人。 [学术作者页](https://dblp.org/pid/41/8206-2.html) · [QP-OneModel：Multi-Task Query Understanding in Xiaohongshu Search](https://arxiv.org/abs/2602.09901) · [团队或任职出处](https://arxiv.org/html/2608.18606v1)
 - **[Shaosheng Cao](people.md#ppl365)** · 论文署名小红书搜索相关研究。 [学术作者页](https://dblp.org/pid/169/1773.html) · [Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search](https://arxiv.org/abs/2512.00968) · [团队或任职出处](https://arxiv.org/html/2512.00968)
 - **[梁家浩 Jiahao Liang](people.md#ppl366)** · 个人主页公开记录在小红书推荐算法团队的实习和 OneModel 署名。 [个人主页](https://jh-aliang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=0jPs70wAAAAJ) · [C-HyPOD：Causal Hyperbolic Representation Learning for Graph Out-of-Distribution Recommendation](https://doi.org/10.1145/3774904.3792553)
+- **[王树森 Shusen Wang](people-domestic-internet.md#ppl6150)** · 公开履历与代表作
+- **[高龑 Yan Gao](people-domestic-internet.md#ppl1395)** · 公开履历与代表作
 
 <a id="team-bilibili"></a>
 
-### 哔哩哔哩 / IndexTeam（3 位）
+### 哔哩哔哩 / IndexTeam（4 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili#library) · [团队官网或项目](https://github.com/index-tts/index-tts)
 
 [查本机构 2 位论文作者](people-publications.md#publications-bilibili)
 
 - **[Siyi Zhou](people.md#ppl224)** · 署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音合成系统。 [学术作者页](https://dblp.org/pid/329/1118.html) · [IndexTTS2](https://arxiv.org/abs/2506.21619) · [团队或任职出处](https://index-tts.github.io/index-tts2.github.io/)
+- **[Jingchen Shu](people-domestic-internet.md#ppl6154)** · 公开履历与代表作
 
 <a id="team-netease"></a>
 
@@ -471,7 +474,7 @@
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-search-recsys#library) · [团队官网或项目](https://tech.meituan.com/)
 
-- **[Ruidong Han](people.md#ppl331)** · 美团外卖推荐团队署名论文，技术博客说明业务场景。 [学术作者页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [团队或任职出处](https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html)
+- **[Ruidong Han](people.md#ppl331)** · 美团外卖推荐团队署名论文，技术博客说明业务场景。 [职业主页](https://dblp1.uni-trier.de/pid/225/2691.html) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654) · [团队或任职出处](https://tech.meituan.com/2025/05/19/Meituan-Generative-Recommendation.html)
 - **[Shangyu Chen](people.md#ppl332)** · 个人履历注明曾任美团外卖首页推荐和淘宝搜索排序算法工程师。 [个人主页](https://csyhhu.github.io/) · [MTGR: Industrial-Scale Generative Recommendation Framework in Meituan](https://arxiv.org/abs/2505.18654)
 - **[Xiang Li](people.md#ppl345)** · 美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/40/1491-67.html) · [Unified Dual-Intent Translation for Joint Modeling of Search and Recommendation](https://arxiv.org/abs/2407.00912) · [团队或任职出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
 - **[Wei Lin](people.md#ppl346)** · 美团官方 KDD 论文解读列其为美团作者。 [学术作者页](https://dblp.org/pid/99/2649-22.html) · [Decision Focused Causal Learning for Direct Counterfactual Marketing Optimization](https://arxiv.org/abs/2407.13664) · [团队或任职出处](https://tech.meituan.com/2024/07/26/KDD-2024.html)
@@ -486,7 +489,7 @@
 
 - **[胡斌斌 Binbin Hu](people.md#ppl335)** · 个人主页注明自 2019 年起在蚂蚁集团开展图机器学习研究。 [个人主页](https://librahu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=a70Jt9oAAAAJ) · [Unsupervised Fraud Transaction Detection on Dynamic Attributed Networks](https://librahu.github.io/data/dasfaa2023_ufdt_paper.pdf)
 - **[Ziqi Liu](people.md#ppl336)** · 个人主页注明自 2017 年起在蚂蚁集团工作，主页列出 CIKM 论文。 [个人主页](https://sites.google.com/site/ziqilau/ziqi-liu) · [Google Scholar](https://scholar.google.com/citations?user=4NYzqlcAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307)
-- **[Chaochao Chen](people.md#ppl344)** · 论文署名记录蚂蚁金服经历，后任浙江大学教师。 [个人主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307) · [团队或任职出处](https://arxiv.org/pdf/2002.12307)
+- **[陈超超 Chaochao Chen](people.md#ppl344)** · 论文署名记录蚂蚁金服经历，后任浙江大学教师。 [职业主页](https://sites.google.com/site/ccchomepage/) · [Google Scholar](https://scholar.google.com/citations?user=qZTMyzwAAAAJ) · [Heterogeneous Graph Neural Networks for Malicious Account Detection](https://arxiv.org/abs/2002.12307) · [团队或任职出处](https://arxiv.org/pdf/2002.12307)
 
 <a id="team-iflytek-speech"></a>
 
@@ -583,12 +586,13 @@
 
 <a id="team-zhihu-recsys"></a>
 
-### 知乎 / 推荐技术（2 位）
+### 知乎 / 推荐技术（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zhihu-recsys#library) · [团队官网或项目](https://www.zhihu.com/)
 
 - **[孙付伟](people.md#ppl405)** · 极客时间公开演讲资料列为知乎推荐技术团队负责人。 [职业主页](https://time.geekbang.org/dailylesson/detail/100022913) · [知乎推荐系统的 Go 重构实践](https://developer.cloud.tencent.com/article/1421007)
 - **[张瑞](people.md#ppl406)** · 2018 AI 开发者大会讲者资料列为知乎首页业务总监。 [职业主页](https://ai2018.csdn.net/m/topic/ai_nextcon2018/guest?id=6950&language=ch&mid=1664) · [知乎首页信息流系统与推荐策略（2018 AI 开发者大会）](https://cloud.tencent.com/developer/article/1373398)
+- **[李大海 Dahai Li](people-domestic-internet.md#ppl6157)** · 公开履历与代表作
 
 <a id="team-xiaomi-speech"></a>
 
@@ -677,39 +681,147 @@
 
 <a id="team-alibaba-company"></a>
 
-### 阿里巴巴 / Alibaba（273 位）
+### 阿里巴巴 / Alibaba（274 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-company#library) · [团队官网或项目](https://www.alibabagroup.com/)
 
 [查本机构 273 位论文作者](people-publications.md#publications-alibaba-company)
 
+- **[罗智凌 Zhiling Luo](people-domestic-internet.md#ppl6149)** · 公开履历与代表作
+- **[黄非 Fei Huang](people-domestic-internet.md#ppl462)** · 公开履历与代表作
+- **[李亚亮 Yaliang Li](people-domestic-internet.md#ppl565)** · 公开履历与代表作
 
 <a id="team-ant-company"></a>
 
-### 蚂蚁集团 / Ant Group（127 位）
+### 蚂蚁集团 / Ant Group（129 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ant-company#library) · [团队官网或项目](https://www.antgroup.com/)
 
 [查本机构 127 位论文作者](people-publications.md#publications-ant-company)
 
+- **[胡斌斌 Binbin Hu](people-domestic-internet.md#ppl335)** · 公开履历与代表作
+- **[陈超超 Chaochao Chen](people-domestic-internet.md#ppl344)** · 公开履历与代表作
+- **[周俊 Jun Zhou](people-domestic-internet.md#ppl1175)** · 公开履历与代表作
 
 <a id="team-baidu-company"></a>
 
-### 百度 / Baidu（226 位）
+### 百度 / Baidu（230 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-company#library) · [团队官网或项目](https://research.baidu.com/)
 
 [查本机构 226 位论文作者](people-publications.md#publications-baidu-company)
 
+- **[孙天祥 Tianxiang Sun](people-domestic-internet.md#ppl4306)** · 公开履历与代表作
+- **[贾磊](people-domestic-internet.md#ppl6144)** · 公开履历与代表作
+- **[彭敏龙 Minlong Peng](people-domestic-internet.md#ppl6145)** · 公开履历与代表作
+- **[Suqi Cheng](people-domestic-internet.md#ppl6146)** · 公开履历与代表作
+- **[Haoyi Xiong](people-domestic-internet.md#ppl635)** · 公开履历与代表作
+- **[Jing Liu](people-domestic-internet.md#ppl649)** · 公开履历与代表作
+- **[Shuaiqiang Wang](people-domestic-internet.md#ppl685)** · 公开履历与代表作
+- **[刘亦丁 Yiding Liu](people-domestic-internet.md#ppl729)** · 公开履历与代表作
+- **[孙明明 Mingming Sun](people-domestic-internet.md#ppl4462)** · 公开履历与代表作
+- **[马艳军 Yanjun Ma](people-domestic-internet.md#ppl4493)** · 公开履历与代表作
 
 <a id="team-bytedance-company"></a>
 
-### 字节跳动 / ByteDance（234 位）
+### 字节跳动 / ByteDance（220 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company#library) · [团队官网或项目](https://www.bytedance.com/)
 
-[查本机构 234 位论文作者](people-publications.md#publications-bytedance-company)
+[查本机构 217 位论文作者](people-publications.md#publications-bytedance-company)
 
+- **[吴世康 Shikang Wu](people-domestic-internet.md#ppl350)** · 公开履历与代表作
+- **[牟善磊 Shanlei Mu](people-domestic-internet.md#ppl351)** · 公开履历与代表作
+- **[Tianheng Cheng](people-domestic-internet.md#ppl6158)** · 公开履历与代表作
+- **[王长虎 Changhu Wang](people-domestic-internet.md#ppl920)** · 公开履历与代表作
+
+<a id="team-jd-company"></a>
+
+### 京东 / JD.com（84 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company#library) · [团队官网或项目](https://www.jd.com/)
+
+[查本机构 83 位论文作者](people-publications.md#publications-jd-company)
+
+- **[何晓冬 Xiaodong He](people-domestic-internet.md#ppl170)** · 公开履历与代表作
+- **[张钧波 Junbo Zhang](people-domestic-internet.md#ppl1234)** · 公开履历与代表作
+- **[郑宇 Yu Zheng](people-domestic-internet.md#ppl1258)** · 公开履历与代表作
+
+<a id="team-kuaishou-company"></a>
+
+### 快手 / Kuaishou（98 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company#library) · [团队官网或项目](https://www.kuaishou.com/)
+
+[查本机构 98 位论文作者](people-publications.md#publications-kuaishou-company)
+
+- **[Jiangxia Cao](people-domestic-internet.md#ppl1337)** · 公开履历与代表作
+- **[江鹏 Peng Jiang](people-domestic-internet.md#ppl1343)** · 公开履历与代表作
+- **[Yanan Niu](people-domestic-internet.md#ppl4774)** · 公开履历与代表作
+
+<a id="team-meituan-company"></a>
+
+### 美团 / Meituan（107 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company#library) · [团队官网或项目](https://tech.meituan.com/)
+
+[查本机构 104 位论文作者](people-publications.md#publications-meituan-company)
+
+- **[Ruidong Han](people-domestic-internet.md#ppl331)** · 公开履历与代表作
+- **[Shangyu Chen](people-domestic-internet.md#ppl332)** · 公开履历与代表作
+- **[王仲远 Zhongyuan Wang](people-domestic-internet.md#ppl1369)** · 公开履历与代表作
+
+<a id="team-netease-company"></a>
+
+### 网易 / NetEase（62 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company#library) · [团队官网或项目](https://www.netease.com/)
+
+[查本机构 61 位论文作者](people-publications.md#publications-netease-company)
+
+- **[Shijia Wang](people-domestic-internet.md#ppl6155)** · 公开履历与代表作
+
+<a id="team-qihoo-ai"></a>
+
+### 三六零 / 360 AI（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=qihoo-ai#library) · [团队官网或项目](https://research.360.cn/)
+
+- **[冷大炜 Dawei Leng](people-domestic-internet.md#ppl6147)** · 公开履历与代表作
+- **[程博 Bo Cheng](people-domestic-internet.md#ppl6148)** · 公开履历与代表作
+
+<a id="team-tencent-company"></a>
+
+### 腾讯 / Tencent（258 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company#library) · [团队官网或项目](https://www.tencent.com/)
+
+[查本机构 254 位论文作者](people-publications.md#publications-tencent-company)
+
+- **[Junwei Pan](people-domestic-internet.md#ppl355)** · 公开履历与代表作
+- **[涂兆鹏 Zhaopeng Tu](people-domestic-internet.md#ppl377)** · 公开履历与代表作
+- **[Junjie Zhou](people-domestic-internet.md#ppl6151)** · 公开履历与代表作
+- **[张正友 Zhengyou Zhang](people-domestic-internet.md#ppl6159)** · 公开履历与代表作
+
+<a id="team-trip-travel-ai"></a>
+
+### 携程集团 / 旅行搜索与智能体（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=trip-travel-ai#library) · [团队官网或项目](https://www.trip.com/newsroom/introducing-tripgenie-groundbreaking-ai-travel-assistant/)
+
+- **[汪政](people-domestic-internet.md#ppl6152)** · 公开履历与代表作
+- **[Amy Wei](people-domestic-internet.md#ppl6153)** · 公开履历与代表作
+- **[Yincen Qu](people-domestic-internet.md#ppl6156)** · 公开履历与代表作
+
+<a id="team-xiaomi-company"></a>
+
+### 小米 / Xiaomi（76 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company#library) · [团队官网或项目](https://www.mi.com/)
+
+[查本机构 76 位论文作者](people-publications.md#publications-xiaomi-company)
+
+- **[Jian Luan](people-domestic-internet.md#ppl1519)** · 公开履历与代表作
 
 <a id="team-cambricon-company"></a>
 
@@ -783,24 +895,6 @@
 [查本机构 9 位论文作者](people-publications.md#publications-inspur-company)
 
 
-<a id="team-jd-company"></a>
-
-### 京东 / JD.com（83 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company#library) · [团队官网或项目](https://www.jd.com/)
-
-[查本机构 83 位论文作者](people-publications.md#publications-jd-company)
-
-
-<a id="team-kuaishou-company"></a>
-
-### 快手 / Kuaishou（98 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company#library) · [团队官网或项目](https://www.kuaishou.com/)
-
-[查本机构 98 位论文作者](people-publications.md#publications-kuaishou-company)
-
-
 <a id="team-lenovo-company"></a>
 
 ### 联想 / Lenovo（10 位）
@@ -808,24 +902,6 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenovo-company#library) · [团队官网或项目](https://www.lenovo.com.cn/)
 
 [查本机构 10 位论文作者](people-publications.md#publications-lenovo-company)
-
-
-<a id="team-meituan-company"></a>
-
-### 美团 / Meituan（104 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company#library) · [团队官网或项目](https://tech.meituan.com/)
-
-[查本机构 104 位论文作者](people-publications.md#publications-meituan-company)
-
-
-<a id="team-netease-company"></a>
-
-### 网易 / NetEase（61 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company#library) · [团队官网或项目](https://www.netease.com/)
-
-[查本机构 61 位论文作者](people-publications.md#publications-netease-company)
 
 
 <a id="team-oppo-company"></a>
@@ -844,24 +920,6 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pingan-company#library) · [团队官网或项目](https://www.pingan.cn/)
 
 [查本机构 6 位论文作者](people-publications.md#publications-pingan-company)
-
-
-<a id="team-tencent-company"></a>
-
-### 腾讯 / Tencent（254 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company#library) · [团队官网或项目](https://www.tencent.com/)
-
-[查本机构 254 位论文作者](people-publications.md#publications-tencent-company)
-
-
-<a id="team-xiaomi-company"></a>
-
-### 小米 / Xiaomi（76 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company#library) · [团队官网或项目](https://www.mi.com/)
-
-[查本机构 76 位论文作者](people-publications.md#publications-xiaomi-company)
 
 
 <a id="teams-academic-domestic"></a>
@@ -955,12 +1013,13 @@
 
 <a id="team-fudan-nlp"></a>
 
-### 复旦大学 / FudanNLP（2 位）
+### 复旦大学 / FudanNLP（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-nlp#library) · [团队官网或项目](https://nlp.fudan.edu.cn/)
 
 - **[邱锡鹏 Xipeng Qiu](people.md#ppl292)** · 复旦大学个人主页列有中文语言处理与预训练研究。 [个人主页](https://xpqiu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ) · [Pre-trained Models for Natural Language Processing: A Survey](https://arxiv.org/abs/2003.08271)
 - **[黄萱菁 Xuanjing Huang](people.md#ppl428)** · 复旦大学教师页及自然语言处理实验室简介。 [个人主页](https://xuanjing-huang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RGsMgZA4H78C) · [Adversarial Multi-Criteria Learning for Chinese Word Segmentation](https://aclanthology.org/P17-1110/) · [团队或任职出处](https://faculty.fudan.edu.cn/xjhuang/zh_CN/index.htm)
+- **[孙天祥 Tianxiang Sun](people.md#ppl4306)** · 2019—2024 年在复旦大学自然语言处理实验室读博，参加 Fudan NLP Group 的 PPO 论文。 [个人主页](https://txsun1997.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=puHFkM0AAAAJ) · [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html) · [团队或任职出处](https://arxiv.org/html/2307.04964)
 
 <a id="team-hit-scir"></a>
 
@@ -1244,11 +1303,11 @@
 
 <a id="team-fudan-university"></a>
 
-### 复旦大学（103 位）
+### 复旦大学（119 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-university#library) · [团队官网或项目](https://www.fudan.edu.cn/)
 
-[查本机构 103 位论文作者](people-academia.md#publications-fudan-university)
+[查本机构 119 位论文作者](people-academia.md#publications-fudan-university)
 
 
 <a id="team-hdu-university"></a>

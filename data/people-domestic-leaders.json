@@ -1246,5 +1246,47 @@
         "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
       }
     ]
+  },
+  "PPL4306": {
+    "research": "研究语言模型后训练与强化学习，也探索模型即服务场景中的无梯度调优，以及将语言与知识图谱联合编码的预训练方法。",
+    "works": [
+      {
+        "title": "CoLAKE · Contextualized Language and Knowledge Embedding",
+        "url": "https://aclanthology.org/2020.coling-main.327/",
+        "note": "联合编码词语和知识图谱上下文，在同一表示中融入语言和结构知识。"
+      },
+      {
+        "title": "Black-Box Tuning for Language-Model-as-a-Service",
+        "url": "https://proceedings.mlr.press/v162/sun22e.html",
+        "note": "在只可访问模型 API 的条件下，使用无梯度优化调节连续提示词。"
+      },
+      {
+        "title": "MOSS · An Open Conversational Large Language Model",
+        "url": "https://link.springer.com/article/10.1007/s11633-024-1502-8",
+        "note": "复旦团队的中英双语对话模型，公开模型研发路线与工具增强实践。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2019—2024 年",
+        "description": "在复旦大学自然语言处理实验室读博，个人主页记录 2024 年取得博士学位。",
+        "url": "https://txsun1997.github.io/"
+      },
+      {
+        "period": "2022 年",
+        "description": "以第一作者在 ICML 发表面向语言模型即服务的 Black-Box Tuning。",
+        "url": "https://proceedings.mlr.press/v162/sun22e.html"
+      },
+      {
+        "period": "2023 年",
+        "description": "复旦大学的公开采访回顾其主导研发 MOSS，并记录 2 月开放测试。",
+        "url": "https://news.fudan.edu.cn/2024/0221/c2860a139278/page.htm"
+      },
+      {
+        "period": "2026 年 7 月",
+        "description": "据《每日经济新闻》报道，加入百度并出任基础模型研发部负责人。",
+        "url": "https://www.nbd.com.cn/articles/2026-07-01/4444314.html"
+      }
+    ]
   }
 }

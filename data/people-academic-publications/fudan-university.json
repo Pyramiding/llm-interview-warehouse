@@ -311,6 +311,13 @@
       "year": 2026,
       "url": "https://doi.org/10.1007/s11263-026-02871-7",
       "area": "computer-vision"
+    },
+    "W4384111857": {
+      "title": "Secrets of RLHF in Large Language Models Part I: PPO",
+      "year": 2023,
+      "area": "training-alignment",
+      "url": "https://arxiv.org/abs/2307.04964",
+      "affiliation_url": "https://arxiv.org/html/2307.04964"
     }
   },
   "people": [
@@ -942,6 +949,102 @@
       "author": "A5011504177",
       "work": "W3126516421",
       "id": "PPL5421"
+    },
+    {
+      "name": "Wensen Cheng",
+      "author": "A5083217607",
+      "work": "W4384111857",
+      "id": "PPL1002"
+    },
+    {
+      "name": "Yan Liu",
+      "author": "A5100642945",
+      "work": "W4384111857",
+      "id": "PPL1020"
+    },
+    {
+      "name": "Zhangyue Yin",
+      "author": "A5083955516",
+      "work": "W4384111857",
+      "id": "PPL1047"
+    },
+    {
+      "name": "Binghai Wang",
+      "author": "A5112223450",
+      "work": "W4384111857",
+      "id": "PPL913"
+    },
+    {
+      "name": "Lu Chen",
+      "author": "A5101046520",
+      "work": "W4384111857",
+      "id": "PPL962"
+    },
+    {
+      "name": "Qi Zhang",
+      "author": "A5100360194",
+      "work": "W4384111857",
+      "id": "PPL972"
+    },
+    {
+      "name": "Qin Liu",
+      "author": "A5100611326",
+      "work": "W4384111857",
+      "id": "PPL975"
+    },
+    {
+      "name": "Rongxiang Weng",
+      "author": "A5081667345",
+      "work": "W4384111857",
+      "id": "PPL978"
+    },
+    {
+      "name": "Rui Zheng",
+      "author": "A5103144065",
+      "work": "W4384111857",
+      "id": "PPL979"
+    },
+    {
+      "name": "Senjie Jin",
+      "author": "A5108893565",
+      "work": "W4384111857",
+      "id": "PPL982"
+    },
+    {
+      "name": "Shihan Dou",
+      "author": "A5083173421",
+      "work": "W4384111857",
+      "id": "PPL984"
+    },
+    {
+      "name": "Wei Shen",
+      "author": "A5101436769",
+      "work": "W4384111857",
+      "id": "PPL998"
+    },
+    {
+      "name": "Limao Xiong",
+      "author": "A5060618975",
+      "work": "W4384111857",
+      "id": "PPL4283"
+    },
+    {
+      "name": "Nuo Xu",
+      "author": "A5002213285",
+      "work": "W4384111857",
+      "id": "PPL4289"
+    },
+    {
+      "name": "Songyang Gao",
+      "author": "A5050969774",
+      "work": "W4384111857",
+      "id": "PPL4304"
+    },
+    {
+      "name": "Yuhao Zhou",
+      "author": "A5053105889",
+      "work": "W4384111857",
+      "id": "PPL4332"
     }
   ]
 }

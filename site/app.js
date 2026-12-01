@@ -678,7 +678,13 @@ function showRecord(record) {
   else if (discussions) content += discussionDetails(record);
   else if (layoffs) content += layoffDetails(record);
   else if (people) {
-    content += section('研究简介', '<p>' + esc(record.summary) + '</p>');
+    content += section('研究简介', '<p>' + esc(record.internet_profile?.summary || record.summary) + '</p>');
+    if (record.internet_profile) {
+      const profile = record.internet_profile;
+      const sources = profile.sources.map(source => '<li>' + externalLink(source.url, source.title) + '</li>').join('');
+      content += section('公司经历与来源', '<p>' + esc(profile.credit) + ' · ' +
+        externalLink(profile.url, '公司经历出处') + '</p><ul class="community-source-list">' + sources + '</ul>');
+    }
     if (record.leader_profile) {
       const {research, works, career} = record.leader_profile;
       content += section('研究方向', '<p>' + esc(research) + '</p>');
