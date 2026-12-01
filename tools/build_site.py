@@ -10,6 +10,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 from build_indexes import (ROOT, TOPICS, access_label, normalized_companies,
                            platform, read_json, source_label, source_note)
+from career import career_catalog
 from discussions import VERIFICATION_LABELS as DISCUSSION_ACCESS_LABELS, load_discussions
 from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
@@ -24,7 +25,7 @@ REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
 STATIC_FILES = ('index.html', 'styles.css', 'app.js', 'core.mjs', 'effects.mjs',
                 'analytics.mjs', 'analytics-config.json', 'favicon.svg',
                 'technology.html', 'technology.css', 'technology.js',
-                'preparation.html', 'preparation.js')
+                'preparation.html', 'preparation.js', 'career.html', 'career.css', 'career.js')
 
 
 def encoded(value):
@@ -170,6 +171,7 @@ def build(output=ROOT / '_site'):
     topics += [dict(id='practice-code', name='手写与估算', count=counts['practice-code'], path='docs/preparation/coding-and-estimation.md'),
                dict(id='practice-projects', name='项目深挖与系统设计', count=counts['practice-projects'], path='docs/preparation/projects-and-system-design.md')]
     preparation = route_catalog(technology, interviews, topics)
+    career = career_catalog(recruiting)
     catalog = dict(repo_url=REPO_URL, site_url=SITE_URL, stats=stats, topics=topics,
                    specialties=specialties, interviews=interviews, resources=resources, jobs=jobs,
                    discussion_categories=discussion_categories, discussions=discussions,
@@ -185,7 +187,7 @@ def build(output=ROOT / '_site'):
     assert len({item['id'] for item in all_records}) == len(all_records)
     assert all(item['body'] for item in questions)
     assets = {name: (ROOT / 'site' / name).read_bytes() for name in STATIC_FILES}
-    digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology) + encoded(preparation)).encode())
+    digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology) + encoded(preparation) + encoded(career)).encode())
     for name, content in sorted(assets.items()):
         digest.update(name.encode() + content)
     version = digest.hexdigest()[:12]
@@ -198,11 +200,12 @@ def build(output=ROOT / '_site'):
                     'PEOPLE_COUNT': str(len(people)),
                     'LAYOFF_CHECKED': layoff_data['checked'], 'LAYOFF_REDNOTE_SEARCH': REDNOTE_SEARCH_URL,
                     'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions),
-                    'TECHNOLOGY_DATA': script_json(technology), 'PREPARATION_DATA': script_json(preparation)}
+                    'TECHNOLOGY_DATA': script_json(technology), 'PREPARATION_DATA': script_json(preparation),
+                    'CAREER_DATA': script_json(career)}
     output = Path(output)
     (output / 'data').mkdir(parents=True, exist_ok=True)
     for name, content in assets.items():
-        if name in {'index.html', 'app.js', 'technology.html', 'preparation.html'}:
+        if name in {'index.html', 'app.js', 'technology.html', 'preparation.html', 'career.html'}:
             text = content.decode()
             for key, value in replacements.items():
                 text = text.replace('__' + key + '__', value)
@@ -213,9 +216,10 @@ def build(output=ROOT / '_site'):
     (output / 'data/questions.json').write_text(encoded(questions) + '\n')
     (output / 'data/technology.json').write_text(encoded(technology) + '\n')
     (output / 'data/preparation.json').write_text(encoded(preparation) + '\n')
+    (output / 'data/career.json').write_text(encoded(career) + '\n')
     (output / '.nojekyll').write_text('')
     (output / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE_URL + 'sitemap.xml\n')
-    pages = (SITE_URL, SITE_URL + 'technology.html', SITE_URL + 'preparation.html')
+    pages = (SITE_URL, SITE_URL + 'technology.html', SITE_URL + 'preparation.html', SITE_URL + 'career.html')
     locations = ''.join(f'<url><loc>{xml_escape(url)}</loc></url>\n' for url in pages)
     (output / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

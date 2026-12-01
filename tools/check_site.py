@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from build_site import ROOT, STATIC_FILES, build, script_json
+from career import career_catalog
 from people import FOCUS_LABELS, domestic_academic_teams, load_people, person_focuses
 
 
@@ -174,6 +175,10 @@ def main():
     assert catalog['job_channels'] == recruiting['channels']
     technology = check_technology(output, recruiting, catalog['version'])
     check_preparation(output, catalog, technology, catalog['version'])
+    career = json.loads((output / 'data/career.json').read_text())
+    assert career == career_catalog(recruiting)
+    check_data_page(output, 'career', career, catalog['version'], ('career-status', 'career-results'),
+                    ('career.css', 'career.js'))
     discussion_data = json.loads((ROOT / 'data/discussions.json').read_text())
     assert catalog['discussion_categories'] == discussion_data['categories']
     assert len(catalog['discussions']) == len(discussion_data['discussions'])

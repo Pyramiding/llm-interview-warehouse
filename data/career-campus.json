@@ -1,0 +1,215 @@
+{
+  "checked": "2026-12-01",
+  "entries": [
+    {
+      "id": "bilibili-bup-2027",
+      "company": "哔哩哔哩",
+      "stage": "校招",
+      "title": "B-UP 音视频理解工程师",
+      "summary": "面向 2027 届海内外本硕博毕业生。职位包括视频多模态模型的数据建设、训练和评测。",
+      "status": "open",
+      "due": "2027-06-30",
+      "observed": "官网公开页列出网申起止时间为 2026-06-15 00:00 至 2027-06-30 00:00。该窗口对应这条职位，投递前可在官网确认当前状态。",
+      "source": {
+        "title": "哔哩哔哩校招职位页",
+        "url": "https://jobs.bilibili.com/campus/positions/30401"
+      }
+    },
+    {
+      "id": "bytedance-seed-2027",
+      "company": "字节跳动",
+      "stage": "校招",
+      "title": "Seed 大模型人才校招",
+      "summary": "应届正式岗覆盖 2026 年 9 月至 2027 年 8 月毕业的本硕博，方向包括基座模型、多模态、大模型应用、具身智能和模型系统。",
+      "status": "check",
+      "due": "",
+      "observed": "Seed 专项页公开了应届和实习两类条件。实习面向 2027 年 9 月及以后毕业的在校生，届别与应届正式岗分别核对。",
+      "source": {
+        "title": "字节跳动 Seed 校招专项",
+        "url": "https://seed.bytedance.com/en/seedearlycareer"
+      }
+    },
+    {
+      "id": "alibaba-graduate-2027",
+      "company": "阿里巴巴",
+      "stage": "校招",
+      "title": "2027 届应届生招聘",
+      "summary": "官网公开的毕业时间范围为 2026 年 11 月至 2027 年 10 月。可按业务选择算法类等技术岗位。",
+      "status": "check",
+      "due": "",
+      "observed": "校招说明页列出应届生条件与网申入口。具体岗位开放状态及投递条件以职位页面为准。",
+      "source": {
+        "title": "阿里巴巴校招说明",
+        "url": "https://campus-talent.alibaba.com/campus/gov"
+      }
+    },
+    {
+      "id": "tencent-global-2027",
+      "company": "腾讯",
+      "stage": "校招",
+      "title": "2027 海外校园招聘",
+      "summary": "公告介绍 2027 海外校园招聘，技术、产品和设计岗位按地区查看。海外实习问答列出的在校生毕业范围为 2026 年 1 月至 2027 年 12 月。",
+      "status": "check",
+      "due": "",
+      "observed": "毕业范围来自腾讯官网海外实习问答。正式岗位资格按各职位分别核对。",
+      "source": {
+        "title": "腾讯招聘海外校招公告与问答",
+        "url": "https://careers.tencent.com/m/zh-cn/faqdetail.html"
+      }
+    },
+    {
+      "id": "baidu-aidu-2027",
+      "company": "百度",
+      "stage": "校招",
+      "title": "2027 AIDU 计划",
+      "summary": "面向 2026 年 9 月 1 日至 2027 年 8 月 31 日毕业的全球 2027 届毕业生。官网列有大模型 Infra、多模态、智能体和语音大模型等方向。",
+      "status": "check",
+      "due": "",
+      "observed": "官方专项职位列表可核对届别和技术方向，单岗投递状态以招聘页面为准。",
+      "source": {
+        "title": "百度 AIDU 官方职位列表",
+        "url": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE"
+      }
+    },
+    {
+      "id": "meituan-beidou-2027",
+      "company": "美团",
+      "stage": "校招",
+      "title": "北斗计划大模型算法工程师",
+      "summary": "岗位面向 2027 届本科及以上，涉及大模型后训练、强化学习和智能体。应届主项目的毕业时间见美团校招常见问题。",
+      "status": "check",
+      "due": "",
+      "observed": "北斗计划职位详情标明应届及 2027 届。专项与常规秋招分别查看，单岗截止待官网确认。",
+      "source": {
+        "title": "美团北斗计划官方职位页",
+        "url": "https://zhaopin.meituan.com/web/position/detail?highlightType=campus&jobUnionId=4683995941"
+      }
+    },
+    {
+      "id": "jd-autumn-2027",
+      "company": "京东",
+      "stage": "秋招",
+      "title": "京东集团 2027 秋季校园招聘",
+      "summary": "新星计划面向 2026 年 10 月至 2027 年 9 月毕业的本硕博。顶尖青年技术天才计划另列多模态、具身智能和 AI Infra 等方向。",
+      "status": "check",
+      "due": "",
+      "observed": "京东在吉林大学就业平台的公开简章标明各项目届别和京东校招网申入口。具体岗位应到官网核对。",
+      "source": {
+        "title": "京东招聘简章（吉林大学就业平台）",
+        "url": "https://jdjywpt.jlu.edu.cn/mportal/recruit/details?id=9883a420b4cb4aed99faa46100b306bd"
+      }
+    },
+    {
+      "id": "huawei-graduate-2027",
+      "company": "华为",
+      "stage": "校招",
+      "title": "2027 届应届生招聘",
+      "summary": "境内高校本硕对应 2027 年毕业，境内博士及境外本硕博对应 2026 至 2027 年毕业。官网应届职位列表可查看 AI 模型研究、AI Infra、AI 应用等方向。",
+      "status": "check",
+      "due": "",
+      "observed": "华为应届生招聘页公开了按学历及院校所在地划分的届别条件，职位城市和开放状态以具体职位为准。",
+      "source": {
+        "title": "华为校园招聘官网",
+        "url": "https://career.huawei.com/cn/campus-recruitment"
+      }
+    },
+    {
+      "id": "xiaohongshu-graduate-2027",
+      "company": "小红书",
+      "stage": "校招",
+      "title": "2027 校招算法岗位",
+      "summary": "官方职位列表中可查看多模态内容理解、大模型应用及搜索、推荐和广告算法等方向的 2027 校招职位。",
+      "status": "check",
+      "due": "",
+      "observed": "根据官网职位列表显示的 2027 校招标签收录。职位按批次筛选后仍需二次核对投递状态。",
+      "source": {
+        "title": "小红书官方校招职位列表",
+        "url": "https://job.xiaohongshu.com/campus/position?campusrecruittypes=term"
+      }
+    },
+    {
+      "id": "xiaomi-agent-2027",
+      "company": "小米",
+      "stage": "校招",
+      "title": "Agent 工程师",
+      "summary": "职位详情标明 2027 届，主要涉及智能体运行时、编排和大模型应用平台。官网还可查看大模型算法等技术职位。",
+      "status": "check",
+      "due": "",
+      "observed": "来源为小米校招指定职位，学历和专业等要求详见原页。未把岗位更新时间当作投递截止。",
+      "source": {
+        "title": "小米校园招聘 Agent 工程师职位页",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670928909127223588/detail"
+      }
+    },
+    {
+      "id": "pdd-algorithm-2027",
+      "company": "拼多多集团",
+      "stage": "校招",
+      "title": "算法工程师",
+      "summary": "职位面向 2027 届硕士及以上，公开描述涉及机器学习、数据挖掘和自然语言处理，重视大模型、搜索、推荐、广告等方向经验。",
+      "status": "check",
+      "due": "",
+      "observed": "来源为拼多多应届校招的官方职位详情。职位可投情况以官网当日状态为准。",
+      "source": {
+        "title": "拼多多校园招聘算法工程师职位页",
+        "url": "https://careers.pddglobalhr.com/campus/grad/detail?t=IdzXDmH8ZY"
+      }
+    },
+    {
+      "id": "iflytek-feixing-2027",
+      "company": "科大讯飞",
+      "stage": "校招",
+      "title": "飞星计划研究算法专项",
+      "summary": "计划面向应届硕博，官方页面列出 2026 年 9 月 1 日至 2027 年 8 月 31 日毕业范围。具体岗位可查认知大模型、语音和视觉研究等方向。",
+      "status": "check",
+      "due": "",
+      "observed": "官方计划页具有届别和培养方向说明。具体岗位及时间到招聘门户核对。",
+      "source": {
+        "title": "科大讯飞飞星计划官方说明",
+        "url": "https://iflytek.zhiye.com/custom/4f5d113d-d1a1-ca98-467d-f6de4d235280"
+      }
+    },
+    {
+      "id": "sensetime-posttrain-2027",
+      "company": "商汤科技",
+      "stage": "校招",
+      "title": "后训练（数据／算法）研究员",
+      "summary": "职位标注 27 届校招，方向包括基础模型后训练、强化学习、智能体能力建设和数据评测。",
+      "status": "check",
+      "due": "",
+      "observed": "来源为 27 届校园招聘的官方职位详情，岗位投递状态仍需在官网核对。",
+      "source": {
+        "title": "商汤 27 届后训练研究员职位页",
+        "url": "https://hr-jobs.sensetime.com/edu/position/7659692156010350899/detail"
+      }
+    },
+    {
+      "id": "oppo-recommendation-2027",
+      "company": "OPPO",
+      "stage": "校招",
+      "title": "推荐算法工程师",
+      "summary": "职位标注 2027 届应届生校园招聘，覆盖个性化推荐、点击率预估及大模型结合推荐等方向。",
+      "status": "check",
+      "due": "",
+      "observed": "官方职位页的 2026-07-15 为发布日期。投递状态以职位原页为准。",
+      "source": {
+        "title": "OPPO 推荐算法工程师官方职位页",
+        "url": "https://careers.oppo.com/university/oppo/campus/post/1780?recruitType=Graduate"
+      }
+    },
+    {
+      "id": "boc-autumn-2027",
+      "company": "中国银行",
+      "stage": "秋招",
+      "title": "2027 年全球校园招聘",
+      "summary": "总部及直属机构公告包括数字资产运营中心数据分析、软件中心信息科技等岗位，可作为金融数据与技术方向参考。",
+      "status": "closed",
+      "due": "2026-10-09",
+      "observed": "官方公告载明网申截至北京时间 2026 年 10 月 9 日 24 时。该状态适用于本批公告。后续补招另看新公告。",
+      "source": {
+        "title": "中国银行 2027 年全球校招公告",
+        "url": "https://www.boc.cn/aboutboc/bi4/202609/t20260903_25689311.html"
+      }
+    }
+  ]
+}

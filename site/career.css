@@ -1,0 +1,133 @@
+.career-modules {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.career-modules > a[data-module="benchmarks"] { --module-color: var(--violet); }
+.career-modules > a[data-module="campus"] { --module-color: var(--amber); }
+.career-modules > a[data-module="portfolio"] { --module-color: var(--blue); }
+
+#career-status {
+  min-block-size: 1.5em;
+  margin: .75rem 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.career-card :is(ol, ul) {
+  margin-block: .2rem .4rem;
+  padding-inline-start: 1.3em;
+  color: var(--muted);
+}
+
+.career-card li + li { margin-block-start: .35rem; }
+.career-card a { color: var(--accent); }
+.career-card a:hover { text-decoration: underline; }
+.career-card :is(h4, fieldset) { margin: .4rem 0; }
+.career-card > .technology-table-wrap { align-self: stretch; }
+
+.career-rubric {
+  min-inline-size: 0;
+  padding: .45rem .7rem .55rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.career-rubric legend { color: var(--fg); font-weight: 650; }
+
+.career-check {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  gap: .5rem;
+  align-items: start;
+}
+
+.career-check input {
+  width: 1rem;
+  height: 1rem;
+  margin: .65rem 0 0;
+  accent-color: var(--accent);
+}
+
+.career-check label {
+  display: block;
+  min-block-size: 2.5rem;
+  padding-block: .42rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.career-score {
+  color: var(--cyan);
+  font: 650 1.25rem/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.career-card .prep-disclosure summary {
+  min-block-size: 2.75rem;
+}
+
+.career-records {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  min-inline-size: 0;
+}
+
+.career-records .topic-link {
+  min-block-size: 2.75rem;
+  white-space: normal;
+}
+
+.career-records [aria-current="page"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.career-command {
+  max-inline-size: 100%;
+  margin: 0;
+  padding: .55rem .7rem;
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--fg);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.career-campus,
+.career-portfolio {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.career-campus > h3,
+.career-campus > .technology-empty,
+.career-portfolio .career-card:first-child {
+  grid-column: 1 / -1;
+}
+
+.career-campus h3,
+.career-campus h4 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.career-campus h3 {
+  margin-block: .75rem 0;
+}
+
+@container technology (inline-size < 52rem) {
+  .career-modules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@container technology (inline-size < 42rem) {
+  .career-campus,
+  .career-portfolio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (pointer: coarse) {
+  .career-check label { min-block-size: 2.75rem; }
+}

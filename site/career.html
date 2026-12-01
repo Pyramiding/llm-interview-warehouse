@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-motion="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="模拟大模型与算法岗位面试，比较技术实测，找 27 届校招公开入口和可展示的项目。">
+  <meta name="theme-color" content="#070b1b">
+  <meta name="site-version" content="__SITE_VERSION__">
+  <link rel="canonical" href="__SITE_URL__career.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./styles.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./technology.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./career.css?v=__SITE_VERSION__">
+  <title>面试实战与选型 · 大模型面经仓库</title>
+  <script type="module" src="./career.js?v=__SITE_VERSION__"></script>
+</head>
+<body class="technology-page career-page" data-repo="__REPO_URL__">
+  <a class="skip-link" href="#career-heading">跳到当前模块</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="大模型面经仓库首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-frame" d="M20 2 36 11v18L20 38 4 29V11Z"/><path d="m12 14 8-5 8 5-8 5Zm0 7 8 5 8-5m-16 7 8 5 8-5"/><path class="mark-accent" d="M20 19v14"/></svg>
+        <span class="brand-name">LLM<span class="brand-divider">/</span>INTERVIEW<span class="brand-sub">面经仓库</span></span>
+      </a>
+      <div class="header-actions"><a class="github-link" href="./preparation.html">岗位备战路线</a></div>
+    </div>
+  </header>
+  <main class="page-shell technology-shell">
+    <section class="technology-hero" aria-labelledby="career-title">
+      <div class="technology-intro">
+        <h1 id="career-title">面试实战<span class="title-accent">与选型</span></h1>
+        <p>做一轮模拟题，比较技术方案，查看校招入口和项目交付样例。</p>
+      </div>
+      <nav class="technology-modules career-modules" aria-label="面试实战模块">
+        <a data-module="mock" href="?module=mock"><strong>模拟面试与评分</strong><span class="technology-count"></span></a>
+        <a data-module="benchmarks" href="?module=benchmarks"><strong>技术选型与实测</strong><span class="technology-count"></span></a>
+        <a data-module="campus" href="?module=campus"><strong>27 届校招与招聘趋势</strong><span class="technology-count"></span></a>
+        <a data-module="portfolio" href="?module=portfolio"><strong>项目作品集与面试复盘</strong><span class="technology-count"></span></a>
+      </nav>
+    </section>
+    <section aria-labelledby="career-heading">
+      <div class="technology-heading">
+        <h2 id="career-heading" tabindex="-1">模拟面试与评分</h2>
+        <p id="career-description"></p>
+      </div>
+      <search hidden><form id="career-filter" class="technology-filter" aria-label="模块筛选"></form></search>
+      <p id="career-status" role="status"></p>
+      <div id="career-results" class="technology-results"></div>
+      <noscript><p>可以在 GitHub 阅读这四个模块。<a href="__REPO_URL__/tree/main/docs/career">查看文字索引</a></p></noscript>
+    </section>
+    <footer class="technology-footer">
+      <a id="career-github" href="__REPO_URL__/tree/main/docs/career">在 GitHub 阅读</a>
+      <a href="./technology.html">团队与技术</a>
+      <a href="./?view=jobs#library">找岗位</a>
+    </footer>
+  </main>
+  <script type="application/json" id="career-data">__CAREER_DATA__</script>
+</body>
+</html>

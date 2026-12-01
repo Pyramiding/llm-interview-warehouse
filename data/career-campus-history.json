@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-11-17",
+    "commit": "91e5b007f72dd8502a679de79ab661d04ba8bbb4",
+    "total": 23,
+    "status": {
+      "apply_link": 6,
+      "needs_check": 17,
+      "closed": 0
+    },
+    "added": null,
+    "removed": null,
+    "companies": {
+      "智谱": 5,
+      "美团": 6,
+      "阶跃星辰": 12
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "commit": "a5aa74f8f3490dab0ce426cefc531e22ecd8ba68",
+    "total": 27,
+    "status": {
+      "apply_link": 10,
+      "needs_check": 17,
+      "closed": 0
+    },
+    "added": 4,
+    "removed": 0,
+    "companies": {
+      "MiniMax": 4,
+      "智谱": 5,
+      "美团": 6,
+      "阶跃星辰": 12
+    }
+  }
+]

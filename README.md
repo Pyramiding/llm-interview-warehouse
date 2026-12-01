@@ -23,6 +23,17 @@
 | [复现记录](docs/technology/reproduction.md) | 查已实跑、部分验证和暂无记录的实验，也可以提交运行结果 |
 | [岗位备战路线](docs/preparation/role-preparation.md) | 选岗位方向或一条 JD，串起技能、面经、案例、实战和模拟题 |
 
+## 面试实战与选型
+
+| 模块 | 内容 |
+|---|---|
+| [模拟面试与评分](docs/career/mock-interviews.md) | 按方向选题，练基础、项目深挖和系统设计，逐项自评 |
+| [技术选型与实测](docs/career/benchmarks.md) | 同口径比较搜索召回、向量近邻和 CPU 批处理，附可重跑脚本 |
+| [27 届校招与招聘趋势](docs/career/campus-2027.md) | 查官方招聘入口、核验状态及站内岗位档案的收录变化 |
+| [项目作品集与面试复盘](docs/career/portfolio.md) | 三个可跑的合成项目，附样本、验收、坏例和追问 |
+
+[打开面试实战与选型网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html)
+
 ## 人物目录
 
 从计算理论、系统和经典机器学习一路查到大模型。每位附研究简介、个人主页或机构档案，以及一项代表作或获奖介绍。可核对的 Google Scholar 作者页另有入口。

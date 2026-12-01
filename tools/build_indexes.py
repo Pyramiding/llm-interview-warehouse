@@ -7,6 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
+from career import build_career_indexes
 from discussions import build_discussion_index
 from layoffs import build_layoff_index
 from people import build_people_index
@@ -275,6 +276,7 @@ def build_facets(interviews, resources):
 
 def main():
     recruiting = build_recruiting_index({code for code, *_ in TOPICS})
+    build_career_indexes(recruiting)
     build_technology_indexes(recruiting, TOPICS)
     build_discussion_index()
     build_layoff_index(recruiting['jobs'])
