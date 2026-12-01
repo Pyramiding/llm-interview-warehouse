@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=campus) · [返回首页](../../README.md)
 
-[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md)
+[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md) · [算法竞赛清单](competitions.md)
 
 公开招聘活动核验于 2026-12-01。同时提供符合 27 届条件的站内岗位档案和历史快照。活动状态以核验时的来源页为准，投递前请打开来源确认最新安排。
 

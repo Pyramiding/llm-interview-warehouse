@@ -12,6 +12,7 @@ const labels = {
   benchmarks: ['技术选型与实测', 'benchmarks', '三组本机 CPU 对照，统一输入与统计口径。样本均由脚本独立生成。'],
   campus: ['27 届校招与招聘趋势', 'campus-2027', '官方入口带核验日期。归档表统计仓库收录变化，招聘窗口以官网为准。'],
   portfolio: ['项目作品集与面试复盘', 'portfolio', '三个可重跑的合成项目，附交付材料、坏例、部署与成本复盘。'],
+  competitions: ['算法竞赛清单', 'competitions', '按赛事平台、方向或年份找历届赛题。评测指标能核对时单列，参赛时间和数据条款以原始页面为准。'],
 };
 const requested = params.get('module');
 const module = Object.hasOwn(labels, requested) ? requested : 'mock';
@@ -275,6 +276,85 @@ function renderPortfolio() {
   results.replaceChildren(recordNav(data.projects, project, '项目目录'), layout);
 }
 
+function normalizeContest(text) {
+  return text.normalize('NFKC').toLowerCase();
+}
+
+function setupContests() {
+  const {entries, series, directions} = data.competitions;
+  const lookup = element('div', undefined, 'filter-field');
+  const label = element('label', '搜赛题');
+  label.htmlFor = 'career-q';
+  const input = element('input');
+  input.type = 'search';
+  input.id = label.htmlFor;
+  input.name = 'q';
+  input.placeholder = '如 KDD、RAG、点击率';
+  input.maxLength = 120;
+  input.value = params.get('q') || '';
+  lookup.append(label, input);
+  form.append(lookup);
+  const seriesKeys = new Set(entries.flatMap(row => [row.series, ...(row.also_series || [])]));
+  const used = new Set(entries.map(row => row.direction));
+  const years = [...new Set(entries.map(row => row.year))].map(year => [String(year), String(year)]);
+  picker('series', '赛事平台', [['', '全部平台'], ...Object.entries(series).filter(([key]) => seriesKeys.has(key))]);
+  picker('direction', '技术方向', [['', '全部方向'], ...Object.entries(directions).filter(([key]) => used.has(key))]);
+  picker('year', '年份', [['', '全部年份'], ...years]);
+}
+
+function renderContests(requestedPage = 1) {
+  const {entries, series, directions} = data.competitions;
+  const selected = new URLSearchParams(new FormData(form));
+  const event = selected.get('series');
+  const direction = selected.get('direction');
+  const year = selected.get('year');
+  const words = normalizeContest(selected.get('q') || '').trim().split(/\s+/).filter(Boolean);
+  const matches = entries.filter(row => {
+    const groups = [row.series, ...(row.also_series || [])];
+    if (event && !groups.includes(event)) return false;
+    if (direction && row.direction !== direction) return false;
+    if (year && String(row.year) !== year) return false;
+    const searchable = normalizeContest([row.title, row.task, row.metric, directions[row.direction],
+      ...groups.map(group => series[group])].join(' '));
+    return words.every(word => searchable.includes(word));
+  });
+
+  const pageSize = 15;
+  const pages = Math.max(1, Math.ceil(matches.length / pageSize));
+  const current = Math.min(requestedPage, pages);
+  const offset = (current - 1) * pageSize;
+  status.textContent = matches.length === entries.length
+    ? '共 ' + entries.length + ' 条赛事或赛题'
+    : matches.length + ' 条匹配 / 全部 ' + entries.length + ' 条';
+  if (!matches.length) {
+    results.replaceChildren(element('p', '没有符合条件的赛题。试试换关键词或放宽筛选。', 'technology-empty'));
+    return;
+  }
+
+  const table = dataTable('第 ' + (offset + 1) + '–' + Math.min(offset + pageSize, matches.length) + ' 条',
+    ['赛事或赛题（原始链接）', '年份', '系列', '方向', '任务', '评测'],
+    matches.slice(offset, offset + pageSize).map(row => [
+      link(row.title, row.source.url),
+      String(row.year), [row.series, ...(row.also_series || [])].map(key => series[key]).join(' · '),
+      directions[row.direction], row.task, row.metric || '见赛题页',
+    ]), 'career-contest-table');
+  table.classList.add('contest-results');
+  results.replaceChildren(table);
+  if (pages === 1) return;
+
+  const navigation = element('nav', undefined, 'technology-pagination contest-pages');
+  navigation.setAttribute('aria-label', '竞赛分页');
+  const pageLink = (title, page) => {
+    const next = new URLSearchParams({module, page: String(page)});
+    for (const [key, value] of selected) if (value.trim()) next.set(key, value.trim());
+    return link(title, '?' + next + '#career-heading');
+  };
+  if (current > 1) navigation.append(pageLink('上一页', current - 1));
+  navigation.append(element('span', '第 ' + current + ' / ' + pages + ' 页'));
+  if (current < pages) navigation.append(pageLink('下一页', current + 1));
+  results.append(navigation);
+}
+
 if (module === 'mock') {
   picker('direction', '岗位方向', Object.entries(data.directions), 'infra');
   picker('mode', '练习版本', Object.entries(modes), 'full');
@@ -284,20 +364,32 @@ if (module === 'campus') {
   picker('company', '公司', [['', '所有公司'], ...companies.map(company => [company, company])]);
   picker('state', '网申状态', [['', '所有状态'], ...Object.entries(campusStates)]);
 }
-const render = {mock: renderMock, benchmarks: renderBenchmarks, campus: renderCampus, portfolio: renderPortfolio}[module];
+if (module === 'competitions') setupContests();
+const render = {
+  mock: renderMock, benchmarks: renderBenchmarks, campus: renderCampus,
+  portfolio: renderPortfolio, competitions: renderContests,
+}[module];
 if (form.childElementCount) form.closest('search').hidden = false;
-form.addEventListener('submit', event => event.preventDefault());
-form.addEventListener('change', () => {
+function applyFilters() {
   const next = new URLSearchParams({module});
-  for (const [key, value] of new FormData(form)) if (value) next.set(key, value);
+  for (const [key, value] of new FormData(form)) if (value.trim()) next.set(key, value.trim());
   history.replaceState(null, '', '?' + next + location.hash);
   render();
+}
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (module === 'competitions') applyFilters();
+});
+form.addEventListener('change', applyFilters);
+if (module === 'competitions') form.addEventListener('input', event => {
+  if (event.target.name === 'q') applyFilters();
 });
 const totals = {
   mock: data.mocks.length + ' 套题',
   benchmarks: data.benchmarks.length + ' 项 CPU 实测',
   campus: data.campus.entries.length + ' 个官方入口',
   portfolio: data.projects.length + ' 个项目',
+  competitions: data.competitions.entries.length + ' 条赛事或赛题',
 };
 for (const nav of document.querySelectorAll('.career-modules a')) {
   nav.querySelector('.technology-count').textContent = totals[nav.dataset.module];
@@ -314,4 +406,4 @@ try {
     $('meta[name="theme-color"]').content = '#f2f5ff';
   }
 } catch { /* The default theme also works without storage. */ }
-render();
+render(Math.max(1, Number.parseInt(params.get('page'), 10) || 1));

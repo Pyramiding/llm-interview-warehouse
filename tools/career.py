@@ -14,12 +14,27 @@ MODULES = {
     'benchmarks': ('技术选型与实测', 'benchmarks.md'),
     'campus': ('27 届校招与招聘趋势', 'campus-2027.md'),
     'portfolio': ('项目作品集与面试复盘', 'portfolio.md'),
+    'competitions': ('算法竞赛清单', 'competitions.md'),
 }
 CAMPAIGN_STAGES = {'秋招', '春招', '提前批', '实习专项', '校招'}
 CAMPAIGN_LABELS = {'open': '在公开网申窗口内', 'check': '网申待确认', 'closed': '已过所列截止日期'}
 QUESTIONS = ('基础', '项目深挖', '系统设计')
 CAMPUS_JOB_FIELDS = ('id', 'title', 'company', 'company_key', 'direction', 'accessed', 'job_status', 'url', 'cities')
 REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
+
+CONTEST_SERIES = {
+    'kdd': 'KDD Cup', 'kaggle': 'Kaggle', 'tianchi': '阿里云天池',
+    'tencent-bigdata': '腾讯大数据竞赛', 'tencent-ads': '腾讯广告大赛',
+    'recsys': 'ACM RecSys Challenge', 'other-china': '国内其他赛事', 'other-global': '国际其他赛事',
+}
+CONTEST_DIRECTIONS = {
+    'retrieval': '搜索与检索', 'recsys': '推荐系统', 'ads': '计算广告',
+    'nlp': 'NLP', 'llm': '大模型', 'vision': '计算机视觉', 'speech': '语音与音频',
+    'forecast': '时间序列与预测', 'graph': '图学习', 'tabular': '表格机器学习',
+    'science': '科学计算', 'optimization': '优化与强化学习', 'security': '风控与安全',
+    'other': '其他',
+}
+
 
 
 def read_source(slug):
@@ -159,6 +174,29 @@ def check_history(history):
         previous = row
 
 
+def competition_catalog():
+    rows = read_source('competitions')
+    check_ids(rows)
+    titles = set()
+    for row in rows:
+        fields = ('year', 'metric', 'source')
+        if 'also_series' in row:
+            fields += ('also_series',)
+        check_fields(row, ('id', 'series', 'title', 'direction', 'task'), fields)
+        assert row['series'] in CONTEST_SERIES and row['direction'] in CONTEST_DIRECTIONS, row['id']
+        aliases = row.get('also_series', [])
+        assert isinstance(aliases, list) and len(set(aliases)) == len(aliases), row['id']
+        assert set(aliases) <= CONTEST_SERIES.keys() - {row['series']}, row['id']
+        assert type(row['year']) is int and 1997 <= row['year'], row['id']
+        assert isinstance(row['metric'], str), row['id']
+        key = row['title'].casefold(), row['year']
+        assert key not in titles, key
+        titles.add(key)
+        check_public_links([row['source']])
+    entries = sorted(rows, key=lambda row: (-row['year'], row['title'].casefold(), row['id']))
+    return {'entries': entries, 'series': CONTEST_SERIES, 'directions': CONTEST_DIRECTIONS}
+
+
 def career_catalog(recruiting):
     directions = recruiting['directions']
     mocks = read_source('mocks')
@@ -179,6 +217,7 @@ def career_catalog(recruiting):
         'campus': {**campus, 'jobs': jobs},
         'history': history,
         'directions': directions,
+        'competitions': competition_catalog(),
     }
 
 
@@ -334,13 +373,47 @@ def portfolio_index(catalog):
     return lines
 
 
+def competitions_index(catalog):
+    contests = catalog['competitions']
+    entries = contests['entries']
+    groups = {
+        series: [entry for entry in entries if entry['series'] == series]
+        for series in contests['series']
+    }
+    lines = document(
+        'competitions',
+        f'收录 {len(entries)} 条有公开出处的赛事或赛题，年份按届次或开赛年份。'
+        '同届有独立任务的赛道分别列出。联办赛事归入一个主分组，网页版也可检索关联平台。'
+        '清单可用于找题或复盘，参赛和数据使用条件以原页为准。'
+        '评测栏中的「见赛题页」表示此处未收录确切指标。',
+    )
+    lines.extend([' · '.join(
+        linked(f'{contests["series"][key]}（{len(group)}）', f'#series-{key}')
+        for key, group in groups.items() if group
+    ), ''])
+    for key, group in groups.items():
+        if not group:
+            continue
+        lines.extend(heading(2, contests['series'][key], f'series-{key}'))
+        lines.extend(table(['年份', '赛事或赛题', '方向', '任务', '评测', '原始来源'], [
+            [
+                row['year'], row['title'], contests['directions'][row['direction']],
+                row['task'] + (' 同时可从 ' + '、'.join(contests['series'][key] for key in row['also_series']) + ' 筛选。'
+                               if row.get('also_series') else ''),
+                row['metric'] or '见赛题页', linked(row['source']['title'], row['source']['url']),
+            ]
+            for row in group
+        ]))
+    return lines
+
+
 def build_career_indexes(recruiting):
     catalog = career_catalog(recruiting)
     output = ROOT / 'docs' / 'career'
     output.mkdir(parents=True, exist_ok=True)
     for module, renderer in (
         ('mock', mock_index), ('benchmarks', benchmarks_index),
-        ('campus', campus_index), ('portfolio', portfolio_index),
+        ('campus', campus_index), ('portfolio', portfolio_index), ('competitions', competitions_index),
     ):
         _, name = MODULES[module]
         (output / name).write_text('\n'.join(renderer(catalog)).rstrip() + '\n')

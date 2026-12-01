@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=mock) · [返回首页](../../README.md)
 
-[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md)
+[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md) · [算法竞赛清单](competitions.md)
 
 13 套独立编写的模拟面试，覆盖现有岗位方向。每套包含基础、项目深挖和系统设计。先口述自己的解法，再对照 2 个追问和 3 个可核对评分点。每满足一项得 1 分，每套满分 9 分。分数用于自评。场景和数值均为练习用的虚构内容。
 

@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=portfolio) · [返回首页](../../README.md)
 
-[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md)
+[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md) · [算法竞赛清单](competitions.md)
 
 从零生成的数据和演示脚本可直接用于练习。每个项目提供做完的标准、适合放进作品集的材料和面试复盘问题。成本估算按条目所写的假设理解。
 

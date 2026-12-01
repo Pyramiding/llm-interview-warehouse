@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=benchmarks) · [返回首页](../../README.md)
 
-[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md)
+[模拟面试与评分](mock-interviews.md) · [技术选型与实测](benchmarks.md) · [27 届校招与招聘趋势](campus-2027.md) · [项目作品集与面试复盘](portfolio.md) · [算法竞赛清单](competitions.md)
 
 固定随机种子生成全部输入，在相同口径下对比检索和 CPU 批处理方案。计时结果对应表中记录的设备与实现。用附带命令可以重跑。
 

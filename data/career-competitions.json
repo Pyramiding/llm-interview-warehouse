@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "kaggle-2026-ieee-big-data-traffic-flow-bench",
+    "series": "kaggle",
+    "year": 2026,
+    "title": "2026 IEEE Big Data-Traffic Flow Bench",
+    "direction": "forecast",
+    "task": "补全高速公路交通状态的缺测值，预测排队演化，并在物理约束下估计交通需求。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/2026-ieee-big-data-traffic-flow-bench"
+    }
+  },
+  {
+    "id": "kaggle-arc-prize-2026-arc-agi-3",
+    "series": "kaggle",
+    "year": 2026,
+    "title": "ARC Prize 2026 - ARC-AGI-3",
+    "direction": "llm",
+    "task": "设计能够在陌生交互环境中探索规则和达成目标的智能体，评估有限交互下的推理与泛化。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3"
+    }
+  },
+  {
+    "id": "kaggle-google-verifiable-quantum-circuit-compilation",
+    "series": "kaggle",
+    "year": 2026,
+    "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
+    "direction": "optimization",
+    "task": "在验证约束下改写量子电路，降低所需资源，同时满足基准误差要求。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation"
+    }
+  },
+  {
+    "id": "kaggle-ai-mathematical-olympiad-progress-prize-3",
+    "series": "kaggle",
+    "year": 2025,
+    "title": "AI Mathematical Olympiad - Progress Prize 3",
+    "direction": "llm",
+    "task": "提交能够求解竞赛数学题的模型，在规定的运算环境内输出整数答案。",
+    "metric": "两次评测运行的平均准确率",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-3/overview"
+    }
+  },
+  {
+    "id": "kaggle-ariel-data-challenge-2025",
+    "series": "kaggle",
+    "year": 2025,
+    "title": "NeurIPS - Ariel Data Challenge 2025",
+    "direction": "science",
+    "task": "从模拟的 Ariel 太空望远镜观测提取系外行星大气光谱。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/ariel-data-challenge-2025"
+    }
+  },
+  {
+    "id": "kaggle-birdclef-2025",
+    "series": "kaggle",
+    "year": 2025,
+    "title": "BirdCLEF+ 2025",
+    "direction": "speech",
+    "task": "从自然保护区的原野录音检测可听到的物种，给多个类别分别输出分数。",
+    "metric": "改进的宏平均 ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/birdclef-2025/overview"
+    }
+  },
+  {
+    "id": "kaggle-drawing-with-llms",
+    "series": "kaggle",
+    "year": 2025,
+    "title": "Drawing with LLMs",
+    "direction": "llm",
+    "task": "提交可由文本提示生成 SVG 图像的 Kaggle Package，在代码和图像规则约束下完成绘图。",
+    "metric": "VQA 与美学分的加权调和平均",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/drawing-with-llms/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-google-tunix-hackathon",
+    "series": "kaggle",
+    "year": 2025,
+    "title": "Google Tunix Hack - Train a model to show its work",
+    "direction": "llm",
+    "task": "用 JAX 的 Tunix 库后训练小型语言模型，让模型给出解题过程并输出答案。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/google-tunix-hackathon/overview/tracks-and-awards"
+    }
+  },
+  {
+    "id": "kaggle-ai-mathematical-olympiad-progress-prize-2",
+    "series": "kaggle",
+    "year": 2024,
+    "title": "AI Mathematical Olympiad - Progress Prize 2",
+    "direction": "llm",
+    "task": "用模型解答竞赛级数学题，在代码提交规则下为每道题产生整数答案。",
+    "metric": "准确率",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-2/"
+    }
+  },
+  {
+    "id": "kaggle-birdclef-2024",
+    "series": "kaggle",
+    "year": 2024,
+    "title": "BirdCLEF 2024",
+    "direction": "speech",
+    "task": "从印度西高止山脉现场录音检测并识别发出声音的鸟种。",
+    "metric": "跳过无正例类别的宏平均 ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/birdclef-2024/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-learning-agency-lab-automated-essay-scoring-2",
+    "series": "kaggle",
+    "year": 2024,
+    "title": "Learning Agency Lab - Automated Essay Scoring 2.0",
+    "direction": "nlp",
+    "task": "依据文章文本预测写作评分，适合练习序数分类与评分校准。",
+    "metric": "二次加权 Kappa",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/overview"
+    }
+  },
+  {
+    "id": "kaggle-lmsys-chatbot-arena",
+    "series": "kaggle",
+    "year": 2024,
+    "title": "LMSYS - Chatbot Arena Human Preference Predictions",
+    "direction": "llm",
+    "task": "根据同一提示下两段聊天回答预测人类更偏好 A、偏好 B 或判平的概率。",
+    "metric": "多分类 Log Loss",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/lmsys-chatbot-arena"
+    }
+  },
+  {
+    "id": "kaggle-rohlik-sales-forecasting-challenge",
+    "series": "kaggle",
+    "year": 2024,
+    "title": "Rohlik Sales Forecasting Challenge (w/o prizes)",
+    "direction": "forecast",
+    "task": "根据历史需求和日历等特征预测在线杂货商品的未来销量。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/rohlik-sales-forecasting-challenge"
+    }
+  },
+  {
+    "id": "kaggle-llm-detect-ai-generated-text",
+    "series": "kaggle",
+    "year": 2023,
+    "title": "LLM - Detect AI Generated Text",
+    "direction": "llm",
+    "task": "为文章判别是否由大语言模型生成，提交用于分类的概率。",
+    "metric": "ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/llm-detect-ai-generated-text/overview"
+    }
+  },
+  {
+    "id": "kaggle-llm-science-exam",
+    "series": "kaggle",
+    "year": 2023,
+    "title": "Kaggle - LLM Science Exam",
+    "direction": "llm",
+    "task": "用语言模型为科学多选题进行候选答案排序，在计算资源约束下完成推理。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/kaggle-llm-science-exam/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-lux-ai-season-2",
+    "series": "kaggle",
+    "year": 2023,
+    "title": "Lux AI Season 2",
+    "direction": "optimization",
+    "task": "为回合制多智能体模拟游戏编写智能体，在资源采集、单位控制和对抗中争取较高排名。",
+    "metric": "",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/lux-ai-season-2"
+    }
+  },
+  {
+    "id": "kaggle-santa-2023",
+    "series": "kaggle",
+    "year": 2023,
+    "title": "Santa 2023 - The Polytope Permutation Puzzle",
+    "direction": "optimization",
+    "task": "在允许的置换动作下寻找从初始状态到目标状态的短操作序列。",
+    "metric": "各谜题解法的总动作数",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/santa-2023/overview/timeline"
+    }
+  },
+  {
+    "id": "kaggle-vesuvius-challenge-ink-detection",
+    "series": "kaggle",
+    "year": 2023,
+    "title": "Vesuvius Challenge - Ink Detection",
+    "direction": "vision",
+    "task": "从三维 X 射线扫描中定位古代纸草碎片上的墨迹，输出墨迹分割结果。",
+    "metric": "F0.5",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection"
+    }
+  },
+  {
+    "id": "kaggle-h-and-m-personalized-fashion-recommendations",
+    "series": "kaggle",
+    "year": 2022,
+    "title": "H&M Personalized Fashion Recommendations",
+    "direction": "recsys",
+    "task": "向每位用户推荐未来最可能购买的服饰商品，按候选排序得分考查个性化推荐效果。",
+    "metric": "MAP@12",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations"
+    }
+  },
+  {
+    "id": "kaggle-otto-recommender-system",
+    "series": "kaggle",
+    "year": 2022,
+    "title": "OTTO – Multi-Objective Recommender System",
+    "direction": "recsys",
+    "task": "根据会话中的商品浏览历史，分别排序未来点击、加购和购买的商品。",
+    "metric": "三类行为加权 Recall@20",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/otto-recommender-system"
+    }
+  },
+  {
+    "id": "kaggle-landmark-retrieval-2021",
+    "series": "kaggle",
+    "year": 2021,
+    "title": "Google Landmark Retrieval 2021",
+    "direction": "retrieval",
+    "task": "给定查询图像，从候选图像库检索描绘同一地标的图片。",
+    "metric": "mAP@100",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/landmark-retrieval-2021/overview"
+    }
+  },
+  {
+    "id": "kaggle-jane-street-market-prediction",
+    "series": "kaggle",
+    "year": 2020,
+    "title": "Jane Street Market Prediction",
+    "direction": "tabular",
+    "task": "根据匿名化的市场特征决定是否接受交易，按成组决策的效用评分。",
+    "metric": "赛事效用分（Utility Score）",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/jane-street-market-prediction/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-m5-forecasting-accuracy",
+    "series": "kaggle",
+    "year": 2020,
+    "title": "M5 Forecasting - Accuracy",
+    "direction": "forecast",
+    "task": "对零售商品未来日销量做预测，在商品、门店等多个层级汇总评估。",
+    "metric": "WRMSSE",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/overview"
+    }
+  },
+  {
+    "id": "kaggle-google-quest-challenge",
+    "series": "kaggle",
+    "year": 2019,
+    "title": "Google QUEST Q&A Labeling",
+    "direction": "nlp",
+    "task": "为问答内容的多个质量维度预测分数，考查多目标文本回归。",
+    "metric": "各目标的 Spearman 秩相关系数取平均",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/google-quest-challenge"
+    }
+  },
+  {
+    "id": "kaggle-ieee-fraud-detection",
+    "series": "kaggle",
+    "year": 2019,
+    "title": "IEEE-CIS Fraud Detection",
+    "direction": "tabular",
+    "task": "针对在线交易输出欺诈概率，适合练习低基率分类与时间切分验证。",
+    "metric": "ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/ieee-fraud-detection/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-tensorflow2-question-answering",
+    "series": "kaggle",
+    "year": 2019,
+    "title": "TensorFlow 2.0 Question Answering",
+    "direction": "nlp",
+    "task": "从资料页面中找到问题的长答案和短答案，并区分没有可回答片段的情况。",
+    "metric": "长短答案合并计算 Micro F1",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/tensorflow2-question-answering"
+    }
+  },
+  {
+    "id": "kaggle-airbus-ship-detection",
+    "series": "kaggle",
+    "year": 2018,
+    "title": "Airbus Ship Detection Challenge",
+    "direction": "vision",
+    "task": "在卫星图像中定位并分割船只，预测每艘船对应的掩膜。",
+    "metric": "多 IoU 阈值 F2",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/airbus-ship-detection"
+    }
+  },
+  {
+    "id": "kaggle-home-credit-default-risk",
+    "series": "kaggle",
+    "year": 2018,
+    "title": "Home Credit Default Risk",
+    "direction": "tabular",
+    "task": "根据申请特征预测贷款违约风险，比较不同表格建模与验证方法。",
+    "metric": "ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/home-credit-default-risk"
+    }
+  },
+  {
+    "id": "kaggle-rsna-pneumonia-detection-challenge",
+    "series": "kaggle",
+    "year": 2018,
+    "title": "RSNA Pneumonia Detection Challenge",
+    "direction": "vision",
+    "task": "在胸部 X 光片中预测符合赛事标注定义的影像异常区域，提交检测框。",
+    "metric": "多 IoU 阈值平均精度（赛事定义）",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-talkingdata-adtracking-fraud-detection",
+    "series": "kaggle",
+    "year": 2018,
+    "title": "TalkingData AdTracking Fraud Detection Challenge",
+    "direction": "ads",
+    "task": "预测用户点击移动广告后是否会下载应用，练习由低频转化标签构建概率预估。",
+    "metric": "ROC-AUC",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/talkingdata-adtracking-fraud-detection"
+    }
+  },
+  {
+    "id": "kaggle-basket-analysis",
+    "series": "kaggle",
+    "year": 2017,
+    "title": "Market Basket Analysis（Instacart）",
+    "direction": "recsys",
+    "task": "根据历史篮子预测用户下单时将再次购买哪些商品。",
+    "metric": "平均 F1",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/basket-analysis"
+    }
+  },
+  {
+    "id": "kaggle-favorita-grocery-sales-forecasting",
+    "series": "kaggle",
+    "year": 2017,
+    "title": "Corporación Favorita Grocery Sales Forecasting",
+    "direction": "forecast",
+    "task": "给定历史销售和相关特征，预测门店中各商品的未来销量。",
+    "metric": "NWRMSLE",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-quora-question-pairs",
+    "series": "kaggle",
+    "year": 2017,
+    "title": "Quora Question Pairs",
+    "direction": "nlp",
+    "task": "判断两个问题是否表达相同意图，输出语义重复的概率。",
+    "metric": "Log Loss",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/quora-question-pairs"
+    }
+  },
+  {
+    "id": "kaggle-tensorflow-speech-recognition-challenge",
+    "series": "kaggle",
+    "year": 2017,
+    "title": "TensorFlow Speech Recognition Challenge",
+    "direction": "speech",
+    "task": "从短音频识别语音指令，在指令关键词、未知词和静音类别间分类。",
+    "metric": "分类准确率",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/tensorflow-speech-recognition-challenge"
+    }
+  },
+  {
+    "id": "kaggle-web-traffic-time-series-forecasting",
+    "series": "kaggle",
+    "year": 2017,
+    "title": "Web Traffic Time Series Forecasting",
+    "direction": "forecast",
+    "task": "预测维基百科页面未来一段时间的每日访问量。",
+    "metric": "SMAPE",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/web-traffic-time-series-forecasting"
+    }
+  },
+  {
+    "id": "kaggle-expedia-hotel-recommendations",
+    "series": "kaggle",
+    "year": 2016,
+    "title": "Expedia Hotel Recommendations",
+    "direction": "recsys",
+    "task": "根据酒店搜索和预订上下文，排序用户最可能预订的酒店类别。",
+    "metric": "MAP@5",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/expedia-hotel-recommendations"
+    }
+  },
+  {
+    "id": "kaggle-home-depot-product-search-relevance",
+    "series": "kaggle",
+    "year": 2016,
+    "title": "Home Depot Product Search Relevance",
+    "direction": "retrieval",
+    "task": "根据搜索词与商品信息预测查询和商品之间的人工相关性分数。",
+    "metric": "RMSE",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/home-depot-product-search-relevance/overview/evaluation"
+    }
+  },
+  {
+    "id": "kaggle-outbrain-click-prediction",
+    "series": "kaggle",
+    "year": 2016,
+    "title": "Outbrain Click Prediction",
+    "direction": "ads",
+    "task": "对同一展示中的多个推荐内容排序，预测最可能被点击的候选。",
+    "metric": "MAP@12",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/outbrain-click-prediction"
+    }
+  },
+  {
+    "id": "kaggle-crowdflower-search-relevance",
+    "series": "kaggle",
+    "year": 2015,
+    "title": "Crowdflower Search Results Relevance",
+    "direction": "retrieval",
+    "task": "预测搜索查询对候选结果的离散相关性分级。",
+    "metric": "二次加权 Kappa",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/crowdflower-search-relevance/overview"
+    }
+  },
+  {
+    "id": "kaggle-avazu-ctr-prediction",
+    "series": "kaggle",
+    "year": 2014,
+    "title": "Click-Through Rate Prediction（Avazu）",
+    "direction": "ads",
+    "task": "预测移动广告曝光被点击的概率，适合比较线性、交互特征与在线学习方法。",
+    "metric": "Log Loss",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/avazu-ctr-prediction"
+    }
+  },
+  {
+    "id": "kaggle-criteo-display-ad-challenge",
+    "series": "kaggle",
+    "year": 2014,
+    "title": "Display Advertising Challenge（Criteo）",
+    "direction": "ads",
+    "task": "根据展示广告的特征预测点击概率，适合练习稀疏类别编码和概率校准。",
+    "metric": "Log Loss",
+    "source": {
+      "title": "Kaggle 官方竞赛页",
+      "url": "https://www.kaggle.com/competitions/criteo-display-ad-challenge"
+    }
+  },
+  {
+    "id": "kdd-2026-data-agents-creative",
+    "series": "kdd",
+    "year": 2026,
+    "title": "KDD Cup 2026 · Data Agents Creative Track",
+    "direction": "llm",
+    "task": "围绕数据分析或决策支持构建完整智能体方案，通过系统提交与展示说明问题、方法及价值。",
+    "metric": "",
+    "source": {
+      "title": "Creative Track 官方规则",
+      "url": "https://dataagent.top/rules/phase-2/creative"
+    }
+  },
+  {
+    "id": "kdd-2026-data-agents-leaderboard",
+    "series": "kdd",
+    "year": 2026,
+    "title": "KDD Cup 2026 · Data Agents Leaderboard Track",
+    "direction": "llm",
+    "task": "构建数据分析智能体，读取相互关联的表格、文档与图表，根据自然语言分析问题提交结果。",
+    "metric": "Overall Score（A/B 榜综合）",
+    "source": {
+      "title": "Data Agents 官方榜单",
+      "url": "https://dataagent.top/leaderboard"
+    }
+  },
+  {
+    "id": "kdd-2025-crag-mm-multi-source",
+    "series": "kdd",
+    "year": 2025,
+    "title": "KDD Cup 2025 · CRAG-MM 多源增强",
+    "direction": "vision",
+    "task": "在图像知识图谱外加入网页搜索来源，按图像和问题筛选证据并回答。",
+    "metric": "Truthfulness Score",
+    "source": {
+      "title": "CRAG-MM 主办方竞赛页",
+      "url": "https://www.aicrowd.com/challenges/meta-crag-mm-challenge-2025"
+    }
+  },
+  {
+    "id": "kdd-2025-crag-mm-multi-turn",
+    "series": "kdd",
+    "year": 2025,
+    "title": "KDD Cup 2025 · CRAG-MM 多轮视觉问答",
+    "direction": "vision",
+    "task": "根据图片和此前问答完成多轮对话，处理后续问题对视觉信息和对话历史的依赖。",
+    "metric": "多轮对话 Truthfulness Score",
+    "source": {
+      "title": "Meta CRAG-MM 官方项目",
+      "url": "https://github.com/facebookresearch/CRAG-MM"
+    }
+  },
+  {
+    "id": "kdd-2025-crag-mm-single",
+    "series": "kdd",
+    "year": 2025,
+    "title": "KDD Cup 2025 · CRAG-MM 单源增强",
+    "direction": "vision",
+    "task": "输入图像和单轮问题，从图像知识图谱取回信息并生成事实性答案。",
+    "metric": "Truthfulness Score",
+    "source": {
+      "title": "CRAG-MM 官方赛制与评分",
+      "url": "https://kddcup25.github.io/"
+    }
+  },
+  {
+    "id": "kdd-2024-crag-end-to-end",
+    "series": "kdd",
+    "year": 2024,
+    "title": "KDD Cup 2024 · CRAG 端到端 RAG",
+    "direction": "llm",
+    "task": "在每个问题给出的五十份网页和模拟知识图谱中筛选证据，再完成端到端问答。",
+    "metric": "按领域宏平均的答案质量得分",
+    "source": {
+      "title": "CRAG 端到端官方赛题",
+      "url": "https://www.aicrowd.com/challenges/meta-comprehensive-rag-benchmark-kdd-cup-2024/problems/meta-kdd-cup-24-crag-end-to-end-retrieval-augmented-generation"
+    }
+  },
+  {
+    "id": "kdd-2024-crag-kg-web",
+    "series": "kdd",
+    "year": 2024,
+    "title": "KDD Cup 2024 · CRAG 知识图谱与网页增强",
+    "direction": "llm",
+    "task": "利用模拟知识图谱 API 查找结构化事实，将查询结果与网页证据整合成答案。",
+    "metric": "按领域宏平均的答案质量得分",
+    "source": {
+      "title": "CRAG 知识图谱赛道官方规则",
+      "url": "https://www.aicrowd.com/challenges/meta-kdd-cup-24-crag-knowledge-graph-and-web-retrieval/challenge_rules"
+    }
+  },
+  {
+    "id": "kdd-2024-crag-web",
+    "series": "kdd",
+    "year": 2024,
+    "title": "KDD Cup 2024 · CRAG 网页检索与摘要",
+    "direction": "llm",
+    "task": "对于每道问题，从五份候选网页中抽取有用证据并生成答案。",
+    "metric": "按领域宏平均的答案质量得分",
+    "source": {
+      "title": "CRAG 官方任务与评分",
+      "url": "https://kddcup24.github.io/"
+    }
+  },
+  {
+    "id": "kdd-2024-shopping-mmlu",
+    "series": "kdd",
+    "year": 2024,
+    "title": "KDD Cup 2024 · Amazon 多任务购物大模型",
+    "direction": "llm",
+    "task": "使用 Shopping MMLU 衡量模型处理购物概念、知识推理、用户行为对齐和多语言场景的能力。",
+    "metric": "",
+    "source": {
+      "title": "Amazon KDD Cup 官方赛题",
+      "url": "https://www.aicrowd.com/challenges/amazon-kdd-cup-2024-multi-task-online-shopping-challenge-for-llms"
+    }
+  },
+  {
+    "id": "kdd-2023-low-resource-recsys",
+    "series": "kdd",
+    "year": 2023,
+    "title": "KDD Cup 2023 · 低资源语言下一商品推荐",
+    "direction": "recsys",
+    "task": "在法语、意大利语和西班牙语的会话样本较少时，预测下一件会互动的商品。",
+    "metric": "MRR",
+    "source": {
+      "title": "多语言推荐主办方竞赛页",
+      "url": "https://www.aicrowd.com/challenges/amazon-kdd-cup-23-multilingual-recommendation-challenge"
+    }
+  },
+  {
+    "id": "kdd-2023-next-product",
+    "series": "kdd",
+    "year": 2023,
+    "title": "KDD Cup 2023 · 下一商品推荐",
+    "direction": "recsys",
+    "task": "根据英语、德语和日语购物会话预测下一件会互动的商品。",
+    "metric": "MRR",
+    "source": {
+      "title": "下一商品推荐官方任务页",
+      "url": "https://www.aicrowd.com/challenges/amazon-kdd-cup-23-multilingual-recommendation-challenge/problems/task-1-next-product-recommendation"
+    }
+  },
+  {
+    "id": "kdd-2023-next-title",
+    "series": "kdd",
+    "year": 2023,
+    "title": "KDD Cup 2023 · 下一商品标题生成",
+    "direction": "nlp",
+    "task": "根据多语言购物会话生成下一件商品的文本标题。",
+    "metric": "BLEU",
+    "source": {
+      "title": "主办方赛题与评测公告",
+      "url": "https://discourse.aicrowd.com/t/welcome-to-amazon-kdd-cup-challenge-2023/8615"
+    }
+  },
+  {
+    "id": "kdd-2022-esci-classification",
+    "series": "kdd",
+    "year": 2022,
+    "title": "KDD Cup 2022 · ESCI 商品相关性四分类",
+    "direction": "retrieval",
+    "task": "区分查询与商品之间的精确匹配、替代、互补和不相关。",
+    "metric": "micro-F1",
+    "source": {
+      "title": "ESCI 主办方任务说明",
+      "url": "https://amazonkddcup.github.io/"
+    }
+  },
+  {
+    "id": "kdd-2022-esci-ranking",
+    "series": "kdd",
+    "year": 2022,
+    "title": "KDD Cup 2022 · ESCI 查询与商品排序",
+    "direction": "retrieval",
+    "task": "给定购物查询和候选商品，提高高度相关结果的排序位置。",
+    "metric": "nDCG",
+    "source": {
+      "title": "ESCI 官方任务与评测",
+      "url": "https://www.aicrowd.com/challenges/esci-challenge-for-improving-product-search"
+    }
+  },
+  {
+    "id": "kdd-2022-esci-substitute",
+    "series": "kdd",
+    "year": 2022,
+    "title": "KDD Cup 2022 · ESCI 商品替代识别",
+    "direction": "retrieval",
+    "task": "判断搜索结果中的候选商品是否能够替代用户查询所指的商品。",
+    "metric": "",
+    "source": {
+      "title": "Amazon Science 主办方回顾",
+      "url": "https://www.amazon.science/blog/amazon-product-query-competition-draws-more-than-9-200-submissions"
+    }
+  },
+  {
+    "id": "kdd-2021-mag240m",
+    "series": "kdd",
+    "year": 2021,
+    "title": "KDD Cup 2021 · OGB-LSC MAG240M",
+    "direction": "graph",
+    "task": "在包含论文、作者和机构的异构学术图中预测目标论文的学科类别。",
+    "metric": "Accuracy",
+    "source": {
+      "title": "OGB-LSC 官方赛道",
+      "url": "https://ogb.stanford.edu/kddcup2021/mag240m/"
+    }
+  },
+  {
+    "id": "kdd-2021-pcqm4m",
+    "series": "kdd",
+    "year": 2021,
+    "title": "KDD Cup 2021 · OGB-LSC PCQM4M",
+    "direction": "science",
+    "task": "从分子图回归量子化学性质 HOMO–LUMO 能隙。",
+    "metric": "MAE",
+    "source": {
+      "title": "OGB-LSC 官方赛道",
+      "url": "https://ogb.stanford.edu/kddcup2021/pcqm4m/"
+    }
+  },
+  {
+    "id": "kdd-2021-wikikg90m",
+    "series": "kdd",
+    "year": 2021,
+    "title": "KDD Cup 2021 · OGB-LSC WikiKG90M",
+    "direction": "graph",
+    "task": "补全大型知识图谱三元组，为已知头实体和关系预测尾实体。",
+    "metric": "MRR",
+    "source": {
+      "title": "OGB-LSC 官方赛道",
+      "url": "https://ogb.stanford.edu/kddcup2021/wikikg90m/"
+    }
+  },
+  {
+    "id": "kdd-2020-autograph",
+    "series": "kdd",
+    "year": 2020,
+    "title": "KDD Cup 2020 · AutoGraph",
+    "direction": "graph",
+    "task": "构建自动化节点分类流程，验证图学习方法对多个图数据任务的适应能力。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD 2020 官方颁奖议程",
+      "url": "https://www.kdd.org/kdd2020/files/KDD_Cup_Day_Program.pdf#page=4"
+    }
+  },
+  {
+    "id": "kdd-2020-debias-recsys",
+    "series": "kdd",
+    "year": 2020,
+    "title": "KDD Cup 2020 · 电商推荐去偏",
+    "direction": "recsys",
+    "task": "从历史行为学习推荐，在保持相关性的同时关注曝光较少的商品。",
+    "metric": "",
+    "source": {
+      "title": "天池 KDD Cup 官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/231785/introduction"
+    },
+    "also_series": [
+      "tianchi"
+    ]
+  },
+  {
+    "id": "kdd-2020-multimodal-recall",
+    "series": "kdd",
+    "year": 2020,
+    "title": "KDD Cup 2020 · 电商多模态召回",
+    "direction": "retrieval",
+    "task": "输入描述商品属性的文本查询，从候选商品图像中召回语义匹配的结果。",
+    "metric": "",
+    "source": {
+      "title": "天池 KDD Cup 官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/231786/introduction"
+    },
+    "also_series": [
+      "tianchi"
+    ]
+  },
+  {
+    "id": "kdd-2019-automl",
+    "series": "kdd",
+    "year": 2019,
+    "title": "KDD Cup 2019 · 时间关系数据 AutoML",
+    "direction": "tabular",
+    "task": "在带时间戳的多张关联表上完成自动二分类，以未见数据集衡量泛化能力。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD 2019 官方赛事页",
+      "url": "https://www.kdd.org/kdd2019/kdd-cup"
+    }
+  },
+  {
+    "id": "kdd-2019-travel-mode",
+    "series": "kdd",
+    "year": 2019,
+    "title": "KDD Cup 2019 · 上下文感知出行方式推荐",
+    "direction": "recsys",
+    "task": "根据用户、出发点、目的地和上下文信息选择适合的出行方式。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD 2019 主办方报告",
+      "url": "https://www.kdd.org/exploration_files/3._CR.28._kdd_cup_2019_review-final.pdf"
+    }
+  },
+  {
+    "id": "kdd-2018-fresh-air",
+    "series": "kdd",
+    "year": 2018,
+    "title": "KDD Cup 2018 · Fresh Air 空气质量预测",
+    "direction": "forecast",
+    "task": "基于历史空气质量和气象信息，预测未来四十八小时的空气质量。",
+    "metric": "SMAPE",
+    "source": {
+      "title": "Biendata 官方评估规则",
+      "url": "https://www.biendata.net/competition/kdd_2018/evaluation/"
+    }
+  },
+  {
+    "id": "kdd-2017-tollgate-travel-time",
+    "series": "kdd",
+    "year": 2017,
+    "title": "KDD Cup 2017 · 高速收费站行程时间预测",
+    "direction": "forecast",
+    "task": "预测指定道路路径在目标时间段的平均行程时间。",
+    "metric": "MAPE",
+    "source": {
+      "title": "SIGKDD 2017 赛道与结果",
+      "url": "https://www.kdd.org/kdd2017/announcements/view/announcing-kdd-cup-2017-highway-tollgates-traffic-flow-prediction"
+    },
+    "also_series": [
+      "tianchi"
+    ]
+  },
+  {
+    "id": "kdd-2017-tollgate-volume",
+    "series": "kdd",
+    "year": 2017,
+    "title": "KDD Cup 2017 · 高速收费站车流量预测",
+    "direction": "forecast",
+    "task": "预测指定收费站在目标时间段和方向上的车流量。",
+    "metric": "MAPE",
+    "source": {
+      "title": "天池官方赛制",
+      "url": "https://tianchi.aliyun.com/competition/entrance/231597/information"
+    },
+    "also_series": [
+      "tianchi"
+    ]
+  },
+  {
+    "id": "kdd-2015-mooc-dropout",
+    "series": "kdd",
+    "year": 2015,
+    "title": "KDD Cup 2015 · MOOC 辍学预测",
+    "direction": "tabular",
+    "task": "根据学堂在线的课程学习记录预测学习者是否会退出课程。",
+    "metric": "AUC",
+    "source": {
+      "title": "Biendata 官方赛事档案",
+      "url": "https://www.biendata.net/competition/kddcup2015/"
+    }
+  },
+  {
+    "id": "kdd-2013-author-disambiguation",
+    "series": "kdd",
+    "year": 2013,
+    "title": "KDD Cup 2013 · 作者消歧",
+    "direction": "graph",
+    "task": "从书目记录中识别哪些作者条目指向同一个真实作者。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD Track 2 档案",
+      "url": "https://kdd.org/kdd-cup/view/kdd-cup-2013-track-2"
+    }
+  },
+  {
+    "id": "kdd-2013-author-paper",
+    "series": "kdd",
+    "year": 2013,
+    "title": "KDD Cup 2013 · 论文作者识别",
+    "direction": "graph",
+    "task": "给定学术作者和候选论文，判断候选论文是否确由该作者撰写。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD Track 1 档案",
+      "url": "https://kdd.org/kdd-cup/view/kdd-cup-2013-track-1"
+    }
+  },
+  {
+    "id": "kdd-2012-search-ads-ctr",
+    "series": "kdd",
+    "year": 2012,
+    "title": "KDD Cup 2012 · 搜索广告点击率预测",
+    "direction": "ads",
+    "task": "依据搜索查询、广告和用户相关特征预测曝光后的点击概率。",
+    "metric": "",
+    "source": {
+      "title": "SIGKDD Track 2 档案",
+      "url": "https://kdd.org/kdd-cup/view/kdd-cup-2012-track-2"
+    }
+  },
+  {
+    "id": "kdd-2012-tencent-follow",
+    "series": "kdd",
+    "year": 2012,
+    "title": "KDD Cup 2012 · 腾讯微博关注对象推荐",
+    "direction": "recsys",
+    "task": "使用微博行为和社交关系推荐用户可能关注的信息源。",
+    "metric": "MAP@3",
+    "source": {
+      "title": "Kaggle KDD Cup Track 1 官方页",
+      "url": "https://www.kaggle.com/competitions/kddcup2012-track1"
+    },
+    "also_series": [
+      "kaggle"
+    ]
+  },
+  {
+    "id": "kdd-2009-customer-relationship",
+    "series": "kdd",
+    "year": 2009,
+    "title": "KDD Cup 2009 · 客户关系预测",
+    "direction": "tabular",
+    "task": "对流失、产品接受倾向和升级购买倾向分别建立预测模型。",
+    "metric": "三项任务 AUC 的算术平均",
+    "source": {
+      "title": "SIGKDD 2009 官方评分说明",
+      "url": "https://www.kdd.org/kdd-cup/view/kdd-cup-2009/Tasks"
+    }
+  },
+  {
+    "id": "recsys-2026-music-crs",
+    "series": "recsys",
+    "year": 2026,
+    "title": "RecSys Challenge 2026 · Music-CRS 对话式音乐推荐",
+    "direction": "recsys",
+    "task": "根据多轮对话和用户上下文输出排序后的歌曲推荐，同时生成自然语言回复。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2026 官方赛题",
+      "url": "https://recsys.acm.org/recsys26/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2025-representations",
+    "series": "recsys",
+    "year": 2025,
+    "title": "RecSys Challenge 2025 · 通用用户表征",
+    "direction": "recsys",
+    "task": "为用户提交可复用的向量表征，由评测系统在多个下游任务上训练和评估。",
+    "metric": "多个下游任务的汇总得分",
+    "source": {
+      "title": "ACM RecSys 2025 官方赛题",
+      "url": "https://recsys.acm.org/recsys25/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2024-news",
+    "series": "recsys",
+    "year": 2024,
+    "title": "RecSys Challenge 2024 · Ekstra Bladet 新闻推荐",
+    "direction": "recsys",
+    "task": "用新闻行为和文章信息做个性化新闻排序，了解新闻时效性与推荐评估的关系。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2024 官方赛题",
+      "url": "https://recsys.acm.org/recsys24/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2023-ads",
+    "series": "recsys",
+    "year": 2023,
+    "title": "RecSys Challenge 2023 · ShareChat 广告深层转化",
+    "direction": "ads",
+    "task": "在隐私约束下对广告漏斗后段的行为建模，关注从曝光到点击以及更深层转化的预测问题。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2023 官方赛题",
+      "url": "https://recsys.acm.org/recsys23/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2022-fashion",
+    "series": "recsys",
+    "year": 2022,
+    "title": "RecSys Challenge 2022 · Dressipi 时尚商品会话推荐",
+    "direction": "recsys",
+    "task": "利用一个会话内的商品浏览序列和商品属性，从候选商品中预测最终购买的商品。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2022 官方赛题",
+      "url": "https://recsys.acm.org/recsys22/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2019-trivago",
+    "series": "recsys",
+    "year": 2019,
+    "title": "RecSys Challenge 2019 · trivago 酒店推荐",
+    "direction": "recsys",
+    "task": "根据旅游搜索会话及其上下文，对展示的住宿候选排序，预测用户接下来会点出到预订网站的住宿。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2019 官方赛题",
+      "url": "https://recsys.acm.org/recsys19/challenge/"
+    }
+  },
+  {
+    "id": "recsys-2018-playlist",
+    "series": "recsys",
+    "year": 2018,
+    "title": "RecSys Challenge 2018 · Spotify 歌单续写",
+    "direction": "recsys",
+    "task": "给出歌单标题和部分歌曲，预测应补入同一歌单的曲目并排序。",
+    "metric": "",
+    "source": {
+      "title": "ACM RecSys 2018 官方赛题",
+      "url": "https://recsys.acm.org/recsys18/challenge/"
+    }
+  },
+  {
+    "id": "tencent-ads-2026-unified-recsys",
+    "series": "tencent-ads",
+    "year": 2026,
+    "title": "腾讯广告算法大赛（KDD Cup 官方赛道） · 推荐系统统一建模",
+    "direction": "recsys",
+    "task": "在统一推荐架构中联合利用行为序列和静态特征，验证模型的排序能力。",
+    "metric": "",
+    "source": {
+      "title": "腾讯赛事公告",
+      "url": "https://cloud.tencent.com/developer/news/3700707"
+    },
+    "also_series": [
+      "kdd"
+    ]
+  },
+  {
+    "id": "tencent-ads-2025-generative-recsys",
+    "series": "tencent-ads",
+    "year": 2025,
+    "title": "腾讯广告算法大赛 · 全模态生成式推荐",
+    "direction": "recsys",
+    "task": "将用户交互序列和候选内容的多模态特征结合，用生成式推荐模型预测后续互动对象。",
+    "metric": "",
+    "source": {
+      "title": "赛事方论文",
+      "url": "https://arxiv.org/abs/2604.04976"
+    }
+  },
+  {
+    "id": "tencent-ads-2021-video-structuring",
+    "series": "tencent-ads",
+    "year": 2021,
+    "title": "腾讯广告算法大赛 · 视频广告秒级语义解析",
+    "direction": "vision",
+    "task": "识别广告视频中语义段落的时间边界，并为各段分配多个内容标签。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://developer.cloud.tencent.cn/competition/introduction/10006"
+    }
+  },
+  {
+    "id": "tencent-ads-2021-video-tagging",
+    "series": "tencent-ads",
+    "year": 2021,
+    "title": "腾讯广告算法大赛 · 多模态视频广告标签",
+    "direction": "vision",
+    "task": "根据画面、声音和文字等线索为整段广告视频预测多个标签。",
+    "metric": "",
+    "source": {
+      "title": "联合学术会议官方赛程",
+      "url": "https://2021.acmmm.org/documents/ACMMM21_Full_Technical_Program_15_2.pdf#page=75"
+    }
+  },
+  {
+    "id": "tencent-ads-2020-audience",
+    "series": "tencent-ads",
+    "year": 2020,
+    "title": "腾讯广告算法大赛 · 广告受众基础属性预估",
+    "direction": "ads",
+    "task": "将稀疏的广告交互序列作为输入，完成受众基础属性的分类预测。",
+    "metric": "",
+    "source": {
+      "title": "CCF 多媒体专委会赛事公告",
+      "url": "https://tc.ccf.org.cn/tcmt/cyhz/zjqy/2023-11-09/797881.shtml"
+    }
+  },
+  {
+    "id": "tencent-ads-2019-impressions",
+    "series": "tencent-ads",
+    "year": 2019,
+    "title": "腾讯广告算法大赛 · 广告曝光预估",
+    "direction": "ads",
+    "task": "预测指定投放条件下次日的曝光量，同时检查预估结果随出价变化的单调性。",
+    "metric": "SMAPE 与出价单调性加权得分",
+    "source": {
+      "title": "组委会参赛手册",
+      "url": "https://appmedia.gtimg.com/media/algo.qq.com/2019/guide/guide_book_zh.pdf"
+    }
+  },
+  {
+    "id": "tencent-ads-2018-lookalike",
+    "series": "tencent-ads",
+    "year": 2018,
+    "title": "第二届腾讯广告算法大赛 · Lookalike 相似人群拓展",
+    "direction": "ads",
+    "task": "从已知种子人群提取共有特征，对候选样本进行相似性排序。",
+    "metric": "",
+    "source": {
+      "title": "高校发布的赛事通知",
+      "url": "https://www.suibe.edu.cn/sdblab/2018/0616/c7047a60069/page.htm"
+    }
+  },
+  {
+    "id": "tencent-ads-2017-cvr",
+    "series": "tencent-ads",
+    "year": 2017,
+    "title": "首届腾讯社交广告高校算法大赛 · 移动 App 广告转化率预估",
+    "direction": "ads",
+    "task": "给定移动应用广告的历史交互，预测点击后发生转化的概率。",
+    "metric": "",
+    "source": {
+      "title": "参赛高校赛事报道",
+      "url": "https://www.nju.edu.cn/info/3191/188751.htm"
+    }
+  },
+  {
+    "id": "tencent-bigdata-2022-wechat",
+    "series": "tencent-bigdata",
+    "year": 2022,
+    "title": "中国高校计算机大赛 · 微信大数据挑战赛",
+    "direction": "vision",
+    "task": "清华大学与腾讯微信事业群联合举办。利用视频画面、音频及文本信息预测短视频所属类别。",
+    "metric": "",
+    "source": {
+      "title": "清华大学赛事公告",
+      "url": "https://bigdata.tsinghua.edu.cn/Content/2022/04-22/1725121385.html"
+    }
+  },
+  {
+    "id": "tencent-bigdata-2021-wechat",
+    "series": "tencent-bigdata",
+    "year": 2021,
+    "title": "中国高校计算机大赛 · 微信大数据挑战赛",
+    "direction": "recsys",
+    "task": "清华大学与腾讯微信事业群联合举办。根据视频观看与交互历史预测点赞、收藏和转发等多种行为。",
+    "metric": "加权 uAUC",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://developer.cloud.tencent.cn/competition/introduction/10010"
+    }
+  },
+  {
+    "id": "tencent-bigdata-2017-trajectory",
+    "series": "tencent-bigdata",
+    "year": 2017,
+    "title": "中国高校计算机大赛 · 轨迹模式识别大数据挑战赛",
+    "direction": "security",
+    "task": "清华大学承办、腾讯安全平台部支持。根据鼠标轨迹判断互动来自正常操作还是异常脚本。",
+    "metric": "",
+    "source": {
+      "title": "腾讯方舟计划赛事公告",
+      "url": "https://developer.cloud.tencent.com/article/1067923"
+    }
+  },
+  {
+    "id": "tianchi-2026-csig-industrial-anomaly",
+    "series": "tianchi",
+    "year": 2026,
+    "title": "第七届 CSIG 图像图形技术挑战赛 · 复杂工业场景异常检测",
+    "direction": "vision",
+    "task": "在背景复杂且缺陷形态变化的工业图像中识别异常样本并定位缺陷。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532482"
+    }
+  },
+  {
+    "id": "tianchi-2024-better-mixture",
+    "series": "tianchi",
+    "year": 2024,
+    "title": "BetterMixture · 大模型微调数据混合挑战",
+    "direction": "llm",
+    "task": "在约束训练资源的条件下研究多类训练样例的选择和配比，改善模型微调效果。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532174"
+    }
+  },
+  {
+    "id": "tianchi-2024-better-synth",
+    "series": "tianchi",
+    "year": 2024,
+    "title": "Better Synth · 多模态大模型数据合成挑战赛",
+    "direction": "llm",
+    "task": "设计视觉与语言的合成训练样例，并以微调后模型的任务表现检查合成质量。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532251"
+    }
+  },
+  {
+    "id": "tianchi-2024-pazhou-legal-llm",
+    "series": "tianchi",
+    "year": 2024,
+    "title": "第三届琶洲算法大赛 · GLM 法律行业大模型挑战",
+    "direction": "llm",
+    "task": "围绕法律领域设计问答和信息推理方案，并以赛方题目检验回答质量。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532221"
+    }
+  },
+  {
+    "id": "tianchi-2024-smp-graph",
+    "series": "tianchi",
+    "year": 2024,
+    "title": "SMP 2024 大模型图分析挑战赛",
+    "direction": "graph",
+    "task": "将图结构与文本任务结合，考察大模型对关系和结构信息的分析能力。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532253"
+    }
+  },
+  {
+    "id": "tianchi-2024-student-ai",
+    "series": "tianchi",
+    "year": 2024,
+    "title": "阿里云天池大学生竞赛 · AI 赛道",
+    "direction": "other",
+    "task": "以赛题考察人工智能理论、建模基础与生成式模型应用，包括视觉、自然语言和推荐等方向。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/specials/university/student_competition_2024"
+    }
+  },
+  {
+    "id": "tianchi-2023-ft-data-ranker",
+    "series": "tianchi",
+    "year": 2023,
+    "title": "FT-Data Ranker · 首届 Data-Juicer 大模型微调数据竞赛",
+    "direction": "llm",
+    "task": "为指定基座模型选择、清洗和组合微调样例，以模型在指定任务上的表现排名。赛事提供 1B 和 7B 两类模型赛道。",
+    "metric": "",
+    "source": {
+      "title": "阿里云联合赛事公告",
+      "url": "https://developer.aliyun.com/article/1353022"
+    }
+  },
+  {
+    "id": "tianchi-2022-bosch-multitask",
+    "series": "tianchi",
+    "year": 2022,
+    "title": "2022 WAIC 黑客松 · 博世赛道",
+    "direction": "vision",
+    "task": "训练一个能同时识别车道线和检测驾驶场景目标的视觉模型。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532006/introduction"
+    }
+  },
+  {
+    "id": "tianchi-2021-aiops",
+    "series": "tianchi",
+    "year": 2021,
+    "title": "PAKDD 2021 第二届阿里云智能运维算法大赛",
+    "direction": "tabular",
+    "task": "根据机器监控记录预测大规模系统中的内存故障，考察预警模型的有效性与稳定性。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/531874/"
+    }
+  },
+  {
+    "id": "tianchi-2021-gaiic-panda",
+    "series": "tianchi",
+    "year": 2021,
+    "title": "首届全球人工智能技术创新大赛 · PANDA 大场景多对象检测跟踪",
+    "direction": "vision",
+    "task": "在大幅面场景视频中检测多对象，并跨帧维持对象轨迹。",
+    "metric": "",
+    "source": {
+      "title": "大赛官网赛道二",
+      "url": "https://gaiic.tianchi.aliyun.com/"
+    }
+  },
+  {
+    "id": "tianchi-2021-gaiic-short-text",
+    "series": "tianchi",
+    "year": 2021,
+    "title": "首届全球人工智能技术创新大赛 · 小布助手对话短文本语义匹配",
+    "direction": "nlp",
+    "task": "给定两句简短对话查询，判断两者是否表达相同的语义。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/531851/introduction"
+    }
+  },
+  {
+    "id": "tianchi-2020-news-classification",
+    "series": "tianchi",
+    "year": 2020,
+    "title": "零基础入门 NLP · 新闻文本分类",
+    "direction": "nlp",
+    "task": "根据新闻文本预测所属主题，比较词表示和文档分类模型。",
+    "metric": "Macro F1",
+    "source": {
+      "title": "天池学习赛赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/531810/introduction"
+    }
+  },
+  {
+    "id": "tianchi-2020-used-car-price",
+    "series": "tianchi",
+    "year": 2020,
+    "title": "零基础入门数据挖掘 · 二手车交易价格预测",
+    "direction": "tabular",
+    "task": "利用车况、使用历史和其他结构化特征预测二手车交易价格。",
+    "metric": "MAE",
+    "source": {
+      "title": "天池学习赛赛题",
+      "url": "https://tianchi.aliyun.com/competition/entrance/231784/introduction"
+    }
+  },
+  {
+    "id": "tianchi-2018-ijcai-cvr",
+    "series": "tianchi",
+    "year": 2018,
+    "title": "IJCAI-18 阿里妈妈国际广告算法大赛 · 搜索广告转化率预估",
+    "direction": "ads",
+    "task": "依据搜索词及广告上下文，预测一次搜索广告点击之后产生购买的概率。",
+    "metric": "",
+    "source": {
+      "title": "官方赛题",
+      "url": "https://tianchi.aliyun.com/markets/tianchi/ijcai2018"
+    }
+  }
+]

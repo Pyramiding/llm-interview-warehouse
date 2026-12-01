@@ -140,7 +140,7 @@ test('portfolio card opens a stable project with runnable work and interview rev
   await expect(results.getByRole('heading', {name: project.title, exact: true})).toBeVisible();
 });
 
-test('homepage links to the four career modules with published counts', async ({page}) => {
+test('homepage links to the career modules with published counts', async ({page}) => {
   const data = await careerData(page);
   await page.goto('/');
   const hub = page.getByRole('link', {name: '面试实战与选型', exact: true});
@@ -152,6 +152,7 @@ test('homepage links to the four career modules with published counts', async ({
     ['benchmarks', '技术选型与实测', data.benchmarks.length + ' 项 CPU 实测'],
     ['campus', '27 届校招与招聘趋势', data.campus.entries.length + ' 个官方入口'],
     ['portfolio', '项目作品集与面试复盘', data.projects.length + ' 个项目'],
+    ['competitions', '算法竞赛清单', data.competitions.entries.length + ' 条赛事或赛题'],
   ];
   await expect(navigation.getByRole('link')).toHaveCount(names.length);
   for (const [module, name, count] of names) {
@@ -161,6 +162,49 @@ test('homepage links to the four career modules with published counts', async ({
     await expectQuery(page, {module});
     await expect(tab).toHaveAttribute('aria-current', 'page');
     await expect(page.getByRole('heading', {name, exact: true})).toBeVisible();
+  }
+});
+
+test('contest index shares combined filters and links to the original challenges', async ({page}) => {
+  const {competitions} = await careerData(page);
+  expect(competitions.entries.length).toBeGreaterThanOrEqual(50);
+  await page.goto('/');
+  await page.getByRole('link', {name: '算法竞赛', exact: true}).click();
+  await expect(page).toHaveURL(/career[.]html[?]module=competitions$/);
+  const results = page.locator('#career-results');
+  const next = page.getByRole('link', {name: '下一页', exact: true});
+  await expect(next).toBeVisible();
+  await next.click();
+  const secondPage = competitions.entries[15];
+  await expect(results.getByRole('link', {name: secondPage.title, exact: true}))
+    .toHaveAttribute('href', secondPage.source.url);
+
+  await page.getByLabel('赛事平台').selectOption('recsys');
+  await page.getByLabel('技术方向').selectOption('recsys');
+  await page.getByLabel('年份').selectOption('2018');
+  await page.getByRole('searchbox', {name: '搜赛题'}).fill('歌单');
+  const spotify = competitions.entries.find(row => row.id === 'recsys-2018-playlist');
+  await expect(results.getByRole('link', {name: spotify.title, exact: true})).toHaveAttribute('href', spotify.source.url);
+  await expect(results.getByRole('row')).toHaveCount(2);
+  await expectQuery(page, {module: 'competitions', series: 'recsys', direction: 'recsys', year: '2018', q: '歌单'});
+  await page.reload();
+  await expect(page.getByRole('searchbox', {name: '搜赛题'})).toHaveValue('歌单');
+  await expect(results.getByRole('row')).toHaveCount(2);
+  await page.getByRole('searchbox', {name: '搜赛题'}).fill('no matching contest 190001');
+  await expect(results).toContainText('没有符合条件的赛题');
+});
+
+test('a cross-listed contest appears under both series with one catalogue entry', async ({page}) => {
+  const {competitions} = await careerData(page);
+  const row = competitions.entries.find(item => item.series === 'tencent-ads' && item.also_series?.includes('kdd'));
+  expect(row).toBeTruthy();
+  const q = new URLSearchParams({module: 'competitions', q: row.title});
+  for (const series of ['kdd', 'tencent-ads']) {
+    q.set('series', series);
+    await page.goto('/career.html?' + q);
+    const result = page.locator('#career-results').getByRole('link', {name: row.title, exact: true});
+    await expect(result).toHaveCount(1);
+    await expect(result).toHaveAttribute('href', row.source.url);
   }
 });
 

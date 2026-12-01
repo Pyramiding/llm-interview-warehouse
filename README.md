@@ -31,6 +31,7 @@
 | [技术选型与实测](docs/career/benchmarks.md) | 同口径比较搜索召回、向量近邻和 CPU 批处理，附可重跑脚本 |
 | [27 届校招与招聘趋势](docs/career/campus-2027.md) | 查官方招聘入口、核验状态及站内岗位档案的收录变化 |
 | [项目作品集与面试复盘](docs/career/portfolio.md) | 三个可跑的合成项目，附样本、验收、坏例和追问 |
+| [算法竞赛清单](docs/career/competitions.md) | KDD Cup、Kaggle、天池、腾讯和 RecSys 历届赛题，附任务与原始链接 |
 
 [打开面试实战与选型网页版](https://pyramiding.github.io/llm-interview-warehouse/career.html)
 
