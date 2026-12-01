@@ -1,0 +1,234 @@
+{
+  "team": "ucl-university",
+  "organization": {
+    "label": "伦敦大学学院",
+    "group": "academic-international",
+    "url": "https://www.ucl.ac.uk/"
+  },
+  "works": {
+    "W3038556141": {
+      "title": "IncDet: In Defense of Elastic Weight Consolidation for Incremental Object Detection",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tnnls.2020.3002583",
+      "area": "computer-vision"
+    },
+    "W3093963693": {
+      "title": "SMARTS: Scalable Multi-Agent Reinforcement Learning Training School for Autonomous Driving",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2010.09776",
+      "area": "computer-vision"
+    },
+    "W4214597499": {
+      "title": "Asynchronous Generative Adversarial Network for Asymmetric Unpaired Image-to-Image Translation",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tmm.2022.3147425",
+      "area": "computer-vision"
+    },
+    "W4320890308": {
+      "title": "Debiased Recommendation with User Feature Balancing",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3580594",
+      "area": "recommender-systems"
+    },
+    "W4385825689": {
+      "title": "A Large Language Model Enhanced Conversational Recommender System",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2308.06212",
+      "area": "recommender-systems"
+    },
+    "W4406237009": {
+      "title": "Salute the Classic: Revisiting Challenges of Machine Translation in the Age of Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1162/tacl_a_00730",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/aaai/HuangHKMSMJCH26": {
+      "title": "Surgical AI Copilot: Energy-Based Fourier Gradient Low-Rank Adaptation for Surgical LLM Agent Reasoning and Planning",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I3.37164",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/aistats/PennGHSW25": {
+      "title": "BudgetIV: Optimal Partial Identification of Causal Effects with Mostly Invalid Instruments",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v258/penn25a.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/eccv/BhatMS26": {
+      "title": "LooseControlVideo: Directorial Video Control Using Spatial Blocking",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37624-4_5",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/emnlp/WangLWRACTS25": {
+      "title": "Multilingual Language Model Pretraining using Machine-translated Data",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.EMNLP-MAIN.1426",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/iclr/FengSBGR26": {
+      "title": "Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/GiebenhainKRAN26": {
+      "title": "Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/527dad0b9159805289906d5740a0bdd3-Abstract-Conference.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangSL26": {
+      "title": "Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5e96d63b20f335f57999a1aca7fa0474-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icml/HoltDTMILLFWRH25": {
+      "title": "EvoControl: Multi-Frequency Bi-Level Control for High-Frequency Continuous Control",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/holt25a.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icml/ZhuSSYMKD25": {
+      "title": "When Can Proxies Improve the Sample Complexity of Preference Learning?",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/zhu25f.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/sigir/FarziHYFPRWZPD26": {
+      "title": "Auto-Judge: A Cross-Task Benchmark for Comparing LLM Judges for Citation-Grounded RAG Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808601",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/sigir/WuKFDRY26": {
+      "title": "AgentSearch: Indexing, Retrieval, and Ranking of AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808653",
+      "area": "information-retrieval"
+    }
+  },
+  "people": [
+    {
+      "name": "Andrew M. Saxe",
+      "author": "https://dblp.org/pid/39/6894",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangSL26",
+      "id": "PPL3908",
+      "scholar": "h0Al1fcAAAAJ"
+    },
+    {
+      "name": "Chen Feng",
+      "author": "https://dblp.org/pid/01/161-28",
+      "work": "https://dblp.org/rec/conf/iclr/FengSBGR26",
+      "id": "PPL3909"
+    },
+    {
+      "name": "Danail Stoyanov",
+      "author": "https://dblp.org/pid/53/3543",
+      "work": "https://dblp.org/rec/conf/aaai/HuangHKMSMJCH26",
+      "id": "PPL3910"
+    },
+    {
+      "name": "Emine Yilmaz",
+      "author": "https://dblp.org/pid/36/3270",
+      "work": "https://dblp.org/rec/conf/sigir/WuKFDRY26",
+      "id": "PPL3911"
+    },
+    {
+      "name": "Fanghua Ye",
+      "author": "A5078520300",
+      "work": "W4406237009",
+      "id": "PPL3912"
+    },
+    {
+      "name": "Haitham Bou Ammar",
+      "author": "A5034334762",
+      "work": "W3093963693",
+      "id": "PPL3913"
+    },
+    {
+      "name": "Hossein A. Rahmani",
+      "author": "https://dblp.org/pid/238/1568",
+      "work": "https://dblp.org/rec/conf/sigir/FarziHYFPRWZPD26",
+      "id": "PPL3914"
+    },
+    {
+      "name": "Jiayi Wang",
+      "author": "https://dblp.org/pid/28/4853-10",
+      "work": "https://dblp.org/rec/conf/emnlp/WangLWRACTS25",
+      "id": "PPL3915",
+      "scholar": "OGTpIWYAAAAJ"
+    },
+    {
+      "name": "Jing‐Hao Xue",
+      "author": "A5079361172",
+      "work": "W3038556141",
+      "id": "PPL3916"
+    },
+    {
+      "name": "Lourdes Agapito",
+      "author": "https://dblp.org/pid/70/3697",
+      "work": "https://dblp.org/rec/conf/iclr/GiebenhainKRAN26",
+      "id": "PPL3917"
+    },
+    {
+      "name": "Matt J. Kusner",
+      "author": "https://dblp.org/pid/120/7700",
+      "work": "https://dblp.org/rec/conf/icml/ZhuSSYMKD25",
+      "id": "PPL3918",
+      "scholar": "57KRSu8AAAAJ"
+    },
+    {
+      "name": "Mengyue Yang",
+      "author": "A5023931548",
+      "work": "W4320890308",
+      "id": "PPL3919"
+    },
+    {
+      "name": "Miguel R. D. Rodrigues",
+      "author": "https://dblp.org/pid/21/6763",
+      "work": "https://dblp.org/rec/conf/iclr/FengSBGR26",
+      "id": "PPL3920"
+    },
+    {
+      "name": "Nicolas Heess",
+      "author": "https://dblp.org/pid/76/9181",
+      "work": "https://dblp.org/rec/conf/icml/HoltDTMILLFWRH25",
+      "id": "PPL3921",
+      "scholar": "79k7bGEAAAAJ"
+    },
+    {
+      "name": "Niloy J. Mitra",
+      "author": "https://dblp.org/pid/45/1575",
+      "work": "https://dblp.org/rec/conf/eccv/BhatMS26",
+      "id": "PPL3922",
+      "scholar": "dPrZJWMAAAAJ"
+    },
+    {
+      "name": "Ricardo Silva",
+      "author": "https://dblp.org/pid/42/2642-1",
+      "work": "https://dblp.org/rec/conf/aistats/PennGHSW25",
+      "id": "PPL3923",
+      "scholar": "I-ANa0QAAAAJ"
+    },
+    {
+      "name": "Xiaoou Lv",
+      "author": "A5110845753",
+      "work": "W4214597499",
+      "id": "PPL3924"
+    },
+    {
+      "name": "Yaodong Yang",
+      "author": "A5090073634",
+      "work": "W3093963693",
+      "id": "PPL3925"
+    },
+    {
+      "name": "Yue Feng",
+      "author": "A5100381165",
+      "work": "W4385825689",
+      "id": "PPL3926"
+    }
+  ]
+}

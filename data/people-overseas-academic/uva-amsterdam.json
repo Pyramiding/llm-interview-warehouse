@@ -1,0 +1,266 @@
+{
+  "team": "uva-amsterdam",
+  "organization": {
+    "label": "阿姆斯特丹大学",
+    "group": "academic-international",
+    "url": "https://www.uva.nl/"
+  },
+  "works": {
+    "W4376632632": {
+      "title": "The 3rd Anti-UAV Workshop & Challenge: Methods and Results",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.07290",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/aaai/LeungTSM26": {
+      "title": "Learning to Cooperate with Minimal Observability",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I35.40194",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/acl/AroraSMH26": {
+      "title": "How Value Induction Reshapes LLM Behavior",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1302",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/eacl/SiroAA26": {
+      "title": "Learning to Judge: LLMs Designing and Applying Evaluation Rubrics",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-EACL.335",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/eccv/VelasteguiKPG26": {
+      "title": "DASAM3D: A Unified Foundation Model Framework for Enhanced 3D Scene Reconstruction and Segmentation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37531-5_23",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/FerreiraAT26": {
+      "title": "Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d4b892df8bec8e13925f57649fbae039-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/MacfarlaneBHL26": {
+      "title": "Gradient-Based Program Synthesis with Neurally Interpreted Languages",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9cde817d04811ba28e44071bd9f76a5-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/SartzetakiZOGCM26": {
+      "title": "The Human Brain as a Dynamic Mixture of Expert Models in Video Understanding",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/221f7e3c1c8b4ee48d45a53589051590-Abstract-Conference.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/YinXZYSSG26": {
+      "title": "Distributional Vision-Language Alignment by Cauchy-Schwarz Divergence",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/42bc612558891859b1b8717051f2c7b0-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZaghenEPLWMB26": {
+      "title": "Riemannian Variational Flow Matching for Material and Protein Design",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/39c5871aa13be86ab978cba7069cbcec-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhdanovIBF26": {
+      "title": "AdS-GNN - a Conformally Equivariant Graph Neural Network",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1b1693f212268aa27ead8ae45ae18833-Abstract-Conference.html",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/icml/0043ZXSYSG25": {
+      "title": "Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/liu25cu.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/ijcai/SchmidtleinE24": {
+      "title": "Voting by Axioms (Extended Abstract)",
+      "year": 2024,
+      "url": "https://www.ijcai.org/proceedings/2024/941",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/sigir/LubitzschRS26": {
+      "title": "ERASE - A Real-World Aligned Benchmark for Unlearning in Recommender Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808596",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/sigir/QiaoPNJYKY26": {
+      "title": "Better than Dense? Investigating the Natural Backward Compatibility of Learned Sparse Representations",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3809842",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/wacv/SunDLZS26": {
+      "title": "QUOTA: Quantifying Objects with Text-to-Image Models for Any Domain",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/WACV61042.2026.00617",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/wsdm/LawrieMMS0Y26": {
+      "title": "WSDM CUP 2026: Multilingual Retrieval",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3773966.3778021",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/www/EfthymiouRKWW26": {
+      "title": "VL-KGE: Vision-Language Models Meet Knowledge Graph Embeddings",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792677",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/www/ZhangAHYYZ26": {
+      "title": "Not All Information Brings Benefits: Personalization-Driven Agent Debate for Conversational Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792152",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Andrew Yates",
+      "author": "https://dblp.org/pid/49/7109",
+      "work": "https://dblp.org/rec/conf/wsdm/LawrieMMS0Y26",
+      "id": "PPL3927",
+      "homepage": "https://andrewyates.net/",
+      "scholar": "b4ciDMsAAAAJ"
+    },
+    {
+      "name": "Cees Snoek",
+      "author": "https://dblp.org/pid/s/CeesSnoek",
+      "work": "https://dblp.org/rec/conf/wacv/SunDLZS26",
+      "id": "PPL3928",
+      "scholar": "0uKdbscAAAAJ"
+    },
+    {
+      "name": "Clemencia Siro",
+      "author": "https://dblp.org/pid/288/1566",
+      "work": "https://dblp.org/rec/conf/eacl/SiroAA26",
+      "id": "PPL3929"
+    },
+    {
+      "name": "Efstratios Gavves",
+      "author": "https://dblp.org/pid/03/8693",
+      "work": "https://dblp.org/rec/conf/iclr/YinXZYSSG26",
+      "id": "PPL3930"
+    },
+    {
+      "name": "Erik J. Bekkers",
+      "author": "https://dblp.org/pid/43/5596",
+      "work": "https://dblp.org/rec/conf/iclr/ZhdanovIBF26",
+      "id": "PPL3931"
+    },
+    {
+      "name": "Fernando P. Santos",
+      "author": "https://dblp.org/pid/159/4776-1",
+      "work": "https://dblp.org/rec/conf/aaai/LeungTSM26",
+      "id": "PPL3932",
+      "homepage": "https://fp-santos.github.io/",
+      "scholar": "Ps7iXn0AAAAJ"
+    },
+    {
+      "name": "Herke van Hoof",
+      "author": "https://dblp.org/pid/123/6759",
+      "work": "https://dblp.org/rec/conf/iclr/MacfarlaneBHL26",
+      "id": "PPL3933"
+    },
+    {
+      "name": "Ivan Titov",
+      "author": "https://dblp.org/pid/08/5391-1",
+      "work": "https://dblp.org/rec/conf/iclr/FerreiraAT26",
+      "id": "PPL3934",
+      "homepage": "https://ivan-titov.org/",
+      "scholar": "FKUc3vsAAAAJ"
+    },
+    {
+      "name": "Jiaojiao Zhao",
+      "author": "A5072790694",
+      "work": "W4376632632",
+      "id": "PPL3935"
+    },
+    {
+      "name": "Jie Liu",
+      "author": "https://dblp.org/pid/03/2134-43",
+      "work": "https://dblp.org/rec/conf/icml/0043ZXSYSG25",
+      "id": "PPL3936",
+      "homepage": "https://jliu4ai.github.io/",
+      "scholar": "A03ZAtwAAAAJ"
+    },
+    {
+      "name": "Jin Huang",
+      "author": "https://dblp.org/pid/49/2488-10",
+      "work": "https://dblp.org/rec/conf/www/ZhangAHYYZ26",
+      "id": "PPL3937",
+      "homepage": "https://betsyhj.github.io/",
+      "scholar": "B1eRTV4AAAAJ"
+    },
+    {
+      "name": "Maartje ter Hoeve",
+      "author": "https://dblp.org/pid/220/4368",
+      "work": "https://dblp.org/rec/conf/acl/AroraSMH26",
+      "id": "PPL3938",
+      "homepage": "https://maartjeth.github.io/",
+      "scholar": "U4ATzGYAAAAJ"
+    },
+    {
+      "name": "Marcel Worring",
+      "author": "https://dblp.org/pid/35/4613",
+      "work": "https://dblp.org/rec/conf/www/EfthymiouRKWW26",
+      "id": "PPL3939",
+      "homepage": "https://staff.fnwi.uva.nl/m.worring/"
+    },
+    {
+      "name": "Max Welling",
+      "author": "https://dblp.org/pid/16/2286",
+      "work": "https://dblp.org/rec/conf/iclr/ZaghenEPLWMB26",
+      "id": "PPL3940",
+      "scholar": "8200InoAAAAJ"
+    },
+    {
+      "name": "Pascal Mettes",
+      "author": "https://dblp.org/pid/147/4008",
+      "work": "https://dblp.org/rec/conf/iclr/SartzetakiZOGCM26",
+      "id": "PPL3941",
+      "homepage": "https://staff.fnwi.uva.nl/p.s.m.mettes/",
+      "scholar": "sMQxA3AAAAAJ"
+    },
+    {
+      "name": "Sadaf Gulshad",
+      "author": "A5078064659",
+      "work": "W4376632632",
+      "id": "PPL3942"
+    },
+    {
+      "name": "Sebastian Schelter",
+      "author": "https://dblp.org/pid/118/7229",
+      "work": "https://dblp.org/rec/conf/sigir/LubitzschRS26",
+      "id": "PPL3943",
+      "homepage": "https://ssc.io/",
+      "scholar": "zCpQUukAAAAJ"
+    },
+    {
+      "name": "Theo Gevers",
+      "author": "https://dblp.org/pid/12/6600",
+      "work": "https://dblp.org/rec/conf/eccv/VelasteguiKPG26",
+      "id": "PPL3944",
+      "scholar": "yqsvxQgAAAAJ"
+    },
+    {
+      "name": "Thong Nguyen",
+      "author": "https://dblp.org/pid/29/5255-4",
+      "work": "https://dblp.org/rec/conf/sigir/QiaoPNJYKY26",
+      "id": "PPL3945"
+    },
+    {
+      "name": "Ulle Endriss",
+      "author": "https://dblp.org/pid/e/UlrichEndriss",
+      "work": "https://dblp.org/rec/conf/ijcai/SchmidtleinE24",
+      "id": "PPL3946"
+    }
+  ]
+}

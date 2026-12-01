@@ -1,0 +1,162 @@
+{
+  "team": "uts",
+  "organization": {
+    "label": "悉尼科技大学",
+    "group": "academic-international",
+    "url": "https://www.uts.edu.au/"
+  },
+  "works": {
+    "W2294002049": {
+      "title": "Social Friend Recommendation Based on Multiple Network Correlation",
+      "year": 2015,
+      "url": "https://doi.org/10.1109/tmm.2015.2510333",
+      "area": "recommender-systems"
+    },
+    "W2895671740": {
+      "title": "Learning to Propagate Labels: Transductive Propagation Network for Few-shot Learning",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1805.10002",
+      "area": "classic-machine-learning"
+    },
+    "W2954626788": {
+      "title": "VehicleNet: Learning Robust Visual Representation for Vehicle Re-Identification",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tmm.2020.3014488",
+      "area": "computer-vision"
+    },
+    "W3040304705": {
+      "title": "CCNet: Criss-Cross Attention for Semantic Segmentation",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tpami.2020.3007032",
+      "area": "computer-vision"
+    },
+    "W3106925514": {
+      "title": "Noise Augmented Double-Stream Graph Convolutional Networks for Image Captioning",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tcsvt.2020.3036860",
+      "area": "graph-learning-and-mining"
+    },
+    "W4226345037": {
+      "title": "SepViT: Separable Vision Transformer",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2203.15380",
+      "area": "computer-vision"
+    },
+    "W4307416208": {
+      "title": "MARLlib: A Scalable and Efficient Multi-agent Reinforcement Learning Library",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2210.13708",
+      "area": "classic-machine-learning"
+    },
+    "W4386148612": {
+      "title": "LLMRec: Benchmarking Large Language Models on Recommendation Task",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2308.12241",
+      "area": "recommender-systems"
+    },
+    "W4387344337": {
+      "title": "Spatio-temporal Contrastive Learning-enhanced GNNs for Session-based Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3626091",
+      "area": "recommender-systems"
+    },
+    "W4403936887": {
+      "title": "Temporal Insights for Group-Based Fraud Detection on e-Commerce Platforms",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3485127",
+      "area": "graph-learning-and-mining"
+    },
+    "W7125583404": {
+      "title": "Multi-modal dual attention graph contrastive learning for recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.knosys.2026.115404",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Boyu Li",
+      "author": "A5000952953",
+      "work": "W4387344337",
+      "id": "PPL4050"
+    },
+    {
+      "name": "Hanchen Wang",
+      "author": "A5100699282",
+      "work": "W4403936887",
+      "id": "PPL4051"
+    },
+    {
+      "name": "Lingxiang Wu",
+      "author": "A5061646454",
+      "work": "W3106925514",
+      "id": "PPL4052"
+    },
+    {
+      "name": "Lu Qin",
+      "author": "A5046220908",
+      "work": "W4403936887",
+      "id": "PPL4053"
+    },
+    {
+      "name": "Shangrong Huang",
+      "author": "A5023873507",
+      "work": "W2294002049",
+      "id": "PPL4054"
+    },
+    {
+      "name": "Shiping Wen",
+      "author": "A5048286444",
+      "work": "W4226345037",
+      "id": "PPL4055"
+    },
+    {
+      "name": "Shoujin Wang",
+      "author": "A5082317196",
+      "work": "W4386148612",
+      "id": "PPL4056"
+    },
+    {
+      "name": "Shouxing Ma",
+      "author": "A5108986757",
+      "work": "W7125583404",
+      "id": "PPL4057"
+    },
+    {
+      "name": "Siyi Hu",
+      "author": "A5072422674",
+      "work": "W4307416208",
+      "id": "PPL4058"
+    },
+    {
+      "name": "Ting Guo",
+      "author": "A5082065117",
+      "work": "W4387344337",
+      "id": "PPL4059"
+    },
+    {
+      "name": "Xiaojun Chang",
+      "author": "A5034967388",
+      "work": "W4307416208",
+      "id": "PPL4060"
+    },
+    {
+      "name": "Yanbin Liu",
+      "author": "A5100630042",
+      "work": "W2895671740",
+      "id": "PPL4061"
+    },
+    {
+      "name": "Yunchao Wei",
+      "author": "A5087043856",
+      "work": "W3040304705",
+      "id": "PPL4062"
+    },
+    {
+      "name": "Zhedong Zheng",
+      "author": "A5034162160",
+      "work": "W2954626788",
+      "id": "PPL4063"
+    }
+  ]
+}

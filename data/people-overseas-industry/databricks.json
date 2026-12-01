@@ -1,0 +1,24 @@
+{
+  "team": "databricks",
+  "organization": {
+    "label": "Databricks / MosaicML",
+    "group": "international",
+    "url": "https://www.databricks.com/research"
+  },
+  "works": {
+    "https://dblp.org/rec/journals/corr/abs-2603-05218": {
+      "title": "KARL: Knowledge Agents via Reinforcement Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.05218",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Jonathan D. Chang",
+      "author": "https://dblp.org/pid/294/5090",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-05218",
+      "id": "PPL3626"
+    }
+  ]
+}

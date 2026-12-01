@@ -1,0 +1,455 @@
+{
+  "team": "stanford-university",
+  "organization": {
+    "label": "斯坦福大学",
+    "group": "academic-international",
+    "url": "https://www.stanford.edu/"
+  },
+  "works": {
+    "W1585377561": {
+      "title": "An Empirical Evaluation of Deep Learning on Highway Driving",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1504.01716",
+      "area": "classic-machine-learning"
+    },
+    "W2589646680": {
+      "title": "DSD: Dense-Sparse-Dense Training for Deep Neural Networks",
+      "year": 2016,
+      "url": "https://arxiv.org/abs/1607.04381",
+      "area": "classic-machine-learning"
+    },
+    "W4382404966": {
+      "title": "Ambiguity-selective consistency regularization for mean-teacher semi-supervised medical image segmentation",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.102880",
+      "area": "computer-vision"
+    },
+    "W4407661798": {
+      "title": "Rethinking machine unlearning for large language models",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s42256-025-00985-0",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/acl/KapurHK26": {
+      "title": "When More Words Say Less: Decoupling Length and Specificity in Image Description Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-SHORT.34",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/cvpr/MuJYHTCQGGYEAAZ24": {
+      "title": "MoST: Multi-modality Scene Tokenization for Motion Prediction",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPR52733.2024.01420",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/XuLJFZSGTTWSTHA26": {
+      "title": "WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios",
+      "year": 2026,
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/ZhangVGDLWL26": {
+      "title": "Activation Matters: Test-time Activated Negative Labels for OOD Detection with Vision-Language Models",
+      "year": 2026,
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Activation_Matters_Test-time_Activated_Negative_Labels_for_OOD_Detection_with_CVPR_2026_paper.html",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/eacl/FeinRXJRH26": {
+      "title": "LitBench: A Benchmark and Dataset for Reliable Evaluation of Creative Writing",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.EACL-LONG.362",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/eacl/ManakulGRKSPHY26": {
+      "title": "AudioJudge: Understanding What Works in Large Audio Model Based Speech Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.EACL-LONG.168",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/conf/eacl/SuzgunYBJZ26": {
+      "title": "Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.EACL-LONG.333",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/SemnaniZHTL25": {
+      "title": "CHURRO: Making History Readable with an Open-Weight Large Vision-Language Model for High-Accuracy, Low-Cost Historical Text Recognition",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.EMNLP-MAIN.1763",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/iclr/CaiYZGXYXYYGAJW26": {
+      "title": "Mixture of Contexts for Long Video Generation",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/94bbcb744bbada8808fda05b9d9290d6-Abstract-Conference.html",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/iclr/ColasMPTGAT26": {
+      "title": "Language and Experience: A Computational Model of Social Learning in Complex Tasks",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0845e3f7447ff9e36a26033bb7334674-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/HeNKLRB26": {
+      "title": "An Information Theoretic Perspective on Agentic System Design",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/539843788c365d04de35b62bac925259-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/LeeKVWCAY26": {
+      "title": "Unified 3D Scene Understanding Through Physical World Modeling",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3e6c9a8f3863f0343bf5cbabf1f85ca6-Abstract-Conference.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/QuSLSSFK26": {
+      "title": "RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ef7f6a2f18415e0e89edf50def91ecb6-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/ShaniSJLS26": {
+      "title": "From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/860c6d78d4745e893026cbb840db5a20-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/ShenZLXDLTCZ26": {
+      "title": "Controllable Video Generation with Provable Disentanglement",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e1126028d9f1f69c13571ec462084d31-Abstract-Conference.html",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/iclr/WenHML26": {
+      "title": "Fantastic Pretraining Optimizers and Where to Find Them",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea4f0a6ad7088c9b93f22d74c0c9e8c2-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/XiaoYZCZGWAYJ26": {
+      "title": "Captain Cinema: Towards Short Movie Generation",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/86ab3ff2c1387c895766f5c5fc2b610c-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/Xiong26": {
+      "title": "The Lattice Representation Hypothesis of Large Language Models",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/208853db0e806d03f6be769a3fae1ecd-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/YangXTSSXWH26": {
+      "title": "Entropy-Based Block Pruning for Efficient Large Language Models",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9619dd0f0d54a5cf7734add1dc38cd1-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangGYDAMG26": {
+      "title": "Rodrigues Network for Learning Robot Actions",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/eb9b18ccb76a1156af5779ffdca1d91f-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangHFLYLLLDWM26": {
+      "title": "A cross-species neural foundation model for end-to-end speech decoding",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34307cd20546fa1c6de90f303973ccf7-Abstract-Conference.html",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangMLDW26": {
+      "title": "Product of Experts for Visual Generation",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b4fd162d3e2d015233486a2e313828a7-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangWFL26": {
+      "title": "Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/73950f0eb4ac0925dc71ba2406893320-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhengCYWZJSEZL26": {
+      "title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d8e68ddfe22520b45b8fb8d5cbde5a21-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/ijcai/WuGPCLDCZLG26": {
+      "title": "CollabLLM: From Passive Responders to Active Collaborators (Extended Abstract)",
+      "year": 2026,
+      "url": "https://doi.org/10.24963/IJCAI.2026/928",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/kdd/GaoGPB26": {
+      "title": "SYNAPSE: SImulation Benchmark of Neuro-Adaptive Patient-Specific Evaluation for Episodic Decision-Making",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817568",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/kdd/HongCLKLNNKL26": {
+      "title": "Trustworthy Protein-Ligand Binding Affinity Prediction via Reliability-Aware Multi-Engine Fusion",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818966",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/kdd/WuXLCL26": {
+      "title": "Deciphering Fingerprints of 3D Molecular Surfaces For Accurate Epitope Prediction",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818825",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/sigir/ArabzadehDBZ26": {
+      "title": "Can QPP Choose the Right Query variant? Evaluating Query Variant Selection for RAG Pipelines",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808571",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/wacv/YiflachAC26": {
+      "title": "Data-Driven Loss Functions for Inference-Time Optimization in Text-to-Image",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/WACV61042.2026.00344",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Bo Xiong",
+      "author": "https://dblp.org/pid/64/4642-1",
+      "work": "https://dblp.org/rec/conf/iclr/Xiong26",
+      "id": "PPL3643",
+      "homepage": "https://boxiong.io/",
+      "scholar": "lmBXicIAAAAJ"
+    },
+    {
+      "name": "Charles R. Qi",
+      "author": "https://dblp.org/pid/163/2148",
+      "work": "https://dblp.org/rec/conf/cvpr/MuJYHTCQGGYEAAZ24",
+      "id": "PPL3644",
+      "scholar": "4jODkxsAAAAJ"
+    },
+    {
+      "name": "Christopher Ré",
+      "author": "https://dblp.org/pid/r/ChristopherRe",
+      "work": "https://dblp.org/rec/conf/iclr/HeNKLRB26",
+      "id": "PPL3645",
+      "scholar": "DnnCWN0AAAAJ"
+    },
+    {
+      "name": "Curt Langlotz",
+      "author": "https://dblp.org/pid/12/1751",
+      "work": "https://dblp.org/rec/conf/cvpr/ZhangVGDLWL26",
+      "id": "PPL3646",
+      "homepage": "https://curtlanglotz.com/",
+      "scholar": "WQkBYwQAAAAJ"
+    },
+    {
+      "name": "Dan Yamins",
+      "author": "https://dblp.org/pid/46/3266",
+      "work": "https://dblp.org/rec/conf/iclr/LeeKVWCAY26",
+      "id": "PPL3647",
+      "homepage": "https://web.stanford.edu/~yamins/",
+      "scholar": "qwC3vG8AAAAJ"
+    },
+    {
+      "name": "Daniel Jurafsky",
+      "author": "https://dblp.org/pid/31/985",
+      "work": "https://dblp.org/rec/conf/iclr/ShaniSJLS26",
+      "id": "PPL3648"
+    },
+    {
+      "name": "Dragomir Anguelov",
+      "author": "https://dblp.org/pid/a/DragomirAnguelov",
+      "work": "https://dblp.org/rec/conf/cvpr/XuLJFZSGTTWSTHA26",
+      "id": "PPL3649"
+    },
+    {
+      "name": "Emma Brunskill",
+      "author": "https://dblp.org/pid/27/1277",
+      "work": "https://dblp.org/rec/conf/kdd/GaoGPB26",
+      "id": "PPL3650",
+      "scholar": "HaN8b2YAAAAJ"
+    },
+    {
+      "name": "Enhao Gong",
+      "author": "A5035343735",
+      "work": "W2589646680",
+      "id": "PPL3651"
+    },
+    {
+      "name": "Fang Wu",
+      "author": "https://dblp.org/pid/01/836-2",
+      "work": "https://dblp.org/rec/conf/kdd/WuXLCL26",
+      "id": "PPL3652",
+      "homepage": "https://smiles724.github.io/"
+    },
+    {
+      "name": "Federico Bianchi",
+      "author": "https://dblp.org/pid/122/8815-1",
+      "work": "https://dblp.org/rec/conf/eacl/SuzgunYBJZ26",
+      "id": "PPL3653",
+      "homepage": "https://federicobianchi.io/",
+      "scholar": "1okGjb8AAAAJ"
+    },
+    {
+      "name": "Gal Chechik",
+      "author": "https://dblp.org/pid/c/GalChechik",
+      "work": "https://dblp.org/rec/conf/wacv/YiflachAC26",
+      "id": "PPL3654",
+      "scholar": "Wk2gAZUAAAAJ"
+    },
+    {
+      "name": "Gordon Wetzstein",
+      "author": "https://dblp.org/pid/13/4660",
+      "work": "https://dblp.org/rec/conf/iclr/XiaoYZCZGWAYJ26",
+      "id": "PPL3655",
+      "homepage": "https://stanford.edu/~gordonwz/",
+      "scholar": "4jP60b4AAAAJ"
+    },
+    {
+      "name": "James Zou",
+      "author": "https://dblp.org/pid/72/8399",
+      "work": "https://dblp.org/rec/conf/ijcai/WuGPCLDCZLG26",
+      "id": "PPL3656",
+      "homepage": "https://www.james-zou.com/",
+      "scholar": "23ZXZvEAAAAJ"
+    },
+    {
+      "name": "Jason D. Lee",
+      "author": "https://dblp.org/pid/88/3262",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangWFL26",
+      "id": "PPL3657"
+    },
+    {
+      "name": "Jiajun Wu",
+      "author": "https://dblp.org/pid/117/4768",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangMLDW26",
+      "id": "PPL3658",
+      "scholar": "2efgcS0AAAAJ"
+    },
+    {
+      "name": "Leonidas J. Guibas",
+      "author": "https://dblp.org/pid/g/LeonidasJGuibas",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangGYDAMG26",
+      "id": "PPL3659",
+      "scholar": "5JlEyTAAAAAJ"
+    },
+    {
+      "name": "Matei Zaharia",
+      "author": "https://dblp.org/pid/36/2133",
+      "work": "https://dblp.org/rec/conf/sigir/ArabzadehDBZ26",
+      "id": "PPL3660",
+      "homepage": "https://people.csail.mit.edu/matei/",
+      "scholar": "I1EvjZsAAAAJ"
+    },
+    {
+      "name": "Monica S. Lam",
+      "author": "https://dblp.org/pid/l/MonicaSLam",
+      "work": "https://dblp.org/rec/conf/emnlp/SemnaniZHTL25",
+      "id": "PPL3661"
+    },
+    {
+      "name": "Nick Haber",
+      "author": "https://dblp.org/pid/179/4983",
+      "work": "https://dblp.org/rec/conf/eacl/FeinRXJRH26",
+      "id": "PPL3662",
+      "scholar": "euNCoVYAAAAJ"
+    },
+    {
+      "name": "Noah D. Goodman",
+      "author": "https://dblp.org/pid/96/1216",
+      "work": "https://dblp.org/rec/conf/iclr/ColasMPTGAT26",
+      "id": "PPL3663",
+      "scholar": "OUpIbcQAAAAJ"
+    },
+    {
+      "name": "Robert D. Hawkins",
+      "author": "https://dblp.org/pid/168/8718",
+      "work": "https://dblp.org/rec/conf/acl/KapurHK26",
+      "id": "PPL3664",
+      "scholar": "7EPsnxEAAAAJ"
+    },
+    {
+      "name": "Royce Cheng-Yue",
+      "author": "A5010651782",
+      "work": "W1585377561",
+      "id": "PPL3665"
+    },
+    {
+      "name": "Sanmi Koyejo",
+      "author": "A5091266570",
+      "work": "W4407661798",
+      "id": "PPL3666"
+    },
+    {
+      "name": "Scott W. Linderman",
+      "author": "https://dblp.org/pid/142/2484",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangHFLYLLLDWM26",
+      "id": "PPL3667",
+      "scholar": "6mD3I24AAAAJ"
+    },
+    {
+      "name": "Silvio Savarese",
+      "author": "https://dblp.org/pid/50/3578",
+      "work": "https://dblp.org/rec/conf/iclr/YangXTSSXWH26",
+      "id": "PPL3668",
+      "scholar": "ImpbxLsAAAAJ"
+    },
+    {
+      "name": "Stefano Ermon",
+      "author": "https://dblp.org/pid/47/8135",
+      "work": "https://dblp.org/rec/conf/iclr/ZhengCYWZJSEZL26",
+      "id": "PPL3669",
+      "homepage": "https://cs.stanford.edu/~ermon/",
+      "scholar": "ogXTOZ4AAAAJ"
+    },
+    {
+      "name": "Tengyu Ma",
+      "author": "https://dblp.org/pid/54/9061",
+      "work": "https://dblp.org/rec/conf/iclr/WenHML26",
+      "id": "PPL3670",
+      "homepage": "https://ai.stanford.edu/~tengyuma/",
+      "scholar": "i38QlUwAAAAJ"
+    },
+    {
+      "name": "William Barr Held",
+      "author": "https://dblp.org/pid/400/6173",
+      "work": "https://dblp.org/rec/conf/eacl/ManakulGRKSPHY26",
+      "id": "PPL3671"
+    },
+    {
+      "name": "Willie Neiswanger",
+      "author": "https://dblp.org/pid/120/7593",
+      "work": "https://dblp.org/rec/conf/kdd/HongCLKLNNKL26",
+      "id": "PPL3672",
+      "scholar": "QwKHApEAAAAJ"
+    },
+    {
+      "name": "Yinghao Xu",
+      "author": "https://dblp.org/pid/232/2482-1",
+      "work": "https://dblp.org/rec/conf/iclr/CaiYZGXYXYYGAJW26",
+      "id": "PPL3673"
+    },
+    {
+      "name": "Yixin Wang",
+      "author": "A5100328544",
+      "work": "W4382404966",
+      "id": "PPL3674"
+    },
+    {
+      "name": "Yoonho Lee",
+      "author": "https://dblp.org/pid/213/8086",
+      "work": "https://dblp.org/rec/conf/iclr/QuSLSSFK26",
+      "id": "PPL3675",
+      "homepage": "https://yoonholee.com/",
+      "scholar": "BAAZ_ysAAAAJ"
+    },
+    {
+      "name": "Zeyu Tang",
+      "author": "https://dblp.org/pid/296/1601-2",
+      "work": "https://dblp.org/rec/conf/iclr/ShenZLXDLTCZ26",
+      "id": "PPL3676",
+      "homepage": "https://zeyu.one/",
+      "scholar": "brOB4pIAAAAJ"
+    }
+  ]
+}

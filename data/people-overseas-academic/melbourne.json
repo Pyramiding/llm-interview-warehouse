@@ -1,0 +1,48 @@
+{
+  "team": "melbourne",
+  "organization": {
+    "label": "墨尔本大学",
+    "group": "academic-international",
+    "url": "https://www.unimelb.edu.au/"
+  },
+  "works": {
+    "W3080631149": {
+      "title": "Adaptive Context-Aware Multi-Modal Network for Depth Completion",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3079821",
+      "area": "computer-vision"
+    },
+    "W4393118513": {
+      "title": "Trajectory Data Management and Mining: A Survey From Deep Learning to the LLM Era",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tkde.2026.3719144",
+      "area": "model-architecture"
+    },
+    "W4408564211": {
+      "title": "Intrinsic and Extrinsic Factor Disentanglement for Recommendation in Various Context Scenarios",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3722553",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Junhao Gan",
+      "author": "A5068471095",
+      "work": "W4408564211",
+      "id": "PPL4084"
+    },
+    {
+      "name": "Mingming Gong",
+      "author": "A5102023771",
+      "work": "W3080631149",
+      "id": "PPL4085"
+    },
+    {
+      "name": "Yanchuan Chang",
+      "author": "A5068430693",
+      "work": "W4393118513",
+      "id": "PPL4086"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "team": "cohere",
+  "organization": {
+    "label": "Cohere / Cohere For AI",
+    "group": "international",
+    "url": "https://cohere.com/research"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/eacl/MuennighoffTMR23": {
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2023,
+      "url": "https://doi.org/10.18653/V1/2023.EACL-MAIN.148",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2503-09347": {
+      "title": "Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2503.09347",
+      "area": "retrieval-agents-evaluation"
+    }
+  },
+  "people": [
+    {
+      "name": "Hongyu Chen",
+      "author": "https://dblp.org/pid/28/3046-8",
+      "work": "https://dblp.org/rec/journals/corr/abs-2503-09347",
+      "id": "PPL3624",
+      "scholar": "gwKfMPkAAAAJ"
+    },
+    {
+      "name": "Nils Reimers",
+      "author": "https://dblp.org/pid/329/6647",
+      "work": "https://dblp.org/rec/conf/eacl/MuennighoffTMR23",
+      "id": "PPL3625"
+    }
+  ]
+}

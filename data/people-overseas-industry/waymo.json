@@ -1,0 +1,95 @@
+{
+  "team": "waymo",
+  "organization": {
+    "label": "Waymo Research",
+    "group": "international",
+    "url": "https://waymo.com/research/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/cvpr/00050QZYY24": {
+      "title": "De-Diffusion Makes Text a Strong Cross-Modal Interface",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPR52733.2024.01281",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/XuLJFZSGTTWSTHA26": {
+      "title": "WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/cvpr/XuLJFZSGTTWSTHA26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/icra/BadithelaSZMODM26": {
+      "title": "Reliable and Scalable Robot Policy Evaluation with Imperfect Simulators",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/ICRA57385.2026.11697329",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/icra/ChenG0AQZYESLBB24": {
+      "title": "WOMD-LiDAR: Raw Sensor Dataset Benchmark for Motion Forecasting",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/ICRA57147.2024.10610651",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2103-07825": {
+      "title": "Radar Camera Fusion via Representation Learning in Autonomous Driving",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2103.07825",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-20641": {
+      "title": "MAGNIFIED: RL Fine-tuning of Multimodal Large Language Models for Motion Planning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.20641",
+      "area": "training-alignment"
+    }
+  },
+  "people": [
+    {
+      "name": "Benjamin Sapp",
+      "author": "https://dblp.org/pid/54/5582",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-20641",
+      "id": "PPL3617"
+    },
+    {
+      "name": "Chenxi Liu",
+      "author": "https://dblp.org/pid/146/8008-1",
+      "work": "https://dblp.org/rec/conf/cvpr/00050QZYY24",
+      "id": "PPL3618"
+    },
+    {
+      "name": "Kate Tolstaya",
+      "author": "https://dblp.org/pid/181/2456",
+      "work": "https://dblp.org/rec/conf/cvpr/XuLJFZSGTTWSTHA26",
+      "id": "PPL3619",
+      "homepage": "https://github.com/katetolstaya",
+      "scholar": "-fUDeigAAAAJ"
+    },
+    {
+      "name": "Matthew O'Kelly",
+      "author": "https://dblp.org/pid/198/6855",
+      "work": "https://dblp.org/rec/conf/icra/BadithelaSZMODM26",
+      "id": "PPL3620",
+      "scholar": "EMrV8BIAAAAJ"
+    },
+    {
+      "name": "Weiyue Wang",
+      "author": "https://dblp.org/pid/150/4206-2",
+      "work": "https://dblp.org/rec/conf/icra/ChenG0AQZYESLBB24",
+      "id": "PPL3621",
+      "scholar": "-L4RC_4AAAAJ"
+    },
+    {
+      "name": "Xu Dong",
+      "author": "https://dblp.org/pid/44/8561-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2103-07825",
+      "id": "PPL3622",
+      "scholar": "Aud0J0YAAAAJ"
+    },
+    {
+      "name": "Yiren Lu",
+      "author": "https://dblp.org/pid/46/10208-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-20641",
+      "id": "PPL3623"
+    }
+  ]
+}

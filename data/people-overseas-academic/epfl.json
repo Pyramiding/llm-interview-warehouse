@@ -1,0 +1,30 @@
+{
+  "team": "epfl",
+  "organization": {
+    "label": "洛桑联邦理工学院",
+    "group": "academic-international",
+    "url": "https://www.epfl.ch/en/"
+  },
+  "works": {
+    "W4400490710": {
+      "title": "SoccerNet 2023 challenges results",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s12283-024-00466-4",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Alexandre Alahi",
+      "author": "A5068504559",
+      "work": "W4400490710",
+      "id": "PPL4097"
+    },
+    {
+      "name": "Vladimir Somers",
+      "author": "A5044679894",
+      "work": "W4400490710",
+      "id": "PPL4098"
+    }
+  ]
+}

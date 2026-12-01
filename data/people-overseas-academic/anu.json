@@ -1,0 +1,60 @@
+{
+  "team": "anu",
+  "organization": {
+    "label": "澳大利亚国立大学",
+    "group": "academic-international",
+    "url": "https://www.anu.edu.au/"
+  },
+  "works": {
+    "W3013338555": {
+      "title": "Advancing Image Understanding in Poor Visibility Environments: A Collective Benchmark Study",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tip.2020.2981922",
+      "area": "computer-vision"
+    },
+    "W3138808092": {
+      "title": "Enhanced Spatio-Temporal Interaction Learning for Video Deraining: Faster and Better",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tpami.2022.3148707",
+      "area": "computer-vision"
+    },
+    "W4387042228": {
+      "title": "MC-Blur: A Comprehensive Benchmark for Image Deblurring",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tcsvt.2023.3319330",
+      "area": "computer-vision"
+    },
+    "W4399448208": {
+      "title": "LW-DETR: A Transformer Replacement to YOLO for Real-Time Detection",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.03459",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Dongxu Li",
+      "author": "A5100386792",
+      "work": "W3138808092",
+      "id": "PPL4076"
+    },
+    {
+      "name": "Hongdong Li",
+      "author": "A5101819061",
+      "work": "W4387042228",
+      "id": "PPL4077"
+    },
+    {
+      "name": "Shan Zhang",
+      "author": "A5100325412",
+      "work": "W4399448208",
+      "id": "PPL4078"
+    },
+    {
+      "name": "Wenjuan Liao",
+      "author": "A5074384689",
+      "work": "W3013338555",
+      "id": "PPL4079"
+    }
+  ]
+}

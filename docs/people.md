@@ -4,9 +4,9 @@
 
 [国内高校与科研院所](people-by-team.md#teams-academic-domestic) · [在网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
 
-共收录 3142 位，其中大模型专题 1036 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
+共收录 4142 位，其中大模型专题 1346 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
 
-[国内企业论文作者名录](people-publications.md) · [国内学术论文作者名录](people-academia.md)
+[国内企业论文作者名录](people-publications.md) · [国内学术论文作者名录](people-academia.md) · [海外企业论文作者名录](people-overseas-industry.md) · [海外学术论文作者名录](people-overseas-academia.md)
 
 [大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)
 
@@ -25,6 +25,10 @@
 [查本方向 174 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-publications#library)
 
 [查本方向 191 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-academia#library)
+
+[查本方向 70 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=international-publications#library)
+
+[查本方向 76 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=international-academia#library)
 
 - <a id="ppl001"></a>**Ashish Vaswani**。《Attention Is All You Need》的八位共同作者之一。与团队设计并实现 Transformer，以自注意力替代序列建模中的循环结构。 [学术作者页](https://dblp.uni-trier.de/pid/26/9012.html) · [Attention Is All You Need](https://research.google/pubs/attention-is-all-you-need/)
 - <a id="ppl002"></a>**Noam Shazeer**。Transformer 共同作者。率先与合作者系统研究可训练的稀疏 MoE 层，每个样本只激活部分专家，在控制计算量的同时扩大模型容量。 [个人主页](https://www.noamshazeer.com/) · [Google Scholar](https://scholar.google.com/citations?user=wsGvgA8AAAAJ) · [稀疏门控 MoE 论文](https://arxiv.org/abs/1701.06538)
@@ -89,6 +93,10 @@
 
 [查本方向 22 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=domestic-academia#library)
 
+[查本方向 9 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=international-publications#library)
+
+[查本方向 9 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=international-academia#library)
+
 - <a id="ppl020"></a>**Dario Amodei**。Anthropic 共同创始人。参与早期语言模型 Scaling Laws 研究，也与合作者研究模型在训练中的风险与人类反馈。 [个人主页](https://darioamodei.com/) · [Google Scholar](https://scholar.google.com/citations?user=6-e-ZBEAAAAJ) · [Scaling Laws for Neural Language Models](https://openai.com/index/scaling-laws-for-neural-language-models/)
 - <a id="ppl021"></a>**Amanda Askell**。研究怎样通过微调塑造助手的行为，并将有帮助、诚实和无害等目标转成可训练、可评估的要求。 [个人主页](https://askell.io/) · [Google Scholar](https://scholar.google.com/citations?user=NYOJzM4AAAAJ) · [A General Language Assistant as a Laboratory for Alignment](https://arxiv.org/abs/2112.00861)
 - <a id="ppl022"></a>**Chris Olah**。与合作者用电路分析的方法研究神经网络。Transformer Circuits 系列尝试把注意力头、特征与模型行为联系起来。 [个人主页](https://colah.github.io/) · [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html)
@@ -136,6 +144,10 @@
 
 [查本方向 51 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=domestic-academia#library)
 
+[查本方向 26 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=international-publications#library)
+
+[查本方向 8 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=international-academia#library)
+
 - <a id="ppl029"></a>**Patrick Lewis**。RAG 论文第一作者。该工作把外部文档检索与序列生成结合，让模型回答知识型问题时能够使用可更新的文档索引。 [学术作者页](https://aclanthology.org/people/patrick-lewis/) · [RAG 论文](https://arxiv.org/abs/2005.11401)
 - <a id="ppl030"></a>**Douwe Kiela**。参与提出 RAG，也研究如何用 Dynabench 等流程迭代构建评测数据，减少固定基准被模型逐渐过拟合的问题。 [个人主页](https://douwekiela.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Q0piorUAAAAJ) · [Dynabench 论文](https://aclanthology.org/2021.naacl-main.324/)
 - <a id="ppl031"></a>**Omar Khattab**。提出 ColBERT 的迟交互检索方法，并参与开发 DSPy，用可组合的模块和优化器搭建、调优语言模型程序。 [个人主页](https://omarkhattab.com/) · [Google Scholar](https://scholar.google.com/citations?user=Lwr5ozgAAAAJ) · [DSPy 论文](https://arxiv.org/abs/2310.03714)
@@ -181,6 +193,10 @@
 
 [查本方向 12 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=domestic-academia#library)
 
+[查本方向 18 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=international-publications#library)
+
+[查本方向 11 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=international-academia#library)
+
 - <a id="ppl038"></a>**Tri Dao**。FlashAttention 第一作者。该方法按块计算精确注意力，减少 GPU 显存与片上存储间的读写，从而降低长序列注意力的开销。 [个人主页](https://tridao.me/) · [Google Scholar](https://scholar.google.com/citations?user=NQRw0bQAAAAJ) · [FlashAttention](https://arxiv.org/abs/2205.14135)
 - <a id="ppl039"></a>**Woosuk Kwon**。与合作者创建 vLLM。PagedAttention 将 KV Cache 按块管理，减少显存碎片，并支持在不同序列间共享部分 KV 块。 [个人主页](https://woosuk.me/) · [Google Scholar](https://scholar.google.com/citations?user=_AT3eUcAAAAJ) · [vLLM 原始论文](https://arxiv.org/abs/2309.06180)
 - <a id="ppl040"></a>**郑联民 Lianmin Zheng**。SGLang 论文第一作者，研究怎样执行由多次模型调用组成的程序，并通过前缀缓存复用已计算的 KV 状态。 [个人主页](https://lmzheng.net/) · [Google Scholar](https://scholar.google.com/citations?user=_7Q8uIYAAAAJ) · [SGLang 项目](https://sky.cs.berkeley.edu/project/sglang/)
@@ -208,6 +224,10 @@
 [查本方向 169 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-publications#library)
 
 [查本方向 109 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-academia#library)
+
+[查本方向 48 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=international-publications#library)
+
+[查本方向 35 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=international-academia#library)
 
 - <a id="ppl110"></a>**Oriol Vinyals**。与合作者开展序列到序列学习和知识蒸馏研究，参与领导早期 Gemini 的技术研发。Gemini 报告介绍了模型在语言、视觉和音频等任务上的训练与评测。 [机构人物页](https://www.upc.edu/en/press-room/news/oriol-vinyals-honorary-doctoral-degree-upc-ai-allows-us-to-focus-on-asking-the-right-questions-to-advance-science) · [Gemini 技术报告](https://arxiv.org/abs/2312.11805)
 - <a id="ppl046"></a>**Haotian Liu**。LLaVA 共同第一作者。项目把视觉编码器接到语言模型上，并使用视觉指令数据训练可进行图文对话的模型。 [个人主页](https://hliu.cc/) · [Google Scholar](https://scholar.google.com/citations?user=Xo6wfnQAAAAJ) · [Visual Instruction Tuning](https://arxiv.org/abs/2304.08485)
@@ -346,6 +366,10 @@
 
 [查本方向 181 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=domestic-academia#library)
 
+[查本方向 121 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=international-publications#library)
+
+[查本方向 118 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=international-academia#library)
+
 - <a id="ppl087"></a>**杰弗里·辛顿 Geoffrey Hinton**。与合作者展示反向传播如何让多层网络学习内部表示，后来推进深度神经网络研究。2018 年与 Bengio、LeCun 共享 ACM 图灵奖。 [个人主页](https://www.cs.toronto.edu/~hinton/) · [Learning Representations by Back-Propagating Errors](https://doi.org/10.1038/323533a0)
 - <a id="ppl088"></a>**约书亚·本吉奥 Yoshua Bengio**。与合作者提出神经概率语言模型，用词的分布式表示缓解离散 n-gram 的数据稀疏问题，是现代神经语言建模的重要先行工作。 [个人主页](https://yoshuabengio.org/) · [A Neural Probabilistic Language Model](https://www.jmlr.org/papers/v3/bengio03a.html)
 - <a id="ppl089"></a>**杨立昆 Yann LeCun**。与合作者发展用于手写字符识别的卷积网络，将局部感受野与共享权重用于端到端识别。 [机构人物页](https://engineering.nyu.edu/faculty/yann-lecun) · [Gradient-Based Learning Applied to Document Recognition](https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf)
@@ -376,6 +400,8 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=language-vision-robotics#library)
 
+[查本方向 20 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=language-vision-robotics&people_focus=international-publications#library)
+
 - <a id="ppl100"></a>**李飞飞 Fei-Fei Li**。发起并领导 ImageNet 项目。大规模带标注的图像及配套评测促进了视觉算法的统一比较，也为早期深度卷积网络提供了训练数据。 [个人主页](https://cs.stanford.edu/people/feifeili/) · [ImageNet 数据集论文](https://collaborate.princeton.edu/en/publications/imagenet-a-large-scale-hierarchical-image-database/)
 - <a id="ppl101"></a>**何恺明 Kaiming He**。与合作者提出 ResNet，用残差连接缓解深层网络的训练困难。也参与 Mask R-CNN 和掩码图像建模研究。 [个人主页](https://people.csail.mit.edu/kaiming/) · [Google Scholar](https://scholar.google.com/citations?user=DhtAFkwAAAAJ) · [ResNet 论文](https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html)
 - <a id="ppl102"></a>**Jitendra Malik**。研究图像分组与识别。与 Jianbo Shi 提出的 Normalized Cuts 将图像分割表述为带权图上的切分问题。 [个人主页](https://people.eecs.berkeley.edu/~malik/) · [Google Scholar](https://scholar.google.com/citations?user=aOklxsQAAAAJ) · [Normalized Cuts and Image Segmentation](https://people.eecs.berkeley.edu/~malik/papers/SM-ncut.pdf)
@@ -397,6 +423,10 @@
 [查本方向 29 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-publications#library)
 
 [查本方向 26 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-academia#library)
+
+[查本方向 16 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=international-publications#library)
+
+[查本方向 7 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=international-academia#library)
 
 - <a id="ppl256"></a>**W. Bruce Croft**。与 Jay Ponte 提出用文档语言模型估计查询出现的概率，并据此排序。这个框架推动了统计语言模型在文本检索中的使用。 [个人主页](https://people.cs.umass.edu/~croft/) · [Google Scholar](https://scholar.google.com/citations?user=ArV74ZMAAAAJ) · [A Language Modeling Approach to Information Retrieval](https://doi.org/10.1145/290941.291008)
 - <a id="ppl257"></a>**Jamie Callan**。研究如何在多个文档库中选择检索目标并融合结果。其团队还长期维护 ClueWeb 系列网页语料，为检索系统提供可复现实验数据。 [个人主页](https://www.cs.cmu.edu/~callan/) · [Google Scholar](https://scholar.google.com/citations?user=Un5KXJ4AAAAJ) · [Distributed Information Retrieval](https://www.cs.cmu.edu/~callan/Papers/ciir00.pdf)
@@ -462,6 +492,8 @@
 
 [查本方向 25 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-academia#library)
 
+[查本方向 52 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=international-publications#library)
+
 - <a id="ppl265"></a>**H. Brendan McMahan**。《Ad Click Prediction》第一作者。论文介绍在广告点击预测中使用 FTRL-Proximal、稀疏特征和概率校准的工程经验。 [机构人物页](https://research.google/people/author35837/) · [Ad Click Prediction: A View from the Trenches](https://research.google/pubs/ad-click-prediction-a-view-from-the-trenches/)
 - <a id="ppl266"></a>**Steffen Rendle**。提出因子分解机，用低维向量内积估计稀疏特征的二阶交互。这一思路被用于推荐排序和广告 CTR 预测。 [机构人物页](https://research.google/people/steffenrendle/) · [Google Scholar](https://scholar.google.com/citations?user=yR-ugIoAAAAJ) · [Factorization Machines](https://doi.org/10.1109/ICDM.2010.127)
 - <a id="ppl267"></a>**张伟楠 Weinan Zhang**。研究展示广告实时竞价，参与建立 iPinYou 竞价数据集与离线基准，统一出价策略的实验条件。 [个人主页](https://wnzhang.net/) · [Google Scholar](https://scholar.google.com/citations?user=Qzss0GEAAAAJ) · [Real-Time Bidding Benchmarking with iPinYou Dataset](https://arxiv.org/abs/1407.7073)
@@ -500,6 +532,10 @@
 [查本方向 182 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-publications#library)
 
 [查本方向 207 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-academia#library)
+
+[查本方向 17 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=international-publications#library)
+
+[查本方向 32 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=international-academia#library)
 
 - <a id="ppl271"></a>**Lihong Li**。《A Contextual-Bandit Approach》第一作者。用用户和内容特征估计点击收益，同时为模型不确定的候选保留探索机会。 [个人主页](https://lihongli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Rqy5KDEAAAAJ) · [A Contextual-Bandit Approach to Personalized News Article Recommendation](https://arxiv.org/abs/1003.0146)
 - <a id="ppl272"></a>**何向南 Xiangnan He**。《LightGCN》第一作者。通过用户与物品二部图上的邻居聚合学习表示，研究图卷积组件对推荐质量的影响。 [个人主页](https://hexiangnan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X45Go24AAAAJ) · [LightGCN](https://arxiv.org/abs/2002.02126)
@@ -588,6 +624,10 @@
 
 [查本方向 53 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-academia#library)
 
+[查本方向 15 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=international-publications#library)
+
+[查本方向 26 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=international-academia#library)
+
 - <a id="ppl280"></a>**Kyunghyun Cho**。与合作者提出 RNN 编码器—解码器，通过门控机制建模序列状态，用端到端网络学习短语表示与翻译。 [个人主页](https://kyunghyuncho.me/) · [Google Scholar](https://scholar.google.com/citations?user=0RAmmIAAAAAJ) · [Learning Phrase Representations using RNN Encoder–Decoder](https://aclanthology.org/D14-1179/)
 - <a id="ppl281"></a>**Dzmitry Bahdanau**。《Neural Machine Translation by Jointly Learning to Align and Translate》第一作者。模型在生成每个目标词时对源序列做可学习的软对齐。 [学术作者页](https://aclanthology.org/people/dzmitry-bahdanau/) · [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
 - <a id="ppl282"></a>**Richard Socher**。《Recursive Deep Models》第一作者。通过句法树组合词和短语表示，并发布带细粒度情感标注的 Stanford Sentiment Treebank。 [个人主页](https://www.socher.org/) · [Google Scholar](https://scholar.google.com/citations?user=FaOcyfMAAAAJ) · [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://aclanthology.org/D13-1170/)
@@ -657,6 +697,10 @@
 [查本方向 271 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-publications#library)
 
 [查本方向 340 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-academia#library)
+
+[查本方向 67 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=international-publications#library)
+
+[查本方向 139 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=international-academia#library)
 
 - <a id="ppl293"></a>**Alex Krizhevsky**。《ImageNet Classification with Deep Convolutional Neural Networks》第一作者。论文展示在 GPU 上训练大型卷积网络，并结合 ReLU、数据增强和 Dropout 做图像分类。 [个人主页](https://www.cs.toronto.edu/~kriz/) · [AlexNet 论文](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
 - <a id="ppl294"></a>**Andrew Zisserman**。研究视觉几何、图像和视频理解。与 Karén Simonyan 共同开展 VGG 研究，检验怎样通过堆叠小卷积核提高视觉网络的表达能力。 [个人主页](https://www.robots.ox.ac.uk/~az/) · [Google Scholar](https://scholar.google.com/citations?user=UZ5wscMAAAAJ) · [VGG 论文](https://arxiv.org/abs/1409.1556)
@@ -748,6 +792,10 @@
 
 [查本方向 57 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-academia#library)
 
+[查本方向 14 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=international-publications#library)
+
+[查本方向 13 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=international-academia#library)
+
 - <a id="ppl307"></a>**Alex Graves**。《CTC》第一作者。将不同可能的对齐路径加总，在没有逐帧标注的条件下训练模型输出标签序列。 [个人主页](https://www.cs.toronto.edu/~graves/) · [Connectionist Temporal Classification](https://doi.org/10.1145/1143844.1143891)
 - <a id="ppl308"></a>**Aäron van den Oord**。《WaveNet》第一作者。用因果扩张卷积建模原始音频样本，在不同感受野尺度上学习语音与声音结构。 [个人主页](https://avdnoord.github.io/homepage/) · [Google Scholar](https://scholar.google.com/citations?user=TqUN-LwAAAAJ) · [WaveNet: A Generative Model for Raw Audio](https://arxiv.org/abs/1609.03499)
 - <a id="ppl309"></a>**Alexei Baevski**。《wav2vec 2.0》第一作者。遮住部分音频表示并用对比目标预测量化特征，再用少量有标注语音进行微调。 [个人开发主页](https://github.com/abaevski) · [wav2vec 2.0](https://arxiv.org/abs/2006.11477)
@@ -781,6 +829,10 @@
 [查本方向 53 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-publications#library)
 
 [查本方向 106 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-academia#library)
+
+[查本方向 7 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=international-publications#library)
+
+[查本方向 26 位海外学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=international-academia#library)
 
 - <a id="ppl312"></a>**Thomas Kipf**。《Semi-Supervised Classification with Graph Convolutional Networks》第一作者。通过归一化的邻接关系传播局部特征，学习节点表示。 [个人主页](https://tkipf.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=83HL5FwAAAAJ) · [GCN](https://arxiv.org/abs/1609.02907)
 - <a id="ppl313"></a>**Petar Veličković**。《Graph Attention Networks》第一作者。让图模型为不同邻居学习不同权重，按任务调整消息聚合。 [个人主页](https://petar-v.com/) · [Google Scholar](https://scholar.google.com/citations?user=kcTK_FAAAAAJ) · [Graph Attention Networks](https://arxiv.org/abs/1710.10903)

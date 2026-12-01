@@ -1,0 +1,60 @@
+{
+  "team": "kaist",
+  "organization": {
+    "label": "韩国科学技术院",
+    "group": "academic-international",
+    "url": "https://www.kaist.ac.kr/en/"
+  },
+  "works": {
+    "W2895671740": {
+      "title": "Learning to Propagate Labels: Transductive Propagation Network for Few-shot Learning",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1805.10002",
+      "area": "classic-machine-learning"
+    },
+    "W4309915768": {
+      "title": "Mitosis domain generalization in histopathology images — The MIDOG challenge",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.media.2022.102699",
+      "area": "classic-machine-learning"
+    },
+    "W4398138244": {
+      "title": "GridFormer: Residual Dense Transformer with Grid Structure for Image Restoration in Adverse Weather Conditions",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11263-024-02056-0",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Eunho Yang",
+      "author": "A5086698569",
+      "work": "W2895671740",
+      "id": "PPL4027"
+    },
+    {
+      "name": "Jinah Park",
+      "author": "A5100769319",
+      "work": "W4309915768",
+      "id": "PPL4028"
+    },
+    {
+      "name": "Sung Ju Hwang",
+      "author": "A5070302452",
+      "work": "W2895671740",
+      "id": "PPL4029"
+    },
+    {
+      "name": "Tae‐Kyun Kim",
+      "author": "A5100653784",
+      "work": "W4398138244",
+      "id": "PPL4030"
+    },
+    {
+      "name": "Youjin Chung",
+      "author": "A5062472136",
+      "work": "W4309915768",
+      "id": "PPL4031"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "team": "linkedin",
+  "organization": {
+    "label": "LinkedIn AI",
+    "group": "international",
+    "url": "https://www.linkedin.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/wsdm/AgarwalLTXZ14": {
+      "title": "LASER: a scalable response prediction platform for online advertising",
+      "year": 2014,
+      "url": "https://doi.org/10.1145/2556195.2556252",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2409-03449": {
+      "title": "MOBIUS: Towards the Next Generation of Query-Ad Matching in Baidu's Sponsored Search",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.03449",
+      "area": "computational-advertising"
+    }
+  },
+  "people": [
+    {
+      "name": "Liang Zhang",
+      "author": "https://dblp.org/pid/50/6759-21",
+      "work": "https://dblp.org/rec/conf/wsdm/AgarwalLTXZ14",
+      "id": "PPL3639"
+    },
+    {
+      "name": "Ping Li",
+      "author": "https://dblp.org/pid/62/5860-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2409-03449",
+      "id": "PPL3640"
+    }
+  ]
+}

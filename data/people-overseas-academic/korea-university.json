@@ -1,0 +1,30 @@
+{
+  "team": "korea-university",
+  "organization": {
+    "label": "高丽大学",
+    "group": "academic-international",
+    "url": "https://www.korea.edu/"
+  },
+  "works": {
+    "W2899516348": {
+      "title": "Skewed Histogram Shifting for Reversible Data Hiding Using a Pair of Extreme Predictions",
+      "year": 2018,
+      "url": "https://doi.org/10.1109/tcsvt.2018.2878932",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Hyoung Joong Kim",
+      "author": "A5008113667",
+      "work": "W2899516348",
+      "id": "PPL4032"
+    },
+    {
+      "name": "Suah Kim",
+      "author": "A5009141321",
+      "work": "W2899516348",
+      "id": "PPL4033"
+    }
+  ]
+}

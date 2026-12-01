@@ -1,0 +1,101 @@
+{
+  "team": "salesforce-global",
+  "organization": {
+    "label": "Salesforce",
+    "group": "international",
+    "url": "https://www.salesforceairesearch.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/eacl/TuQYJLXZ24": {
+      "title": "Efficiently Aligned Cross-Lingual Transfer Learning for Conversational Tasks using Prompt-Tuning",
+      "year": 2024,
+      "url": "https://doi.org/10.18653/V1/2024.FINDINGS-EACL.85",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2408-08872": {
+      "title": "xGen-MM (BLIP-3): A Family of Open Large Multimodal Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2408.08872",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2507-15815": {
+      "title": "LLM Economist: Large Population Models and Mechanism Design in Multi-Agent Generative Simulacra",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.15815",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2510-00536": {
+      "title": "GUI-KV: Efficient GUI Agents via KV Cache with Spatio-Temporal Awareness",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.00536",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2601-02669": {
+      "title": "Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2601.02669",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-24985": {
+      "title": "Critical-State RL: Diagnosing Trainable States for Multi-Turn Tool Use",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.24985",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-39639": {
+      "title": "Where Do Vision Language Models Fail at 3D Reasoning?",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.39639",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Jianguo Zhang",
+      "author": "https://dblp.org/pid/90/6415-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-24985",
+      "id": "PPL3565",
+      "homepage": "https://github.com/jianguoz",
+      "scholar": "mAAVFEsAAAAJ"
+    },
+    {
+      "name": "Ran Xu",
+      "author": "https://dblp.org/pid/71/1270-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-39639",
+      "id": "PPL3566"
+    },
+    {
+      "name": "Shu Zhang",
+      "author": "https://dblp.org/pid/30/2700-7",
+      "work": "https://dblp.org/rec/journals/corr/abs-2408-08872",
+      "id": "PPL3567",
+      "scholar": "k9zsuBIAAAAJ"
+    },
+    {
+      "name": "Wenhao Liu",
+      "author": "https://dblp.org/pid/86/8117-3",
+      "work": "https://dblp.org/rec/conf/eacl/TuQYJLXZ24",
+      "id": "PPL3568"
+    },
+    {
+      "name": "Yu Bai",
+      "author": "https://dblp.org/pid/03/6325-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2507-15815",
+      "id": "PPL3569",
+      "homepage": "https://github.com/allenbai01",
+      "scholar": "owqhKD8AAAAJ"
+    },
+    {
+      "name": "Yutong Dai",
+      "author": "https://dblp.org/pid/419/4363",
+      "work": "https://dblp.org/rec/journals/corr/abs-2510-00536",
+      "id": "PPL3570"
+    },
+    {
+      "name": "Zhiqi Shen",
+      "author": "https://dblp.org/pid/415/2815",
+      "work": "https://dblp.org/rec/journals/corr/abs-2601-02669",
+      "id": "PPL3571"
+    }
+  ]
+}

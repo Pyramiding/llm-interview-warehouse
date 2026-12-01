@@ -1,0 +1,132 @@
+{
+  "team": "monash",
+  "organization": {
+    "label": "莫纳什大学",
+    "group": "academic-international",
+    "url": "https://www.monash.edu/"
+  },
+  "works": {
+    "W3133518153": {
+      "title": "Anomaly Detection on Attributed Networks via Contrastive Self-Supervised Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tnnls.2021.3068344",
+      "area": "classic-machine-learning"
+    },
+    "W3136450870": {
+      "title": "Discrimination-aware Network Pruning for Deep Model Compression",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tpami.2021.3066410",
+      "area": "computer-vision"
+    },
+    "W4206238894": {
+      "title": "A Survey on Deep Learning for Software Engineering",
+      "year": 2022,
+      "url": "https://doi.org/10.1145/3505243",
+      "area": "classic-machine-learning"
+    },
+    "W4285040393": {
+      "title": "Mutual consistency learning for semi-supervised medical image segmentation",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.media.2022.102530",
+      "area": "computer-vision"
+    },
+    "W4380994269": {
+      "title": "Macaw-LLM: Multi-Modal Language Modeling with Image, Audio, Video, and Text Integration",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.09093",
+      "area": "model-architecture"
+    },
+    "W4394699135": {
+      "title": "Self-Supervised Learning for Time Series Analysis: Taxonomy, Progress, and Prospects",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3387317",
+      "area": "classic-machine-learning"
+    },
+    "W4414432428": {
+      "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tpami.2025.3613256",
+      "area": "multimodal-models"
+    },
+    "W7147154999": {
+      "title": "MuSEAgent: A Multimodal Reasoning Agent with Stateful Experiences",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.27813",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Bohan Zhuang",
+      "author": "A5076928390",
+      "work": "W3136450870",
+      "id": "PPL4064"
+    },
+    {
+      "name": "Jianfei Cai",
+      "author": "A5100635804",
+      "work": "W4285040393",
+      "id": "PPL4065"
+    },
+    {
+      "name": "John Grundy",
+      "author": "A5082913979",
+      "work": "W4206238894",
+      "id": "PPL4066"
+    },
+    {
+      "name": "Ming Jin",
+      "author": "A5101811842",
+      "work": "W4394699135",
+      "id": "PPL4067"
+    },
+    {
+      "name": "Minghao Wu",
+      "author": "A5022151811",
+      "work": "W4380994269",
+      "id": "PPL4068"
+    },
+    {
+      "name": "Runhao Fu",
+      "author": "A5132549868",
+      "work": "W7147154999",
+      "id": "PPL4069"
+    },
+    {
+      "name": "Shirui Pan",
+      "author": "A5008056593",
+      "work": "W3133518153",
+      "id": "PPL4070"
+    },
+    {
+      "name": "Tien‐Tsin Wong",
+      "author": "A5017857966",
+      "work": "W4414432428",
+      "id": "PPL4071"
+    },
+    {
+      "name": "Xingjian Wang",
+      "author": "A5129653500",
+      "work": "W7147154999",
+      "id": "PPL4072"
+    },
+    {
+      "name": "Yicheng Wu",
+      "author": "A5030863998",
+      "work": "W4285040393",
+      "id": "PPL4073"
+    },
+    {
+      "name": "Yixin Liu",
+      "author": "A5100386682",
+      "work": "W3133518153",
+      "id": "PPL4074"
+    },
+    {
+      "name": "Zongyuan Ge",
+      "author": "A5005014252",
+      "work": "W4285040393",
+      "id": "PPL4075"
+    }
+  ]
+}

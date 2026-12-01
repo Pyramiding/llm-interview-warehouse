@@ -1,0 +1,463 @@
+{
+  "team": "ibm-global",
+  "organization": {
+    "label": "IBM",
+    "group": "international",
+    "url": "https://research.ibm.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/GuptaGCMTSC26": {
+      "title": "From Natural Language to Executable ETL Flows: The IBM DataStage Assistant",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I47.41429",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/aaai/VakudavathuMBSM26": {
+      "title": "ToolSmith: A Multi-Agent Framework for Enterprise Tool Creation",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I48.42388",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/aaai/VejsbjergNDST26": {
+      "title": "Risk Atlas Nexus: A System for Managing AI Risks",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I48.42389",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/acl/KoDDKCLC26": {
+      "title": "ImReasoner: Improving Memory-based Language Models for Reasoning-in-a-Haystack Tasks",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-LONG.26",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/acl/MiehlingRVKDSPB26": {
+      "title": "AI Steerability 360: A Toolkit for Steering Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-DEMO.43",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/acl/MuppidiNB25": {
+      "title": "Leveraging Self-Attention for Input-Dependent Soft Prompting in LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.ACL-SHORT.74",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/acl/RosenthalKSHPD26": {
+      "title": "MTRAG-UN: A Benchmark for Open Challenges in Multi-Turn RAG Conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.503",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/acl/YanWKST26": {
+      "title": "Multi-component Causal Tracing in Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-LONG.154",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/acl/YehudaiES26": {
+      "title": "Agentic CLEAR: Automating Multi-Level Evaluation of LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-DEMO.74",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/cvpr/AraujoR0B0KKFGK25": {
+      "title": "CAV-MAE Sync: Improving Contrastive Audio-Visual Mask Autoencoders via Fine-Grained Alignment",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/CVPR52734.2025.01751",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/eacl/KateRGGCWA26": {
+      "title": "How Good Are LLMs at Processing Tool Outputs?",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.EACL-LONG.134",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/eccv/BousselhamBSK26": {
+      "title": "DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37550-6_20",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/eccv/SharmaGS26": {
+      "title": "Improving Reasoning in Vision-Language Models via Perception Verified Self-training",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37592-6_19",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/eccv/WaldHGBSILMSCWMKSAP26": {
+      "title": "Comprehensive Language-Image Pre-training for 3D Medical Image Understanding",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37624-4_24",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/emnlp/KhandelwalPBPJK26": {
+      "title": "ToolWeave: Structured Synthesis of Complex Multi-Turn Tool-Calling Dialogues",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/emnlp/KhandelwalPBPJK26",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/LeeSENMFRA23": {
+      "title": "Ensemble-Instruct: Instruction Tuning Data Generation with a Heterogeneous Mixture of LMs",
+      "year": 2023,
+      "url": "https://doi.org/10.18653/V1/2023.FINDINGS-EMNLP.836",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/conf/emnlp/PramanickHMG26": {
+      "title": "ClaimFlow: Tracing the Evolution of Scientific Claims in NLP",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/emnlp/PramanickHMG26",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/TillmannTRBZSB23": {
+      "title": "Muted: Multilingual Targeted Offensive Speech Identification and Visualization",
+      "year": 2023,
+      "url": "https://doi.org/10.18653/V1/2023.EMNLP-DEMO.19",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/conf/iclr/KokelKSS26": {
+      "title": "ACPBench Hard: Unrestrained Reasoning about Action, Change, and Planning",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/KokelKSS26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/MarinescuCMBLG26": {
+      "title": "Branch and Bound Search for Exact MAP Inference in Credal Networks",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/MarinescuCMBLG26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/SelchHMDGFL26": {
+      "title": "PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/SelchHMDGFL26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/WuDGHFZWL26": {
+      "title": "Text2Interact: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/WuDGHFZWL26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/WuHMW26": {
+      "title": "Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/WuHMW26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangLLLCWLWTHW26": {
+      "title": "Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Agents to Deliberation",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ZhangLLLCWLWTHW26",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/icml/RiemerA0D0WC25": {
+      "title": "Position: Theory of Mind Benchmarks are Broken for Large Language Models",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/icml/RiemerA0D0WC25",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/ijcai/AmosB025": {
+      "title": "Never Train from Scratch: Fair Comparison of Long-Sequence Models Requires Data-Driven Priors (Extended Abstract)",
+      "year": 2025,
+      "url": "https://doi.org/10.24963/IJCAI.2025/1203",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/kdd/HanMWSGLQHLLAT26": {
+      "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817575",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/kdd/JatiEPQGHSMN23": {
+      "title": "Hierarchical Proxy Modeling for Improved HPO in Time Series Forecasting",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3580305.3599378",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/kdd/LinZWLGSZ26": {
+      "title": "How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817481",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/nips/GreenewaldLPSPZ25": {
+      "title": "Activated LoRA: Fine-tuned LLMs for Intrinsics",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/nips/GreenewaldLPSPZ25",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/conf/nips/WengHNTWH24": {
+      "title": "Probabilistic Federated Prompt-Tuning with Non-IID and Imbalanced Data",
+      "year": 2024,
+      "url": "https://dblp.org/rec/conf/nips/WengHNTWH24",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/sigir/BhatS26": {
+      "title": "Logit Inflation in ListMLE: Theoretical Analysis and Mitigation Strategies",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3809676",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/vldb/KangSSMDSS26": {
+      "title": "Towards Budget-Aware Dense Retrieval for Tables: Trade-offs, Alternatives and Future Directions",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/vldb/KangSSMDSS26",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/vldb/ShiraiHBR26": {
+      "title": "Predicting Table Joinability in Data Lakes using a Metadata Knowledge Graph",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/vldb/ShiraiHBR26",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/www/BouneffoufF26": {
+      "title": "Bandits, LLMs, and Agentic Web",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774905.3793919",
+      "area": "retrieval-agents-evaluation"
+    }
+  },
+  "people": [
+    {
+      "name": "Ankit Gupta",
+      "author": "https://dblp.org/pid/65/2886-1",
+      "work": "https://dblp.org/rec/conf/ijcai/AmosB025",
+      "id": "PPL3428",
+      "homepage": "https://github.com/ag1988",
+      "scholar": "fdH955UAAAAJ"
+    },
+    {
+      "name": "Aurélie C. Lozano",
+      "author": "https://dblp.org/pid/06/274",
+      "work": "https://dblp.org/rec/conf/acl/KoDDKCLC26",
+      "id": "PPL3429"
+    },
+    {
+      "name": "Bing Zhou",
+      "author": "https://dblp.org/pid/90/3394-1",
+      "work": "https://dblp.org/rec/conf/iclr/WuDGHFZWL26",
+      "id": "PPL3430",
+      "scholar": "xc4mjhkAAAAJ"
+    },
+    {
+      "name": "Brian Quanz",
+      "author": "https://dblp.org/pid/84/3963",
+      "work": "https://dblp.org/rec/conf/kdd/JatiEPQGHSMN23",
+      "id": "PPL3431",
+      "scholar": "b392WL4AAAAJ"
+    },
+    {
+      "name": "Charu C. Aggarwal",
+      "author": "https://dblp.org/pid/a/CharuCAggarwal",
+      "work": "https://dblp.org/rec/conf/kdd/HanMWSGLQHLLAT26",
+      "id": "PPL3432",
+      "scholar": "x_wsduUAAAAJ"
+    },
+    {
+      "name": "Dan Gutfreund",
+      "author": "https://dblp.org/pid/g/DanGutfreund",
+      "work": "https://dblp.org/rec/conf/kdd/LinZWLGSZ26",
+      "id": "PPL3433",
+      "homepage": "https://mathgenealogy.org/id.php?id=142494"
+    },
+    {
+      "name": "Djallel Bouneffouf",
+      "author": "https://dblp.org/pid/45/11240-1",
+      "work": "https://dblp.org/rec/conf/www/BouneffoufF26",
+      "id": "PPL3434",
+      "scholar": "i2a1LUMAAAAJ"
+    },
+    {
+      "name": "Dmitriy Katz",
+      "author": "https://dblp.org/pid/41/9879",
+      "work": "https://dblp.org/rec/conf/acl/YanWKST26",
+      "id": "PPL3435",
+      "homepage": "https://mathgenealogy.org/id.php?id=131532"
+    },
+    {
+      "name": "Elizabeth Daly",
+      "author": "https://dblp.org/pid/10/5750",
+      "work": "https://dblp.org/rec/conf/acl/MiehlingRVKDSPB26",
+      "id": "PPL3436"
+    },
+    {
+      "name": "Gaetano Rossiello",
+      "author": "https://dblp.org/pid/181/5240",
+      "work": "https://dblp.org/rec/conf/vldb/ShiraiHBR26",
+      "id": "PPL3437",
+      "scholar": "yEPaB1YAAAAJ"
+    },
+    {
+      "name": "Gaurav Pandey",
+      "author": "https://dblp.org/pid/23/3937-1",
+      "work": "https://dblp.org/rec/conf/emnlp/KhandelwalPBPJK26",
+      "id": "PPL3438"
+    },
+    {
+      "name": "Hendrik Strobelt",
+      "author": "https://dblp.org/pid/67/7527",
+      "work": "https://dblp.org/rec/conf/eccv/BousselhamBSK26",
+      "id": "PPL3439"
+    },
+    {
+      "name": "Junkyu Lee",
+      "author": "https://dblp.org/pid/65/6241-1",
+      "work": "https://dblp.org/rec/conf/iclr/MarinescuCMBLG26",
+      "id": "PPL3440"
+    },
+    {
+      "name": "Kavitha Srinivas",
+      "author": "https://dblp.org/pid/39/4444",
+      "work": "https://dblp.org/rec/conf/vldb/KangSSMDSS26",
+      "id": "PPL3441",
+      "scholar": "nSyJu7EAAAAJ"
+    },
+    {
+      "name": "Kush R. Varshney",
+      "author": "https://dblp.org/pid/02/3069",
+      "work": "https://dblp.org/rec/conf/acl/MiehlingRVKDSPB26",
+      "id": "PPL3442"
+    },
+    {
+      "name": "Lam M. Nguyen",
+      "author": "https://dblp.org/pid/181/1428",
+      "work": "https://dblp.org/rec/conf/nips/WengHNTWH24",
+      "id": "PPL3443",
+      "scholar": "DeFL5Q8AAAAJ"
+    },
+    {
+      "name": "Lucian Popa",
+      "author": "https://dblp.org/pid/p/LucianPopa",
+      "work": "https://dblp.org/rec/conf/acl/RosenthalKSHPD26",
+      "id": "PPL3444",
+      "scholar": "1JhvxSEAAAAJ"
+    },
+    {
+      "name": "Luis A. Lastras",
+      "author": "https://dblp.org/pid/40/2861",
+      "work": "https://dblp.org/rec/conf/nips/GreenewaldLPSPZ25",
+      "id": "PPL3445"
+    },
+    {
+      "name": "Michael Katz",
+      "author": "https://dblp.org/pid/75/1295-1",
+      "work": "https://dblp.org/rec/conf/iclr/KokelKSS26",
+      "id": "PPL3446",
+      "homepage": "https://mathgenealogy.org/id.php?id=147246",
+      "scholar": "pltkfcMAAAAJ"
+    },
+    {
+      "name": "Michal Shmueli-Scheuer",
+      "author": "https://dblp.org/pid/s/MShmueliS",
+      "work": "https://dblp.org/rec/conf/acl/YehudaiES26",
+      "id": "PPL3447"
+    },
+    {
+      "name": "Murray Campbell",
+      "author": "https://dblp.org/pid/72/3339",
+      "work": "https://dblp.org/rec/conf/icml/RiemerA0D0WC25",
+      "id": "PPL3448"
+    },
+    {
+      "name": "Nitin Gupta",
+      "author": "https://dblp.org/pid/12/1770-5",
+      "work": "https://dblp.org/rec/conf/aaai/GuptaGCMTSC26",
+      "id": "PPL3449",
+      "scholar": "XJq64rIAAAAJ"
+    },
+    {
+      "name": "Noel Codella",
+      "author": "https://dblp.org/pid/172/1174",
+      "work": "https://dblp.org/rec/conf/eccv/WaldHGBSILMSCWMKSAP26",
+      "id": "PPL3450"
+    },
+    {
+      "name": "Qi He",
+      "author": "https://dblp.org/pid/51/6972-2",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangLLLCWLWTHW26",
+      "id": "PPL3451"
+    },
+    {
+      "name": "Radu Marinescu",
+      "author": "https://dblp.org/pid/m/RaduMarinescu2",
+      "work": "https://dblp.org/rec/conf/iclr/MarinescuCMBLG26",
+      "id": "PPL3452"
+    },
+    {
+      "name": "Rahul Nair",
+      "author": "https://dblp.org/pid/76/4693-4",
+      "work": "https://dblp.org/rec/conf/aaai/VejsbjergNDST26",
+      "id": "PPL3453"
+    },
+    {
+      "name": "Renuka Sindhgatta",
+      "author": "https://dblp.org/pid/s/RenukaSindhgatta",
+      "work": "https://dblp.org/rec/conf/aaai/VakudavathuMBSM26",
+      "id": "PPL3454"
+    },
+    {
+      "name": "Riyaz A. Bhat",
+      "author": "https://dblp.org/pid/146/3952",
+      "work": "https://dblp.org/rec/conf/sigir/BhatS26",
+      "id": "PPL3455"
+    },
+    {
+      "name": "Rogério Feris",
+      "author": "https://dblp.org/pid/f/RogerioSchmidtFeris",
+      "work": "https://dblp.org/rec/conf/iclr/SelchHMDGFL26",
+      "id": "PPL3456",
+      "scholar": "xt3XLjcAAAAJ"
+    },
+    {
+      "name": "Rong Zhang",
+      "author": "https://dblp.org/pid/13/5366-10",
+      "work": "https://dblp.org/rec/conf/emnlp/TillmannTRBZSB23",
+      "id": "PPL3457"
+    },
+    {
+      "name": "Sambaran Bandyopadhyay",
+      "author": "https://dblp.org/pid/83/10310",
+      "work": "https://dblp.org/rec/conf/acl/MuppidiNB25",
+      "id": "PPL3458",
+      "scholar": "USPHWmsAAAAJ"
+    },
+    {
+      "name": "Samuel Thomas",
+      "author": "https://dblp.org/pid/99/1552",
+      "work": "https://dblp.org/rec/conf/cvpr/AraujoR0B0KKFGK25",
+      "id": "PPL3459"
+    },
+    {
+      "name": "Shiqiang Wang",
+      "author": "https://dblp.org/pid/87/5094-1",
+      "work": "https://dblp.org/rec/conf/iclr/WuHMW26",
+      "id": "PPL3460"
+    },
+    {
+      "name": "Sonam Gupta",
+      "author": "https://dblp.org/pid/264/2542-1",
+      "work": "https://dblp.org/rec/conf/eccv/SharmaGS26",
+      "id": "PPL3461"
+    },
+    {
+      "name": "Yara Rizk",
+      "author": "https://dblp.org/pid/139/5820",
+      "work": "https://dblp.org/rec/conf/eacl/KateRGGCWA26",
+      "id": "PPL3462"
+    },
+    {
+      "name": "Young-Suk Lee",
+      "author": "https://dblp.org/pid/161/5583-1",
+      "work": "https://dblp.org/rec/conf/emnlp/LeeSENMFRA23",
+      "id": "PPL3463",
+      "scholar": "Jbv1cZkAAAAJ"
+    },
+    {
+      "name": "Yufang Hou",
+      "author": "https://dblp.org/pid/85/10131-1",
+      "work": "https://dblp.org/rec/conf/emnlp/PramanickHMG26",
+      "id": "PPL3464",
+      "scholar": "-fBym-EAAAAJ"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "team": "harvard-university",
+  "organization": {
+    "label": "哈佛大学",
+    "group": "academic-international",
+    "url": "https://www.harvard.edu/"
+  },
+  "works": {
+    "W3184414142": {
+      "title": "The People's Speech: A Large-Scale Diverse English Speech Recognition Dataset for Commercial Usage",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2111.09344",
+      "area": "speech-and-audio"
+    },
+    "W4379540389": {
+      "title": "Benchmarking Large Language Models on CMExam -- A Comprehensive Chinese Medical Exam Dataset",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.03030",
+      "area": "model-architecture"
+    },
+    "W4388834713": {
+      "title": "Large-scale pancreatic cancer detection via non-contrast CT and deep learning",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s41591-023-02640-w",
+      "area": "classic-machine-learning"
+    },
+    "W4402220065": {
+      "title": "A pathology foundation model for cancer diagnosis and prognosis prediction",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41586-024-07894-z",
+      "area": "model-architecture"
+    },
+    "W7202174808": {
+      "title": "UniMoMo: Expert Merging-Based MoE Acceleration for Large Recommendation Models",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.08627",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Isabella Nogues",
+      "author": "A5091436776",
+      "work": "W4388834713",
+      "id": "PPL4119"
+    },
+    {
+      "name": "Kun‐Hsing Yu",
+      "author": "A5061562703",
+      "work": "W4402220065",
+      "id": "PPL4120"
+    },
+    {
+      "name": "Mark Mazumder",
+      "author": "A5022281162",
+      "work": "W3184414142",
+      "id": "PPL4121"
+    },
+    {
+      "name": "Maximilian Lam",
+      "author": "A5040197913",
+      "work": "W3184414142",
+      "id": "PPL4122"
+    },
+    {
+      "name": "Vijay Janapa Reddi",
+      "author": "A5000635267",
+      "work": "W3184414142",
+      "id": "PPL4123"
+    },
+    {
+      "name": "Yining Hua",
+      "author": "A5081953757",
+      "work": "W4379540389",
+      "id": "PPL4124"
+    },
+    {
+      "name": "Zhenglun Kong",
+      "author": "A5078971265",
+      "work": "W7202174808",
+      "id": "PPL4125"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "team": "snu",
+  "organization": {
+    "label": "首尔大学",
+    "group": "academic-international",
+    "url": "https://en.snu.ac.kr/"
+  },
+  "works": {
+    "W4390528850": {
+      "title": "SAR-RARP50: Segmentation of surgical instrumentation and Action Recognition on Robot-Assisted Radical Prostatectomy Challenge",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2401.00496",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Hyoun‐Joong Kong",
+      "author": "A5028196173",
+      "work": "W4390528850",
+      "id": "PPL4026"
+    }
+  ]
+}

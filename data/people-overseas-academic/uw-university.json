@@ -1,0 +1,60 @@
+{
+  "team": "uw-university",
+  "organization": {
+    "label": "华盛顿大学",
+    "group": "academic-international",
+    "url": "https://www.washington.edu/"
+  },
+  "works": {
+    "W4405301348": {
+      "title": "Investigating the Scaling Effect of Instruction Templates for Training Multimodal Language Model",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2412.08307",
+      "area": "computer-vision"
+    },
+    "W4416296080": {
+      "title": "Instruction Tuning for Large Language Models: A Survey",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3777411",
+      "area": "training-alignment"
+    },
+    "W4417299422": {
+      "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.15585",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W7125925965": {
+      "title": "CAS-ViT: Convolutional Additive Self-Attention Vision Transformers for Efficient Mobile Applications",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tip.2026.3655121",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Jenq–Neng Hwang",
+      "author": "A5101702810",
+      "work": "W7125925965",
+      "id": "PPL4126"
+    },
+    {
+      "name": "Jieyu Zhang",
+      "author": "A5101518689",
+      "work": "W4405301348",
+      "id": "PPL4127"
+    },
+    {
+      "name": "Xiaofeng Wang",
+      "author": "A5100333239",
+      "work": "W4417299422",
+      "id": "PPL4128"
+    },
+    {
+      "name": "Xiaoya Li",
+      "author": "A5133015163",
+      "work": "W4416296080",
+      "id": "PPL4129"
+    }
+  ]
+}

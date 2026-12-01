@@ -1,0 +1,176 @@
+{
+  "team": "qualcomm",
+  "organization": {
+    "label": "Qualcomm / Qualcomm AI Research",
+    "group": "international",
+    "url": "https://www.qualcomm.com/research/artificial-intelligence"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/cvpr/0003RBSPB22": {
+      "title": "EdgeRelight360: Text-Conditioned 360-Degree HDR Image Generation for Real-Time On-Device Video Portrait Relighting",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPRW63382.2024.00088",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/BorsePFCNTYHP26": {
+      "title": "Ar2Can: An Architect and an Artist Leveraging a Canvas for Multi-Human Generation",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/cvpr/BorsePFCNTYHP26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/JinWWLBN24": {
+      "title": "AUEditNet: Dual-Branch Facial Action Unit Intensity Manipulation with Implicit Disentanglement",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPR52733.2024.00205",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iccv/ParkSDMJY25": {
+      "title": "Generative Active Learning for Long-Tail Trajectory Prediction via Controllable Diffusion Model",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ICCV51701.2025.02584",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/iclr/DongWLLCLLL26": {
+      "title": "EchoGen: Generating Visual Echoes in Any Scene via Feed-Forward Subject-Driven Auto-Regressive Model",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/DongWLLCLLL26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/HouRLLFPBS25": {
+      "title": "Sort-free Gaussian Splatting via Weighted Sum Rendering",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/HouRLLFPBS25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/KhistiEDBML25": {
+      "title": "Multi-Draft Speculative Sampling: Canonical Decomposition and Theoretical Limits",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/KhistiEDBML25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/LeePJLMJSNCL23": {
+      "title": "Composite Slice Transformer: An Efficient Transformer with Composition of Multi-Scale Multi-Range Attentions",
+      "year": 2023,
+      "url": "https://dblp.org/rec/conf/iclr/LeePJLMJSNCL23",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/Letourneau0CHSJ25": {
+      "title": "PADRe: A Unifying Polynomial Attention Drop-in Replacement for Efficient Vision Transformer",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/Letourneau0CHSJ25",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/PourrezaDBPBM26": {
+      "title": "Can Vision-Language Models Answer Face to Face Questions in the Real-World?",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/PourrezaDBPBM26",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/icra/0008C0022": {
+      "title": "RTGNN: A Novel Approach to Model Stochastic Traffic Dynamics",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/ICRA46639.2022.9812104",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/nips/BorseKPBGPG0HP24": {
+      "title": "FouRA: Fourier Low-Rank Adaptation",
+      "year": 2024,
+      "url": "https://dblp.org/rec/conf/nips/BorseKPBGPG0HP24",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/nips/PanchalBB0BD0LM24": {
+      "title": "What to Say and When to Say it: Live Fitness Coaching as a Testbed for Situated Interaction",
+      "year": 2024,
+      "url": "https://dblp.org/rec/conf/nips/PanchalBB0BD0LM24",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Amir Said",
+      "author": "https://dblp.org/pid/s/AmirSaid",
+      "work": "https://dblp.org/rec/conf/iclr/HouRLLFPBS25",
+      "id": "PPL3587",
+      "scholar": "iRTzPLoAAAAJ"
+    },
+    {
+      "name": "Antoine Mercier",
+      "author": "https://dblp.org/pid/342/4631",
+      "work": "https://dblp.org/rec/conf/nips/PanchalBB0BD0LM24",
+      "id": "PPL3588"
+    },
+    {
+      "name": "Ashish Mehta",
+      "author": "https://dblp.org/pid/41/154-4",
+      "work": "https://dblp.org/rec/conf/iccv/ParkSDMJY25",
+      "id": "PPL3589"
+    },
+    {
+      "name": "Guillaume Berger",
+      "author": "https://dblp.org/pid/218/5817",
+      "work": "https://dblp.org/rec/conf/iclr/PourrezaDBPBM26",
+      "id": "PPL3590",
+      "scholar": "OY4_O9UAAAAJ"
+    },
+    {
+      "name": "Manish Kumar Singh",
+      "author": "https://dblp.org/pid/52/7146-2",
+      "work": "https://dblp.org/rec/conf/iclr/Letourneau0CHSJ25",
+      "id": "PPL3591"
+    },
+    {
+      "name": "Min-Hui Lin",
+      "author": "https://dblp.org/pid/375/1268",
+      "work": "https://dblp.org/rec/conf/cvpr/0003RBSPB22",
+      "id": "PPL3592"
+    },
+    {
+      "name": "MohammadReza Ebrahimi",
+      "author": "https://dblp.org/pid/204/4421-2",
+      "work": "https://dblp.org/rec/conf/iclr/KhistiEDBML25",
+      "id": "PPL3593"
+    },
+    {
+      "name": "Paul Martin",
+      "author": "https://dblp.org/pid/92/2442-12",
+      "work": "https://dblp.org/rec/conf/icra/0008C0022",
+      "id": "PPL3594"
+    },
+    {
+      "name": "Peng Liu",
+      "author": "https://dblp.org/pid/21/6121-39",
+      "work": "https://dblp.org/rec/conf/cvpr/JinWWLBN24",
+      "id": "PPL3595"
+    },
+    {
+      "name": "Phong Ha Nguyen",
+      "author": "https://dblp.org/pid/423/7184",
+      "work": "https://dblp.org/rec/conf/cvpr/BorsePFCNTYHP26",
+      "id": "PPL3596"
+    },
+    {
+      "name": "Rafael Esteves",
+      "author": "https://dblp.org/pid/380/0084",
+      "work": "https://dblp.org/rec/conf/nips/BorseKPBGPG0HP24",
+      "id": "PPL3597"
+    },
+    {
+      "name": "Reza Pourreza",
+      "author": "https://dblp.org/pid/02/7252-2",
+      "work": "https://dblp.org/rec/conf/iclr/PourrezaDBPBM26",
+      "id": "PPL3598"
+    },
+    {
+      "name": "Tianyu Jiang",
+      "author": "https://dblp.org/pid/46/11004-4",
+      "work": "https://dblp.org/rec/conf/iclr/LeePJLMJSNCL23",
+      "id": "PPL3599"
+    },
+    {
+      "name": "Ying Chen",
+      "author": "https://dblp.org/pid/21/5521-11",
+      "work": "https://dblp.org/rec/conf/iclr/DongWLLCLLL26",
+      "id": "PPL3600"
+    }
+  ]
+}

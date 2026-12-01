@@ -1,0 +1,306 @@
+{
+  "team": "adobe-global",
+  "organization": {
+    "label": "Adobe",
+    "group": "international",
+    "url": "https://research.adobe.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/cvpr/HeldSVRGZCLDT26": {
+      "title": "MeshSplatting: Differentiable Rendering with Opaque Meshes",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/cvpr/HeldSVRGZCLDT26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/ZhangHEDH25": {
+      "title": "MaDCoW: Marginal Distortion Correction for Wide-Angle Photography with Arbitrary Objects",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/CVPR52734.2025.01020",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/ChenBTZZLXZZ26": {
+      "title": "Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ChenBTZZLXZZ26",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/sigir/PatnaikHRABL26": {
+      "title": "Enhancing Enterprise Assistant Responses with Rich Multimodal Artifacts from Product Documentation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808518",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/journals/corr/abs-1809-02213": {
+      "title": "Dynamic Hierarchical Empirical Bayes: A Predictive Model Applied to Online Advertising",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1809.02213",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2001-06587": {
+      "title": "Scalable Bid Landscape Forecasting in Real-time Bidding",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2001.06587",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2004-00100": {
+      "title": "Optimal Bidding Strategy without Exploration in Real-time Bidding",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2004.00100",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2012-04256": {
+      "title": "Data Instance Prior for Transfer Learning in GANs",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2012.04256",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2207-14355": {
+      "title": "Multiple Attribute Fairness: Application to Fraud Detection",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2207.14355",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2210-06849": {
+      "title": "Retrospectives on the Embodied AI Workshop",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2210.06849",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2512-12060": {
+      "title": "CreativeVR: Diffusion-Prior-Guided Approach for Structure and Motion Restoration in Generative and Real Videos",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.12060",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-02986": {
+      "title": "VIRGi: View-dependent Instant Recoloring of 3D Gaussians Splats",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.02986",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-23637": {
+      "title": "Stochastic Ray Tracing for the Reconstruction of 3D Gaussian Splatting",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.23637",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-30903": {
+      "title": "Inverse Reinforcement Learning without an Optimal Demonstrator: A Feasible Reward Set Approach",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.30903",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-19531": {
+      "title": "ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.19531",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2607-23802": {
+      "title": "From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.23802",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-06751": {
+      "title": "Beyond Starry Night: Shortcut-Aware Control-State Planning for Artist-Grounded Text to Image Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.06751",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-05820": {
+      "title": "Online Learning with LLM Experts from Limited Feedback",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.05820",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-28923": {
+      "title": "ViRDM: Taming Representation Distribution Matching for Few-Step Causal Video Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.28923",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-31857": {
+      "title": "LLM Judge Validation Under Sparse Overlap: From Inference to Design",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.31857",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-00737": {
+      "title": "Personalized Image Generation with Reasoning and Reflection",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.00737",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-22744": {
+      "title": "OmniXRef: A Unified Framework for Multimodal Multi-Reference Video Editing",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.22744",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/tsmc/ZhangWYZP19": {
+      "title": "Online Change-Point Detection in Sparse Time Series With Application to Online Advertising",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/TSMC.2017.2738151",
+      "area": "computational-advertising"
+    }
+  },
+  "people": [
+    {
+      "name": "Arko Mukherjee",
+      "author": "https://dblp.org/pid/136/5821",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-31857",
+      "id": "PPL3490",
+      "scholar": "dpn1VlcAAAAJ"
+    },
+    {
+      "name": "Chen Dong",
+      "author": "https://dblp.org/pid/47/3821-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-1809-02213",
+      "id": "PPL3491"
+    },
+    {
+      "name": "Chun-Hao P. Huang",
+      "author": "https://dblp.org/pid/289/7223",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-28923",
+      "id": "PPL3492"
+    },
+    {
+      "name": "Elena Garces",
+      "author": "https://dblp.org/pid/118/2675",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-02986",
+      "id": "PPL3493",
+      "scholar": "qSGlX6UAAAAJ"
+    },
+    {
+      "name": "Ersin Yumer",
+      "author": "https://dblp.org/pid/191/6681",
+      "work": "https://dblp.org/rec/journals/corr/abs-2512-12060",
+      "id": "PPL3494"
+    },
+    {
+      "name": "Gang Wu",
+      "author": "https://dblp.org/pid/99/6515-13",
+      "work": "https://dblp.org/rec/journals/corr/abs-2001-06587",
+      "id": "PPL3495"
+    },
+    {
+      "name": "He Zhang",
+      "author": "https://dblp.org/pid/24/2058-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-19531",
+      "id": "PPL3496"
+    },
+    {
+      "name": "Jianming Zhang",
+      "author": "https://dblp.org/pid/12/3933-1",
+      "work": "https://dblp.org/rec/conf/iclr/ChenBTZZLXZZ26",
+      "id": "PPL3497"
+    },
+    {
+      "name": "Jie Zhang",
+      "author": "https://dblp.org/pid/84/6889-49",
+      "work": "https://dblp.org/rec/journals/tsmc/ZhangWYZP19",
+      "id": "PPL3498"
+    },
+    {
+      "name": "Koyel Mukherjee",
+      "author": "https://dblp.org/pid/31/11267-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-05820",
+      "id": "PPL3499",
+      "scholar": "3iwk19UAAAAJ"
+    },
+    {
+      "name": "Kun Wan",
+      "author": "https://dblp.org/pid/198/1399",
+      "work": "https://dblp.org/rec/journals/corr/abs-2607-23802",
+      "id": "PPL3500"
+    },
+    {
+      "name": "Mayank Singh",
+      "author": "https://dblp.org/pid/96/4770-7",
+      "work": "https://dblp.org/rec/journals/corr/abs-2012-04256",
+      "id": "PPL3501"
+    },
+    {
+      "name": "Meghanath Macha Yadagiri",
+      "author": "https://dblp.org/pid/150/6915",
+      "work": "https://dblp.org/rec/journals/corr/abs-2207-14355",
+      "id": "PPL3502"
+    },
+    {
+      "name": "Mike Roberts",
+      "author": "https://dblp.org/pid/23/1814-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2210-06849",
+      "id": "PPL3503"
+    },
+    {
+      "name": "Milan Aggarwal",
+      "author": "https://dblp.org/pid/206/6244",
+      "work": "https://dblp.org/rec/conf/sigir/PatnaikHRABL26",
+      "id": "PPL3504",
+      "scholar": "YiMNG_QAAAAJ"
+    },
+    {
+      "name": "Nikos Vlassis",
+      "author": "https://dblp.org/pid/v/NikosAVlassis",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-30903",
+      "id": "PPL3505",
+      "homepage": "https://mathgenealogy.org/id.php?id=117972",
+      "scholar": "JJWWPjsAAAAJ"
+    },
+    {
+      "name": "Seunghyun Yoon",
+      "author": "https://dblp.org/pid/68/3020-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-00737",
+      "id": "PPL3506",
+      "homepage": "https://github.com/david-yoon",
+      "scholar": "UpymOMwAAAAJ"
+    },
+    {
+      "name": "Stephen DiVerdi",
+      "author": "https://dblp.org/pid/03/2531",
+      "work": "https://dblp.org/rec/conf/cvpr/ZhangHEDH25",
+      "id": "PPL3507",
+      "scholar": "G8dMSvAAAAAJ"
+    },
+    {
+      "name": "Viswanathan (Vishy) Swaminathan",
+      "author": "https://dblp.org/pid/306/7338",
+      "work": "https://dblp.org/rec/journals/corr/abs-2004-00100",
+      "id": "PPL3508",
+      "scholar": "gDQCIuEAAAAJ"
+    },
+    {
+      "name": "Xin Sun",
+      "author": "https://dblp.org/pid/20/3535-14",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-23637",
+      "id": "PPL3509",
+      "scholar": "m3kAqRQAAAAJ"
+    },
+    {
+      "name": "Yi Zhou",
+      "author": "https://dblp.org/pid/01/1901-23",
+      "work": "https://dblp.org/rec/conf/cvpr/HeldSVRGZCLDT26",
+      "id": "PPL3510"
+    },
+    {
+      "name": "Yijun Li",
+      "author": "https://dblp.org/pid/52/6049-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-22744",
+      "id": "PPL3511"
+    },
+    {
+      "name": "Yilin Wang",
+      "author": "https://dblp.org/pid/47/3464-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-06751",
+      "id": "PPL3512",
+      "scholar": "fYqdLx4AAAAJ"
+    },
+    {
+      "name": "Zhenyu Yan",
+      "author": "https://dblp.org/pid/57/1273-1",
+      "work": "https://dblp.org/rec/journals/tsmc/ZhangWYZP19",
+      "id": "PPL3513"
+    }
+  ]
+}

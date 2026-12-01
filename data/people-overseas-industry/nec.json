@@ -1,0 +1,112 @@
+{
+  "team": "nec",
+  "organization": {
+    "label": "NEC / NEC Laboratories",
+    "group": "international",
+    "url": "https://www.nec-labs.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/cvpr/ZhuHZL0025": {
+      "title": "Revisiting Source-Free Domain Adaptation: Insights into Representativeness, Generalization, and Variety",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/CVPR52734.2025.02392",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/eccv/SogiOSTHO26": {
+      "title": "CaPCL: Caption-Preserved Continual Learning for Text-to-Image Retrieval",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37152-2_11",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/kdd/Sakai22": {
+      "title": "A Generalized Backward Compatibility Metric",
+      "year": 2022,
+      "url": "https://doi.org/10.1145/3534678.3539465",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/naacl/ErricaSSB25": {
+      "title": "What Did I Do Wrong? Quantifying LLMs' Sensitivity and Consistency to Prompt Engineering",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.NAACL-LONG.73",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/www/BaiWCCTCFC26": {
+      "title": "Learning to Route: A Rule-Driven Agent Framework for Hybrid-Source Retrieval-Augmented Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792676",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2106-13642": {
+      "title": "VEGN: Variant Effect Prediction with Graph Neural Networks",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2106.13642",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2304-07955": {
+      "title": "Heterogeneous Domain Adaptation with Positive and Unlabeled Data",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2304.07955",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-25540": {
+      "title": "Auditing Tool Traces in Agentic LLMs: Source Localization and Counterfactual Dependence Testing",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.25540",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Jun Cheng",
+      "author": "https://dblp.org/pid/78/5816-7",
+      "work": "https://dblp.org/rec/journals/corr/abs-2106-13642",
+      "id": "PPL3609",
+      "scholar": "nfCxSdcAAAAJ"
+    },
+    {
+      "name": "Lu-An Tang",
+      "author": "https://dblp.org/pid/67/7788",
+      "work": "https://dblp.org/rec/conf/www/BaiWCCTCFC26",
+      "id": "PPL3610",
+      "scholar": "YchFOp8AAAAJ"
+    },
+    {
+      "name": "Roberto Bifulco",
+      "author": "https://dblp.org/pid/81/8239",
+      "work": "https://dblp.org/rec/conf/naacl/ErricaSSB25",
+      "id": "PPL3611"
+    },
+    {
+      "name": "Ryo Furukawa",
+      "author": "https://dblp.org/pid/12/1783-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2304-07955",
+      "id": "PPL3612"
+    },
+    {
+      "name": "Takashi Shibata",
+      "author": "https://dblp.org/pid/37/2234-1",
+      "work": "https://dblp.org/rec/conf/eccv/SogiOSTHO26",
+      "id": "PPL3613"
+    },
+    {
+      "name": "Tianxiao Li",
+      "author": "https://dblp.org/pid/52/7757-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-25540",
+      "id": "PPL3614",
+      "scholar": "Q4EBjt4AAAAJ"
+    },
+    {
+      "name": "Tomoya Sakai",
+      "author": "https://dblp.org/pid/75/4734-1",
+      "work": "https://dblp.org/rec/conf/kdd/Sakai22",
+      "id": "PPL3615",
+      "scholar": "lnZ4J-UAAAAJ"
+    },
+    {
+      "name": "Xiang Yu",
+      "author": "https://dblp.org/pid/19/2453-2",
+      "work": "https://dblp.org/rec/conf/cvpr/ZhuHZL0025",
+      "id": "PPL3616"
+    }
+  ]
+}

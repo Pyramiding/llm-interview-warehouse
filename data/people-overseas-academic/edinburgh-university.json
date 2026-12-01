@@ -1,0 +1,72 @@
+{
+  "team": "edinburgh-university",
+  "organization": {
+    "label": "爱丁堡大学",
+    "group": "academic-international",
+    "url": "https://www.ed.ac.uk/"
+  },
+  "works": {
+    "W2049036695": {
+      "title": "A Deep Generative Architecture for Postfiltering in Statistical Parametric Speech Synthesis",
+      "year": 2015,
+      "url": "https://doi.org/10.1109/taslp.2015.2461448",
+      "area": "speech-and-audio"
+    },
+    "W3026777299": {
+      "title": "ASVspoof 2019: A large-scale public database of synthesized, converted and replayed speech",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.csl.2020.101114",
+      "area": "speech-and-audio"
+    },
+    "W4206331418": {
+      "title": "Adversarial Attacks Against Deep Learning-Based Network Intrusion Detection Systems and Defense Mechanisms",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tnet.2021.3137084",
+      "area": "classic-machine-learning"
+    },
+    "W4408787990": {
+      "title": "Knowledge Graphs for Multi-modal Learning: Survey and Perspective",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.inffus.2025.103124",
+      "area": "graph-learning-and-mining"
+    },
+    "W7118022006": {
+      "title": "GARDO: Reinforcing Diffusion Models without Reward Hacking",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.24138",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Cassia Valentini-Botinhao",
+      "author": "A5019012876",
+      "work": "W2049036695",
+      "id": "PPL4099"
+    },
+    {
+      "name": "Jeff Z. Pan",
+      "author": "A5066422711",
+      "work": "W4408787990",
+      "id": "PPL4100"
+    },
+    {
+      "name": "Junichi Yamagishi",
+      "author": "A5007639385",
+      "work": "W3026777299",
+      "id": "PPL4101"
+    },
+    {
+      "name": "Paul Patras",
+      "author": "A5048279197",
+      "work": "W4206331418",
+      "id": "PPL4102"
+    },
+    {
+      "name": "Zhiyong Wang",
+      "author": "A5121823516",
+      "work": "W7118022006",
+      "id": "PPL4103"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "team": "utokyo",
+  "organization": {
+    "label": "东京大学",
+    "group": "academic-international",
+    "url": "https://www.u-tokyo.ac.jp/en/"
+  },
+  "works": {
+    "W4285428168": {
+      "title": "LightViT: Towards Light-Weight Convolution-Free Vision Transformers",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2207.05557",
+      "area": "computer-vision"
+    },
+    "W4299418106": {
+      "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2205.14871",
+      "area": "computer-vision"
+    },
+    "W4376632632": {
+      "title": "The 3rd Anti-UAV Workshop & Challenge: Methods and Results",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.07290",
+      "area": "computer-vision"
+    },
+    "W4400490710": {
+      "title": "SoccerNet 2023 challenges results",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s12283-024-00466-4",
+      "area": "computer-vision"
+    },
+    "W4409263216": {
+      "title": "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tpami.2025.3557581",
+      "area": "model-architecture"
+    },
+    "W4414834075": {
+      "title": "Hgformer: Hyperbolic Graph Transformer for Recommendation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.15693",
+      "area": "recommender-systems"
+    },
+    "W7118560643": {
+      "title": "EComStage: Stage-wise and Orientation-specific Benchmarking for Large Language Models in E-commerce",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2601.02752",
+      "area": "model-architecture"
+    },
+    "W7160983811": {
+      "title": "HorizonDrive: Self-Corrective Autoregressive World Model for Long-horizon Driving Simulation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.11596",
+      "area": "computer-vision"
+    },
+    "W7163048720": {
+      "title": "Preference-Aware Rubric Learning for Personalized Evaluation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.31545",
+      "area": "recommender-systems"
+    },
+    "W7204826766": {
+      "title": "CNeo-Bench: Diagnosing Large Language Models on Chinese Neologisms",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.28053",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Hongruixuan Chen",
+      "author": "A5003769412",
+      "work": "W4409263216",
+      "id": "PPL4001"
+    },
+    {
+      "name": "Jane Shen Shengmei",
+      "author": "A5091952720",
+      "work": "W4376632632",
+      "id": "PPL4002"
+    },
+    {
+      "name": "Jinze Yang",
+      "author": "A5022174150",
+      "work": "W4414834075",
+      "id": "PPL4003"
+    },
+    {
+      "name": "Kaiyan Zhao",
+      "author": "A5113004301",
+      "work": "W7118560643",
+      "id": "PPL4004"
+    },
+    {
+      "name": "Kota Nakajima",
+      "author": "A5102703998",
+      "work": "W4400490710",
+      "id": "PPL4005"
+    },
+    {
+      "name": "Lang Huang",
+      "author": "A5101660749",
+      "work": "W4285428168",
+      "id": "PPL4006"
+    },
+    {
+      "name": "Naoto Yokoya",
+      "author": "A5034435383",
+      "work": "W4409263216",
+      "id": "PPL4007"
+    },
+    {
+      "name": "Taiga Someya",
+      "author": "A5102620405",
+      "work": "W4400490710",
+      "id": "PPL4008"
+    },
+    {
+      "name": "Tatsuya Harada",
+      "author": "A5042711470",
+      "work": "W4299418106",
+      "id": "PPL4009"
+    },
+    {
+      "name": "Yifan Zhan",
+      "author": "A5102729249",
+      "work": "W7160983811",
+      "id": "PPL4010"
+    },
+    {
+      "name": "Yinqiang Zheng",
+      "author": "A5136084174",
+      "work": "W7160983811",
+      "id": "PPL4011"
+    },
+    {
+      "name": "Yoko Yamakata",
+      "author": "A5049370647",
+      "work": "W7163048720",
+      "id": "PPL4012"
+    },
+    {
+      "name": "Yoshimasa Tsuruoka",
+      "author": "A5064113904",
+      "work": "W7204826766",
+      "id": "PPL4013"
+    },
+    {
+      "name": "Zhongtao Miao",
+      "author": "A5100314856",
+      "work": "W7204826766",
+      "id": "PPL4014"
+    },
+    {
+      "name": "Ziteng Cui",
+      "author": "A5035551115",
+      "work": "W4299418106",
+      "id": "PPL4015"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "team": "yahoo",
+  "organization": {
+    "label": "Yahoo Research",
+    "group": "international",
+    "url": "https://www.yahooinc.com/research/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/icores/YangVVTSAK12": {
+      "title": "Inventory Allocation for Online Graphical Display Advertising using Multi-objective Optimization",
+      "year": 2012,
+      "url": "https://dblp.org/rec/conf/icores/YangVVTSAK12",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/conf/kdd/ChengZAMZZN12": {
+      "title": "Multimedia features for click prediction of new ads in display advertising",
+      "year": 2012,
+      "url": "https://doi.org/10.1145/2339530.2339652",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/conf/sigecom/OstrovskyS11": {
+      "title": "Reserve prices in internet advertising auctions: a field experiment",
+      "year": 2011,
+      "url": "https://doi.org/10.1145/1993574.1993585",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/conf/wsdm/WangLMTYH14": {
+      "title": "An efficient framework for online advertising effectiveness measurement and comparison",
+      "year": 2014,
+      "url": "https://doi.org/10.1145/2556195.2556235",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-1202-2158": {
+      "title": "The Impact of Visual Appearance on User Response in Online Display Advertising",
+      "year": 2012,
+      "url": "https://arxiv.org/abs/1202.2158",
+      "area": "computational-advertising"
+    }
+  },
+  "people": [
+    {
+      "name": "Jayavel Shanmugasundaram",
+      "author": "https://dblp.org/pid/s/JShanmugasundaram",
+      "work": "https://dblp.org/rec/conf/icores/YangVVTSAK12",
+      "id": "PPL3634"
+    },
+    {
+      "name": "Michael Schwarz",
+      "author": "https://dblp.org/pid/08/1117-2",
+      "work": "https://dblp.org/rec/conf/sigecom/OstrovskyS11",
+      "id": "PPL3635"
+    },
+    {
+      "name": "Pei Huang",
+      "author": "https://dblp.org/pid/59/1856-8",
+      "work": "https://dblp.org/rec/conf/wsdm/WangLMTYH14",
+      "id": "PPL3636"
+    },
+    {
+      "name": "Roelof van Zwol",
+      "author": "https://dblp.org/pid/22/3616",
+      "work": "https://dblp.org/rec/conf/kdd/ChengZAMZZN12",
+      "id": "PPL3637"
+    },
+    {
+      "name": "Yang Zhou",
+      "author": "https://dblp.org/pid/07/4580-33",
+      "work": "https://dblp.org/rec/journals/corr/abs-1202-2158",
+      "id": "PPL3638"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "team": "apple-global",
+  "organization": {
+    "label": "Apple",
+    "group": "international",
+    "url": "https://machinelearning.apple.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/iclr/LiQPZHZTYDGKJWY26": {
+      "title": "MANZANO: A Simple and Scalable Unified Multimodal Model with a Hybrid Vision Tokenizer",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/LiQPZHZTYDGKJWY26",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/icra/DalalLTCPZS25": {
+      "title": "Local Policies Enable Zero-Shot Long-Horizon Manipulation",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ICRA55743.2025.11128407",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2006-00693": {
+      "title": "Improving Disentangled Text Representation Learning with Information-Theoretic Guidance",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2006.00693",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2306-12317": {
+      "title": "Iterated Piecewise Affine (IPA) Approximation for Language Modeling",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.12317",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2310-18130": {
+      "title": "DELPHI: Data for Evaluating LLMs' Performance in Handling Controversial Issues",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2310.18130",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2404-03085": {
+      "title": "Talaria: Interactively Optimizing Machine Learning Models for Efficient Inference",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.03085",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2408-05948": {
+      "title": "ConvKGYarn: Spinning Configurable and Scalable Conversational Knowledge Graph QA datasets with Large Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2408.05948",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2411-00023": {
+      "title": "Device-Directed Speech Detection for Follow-up Conversations Using Large Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2411.00023",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2504-17789": {
+      "title": "Token-Shuffle: Towards High-Resolution Image Generation with Autoregressive Models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.17789",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2507-03114": {
+      "title": "Characterizing Compute-Communication Overlap in GPU-Accelerated Distributed Deep Learning: Performance and Power Implications",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.03114",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2602-19548": {
+      "title": "Beyond a Single Extractor: Re-thinking HTML-to-Text Extraction for LLM Pretraining",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2602.19548",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-10009": {
+      "title": "Personalized Group Relative Policy Optimization for Heterogenous Preference Alignment",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.10009",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-11955": {
+      "title": "PersonaTrace: Synthesizing Realistic Digital Footprints with LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.11955",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2604-02513": {
+      "title": "Sparse Bayesian Learning Algorithms Revisited: From Learning Majorizers to Structured Algorithmic Learning using Neural Networks",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.02513",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-04035": {
+      "title": "Large-Scale High-Quality 3D Gaussian Head Reconstruction from Multi-View Captures",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.04035",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-04040": {
+      "title": "Large Language Models are Universal Reasoners for Visual Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.04040",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-09995": {
+      "title": "Annotations Mitigate Post-Training Mode Collapse",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.09995",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-31033": {
+      "title": "SlotMemory: Object-Centric KV Memory for Streaming Long-Video Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.31033",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-04971": {
+      "title": "BeaconKV: Key-Value Cache Compression Guided by Beacon Queries for Efficient Large Reasoning Model Inference",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.04971",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-09973": {
+      "title": "Putting Captions to the Test: Evaluating Video Caption Quality through Multiple-Choice Question Answering",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.09973",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-39382": {
+      "title": "SkillFM: Generating Skills for LLM Agents via Latent Flow Matching",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.39382",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-07662": {
+      "title": "MS-ECG-FM: Towards a More Universal Electrocardiogram Foundation Model for Health Monitoring using Multi-source Contrastive Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.07662",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-18726": {
+      "title": "Code-Switching Detection via Language-Selective Dimensions in Speech Foundation Models",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.18726",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-39264": {
+      "title": "Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.39264",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Ahmed H. Tewfik",
+      "author": "https://dblp.org/pid/41/312",
+      "work": "https://dblp.org/rec/journals/corr/abs-2411-00023",
+      "id": "PPL3465",
+      "scholar": "h_33tYMAAAAJ"
+    },
+    {
+      "name": "Ali Mousavi",
+      "author": "https://dblp.org/pid/24/9-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2408-05948",
+      "id": "PPL3466",
+      "scholar": "Yuxd6uYAAAAJ"
+    },
+    {
+      "name": "Arwen Bradley",
+      "author": "https://dblp.org/pid/278/8216",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-09995",
+      "id": "PPL3467",
+      "scholar": "cxi6phoAAAAJ"
+    },
+    {
+      "name": "Bowen Zhang",
+      "author": "https://dblp.org/pid/85/7433-2",
+      "work": "https://dblp.org/rec/conf/iclr/LiQPZHZTYDGKJWY26",
+      "id": "PPL3468"
+    },
+    {
+      "name": "Brian Williams",
+      "author": "https://dblp.org/pid/33/2153-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2306-12317",
+      "id": "PPL3469"
+    },
+    {
+      "name": "David Junzhe Xu",
+      "author": "https://dblp.org/pid/431/8001",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-11955",
+      "id": "PPL3470"
+    },
+    {
+      "name": "Hao Tang",
+      "author": "https://dblp.org/pid/07/5751-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2504-17789",
+      "id": "PPL3471",
+      "scholar": "xW-IxnwAAAAJ"
+    },
+    {
+      "name": "Haotian Zhang",
+      "author": "https://dblp.org/pid/83/4184-5",
+      "work": "https://dblp.org/rec/conf/iclr/LiQPZHZTYDGKJWY26",
+      "id": "PPL3472"
+    },
+    {
+      "name": "James Rae",
+      "author": "https://dblp.org/pid/358/7182-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-10009",
+      "id": "PPL3473"
+    },
+    {
+      "name": "Jason D. Williams",
+      "author": "https://dblp.org/pid/28/5127",
+      "work": "https://dblp.org/rec/journals/corr/abs-2310-18130",
+      "id": "PPL3474"
+    },
+    {
+      "name": "Jian Zhang",
+      "author": "https://dblp.org/pid/07/314-50",
+      "work": "https://dblp.org/rec/conf/icra/DalalLTCPZS25",
+      "id": "PPL3475",
+      "scholar": "TwAbhmoAAAAJ"
+    },
+    {
+      "name": "Joseph Futoma",
+      "author": "https://dblp.org/pid/122/2864",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-07662",
+      "id": "PPL3476"
+    },
+    {
+      "name": "Karanjeet Singh",
+      "author": "https://dblp.org/pid/372/2669",
+      "work": "https://dblp.org/rec/journals/corr/abs-2602-19548",
+      "id": "PPL3477"
+    },
+    {
+      "name": "Kuan-Lin Chen",
+      "author": "https://dblp.org/pid/29/8812-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2604-02513",
+      "id": "PPL3478"
+    },
+    {
+      "name": "Lei Zhou",
+      "author": "https://dblp.org/pid/72/5749-11",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-31033",
+      "id": "PPL3479"
+    },
+    {
+      "name": "Minsoo Kim",
+      "author": "https://dblp.org/pid/78/661-20",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-04971",
+      "id": "PPL3480",
+      "scholar": "_oTZm60AAAAJ"
+    },
+    {
+      "name": "Natalie Schluter",
+      "author": "https://dblp.org/pid/11/4375",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-18726",
+      "id": "PPL3481"
+    },
+    {
+      "name": "Peter Kaufmann",
+      "author": "https://dblp.org/pid/94/3131-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-04035",
+      "id": "PPL3482"
+    },
+    {
+      "name": "Samy Bengio",
+      "author": "https://dblp.org/pid/b/SamyBengio",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-39264",
+      "id": "PPL3483",
+      "scholar": "Vs-MdPcAAAAJ"
+    },
+    {
+      "name": "Seonho Lee",
+      "author": "https://dblp.org/pid/225/0239-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2507-03114",
+      "id": "PPL3484"
+    },
+    {
+      "name": "Xiaoyi Zhang",
+      "author": "https://dblp.org/pid/98/4236-6",
+      "work": "https://dblp.org/rec/journals/corr/abs-2404-03085",
+      "id": "PPL3485"
+    },
+    {
+      "name": "Yitong Li",
+      "author": "https://dblp.org/pid/127/0252-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2006-00693",
+      "id": "PPL3486"
+    },
+    {
+      "name": "Yizhe Zhang",
+      "author": "https://dblp.org/pid/132/4966-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-39382",
+      "id": "PPL3487",
+      "scholar": "WDVMfggAAAAJ"
+    },
+    {
+      "name": "Zhenbang Wang",
+      "author": "https://dblp.org/pid/180/9582-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-04040",
+      "id": "PPL3488",
+      "scholar": "Xc62iBoAAAAJ"
+    },
+    {
+      "name": "Zizhen Wang",
+      "author": "https://dblp.org/pid/19/1067-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-09973",
+      "id": "PPL3489",
+      "scholar": "pK9sS0EAAAAJ"
+    }
+  ]
+}

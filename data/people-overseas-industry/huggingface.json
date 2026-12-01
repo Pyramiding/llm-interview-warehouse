@@ -1,0 +1,51 @@
+{
+  "team": "huggingface",
+  "organization": {
+    "label": "Hugging Face",
+    "group": "international",
+    "url": "https://huggingface.co/"
+  },
+  "works": {
+    "https://dblp.org/rec/journals/corr/abs-2109-02846": {
+      "title": "Datasets: A Community Library for Natural Language Processing",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2109.02846",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2504-05299": {
+      "title": "SmolVLM: Redefining small and efficient multimodal models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.05299",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2607-04553": {
+      "title": "Lights, Camera, Carbon: Architectural Scaling Laws for Video Generation Energy Consumption",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.04553",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Clément Delangue",
+      "author": "https://dblp.org/pid/217/3029",
+      "work": "https://dblp.org/rec/journals/corr/abs-2109-02846",
+      "id": "PPL3631",
+      "scholar": "bRMboT8AAAAJ"
+    },
+    {
+      "name": "Pedro Cuenca",
+      "author": "https://dblp.org/pid/405/1929",
+      "work": "https://dblp.org/rec/journals/corr/abs-2504-05299",
+      "id": "PPL3632"
+    },
+    {
+      "name": "Sasha Luccioni",
+      "author": "https://dblp.org/pid/292/4208",
+      "work": "https://dblp.org/rec/journals/corr/abs-2607-04553",
+      "id": "PPL3633",
+      "homepage": "https://x.com/sashamtl",
+      "scholar": "nP8cwkIAAAAJ"
+    }
+  ]
+}

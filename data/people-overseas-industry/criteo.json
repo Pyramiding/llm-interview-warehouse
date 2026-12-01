@@ -1,0 +1,24 @@
+{
+  "team": "criteo",
+  "organization": {
+    "label": "Criteo AI Lab",
+    "group": "international",
+    "url": "https://ailab.criteo.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/journals/corr/abs-2207-10649": {
+      "title": "Multilingual Disinformation Detection for Digital Advertising",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2207.10649",
+      "area": "computational-advertising"
+    }
+  },
+  "people": [
+    {
+      "name": "Sergei Ivanov",
+      "author": "https://dblp.org/pid/284/0629",
+      "work": "https://dblp.org/rec/journals/corr/abs-2207-10649",
+      "id": "PPL3642"
+    }
+  ]
+}

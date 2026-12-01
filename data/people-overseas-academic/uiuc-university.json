@@ -1,0 +1,96 @@
+{
+  "team": "uiuc-university",
+  "organization": {
+    "label": "伊利诺伊大学厄巴纳-香槟分校",
+    "group": "academic-international",
+    "url": "https://illinois.edu/"
+  },
+  "works": {
+    "W2905741102": {
+      "title": "Slimmable Neural Networks",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1812.08928",
+      "area": "classic-machine-learning"
+    },
+    "W2910745941": {
+      "title": "DELTA: DEep Learning Transfer using Feature Map with Attention for Convolutional Networks",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1901.09229",
+      "area": "classic-machine-learning"
+    },
+    "W3012252768": {
+      "title": "DeepMV: Multi-View Deep Learning for Device-Free Human Activity Recognition",
+      "year": 2020,
+      "url": "https://doi.org/10.1145/3380980",
+      "area": "classic-machine-learning"
+    },
+    "W3040304705": {
+      "title": "CCNet: Criss-Cross Attention for Semantic Segmentation",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tpami.2020.3007032",
+      "area": "computer-vision"
+    },
+    "W4405179243": {
+      "title": "From Pixels to Insights: A Survey on Automatic Chart Understanding in the Era of Large Foundation Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3513320",
+      "area": "model-architecture"
+    },
+    "W4416017782": {
+      "title": "Hulu-Med: A Transparent Generalist Model towards Holistic Medical Vision-Language Understanding",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.08668",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Heng Ji",
+      "author": "A5075033889",
+      "work": "W4405179243",
+      "id": "PPL4111"
+    },
+    {
+      "name": "Humphrey Shi",
+      "author": "A5002072267",
+      "work": "W3040304705",
+      "id": "PPL4112"
+    },
+    {
+      "name": "Jiahui Yu",
+      "author": "A5001205723",
+      "work": "W2905741102",
+      "id": "PPL4113"
+    },
+    {
+      "name": "Jimeng Sun",
+      "author": "A5084279065",
+      "work": "W4416017782",
+      "id": "PPL4114"
+    },
+    {
+      "name": "Kung-Hsiang Huang",
+      "author": "A5017859556",
+      "work": "W4405179243",
+      "id": "PPL4115"
+    },
+    {
+      "name": "Liping Liu",
+      "author": "A5100352447",
+      "work": "W2910745941",
+      "id": "PPL4116"
+    },
+    {
+      "name": "Shuochao Yao",
+      "author": "A5005026261",
+      "work": "W3012252768",
+      "id": "PPL4117"
+    },
+    {
+      "name": "Thomas S. Huang",
+      "author": "A5101457342",
+      "work": "W3040304705",
+      "id": "PPL4118"
+    }
+  ]
+}

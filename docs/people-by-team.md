@@ -1,8 +1,8 @@
 # 按公司或实验室查人物
 
-[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [领军人物与新一代](people-highlights.md)
+[打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [按研究方向](people.md) · [国内公司传统 AI](people-domestic-industry.md) · [国内企业论文作者](people-publications.md) · [国内学术论文作者](people-academia.md) · [海外企业论文作者](people-overseas-industry.md) · [海外学术论文作者](people-overseas-academia.md) · [领军人物与新一代](people-highlights.md)
 
-[国内 AI 公司与实验室](#teams-domestic) · [国内高校与科研院所](#teams-academic-domestic) · [海外 AI 公司与实验室](#teams-international)
+[国内 AI 公司与实验室](#teams-domestic) · [国内高校与科研院所](#teams-academic-domestic) · [海外 AI 公司与实验室](#teams-international) · [海外高校与科研院所](#teams-academic-international)
 
 名单按公开的项目署名和任职经历整理。同一人可以出现在多个团队，研究分工和任职时间以各条所附资料为准。
 
@@ -1482,13 +1482,15 @@
 
 ## 海外 AI 公司与实验室
 
-[Google Research / Google DeepMind](#team-google) · [OpenAI](#team-openai) · [Anthropic](#team-anthropic) · [Meta AI / FAIR](#team-meta) · [Microsoft Research](#team-microsoft) · [NVIDIA Research](#team-nvidia) · [Apple Machine Learning Research](#team-apple) · [Amazon / AWS AI](#team-amazon) · [xAI](#team-xai) · [Mistral AI](#team-mistral) · [Cohere / Cohere For AI](#team-cohere) · [Perplexity](#team-perplexity) · [Hugging Face](#team-huggingface) · [Databricks / MosaicML](#team-databricks) · [Allen Institute for AI（Ai2）](#team-allenai) · [Sakana AI](#team-sakana) · [Safe Superintelligence](#team-ssi) · [Thinking Machines Lab](#team-thinking-machines) · [Physical Intelligence](#team-physical-intelligence) · [Black Forest Labs](#team-bfl) · [Stability AI](#team-stability) · [Runway](#team-runway) · [AI21 Labs](#team-ai21) · [Salesforce AI Research](#team-salesforce) · [IBM Research](#team-ibm) · [Adobe Research](#team-adobe) · [Together AI](#team-together) · [NAVER Cloud / HyperCLOVA X](#team-naver) · [LG AI Research / EXAONE](#team-lg) · [Technology Innovation Institute / Falcon](#team-tii) · [Reka AI](#team-reka) · [Waymo Research](#team-waymo) · [Skild AI](#team-skild) · [斯坦福大学 CRFM](#team-crfm) · [UC Berkeley Sky Computing Lab](#team-berkeley-sky) · [MIT HAN Lab](#team-mit-han) · [Mila — 魁北克人工智能研究院](#team-mila) · [Alberta Machine Intelligence Institute（Amii）](#team-amii) · [LinkedIn AI](#team-linkedin) · [Uber AI](#team-uber) · [Airbnb Engineering](#team-airbnb) · [Pinterest Engineering](#team-pinterest) · [Spotify Research](#team-spotify) · [Snap Research](#team-snap) · [Netflix Research](#team-netflix) · [ServiceNow Research](#team-servicenow) · [Sea AI Lab（Sea / Shopee）](#team-sea) · [Scale AI](#team-scale) · [Anysphere / Cursor](#team-cursor) · [Inflection AI](#team-inflection) · [Kakao / Kanana](#team-kakao) · [Rakuten AI](#team-rakuten) · [普林斯顿大学](#team-princeton) · [Kaldi 语音识别项目](#team-kaldi) · [UMass Amherst / CIIR](#team-umass-ciir) · [卡内基梅隆大学 / Language Technologies Institute](#team-cmu-lti) · [滑铁卢大学 / 信息检索](#team-waterloo-ir) · [康奈尔大学 / 机器学习与信息检索](#team-cornell-ai) · [阿姆斯特丹大学 / 信息检索](#team-uva-ir) · [伦敦大学学院 / 机器学习与数据科学](#team-ucl) · [Yahoo Research](#team-yahoo) · [Criteo AI Lab](#team-criteo) · [加州大学圣迭戈分校 / 计算机科学](#team-ucsd) · [明尼苏达大学 / GroupLens](#team-grouplens) · [LensKit](#team-lenskit) · [纽约大学 / 人工智能研究](#team-nyu) · [爱丁堡大学 / Informatics](#team-edinburgh) · [牛津大学 / VGG](#team-oxford-vgg) · [弗赖堡大学 / 计算机视觉](#team-freiburg) · [多伦多大学 / 计算机科学](#team-toronto) · [UC Berkeley / 视觉研究](#team-berkeley-vision) · [耶鲁大学 / 计算机科学](#team-yale) · [华盛顿大学 / 计算机科学](#team-washington) · [麦吉尔大学 / 计算机科学](#team-mcgill) · [You.com](#team-you) · [伊利诺伊大学厄巴纳-香槟分校 / 数据挖掘](#team-illinois) · [巴伊兰大学 / 自然语言处理](#team-bar-ilan)
+[Google Research / Google DeepMind](#team-google) · [OpenAI](#team-openai) · [Anthropic](#team-anthropic) · [Meta AI / FAIR](#team-meta) · [Microsoft Research](#team-microsoft) · [NVIDIA Research](#team-nvidia) · [Apple Machine Learning Research](#team-apple) · [Amazon / AWS AI](#team-amazon) · [xAI](#team-xai) · [Mistral AI](#team-mistral) · [Cohere / Cohere For AI](#team-cohere) · [Perplexity](#team-perplexity) · [Hugging Face](#team-huggingface) · [Databricks / MosaicML](#team-databricks) · [Sakana AI](#team-sakana) · [Safe Superintelligence](#team-ssi) · [Thinking Machines Lab](#team-thinking-machines) · [Physical Intelligence](#team-physical-intelligence) · [Black Forest Labs](#team-bfl) · [Stability AI](#team-stability) · [Runway](#team-runway) · [AI21 Labs](#team-ai21) · [Salesforce AI Research](#team-salesforce) · [IBM Research](#team-ibm) · [Adobe Research](#team-adobe) · [Together AI](#team-together) · [NAVER Cloud / HyperCLOVA X](#team-naver) · [LG AI Research / EXAONE](#team-lg) · [Technology Innovation Institute / Falcon](#team-tii) · [Reka AI](#team-reka) · [Waymo Research](#team-waymo) · [Skild AI](#team-skild) · [LinkedIn AI](#team-linkedin) · [Uber AI](#team-uber) · [Airbnb Engineering](#team-airbnb) · [Pinterest Engineering](#team-pinterest) · [Spotify Research](#team-spotify) · [Snap Research](#team-snap) · [Netflix Research](#team-netflix) · [ServiceNow Research](#team-servicenow) · [Sea AI Lab（Sea / Shopee）](#team-sea) · [Scale AI](#team-scale) · [Anysphere / Cursor](#team-cursor) · [Inflection AI](#team-inflection) · [Kakao / Kanana](#team-kakao) · [Rakuten AI](#team-rakuten) · [Kaldi 语音识别项目](#team-kaldi) · [Yahoo Research](#team-yahoo) · [Criteo AI Lab](#team-criteo) · [LensKit](#team-lenskit) · [You.com](#team-you) · [Adobe](#team-adobe-global) · [Apple](#team-apple-global) · [IBM](#team-ibm-global) · [Intel / Intel Labs](#team-intel) · [Microsoft](#team-microsoft-global) · [NAVER](#team-naver-global) · [NEC / NEC Laboratories](#team-nec) · [NVIDIA](#team-nvidia-global) · [Oracle / Oracle Labs](#team-oracle) · [Qualcomm / Qualcomm AI Research](#team-qualcomm) · [Salesforce](#team-salesforce-global) · [Samsung / Samsung Research](#team-samsung) · [Sony / Sony Research](#team-sony)
 
 <a id="team-google"></a>
 
-### Google Research / Google DeepMind（44 位）
+### Google Research / Google DeepMind（121 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=google#library) · [团队官网或项目](https://deepmind.google/)
+
+[查本机构 77 位论文作者](people-overseas-industry.md#publications-google)
 
 - **[Ashish Vaswani](people.md#ppl001)** · 在 Google Brain 参与 Transformer 原始研究。 [学术作者页](https://dblp.uni-trier.de/pid/26/9012.html) · [Attention Is All You Need](https://research.google/pubs/attention-is-all-you-need/)
 - **[Noam Shazeer](people.md#ppl002)** · 署名 Google Brain 的 Transformer 和稀疏门控 MoE 研究。 [个人主页](https://www.noamshazeer.com/) · [Google Scholar](https://scholar.google.com/citations?user=wsGvgA8AAAAJ) · [稀疏门控 MoE 论文](https://arxiv.org/abs/1701.06538)
@@ -1537,9 +1539,11 @@
 
 <a id="team-openai"></a>
 
-### OpenAI（15 位）
+### OpenAI（19 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=openai#library) · [团队官网或项目](https://openai.com/research/)
+
+[查本机构 4 位论文作者](people-overseas-industry.md#publications-openai)
 
 - **[Ilya Sutskever](people.md#ppl009)** · 早期联合创始成员，署名 GPT-2。 [历史档案](https://www.cs.toronto.edu/~ilya/) · [Google Scholar](https://scholar.google.com/citations?user=x04W_mMAAAAJ) · [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) · [团队或任职出处](https://openai.com/index/better-language-models/)
 - **[Alec Radford](people.md#ppl010)** · 署名 GPT-2 与 CLIP。 [个人开发主页](https://github.com/Newmu) · [GPT-2 项目](https://github.com/openai/gpt-2) · [团队或任职出处](https://openai.com/index/clip/)
@@ -1573,9 +1577,11 @@
 
 <a id="team-meta"></a>
 
-### Meta AI / FAIR（14 位）
+### Meta AI / FAIR（73 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meta#library) · [团队官网或项目](https://ai.meta.com/)
+
+[查本机构 59 位论文作者](people-overseas-industry.md#publications-meta)
 
 - **[Hugo Touvron](people.md#ppl017)** · 署名 Meta AI 的 LLaMA 原始论文。 [机构人物页](https://ai.meta.com/people/810001457639122/hugo-touvron/) · [LLaMA 论文](https://arxiv.org/abs/2302.13971)
 - **[Patrick Lewis](people.md#ppl029)** · 在 FAIR 与合作者开展检索增强生成研究，署名 RAG 原始论文。 [学术作者页](https://aclanthology.org/people/patrick-lewis/) · [RAG 论文](https://arxiv.org/abs/2005.11401)
@@ -1638,9 +1644,11 @@
 
 <a id="team-amazon"></a>
 
-### Amazon / AWS AI（1 位）
+### Amazon / AWS AI（54 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=amazon#library) · [团队官网或项目](https://www.amazon.science/)
+
+[查本机构 53 位论文作者](people-overseas-industry.md#publications-amazon)
 
 - **[李沐 Mu Li](people.md#ppl176)** · AWS 公开研究访谈记载其深度学习框架与训练系统研究。 [个人主页](https://www.cs.cmu.edu/~muli/) · [Google Scholar](https://scholar.google.com/citations?user=Z_WrhK8AAAAJ) · [MXNet 论文](https://arxiv.org/abs/1512.01274) · [团队或任职出处](https://aws.amazon.com/blogs/machine-learning/in-the-research-spotlight-mu-li/)
 
@@ -1654,18 +1662,22 @@
 
 <a id="team-mistral"></a>
 
-### Mistral AI（2 位）
+### Mistral AI（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mistral#library) · [团队官网或项目](https://mistral.ai/)
+
+[查本机构 1 位论文作者](people-overseas-industry.md#publications-mistral)
 
 - **[Arthur Mensch](people.md#ppl016)** · Mistral AI 联合创始人，署名 Mistral 7B。 [机构人物页](https://mistral.ai/about/) · [Mistral 7B 论文](https://arxiv.org/abs/2310.06825)
 - **[Guillaume Lample](people.md#ppl221)** · Mistral 官方公司介绍列有共同创始人与科学职责。 [个人开发主页](https://github.com/glample) · [Cross-lingual Language Model Pretraining](https://arxiv.org/abs/1901.07291) · [团队或任职出处](https://mistral.ai/about/)
 
 <a id="team-cohere"></a>
 
-### Cohere / Cohere For AI（1 位）
+### Cohere / Cohere For AI（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cohere#library) · [团队官网或项目](https://cohere.com/research)
+
+[查本机构 2 位论文作者](people-overseas-industry.md#publications-cohere)
 
 - **[Aidan N. Gomez](people.md#ppl006)** · Cohere 联合创始人。 [个人主页](https://gom.ai/) · [Attention Is All You Need](https://research.google/pubs/attention-is-all-you-need/) · [团队或任职出处](https://cohere.com/about)
 
@@ -1679,9 +1691,11 @@
 
 <a id="team-huggingface"></a>
 
-### Hugging Face（3 位）
+### Hugging Face（6 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huggingface#library) · [团队官网或项目](https://huggingface.co/)
+
+[查本机构 3 位论文作者](people-overseas-industry.md#publications-huggingface)
 
 - **[Thomas Wolf](people.md#ppl044)** · Hugging Face 联合创始人，署名 Transformers 工具论文。 [个人主页](https://thomwolf.io/) · [Transformers 工具论文](https://aclanthology.org/2020.emnlp-demos.6/) · [团队或任职出处](https://huggingface.co/thomwolf)
 - **[Harm de Vries](people.md#ppl216)** · 参与 ServiceNow Research 与 Hugging Face 联合组织的 BigCode 项目，署名 StarCoder2。 [个人主页](https://www.harmdevries.com/) · [Google Scholar](https://scholar.google.com/citations?user=LWrdpCsAAAAJ) · [StarCoder2 与 The Stack v2](https://arxiv.org/abs/2402.19173)
@@ -1689,20 +1703,13 @@
 
 <a id="team-databricks"></a>
 
-### Databricks / MosaicML（1 位）
+### Databricks / MosaicML（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=databricks#library) · [团队官网或项目](https://www.databricks.com/research)
 
+[查本机构 1 位论文作者](people-overseas-industry.md#publications-databricks)
+
 - **[Jonathan Frankle](people.md#ppl179)** · Databricks 公开人物页记录其 MosaicML 和模型研发经历。 [个人主页](https://jfrankle.com/) · [Google Scholar](https://scholar.google.com/citations?user=MlLJapIAAAAJ) · [The Lottery Ticket Hypothesis](https://arxiv.org/abs/1803.03635) · [团队或任职出处](https://www.databricks.com/dataaisummit/speaker/jonathan-frankle)
-
-<a id="team-allenai"></a>
-
-### Allen Institute for AI（Ai2）（2 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=allenai#library) · [团队官网或项目](https://allenai.org/)
-
-- **[Noah A. Smith](people.md#ppl180)** · 署名 Ai2 的 OLMo 论文，机构简介记录其与 Ai2 的研究经历。 [机构人物页](https://www.cs.washington.edu/people/faculty/noah-smith/) · [OLMo](https://arxiv.org/abs/2402.00838)
-- **[Yizhong Wang](people.md#ppl246)** · 参与 Ai2 的 Tülu 开放后训练研究，署名 Tülu 3。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
 
 <a id="team-sakana"></a>
 
@@ -1838,9 +1845,11 @@
 
 <a id="team-waymo"></a>
 
-### Waymo Research（1 位）
+### Waymo Research（8 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=waymo#library) · [团队官网或项目](https://waymo.com/research/)
+
+[查本机构 7 位论文作者](people-overseas-industry.md#publications-waymo)
 
 - **[Drago Anguelov](people.md#ppl187)** · 署名 Waymo 的开放数据集研究，MIT 人物页公开在 Waymo 的研究管理经历。 [机构人物页](https://cap.csail.mit.edu/members/people/drago-anguelov) · [Waymo Open Dataset 论文](https://arxiv.org/abs/1912.04838)
 
@@ -1852,55 +1861,13 @@
 
 - **[Deepak Pathak](people.md#ppl186)** · Skild AI 联合创始人，研究通用机器人模型。 [个人主页](https://www.cs.cmu.edu/~dpathak/) · [Google Scholar](https://scholar.google.com/citations?user=AEsPCAUAAAAJ) · [Curiosity-driven Exploration](https://arxiv.org/abs/1705.05363) · [团队或任职出处](https://www.skild.ai/)
 
-<a id="team-crfm"></a>
-
-### 斯坦福大学 CRFM（2 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=crfm#library) · [团队官网或项目](https://crfm.stanford.edu/)
-
-- **[Percy Liang](people.md#ppl034)** · 参与发起斯坦福基础模型研究中心，署名 HELM。 [个人主页](https://cs.stanford.edu/~pliang/) · [Google Scholar](https://scholar.google.com/citations?user=pouyVyUAAAAJ) · [HELM](https://crfm.stanford.edu/helm/) · [团队或任职出处](https://crfm.stanford.edu/)
-- **[Tatsunori B. Hashimoto](people.md#ppl035)** · 署名斯坦福 CRFM 的 HELM 多维语言模型评估研究。 [个人主页](https://thashim.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=5ygiTwsAAAAJ) · [Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)
-
-<a id="team-berkeley-sky"></a>
-
-### UC Berkeley Sky Computing Lab（3 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=berkeley-sky#library) · [团队官网或项目](https://sky.cs.berkeley.edu/)
-
-- **[Woosuk Kwon](people.md#ppl039)** · 署名 Berkeley Sky Computing Lab 的 vLLM 研究。 [个人主页](https://woosuk.me/) · [Google Scholar](https://scholar.google.com/citations?user=_AT3eUcAAAAJ) · [vLLM 原始论文](https://arxiv.org/abs/2309.06180) · [团队或任职出处](https://sky.cs.berkeley.edu/project/vllm/)
-- **[郑联民 Lianmin Zheng](people.md#ppl040)** · 署名 SGLang 研究，实验室项目页收录该工作。 [个人主页](https://lmzheng.net/) · [Google Scholar](https://scholar.google.com/citations?user=_7Q8uIYAAAAJ) · [SGLang 项目](https://sky.cs.berkeley.edu/project/sglang/)
-- **[Ion Stoica](people.md#ppl043)** · 参与 Berkeley Sky Computing Lab 及早期 Ray 分布式运行时研究。 [个人主页](https://people.eecs.berkeley.edu/~istoica/) · [Ray 原始论文](https://www.usenix.org/conference/osdi18/presentation/moritz) · [团队或任职出处](https://sky.cs.berkeley.edu/people/)
-
-<a id="team-mit-han"></a>
-
-### MIT HAN Lab（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mit-han#library) · [团队官网或项目](https://hanlab.mit.edu/)
-
-- **[韩松 Song Han](people.md#ppl041)** · MIT HAN Lab 负责人，署名面向低比特推理的 AWQ。 [个人主页](https://hanlab.mit.edu/songhan) · [Google Scholar](https://scholar.google.com/citations?user=E0iCaa4AAAAJ) · [AWQ 论文](https://arxiv.org/abs/2306.00978)
-
-<a id="team-mila"></a>
-
-### Mila — 魁北克人工智能研究院（2 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mila#library) · [团队官网或项目](https://mila.quebec/)
-
-- **[约书亚·本吉奥 Yoshua Bengio](people.md#ppl088)** · Mila 创始人，研究神经网络语言建模。 [个人主页](https://yoshuabengio.org/) · [A Neural Probabilistic Language Model](https://www.jmlr.org/papers/v3/bengio03a.html) · [团队或任职出处](https://mila.quebec/en/directory/yoshua-bengio)
-- **[Dzmitry Bahdanau](people.md#ppl281)** · 早期与蒙特利尔的合作者开展神经机器翻译研究。 [学术作者页](https://aclanthology.org/people/dzmitry-bahdanau/) · [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
-
-<a id="team-amii"></a>
-
-### Alberta Machine Intelligence Institute（Amii）（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=amii#library) · [团队官网或项目](https://www.amii.ca/)
-
-- **[理查德·萨顿 Richard S. Sutton](people.md#ppl095)** · Amii 人物页公开其强化学习研究与合作经历。 [机构人物页](https://www.amii.ca/people/richard-s-sutton) · [Google Scholar](https://scholar.google.com/citations?user=6m4wv6gAAAAJ) · [Reinforcement Learning: An Introduction](https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2)
-
 <a id="team-linkedin"></a>
 
-### LinkedIn AI（2 位）
+### LinkedIn AI（4 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=linkedin#library) · [团队官网或项目](https://www.linkedin.com/)
+
+[查本机构 2 位论文作者](people-overseas-industry.md#publications-linkedin)
 
 - **[Deepak Agarwal](people.md#ppl215)** · LinkedIn 2025 年公告列其为首席 AI 官，负责 AI 团队。 [机构人物页](https://news.linkedin.com/2025/linkedin-welcomes-deepak-agarwal-as-new-chief-ai-officer) · [Statistical Methods for Recommender Systems](https://doi.org/10.1017/CBO9781139178707)
 - **[Xavier Amatriain](people.md#ppl228)** · 个人主页记录在 LinkedIn 负责生成式 AI 项目。 [个人主页](https://amatria.in/) · [Google Scholar](https://scholar.google.com/citations?user=YYUK51oAAAAJ) · [Netflix Recommendations: Beyond the 5 Stars](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5)
@@ -1941,9 +1908,11 @@
 
 <a id="team-snap"></a>
 
-### Snap Research（1 位）
+### Snap Research（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=snap#library) · [团队官网或项目](https://research.snap.com/)
+
+[查本机构 1 位论文作者](people-overseas-industry.md#publications-snap)
 
 - **[Sergey Tulyakov](people.md#ppl214)** · 个人主页公开领导 Snap Research 生成式视觉研究的经历。 [个人主页](https://stulyakov.com/) · [Google Scholar](https://scholar.google.com/citations?user=mgzXR0sAAAAJ) · [SnapFusion](https://arxiv.org/abs/2306.00980)
 
@@ -2011,6 +1980,228 @@
 
 - **[Aaron Levine](people.md#ppl233)** · 署名 Rakuten Group 的 RakutenAI-7B 技术报告。 [职业主页](https://www.linkedin.com/in/alevine0) · [RakutenAI-7B](https://arxiv.org/abs/2403.15484) · [团队或任职出处](https://ai.rakuten.com/large-language-model/)
 
+<a id="team-kaldi"></a>
+
+### Kaldi 语音识别项目（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kaldi#library) · [团队官网或项目](https://kaldi-asr.org/)
+
+- **[Daniel Povey](people.md#ppl310)** · 个人主页列有 Kaldi 工具和语音识别研究。 [个人主页](https://www.danielpovey.com/) · [Kaldi Speech Recognition Toolkit](https://kaldi-asr.org/doc/)
+
+<a id="team-yahoo"></a>
+
+### Yahoo Research（6 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=yahoo#library) · [团队官网或项目](https://www.yahooinc.com/research/)
+
+[查本机构 5 位论文作者](people-overseas-industry.md#publications-yahoo)
+
+- **[Lihong Li](people.md#ppl271)** · 论文记录在 Yahoo 的新闻推荐与在线学习研究。 [个人主页](https://lihongli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Rqy5KDEAAAAJ) · [A Contextual-Bandit Approach to Personalized News Article Recommendation](https://arxiv.org/abs/1003.0146) · [团队或任职出处](https://doi.org/10.1145/1772690.1772758)
+
+<a id="team-criteo"></a>
+
+### Criteo AI Lab（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=criteo#library) · [团队官网或项目](https://ailab.criteo.com/)
+
+[查本机构 1 位论文作者](people-overseas-industry.md#publications-criteo)
+
+- **[Olivier Chapelle](people.md#ppl270)** · Criteo 时期署名展示广告响应与转化延迟建模研究。 [学术作者页](https://dblp.org/pid/05/6290.html) · [Simple and Scalable Response Prediction for Display Advertising](https://doi.org/10.1145/2532128)
+
+<a id="team-lenskit"></a>
+
+### LensKit（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenskit#library) · [团队官网或项目](https://lenskit.org/)
+
+- **[Michael D. Ekstrand](people.md#ppl279)** · 个人主页列出 LensKit 工具开发与推荐评估研究。 [个人主页](https://md.ekstrandom.net/) · [LensKit 研究工具](https://lenskit.org/stable/research/index.html)
+
+<a id="team-you"></a>
+
+### You.com（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=you#library) · [团队官网或项目](https://you.com/)
+
+- **[Richard Socher](people.md#ppl282)** · 个人主页列有创立 You.com 与生成式搜索研发。 [个人主页](https://www.socher.org/) · [Google Scholar](https://scholar.google.com/citations?user=FaOcyfMAAAAJ) · [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://aclanthology.org/D13-1170/)
+
+<a id="team-adobe-global"></a>
+
+### Adobe（24 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=adobe-global#library) · [团队官网或项目](https://research.adobe.com/)
+
+[查本机构 24 位论文作者](people-overseas-industry.md#publications-adobe-global)
+
+
+<a id="team-apple-global"></a>
+
+### Apple（25 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=apple-global#library) · [团队官网或项目](https://machinelearning.apple.com/)
+
+[查本机构 25 位论文作者](people-overseas-industry.md#publications-apple-global)
+
+
+<a id="team-ibm-global"></a>
+
+### IBM（37 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ibm-global#library) · [团队官网或项目](https://research.ibm.com/)
+
+[查本机构 37 位论文作者](people-overseas-industry.md#publications-ibm-global)
+
+
+<a id="team-intel"></a>
+
+### Intel / Intel Labs（21 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=intel#library) · [团队官网或项目](https://www.intel.com/content/www/us/en/research/about-labs.html)
+
+[查本机构 21 位论文作者](people-overseas-industry.md#publications-intel)
+
+
+<a id="team-microsoft-global"></a>
+
+### Microsoft（55 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=microsoft-global#library) · [团队官网或项目](https://www.microsoft.com/en-us/research/)
+
+[查本机构 55 位论文作者](people-overseas-industry.md#publications-microsoft-global)
+
+
+<a id="team-naver-global"></a>
+
+### NAVER（15 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=naver-global#library) · [团队官网或项目](https://clova.ai/en/ai-research)
+
+[查本机构 15 位论文作者](people-overseas-industry.md#publications-naver-global)
+
+
+<a id="team-nec"></a>
+
+### NEC / NEC Laboratories（8 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nec#library) · [团队官网或项目](https://www.nec-labs.com/)
+
+[查本机构 8 位论文作者](people-overseas-industry.md#publications-nec)
+
+
+<a id="team-nvidia-global"></a>
+
+### NVIDIA（41 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nvidia-global#library) · [团队官网或项目](https://research.nvidia.com/)
+
+[查本机构 41 位论文作者](people-overseas-industry.md#publications-nvidia-global)
+
+
+<a id="team-oracle"></a>
+
+### Oracle / Oracle Labs（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=oracle#library) · [团队官网或项目](https://labs.oracle.com/pls/apex/r/labs/labs/intro)
+
+[查本机构 3 位论文作者](people-overseas-industry.md#publications-oracle)
+
+
+<a id="team-qualcomm"></a>
+
+### Qualcomm / Qualcomm AI Research（14 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=qualcomm#library) · [团队官网或项目](https://www.qualcomm.com/research/artificial-intelligence)
+
+[查本机构 14 位论文作者](people-overseas-industry.md#publications-qualcomm)
+
+
+<a id="team-salesforce-global"></a>
+
+### Salesforce（7 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=salesforce-global#library) · [团队官网或项目](https://www.salesforceairesearch.com/)
+
+[查本机构 7 位论文作者](people-overseas-industry.md#publications-salesforce-global)
+
+
+<a id="team-samsung"></a>
+
+### Samsung / Samsung Research（26 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=samsung#library) · [团队官网或项目](https://research.samsung.com/artificial-intelligence)
+
+[查本机构 26 位论文作者](people-overseas-industry.md#publications-samsung)
+
+
+<a id="team-sony"></a>
+
+### Sony / Sony Research（8 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sony#library) · [团队官网或项目](https://research.sony/)
+
+[查本机构 8 位论文作者](people-overseas-industry.md#publications-sony)
+
+
+<a id="teams-academic-international"></a>
+
+## 海外高校与科研院所
+
+[Allen Institute for AI（Ai2）](#team-allenai) · [斯坦福大学 CRFM](#team-crfm) · [UC Berkeley Sky Computing Lab](#team-berkeley-sky) · [MIT HAN Lab](#team-mit-han) · [Mila — 魁北克人工智能研究院](#team-mila) · [Alberta Machine Intelligence Institute（Amii）](#team-amii) · [普林斯顿大学](#team-princeton) · [UMass Amherst / CIIR](#team-umass-ciir) · [卡内基梅隆大学 / Language Technologies Institute](#team-cmu-lti) · [滑铁卢大学 / 信息检索](#team-waterloo-ir) · [康奈尔大学 / 机器学习与信息检索](#team-cornell-ai) · [阿姆斯特丹大学 / 信息检索](#team-uva-ir) · [伦敦大学学院 / 机器学习与数据科学](#team-ucl) · [加州大学圣迭戈分校 / 计算机科学](#team-ucsd) · [明尼苏达大学 / GroupLens](#team-grouplens) · [纽约大学 / 人工智能研究](#team-nyu) · [爱丁堡大学 / Informatics](#team-edinburgh) · [牛津大学 / VGG](#team-oxford-vgg) · [弗赖堡大学 / 计算机视觉](#team-freiburg) · [多伦多大学 / 计算机科学](#team-toronto) · [UC Berkeley / 视觉研究](#team-berkeley-vision) · [耶鲁大学 / 计算机科学](#team-yale) · [华盛顿大学 / 计算机科学](#team-washington) · [麦吉尔大学 / 计算机科学](#team-mcgill) · [伊利诺伊大学厄巴纳-香槟分校 / 数据挖掘](#team-illinois) · [巴伊兰大学 / 自然语言处理](#team-bar-ilan) · [澳大利亚国立大学](#team-anu) · [加州大学伯克利分校](#team-berkeley-university) · [剑桥大学](#team-cambridge-university) · [卡内基梅隆大学](#team-cmu-university) · [爱丁堡大学](#team-edinburgh-university) · [洛桑联邦理工学院](#team-epfl) · [苏黎世联邦理工学院](#team-eth-zurich) · [哈佛大学](#team-harvard-university) · [帝国理工学院](#team-imperial-university) · [韩国科学技术院](#team-kaist) · [高丽大学](#team-korea-university) · [京都大学](#team-kyoto) · [麦吉尔大学](#team-mcgill-university) · [墨尔本大学](#team-melbourne) · [麻省理工学院](#team-mit-university) · [莫纳什大学](#team-monash) · [新加坡南洋理工大学](#team-ntu-sg) · [新加坡国立大学](#team-nus) · [纽约大学](#team-nyu-university) · [牛津大学](#team-oxford-university) · [首尔大学](#team-snu) · [斯坦福大学](#team-stanford-university) · [悉尼大学](#team-sydney) · [多伦多大学](#team-toronto-university) · [慕尼黑工业大学](#team-tum-university) · [不列颠哥伦比亚大学](#team-ubc-university) · [伦敦大学学院](#team-ucl-university) · [伊利诺伊大学厄巴纳-香槟分校](#team-uiuc-university) · [新南威尔士大学](#team-unsw) · [University of Southern California](#team-usc-university) · [东京大学](#team-utokyo) · [悉尼科技大学](#team-uts) · [阿姆斯特丹大学](#team-uva-amsterdam) · [华盛顿大学](#team-uw-university) · [早稻田大学](#team-waseda) · [滑铁卢大学](#team-waterloo-university)
+
+[在网页版筛选海外高校与科研院所](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=international-academia#library) · [查海外学术论文作者](people-overseas-academia.md)
+
+<a id="team-allenai"></a>
+
+### Allen Institute for AI（Ai2）（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=allenai#library) · [团队官网或项目](https://allenai.org/)
+
+- **[Noah A. Smith](people.md#ppl180)** · 署名 Ai2 的 OLMo 论文，机构简介记录其与 Ai2 的研究经历。 [机构人物页](https://www.cs.washington.edu/people/faculty/noah-smith/) · [OLMo](https://arxiv.org/abs/2402.00838)
+- **[Yizhong Wang](people.md#ppl246)** · 参与 Ai2 的 Tülu 开放后训练研究，署名 Tülu 3。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
+
+<a id="team-crfm"></a>
+
+### 斯坦福大学 CRFM（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=crfm#library) · [团队官网或项目](https://crfm.stanford.edu/)
+
+- **[Percy Liang](people.md#ppl034)** · 参与发起斯坦福基础模型研究中心，署名 HELM。 [个人主页](https://cs.stanford.edu/~pliang/) · [Google Scholar](https://scholar.google.com/citations?user=pouyVyUAAAAJ) · [HELM](https://crfm.stanford.edu/helm/) · [团队或任职出处](https://crfm.stanford.edu/)
+- **[Tatsunori B. Hashimoto](people.md#ppl035)** · 署名斯坦福 CRFM 的 HELM 多维语言模型评估研究。 [个人主页](https://thashim.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=5ygiTwsAAAAJ) · [Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)
+
+<a id="team-berkeley-sky"></a>
+
+### UC Berkeley Sky Computing Lab（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=berkeley-sky#library) · [团队官网或项目](https://sky.cs.berkeley.edu/)
+
+- **[Woosuk Kwon](people.md#ppl039)** · 署名 Berkeley Sky Computing Lab 的 vLLM 研究。 [个人主页](https://woosuk.me/) · [Google Scholar](https://scholar.google.com/citations?user=_AT3eUcAAAAJ) · [vLLM 原始论文](https://arxiv.org/abs/2309.06180) · [团队或任职出处](https://sky.cs.berkeley.edu/project/vllm/)
+- **[郑联民 Lianmin Zheng](people.md#ppl040)** · 署名 SGLang 研究，实验室项目页收录该工作。 [个人主页](https://lmzheng.net/) · [Google Scholar](https://scholar.google.com/citations?user=_7Q8uIYAAAAJ) · [SGLang 项目](https://sky.cs.berkeley.edu/project/sglang/)
+- **[Ion Stoica](people.md#ppl043)** · 参与 Berkeley Sky Computing Lab 及早期 Ray 分布式运行时研究。 [个人主页](https://people.eecs.berkeley.edu/~istoica/) · [Ray 原始论文](https://www.usenix.org/conference/osdi18/presentation/moritz) · [团队或任职出处](https://sky.cs.berkeley.edu/people/)
+
+<a id="team-mit-han"></a>
+
+### MIT HAN Lab（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mit-han#library) · [团队官网或项目](https://hanlab.mit.edu/)
+
+- **[韩松 Song Han](people.md#ppl041)** · MIT HAN Lab 负责人，署名面向低比特推理的 AWQ。 [个人主页](https://hanlab.mit.edu/songhan) · [Google Scholar](https://scholar.google.com/citations?user=E0iCaa4AAAAJ) · [AWQ 论文](https://arxiv.org/abs/2306.00978)
+
+<a id="team-mila"></a>
+
+### Mila — 魁北克人工智能研究院（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mila#library) · [团队官网或项目](https://mila.quebec/)
+
+- **[约书亚·本吉奥 Yoshua Bengio](people.md#ppl088)** · Mila 创始人，研究神经网络语言建模。 [个人主页](https://yoshuabengio.org/) · [A Neural Probabilistic Language Model](https://www.jmlr.org/papers/v3/bengio03a.html) · [团队或任职出处](https://mila.quebec/en/directory/yoshua-bengio)
+- **[Dzmitry Bahdanau](people.md#ppl281)** · 早期与蒙特利尔的合作者开展神经机器翻译研究。 [学术作者页](https://aclanthology.org/people/dzmitry-bahdanau/) · [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
+
+<a id="team-amii"></a>
+
+### Alberta Machine Intelligence Institute（Amii）（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=amii#library) · [团队官网或项目](https://www.amii.ca/)
+
+- **[理查德·萨顿 Richard S. Sutton](people.md#ppl095)** · Amii 人物页公开其强化学习研究与合作经历。 [机构人物页](https://www.amii.ca/people/richard-s-sutton) · [Google Scholar](https://scholar.google.com/citations?user=6m4wv6gAAAAJ) · [Reinforcement Learning: An Introduction](https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2)
+
 <a id="team-princeton"></a>
 
 ### 普林斯顿大学（6 位）
@@ -2023,14 +2214,6 @@
 - **[蔡天乐 Tianle Cai](people.md#ppl252)** · 个人主页列有普林斯顿大学的高效推理研究，署名 Medusa。 [个人主页](https://ctlllll.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CvwLRSMAAAAJ) · [Medusa](https://arxiv.org/abs/2401.10774)
 - **[邓嘉 Jia Deng](people.md#ppl304)** · 普林斯顿大学个人主页记录其视觉识别、数据集和三维研究。 [个人主页](https://www.cs.princeton.edu/~jiadeng/) · [Google Scholar](https://scholar.google.com/citations?user=U3Eub-EAAAAJ) · [ImageNet: A Large-Scale Hierarchical Image Database](https://ieeexplore.ieee.org/document/5206848) · [团队或任职出处](https://www.cs.princeton.edu/people/profile/jiadeng)
 - **[陈丹琦 Danqi Chen](people.md#ppl323)** · 普林斯顿大学个人主页列有阅读理解、信息检索和语言模型研究。 [个人主页](https://www.cs.princeton.edu/~danqic/) · [Google Scholar](https://scholar.google.com/citations?user=sVR8ktkAAAAJ) · [DrQA 论文](https://aclanthology.org/P17-1171/)
-
-<a id="team-kaldi"></a>
-
-### Kaldi 语音识别项目（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kaldi#library) · [团队官网或项目](https://kaldi-asr.org/)
-
-- **[Daniel Povey](people.md#ppl310)** · 个人主页列有 Kaldi 工具和语音识别研究。 [个人主页](https://www.danielpovey.com/) · [Kaldi Speech Recognition Toolkit](https://kaldi-asr.org/doc/)
 
 <a id="team-umass-ciir"></a>
 
@@ -2084,22 +2267,6 @@
 
 - **[Jun Wang](people.md#ppl268)** · 以 UCL 研究者身份参与实时竞价与在线广告研究。 [机构人物页](https://profiles.ucl.ac.uk/10613-jun-wang) · [Display Advertising with Real-Time Bidding](https://arxiv.org/abs/1610.03013)
 
-<a id="team-yahoo"></a>
-
-### Yahoo Research（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=yahoo#library) · [团队官网或项目](https://www.yahooinc.com/research/)
-
-- **[Lihong Li](people.md#ppl271)** · 论文记录在 Yahoo 的新闻推荐与在线学习研究。 [个人主页](https://lihongli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Rqy5KDEAAAAJ) · [A Contextual-Bandit Approach to Personalized News Article Recommendation](https://arxiv.org/abs/1003.0146) · [团队或任职出处](https://doi.org/10.1145/1772690.1772758)
-
-<a id="team-criteo"></a>
-
-### Criteo AI Lab（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=criteo#library) · [团队官网或项目](https://ailab.criteo.com/)
-
-- **[Olivier Chapelle](people.md#ppl270)** · Criteo 时期署名展示广告响应与转化延迟建模研究。 [学术作者页](https://dblp.org/pid/05/6290.html) · [Simple and Scalable Response Prediction for Display Advertising](https://doi.org/10.1145/2532128)
-
 <a id="team-ucsd"></a>
 
 ### 加州大学圣迭戈分校 / 计算机科学（2 位）
@@ -2116,14 +2283,6 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=grouplens#library) · [团队官网或项目](https://grouplens.org/)
 
 - **[Joseph A. Konstan](people.md#ppl274)** · 明尼苏达大学 GroupLens 研究成员。 [个人主页](https://www-users.cse.umn.edu/~konstan/) · [GroupLens: Applying Collaborative Filtering to Usenet News](https://doi.org/10.1145/245108.245126) · [团队或任职出处](https://grouplens.org/)
-
-<a id="team-lenskit"></a>
-
-### LensKit（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenskit#library) · [团队官网或项目](https://lenskit.org/)
-
-- **[Michael D. Ekstrand](people.md#ppl279)** · 个人主页列出 LensKit 工具开发与推荐评估研究。 [个人主页](https://md.ekstrandom.net/) · [LensKit 研究工具](https://lenskit.org/stable/research/index.html)
 
 <a id="team-nyu"></a>
 
@@ -2198,14 +2357,6 @@
 
 - **[William L. Hamilton](people.md#ppl314)** · 麦吉尔大学学术主页列有图表示、知识图谱和大规模图学习研究。 [个人主页](https://www.cs.mcgill.ca/~wlh/) · [Inductive Representation Learning on Large Graphs](https://arxiv.org/abs/1706.02216)
 
-<a id="team-you"></a>
-
-### You.com（1 位）
-
-[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=you#library) · [团队官网或项目](https://you.com/)
-
-- **[Richard Socher](people.md#ppl282)** · 个人主页列有创立 You.com 与生成式搜索研发。 [个人主页](https://www.socher.org/) · [Google Scholar](https://scholar.google.com/citations?user=FaOcyfMAAAAJ) · [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://aclanthology.org/D13-1170/)
-
 <a id="team-illinois"></a>
 
 ### 伊利诺伊大学厄巴纳-香槟分校 / 数据挖掘（1 位）
@@ -2221,3 +2372,326 @@
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bar-ilan#library) · [团队官网或项目](https://dsai.biu.ac.il/)
 
 - **[Yoav Goldberg](people.md#ppl287)** · 巴伊兰大学人物页列有其句法分析与神经自然语言处理研究。 [机构人物页](https://dsai.biu.ac.il/team/prof-yoav-goldberg/) · [A Primer on Neural Network Models for Natural Language Processing](https://arxiv.org/abs/1510.00726)
+
+<a id="team-anu"></a>
+
+### 澳大利亚国立大学（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=anu#library) · [团队官网或项目](https://www.anu.edu.au/)
+
+[查本机构 4 位论文作者](people-overseas-academia.md#publications-anu)
+
+
+<a id="team-berkeley-university"></a>
+
+### 加州大学伯克利分校（29 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=berkeley-university#library) · [团队官网或项目](https://www.berkeley.edu/)
+
+[查本机构 29 位论文作者](people-overseas-academia.md#publications-berkeley-university)
+
+
+<a id="team-cambridge-university"></a>
+
+### 剑桥大学（25 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cambridge-university#library) · [团队官网或项目](https://www.cam.ac.uk/)
+
+[查本机构 25 位论文作者](people-overseas-academia.md#publications-cambridge-university)
+
+
+<a id="team-cmu-university"></a>
+
+### 卡内基梅隆大学（32 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cmu-university#library) · [团队官网或项目](https://www.cmu.edu/)
+
+[查本机构 32 位论文作者](people-overseas-academia.md#publications-cmu-university)
+
+
+<a id="team-edinburgh-university"></a>
+
+### 爱丁堡大学（5 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=edinburgh-university#library) · [团队官网或项目](https://www.ed.ac.uk/)
+
+[查本机构 5 位论文作者](people-overseas-academia.md#publications-edinburgh-university)
+
+
+<a id="team-epfl"></a>
+
+### 洛桑联邦理工学院（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=epfl#library) · [团队官网或项目](https://www.epfl.ch/en/)
+
+[查本机构 2 位论文作者](people-overseas-academia.md#publications-epfl)
+
+
+<a id="team-eth-zurich"></a>
+
+### 苏黎世联邦理工学院（23 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=eth-zurich#library) · [团队官网或项目](https://ethz.ch/)
+
+[查本机构 23 位论文作者](people-overseas-academia.md#publications-eth-zurich)
+
+
+<a id="team-harvard-university"></a>
+
+### 哈佛大学（7 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=harvard-university#library) · [团队官网或项目](https://www.harvard.edu/)
+
+[查本机构 7 位论文作者](people-overseas-academia.md#publications-harvard-university)
+
+
+<a id="team-imperial-university"></a>
+
+### 帝国理工学院（10 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=imperial-university#library) · [团队官网或项目](https://www.imperial.ac.uk/)
+
+[查本机构 10 位论文作者](people-overseas-academia.md#publications-imperial-university)
+
+
+<a id="team-kaist"></a>
+
+### 韩国科学技术院（5 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kaist#library) · [团队官网或项目](https://www.kaist.ac.kr/en/)
+
+[查本机构 5 位论文作者](people-overseas-academia.md#publications-kaist)
+
+
+<a id="team-korea-university"></a>
+
+### 高丽大学（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=korea-university#library) · [团队官网或项目](https://www.korea.edu/)
+
+[查本机构 2 位论文作者](people-overseas-academia.md#publications-korea-university)
+
+
+<a id="team-kyoto"></a>
+
+### 京都大学（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kyoto#library) · [团队官网或项目](https://www.kyoto-u.ac.jp/en)
+
+[查本机构 2 位论文作者](people-overseas-academia.md#publications-kyoto)
+
+
+<a id="team-mcgill-university"></a>
+
+### 麦吉尔大学（16 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mcgill-university#library) · [团队官网或项目](https://www.mcgill.ca/)
+
+[查本机构 16 位论文作者](people-overseas-academia.md#publications-mcgill-university)
+
+
+<a id="team-melbourne"></a>
+
+### 墨尔本大学（3 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=melbourne#library) · [团队官网或项目](https://www.unimelb.edu.au/)
+
+[查本机构 3 位论文作者](people-overseas-academia.md#publications-melbourne)
+
+
+<a id="team-mit-university"></a>
+
+### 麻省理工学院（33 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=mit-university#library) · [团队官网或项目](https://www.mit.edu/)
+
+[查本机构 33 位论文作者](people-overseas-academia.md#publications-mit-university)
+
+
+<a id="team-monash"></a>
+
+### 莫纳什大学（12 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=monash#library) · [团队官网或项目](https://www.monash.edu/)
+
+[查本机构 12 位论文作者](people-overseas-academia.md#publications-monash)
+
+
+<a id="team-ntu-sg"></a>
+
+### 新加坡南洋理工大学（29 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ntu-sg#library) · [团队官网或项目](https://www.ntu.edu.sg/)
+
+[查本机构 29 位论文作者](people-overseas-academia.md#publications-ntu-sg)
+
+
+<a id="team-nus"></a>
+
+### 新加坡国立大学（25 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nus#library) · [团队官网或项目](https://www.nus.edu.sg/)
+
+[查本机构 25 位论文作者](people-overseas-academia.md#publications-nus)
+
+
+<a id="team-nyu-university"></a>
+
+### 纽约大学（5 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nyu-university#library) · [团队官网或项目](https://www.nyu.edu/)
+
+[查本机构 5 位论文作者](people-overseas-academia.md#publications-nyu-university)
+
+
+<a id="team-oxford-university"></a>
+
+### 牛津大学（26 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=oxford-university#library) · [团队官网或项目](https://www.ox.ac.uk/)
+
+[查本机构 26 位论文作者](people-overseas-academia.md#publications-oxford-university)
+
+
+<a id="team-snu"></a>
+
+### 首尔大学（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=snu#library) · [团队官网或项目](https://en.snu.ac.kr/)
+
+[查本机构 1 位论文作者](people-overseas-academia.md#publications-snu)
+
+
+<a id="team-stanford-university"></a>
+
+### 斯坦福大学（34 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=stanford-university#library) · [团队官网或项目](https://www.stanford.edu/)
+
+[查本机构 34 位论文作者](people-overseas-academia.md#publications-stanford-university)
+
+
+<a id="team-sydney"></a>
+
+### 悉尼大学（16 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sydney#library) · [团队官网或项目](https://www.sydney.edu.au/)
+
+[查本机构 16 位论文作者](people-overseas-academia.md#publications-sydney)
+
+
+<a id="team-toronto-university"></a>
+
+### 多伦多大学（25 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=toronto-university#library) · [团队官网或项目](https://www.utoronto.ca/)
+
+[查本机构 25 位论文作者](people-overseas-academia.md#publications-toronto-university)
+
+
+<a id="team-tum-university"></a>
+
+### 慕尼黑工业大学（22 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tum-university#library) · [团队官网或项目](https://www.tum.de/)
+
+[查本机构 22 位论文作者](people-overseas-academia.md#publications-tum-university)
+
+
+<a id="team-ubc-university"></a>
+
+### 不列颠哥伦比亚大学（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ubc-university#library) · [团队官网或项目](https://www.ubc.ca/)
+
+[查本机构 2 位论文作者](people-overseas-academia.md#publications-ubc-university)
+
+
+<a id="team-ucl-university"></a>
+
+### 伦敦大学学院（19 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ucl-university#library) · [团队官网或项目](https://www.ucl.ac.uk/)
+
+[查本机构 19 位论文作者](people-overseas-academia.md#publications-ucl-university)
+
+
+<a id="team-uiuc-university"></a>
+
+### 伊利诺伊大学厄巴纳-香槟分校（8 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uiuc-university#library) · [团队官网或项目](https://illinois.edu/)
+
+[查本机构 8 位论文作者](people-overseas-academia.md#publications-uiuc-university)
+
+
+<a id="team-unsw"></a>
+
+### 新南威尔士大学（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=unsw#library) · [团队官网或项目](https://www.unsw.edu.au/)
+
+[查本机构 4 位论文作者](people-overseas-academia.md#publications-unsw)
+
+
+<a id="team-usc-university"></a>
+
+### University of Southern California（7 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=usc-university#library) · [团队官网或项目](https://www.usc.edu/)
+
+[查本机构 7 位论文作者](people-overseas-academia.md#publications-usc-university)
+
+
+<a id="team-utokyo"></a>
+
+### 东京大学（15 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=utokyo#library) · [团队官网或项目](https://www.u-tokyo.ac.jp/en/)
+
+[查本机构 15 位论文作者](people-overseas-academia.md#publications-utokyo)
+
+
+<a id="team-uts"></a>
+
+### 悉尼科技大学（14 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uts#library) · [团队官网或项目](https://www.uts.edu.au/)
+
+[查本机构 14 位论文作者](people-overseas-academia.md#publications-uts)
+
+
+<a id="team-uva-amsterdam"></a>
+
+### 阿姆斯特丹大学（20 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uva-amsterdam#library) · [团队官网或项目](https://www.uva.nl/)
+
+[查本机构 20 位论文作者](people-overseas-academia.md#publications-uva-amsterdam)
+
+
+<a id="team-uw-university"></a>
+
+### 华盛顿大学（4 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uw-university#library) · [团队官网或项目](https://www.washington.edu/)
+
+[查本机构 4 位论文作者](people-overseas-academia.md#publications-uw-university)
+
+
+<a id="team-waseda"></a>
+
+### 早稻田大学（8 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=waseda#library) · [团队官网或项目](https://www.waseda.jp/top/en)
+
+[查本机构 8 位论文作者](people-overseas-academia.md#publications-waseda)
+
+
+<a id="team-waterloo-university"></a>
+
+### 滑铁卢大学（6 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=waterloo-university#library) · [团队官网或项目](https://uwaterloo.ca/)
+
+[查本机构 6 位论文作者](people-overseas-academia.md#publications-waterloo-university)

@@ -1,0 +1,304 @@
+{
+  "team": "oxford-university",
+  "organization": {
+    "label": "牛津大学",
+    "group": "academic-international",
+    "url": "https://www.ox.ac.uk/"
+  },
+  "works": {
+    "W2895671740": {
+      "title": "Learning to Propagate Labels: Transductive Propagation Network for Few-shot Learning",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1805.10002",
+      "area": "classic-machine-learning"
+    },
+    "W2936459520": {
+      "title": "Augmented LiDAR Simulator for Autonomous Driving",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/lra.2020.2969927",
+      "area": "computer-vision"
+    },
+    "W3000255543": {
+      "title": "Connecting Image Denoising and High-Level Vision Tasks via Deep Learning",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tip.2020.2964518",
+      "area": "classic-machine-learning"
+    },
+    "W3129619124": {
+      "title": "DETR for Crowd Pedestrian Detection",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2012.06785",
+      "area": "computer-vision"
+    },
+    "W4389267014": {
+      "title": "A medical multimodal large language model for future pandemics",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s41746-023-00952-2",
+      "area": "model-architecture"
+    },
+    "W4408787990": {
+      "title": "Knowledge Graphs for Multi-modal Learning: Survey and Perspective",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.inffus.2025.103124",
+      "area": "graph-learning-and-mining"
+    },
+    "W4415016576": {
+      "title": "CompBench: Benchmarking Complex Instruction-guided Image Editing",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.12200",
+      "area": "computer-vision"
+    },
+    "W4417189833": {
+      "title": "A Survey on Diffusion Models for Time Series and Spatio-Temporal Data",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3783986",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/aaai/ChenCZHX25": {
+      "title": "EditBoard: Towards a Comprehensive Evaluation Benchmark for Text-Based Video Editing Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1609/AAAI.V39I15.33754",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/aistats/WangH25": {
+      "title": "On Subjective Uncertainty Quantification and Calibration in Natural Language Generation",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v258/wang25i.html",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/eccv/LuoLWZTWGF26": {
+      "title": "From Evaluation to Enhancement: Benchmarking and Improving Think-with-Video Reasoning for Video Generative Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37595-7_30",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/emnlp/ShiLZSJMZ25": {
+      "title": "ConstraintLLM: A Neuro-Symbolic Framework for Industrial-Level Constraint Programming",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.EMNLP-MAIN.809",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/iclr/EirasP0KB25": {
+      "title": "Do as I do (Safely): Mitigating Task-Specific Fine-tuning Risks in Large Language Models",
+      "year": 2025,
+      "url": "https://openreview.net/forum?id=lXE5lB6ppV",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/conf/iclr/KupynKR26": {
+      "title": "S3OD: Towards Generalizable Salient Object Detection with Synthetic Data",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ead7401f3a05d5285f49a915cfac2f2a-Abstract-Conference.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/OldfieldTPBB26": {
+      "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a829e299ebc1c1615ddb09e98fb6ce8-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/SaravananKKR26": {
+      "title": "DiffBED: Scaling Bayesian Experimental Design to High-Dimensions",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d4f8c7e5b97eeda59a81cc736e0f43e1-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/SimsFNKLFTL26": {
+      "title": "StochasTok: Improving Fine-Grained Subword Understanding in LLMs",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e00e10efe3ed652b89044687b2f48c71-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/VaidhyanathanSA26": {
+      "title": "A Physics-Inspired Optimizer: Velocity Regularized Adam",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/480539500e94342afc37e89d90ba8e9a-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/ijcai/AbateGJKPW26": {
+      "title": "Semantically Labelled Automata for Multi-Task Reinforcement Learning with LTL Instructions",
+      "year": 2026,
+      "url": "https://doi.org/10.24963/IJCAI.2026/1",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/kdd/KondrupSAYXPZGB26": {
+      "title": "CrediBench: Web-Scale Network Data for Credibility Prediction",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817476",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/kdd/LeiLXLYCLTW26": {
+      "title": "Are LLMs Socially Adaptive? Contrasting Belief Evolution in Large Language Models and Humans",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818977",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Adel Bibi",
+      "author": "https://dblp.org/pid/176/0964",
+      "work": "https://dblp.org/rec/conf/iclr/OldfieldTPBB26",
+      "id": "PPL3812"
+    },
+    {
+      "name": "Christian Rupprecht",
+      "author": "https://dblp.org/pid/76/744-1",
+      "work": "https://dblp.org/rec/conf/iclr/KupynKR26",
+      "id": "PPL3813"
+    },
+    {
+      "name": "Christopher C. Holmes",
+      "author": "https://dblp.org/pid/08/6129",
+      "work": "https://dblp.org/rec/conf/aistats/WangH25",
+      "id": "PPL3814"
+    },
+    {
+      "name": "Feihu Zhang",
+      "author": "A5101421861",
+      "work": "W2936459520",
+      "id": "PPL3815"
+    },
+    {
+      "name": "Fenglin Liu",
+      "author": "A5100632772",
+      "work": "W4389267014",
+      "id": "PPL3816"
+    },
+    {
+      "name": "Francisco Girbal Eiras",
+      "author": "https://dblp.org/pid/218/5843",
+      "work": "https://dblp.org/rec/conf/iclr/EirasP0KB25",
+      "id": "PPL3817"
+    },
+    {
+      "name": "Giuseppe De Giacomo",
+      "author": "https://dblp.org/pid/g/GDGiacomo",
+      "work": "https://dblp.org/rec/conf/ijcai/AbateGJKPW26",
+      "id": "PPL3818",
+      "scholar": "Sfo4K0oAAAAJ"
+    },
+    {
+      "name": "Hao Fei",
+      "author": "https://dblp.org/pid/81/3569-1",
+      "work": "https://dblp.org/rec/conf/eccv/LuoLWZTWGF26",
+      "id": "PPL3819",
+      "homepage": "https://haofei.vip/",
+      "scholar": "YGDX46AAAAAJ"
+    },
+    {
+      "name": "Jakob N. Foerster",
+      "author": "https://dblp.org/pid/176/5095",
+      "work": "https://dblp.org/rec/conf/iclr/SimsFNKLFTL26",
+      "id": "PPL3820",
+      "scholar": "6z4lQzMAAAAJ"
+    },
+    {
+      "name": "Jianbo Jiao",
+      "author": "A5017599481",
+      "work": "W3000255543",
+      "id": "PPL3821"
+    },
+    {
+      "name": "Jiaoyan Chen",
+      "author": "A5085691361",
+      "work": "W4408787990",
+      "id": "PPL3822"
+    },
+    {
+      "name": "Juho Lee",
+      "author": "A5100680423",
+      "work": "W2895671740",
+      "id": "PPL3823"
+    },
+    {
+      "name": "Lei Clifton",
+      "author": "A5055138562",
+      "work": "W4389267014",
+      "id": "PPL3824"
+    },
+    {
+      "name": "Lei Lü",
+      "author": "A5053733933",
+      "work": "W4389267014",
+      "id": "PPL3825"
+    },
+    {
+      "name": "Lin Chen",
+      "author": "A5100443704",
+      "work": "W3129619124",
+      "id": "PPL3826"
+    },
+    {
+      "name": "Michael A. Osborne",
+      "author": "https://dblp.org/pid/59/6403",
+      "work": "https://dblp.org/rec/conf/iclr/VaidhyanathanSA26",
+      "id": "PPL3827"
+    },
+    {
+      "name": "Michael M. Bronstein",
+      "author": "https://dblp.org/pid/07/2668",
+      "work": "https://dblp.org/rec/conf/kdd/KondrupSAYXPZGB26",
+      "id": "PPL3828",
+      "scholar": "UU3N6-UAAAAJ"
+    },
+    {
+      "name": "Minghao Liu",
+      "author": "https://dblp.org/pid/119/3234-1",
+      "work": "https://dblp.org/rec/conf/emnlp/ShiLZSJMZ25",
+      "id": "PPL3829",
+      "homepage": "https://minghao-liu.github.io/",
+      "scholar": "qR3mRHIAAAAJ"
+    },
+    {
+      "name": "Philip Torr",
+      "author": "https://dblp.org/pid/t/PhilipHSTorr",
+      "work": "https://dblp.org/rec/conf/kdd/LeiLXLYCLTW26",
+      "id": "PPL3830",
+      "homepage": "https://www.robots.ox.ac.uk/~phst/",
+      "scholar": "kPxa2w0AAAAJ"
+    },
+    {
+      "name": "Qian Xie",
+      "author": "https://dblp.org/pid/36/789-1",
+      "work": "https://dblp.org/rec/conf/aaai/ChenCZHX25",
+      "id": "PPL3831"
+    },
+    {
+      "name": "Tingting Zhu",
+      "author": "A5055850985",
+      "work": "W4389267014",
+      "id": "PPL3832"
+    },
+    {
+      "name": "Tom Rainforth",
+      "author": "https://dblp.org/pid/166/1198",
+      "work": "https://dblp.org/rec/conf/iclr/SaravananKKR26",
+      "id": "PPL3833"
+    },
+    {
+      "name": "Yee Whye Teh",
+      "author": "https://dblp.org/pid/88/2483",
+      "work": "https://dblp.org/rec/conf/iclr/SimsFNKLFTL26",
+      "id": "PPL3834",
+      "scholar": "y-nUzMwAAAAJ"
+    },
+    {
+      "name": "Yiyuan Yang",
+      "author": "A5019084435",
+      "work": "W4417189833",
+      "id": "PPL3835"
+    },
+    {
+      "name": "Zhangdaihong Liu",
+      "author": "A5040149528",
+      "work": "W4389267014",
+      "id": "PPL3836"
+    },
+    {
+      "name": "Zhenfei Yin",
+      "author": "A5111249501",
+      "work": "W4415016576",
+      "id": "PPL3837"
+    }
+  ]
+}

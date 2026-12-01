@@ -1,0 +1,207 @@
+{
+  "team": "mcgill-university",
+  "organization": {
+    "label": "麦吉尔大学",
+    "group": "academic-international",
+    "url": "https://www.mcgill.ca/"
+  },
+  "works": {
+    "W2999900776": {
+      "title": "AdSherlock: Efficient and Deployable Click Fraud Detection for Mobile Applications",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tmc.2020.2966991",
+      "area": "graph-learning-and-mining"
+    },
+    "W4313459318": {
+      "title": "FaithDial : A Faithful Benchmark for Information-Seeking Dialogue",
+      "year": 2022,
+      "url": "https://doi.org/10.1162/tacl_a_00529",
+      "area": "natural-language-processing"
+    },
+    "W4382396965": {
+      "title": "Coarse-to-Fine Knowledge-Enhanced Multi-Interest Learning Framework for Multi-Behavior Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3606369",
+      "area": "recommender-systems"
+    },
+    "W4388514618": {
+      "title": "Towards Automated Negative Sampling in Implicit Recommendation",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.03526",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/acl/PastiOOCV26": {
+      "title": "Prefix Parsing is Just Parsing",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-SHORT.25",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/ErnstSCWC25": {
+      "title": "Where Did That Come From? Sentence-Level Error-Tolerant Attribution",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.339",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/iclr/HuangXZCHZ26": {
+      "title": "One Demo Is All It Takes: Planning Domain Derivation with LLMs from A Single Demonstration",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/052483e6d5097f8d1892f04bfc90da41-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/LiuFBNPL23": {
+      "title": "MeshDiffusion: Score-based Generative 3D Mesh Modeling",
+      "year": 2023,
+      "url": "https://openreview.net/forum?id=0cpM2ApF9p6",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/MondalPRSR24": {
+      "title": "Efficient Dynamics Modeling in Interactive Environments with Koopman Theory",
+      "year": 2024,
+      "url": "https://openreview.net/forum?id=fkrYDQaHOJ",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/RalambomihantaA26": {
+      "title": "Learning From the Past with Cascading Eligibility Traces",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e647dad9086b5a4cc136e1d1926cc172-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icml/KapoorBKLRCHBBB24": {
+      "title": "Position: On the Societal Impact of Open Foundation Models",
+      "year": 2024,
+      "url": "https://proceedings.mlr.press/v235/kapoor24a.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/ijcai/LanctotLKBGDMBK26": {
+      "title": "Soft Condorcet Optimization for Ranking of General Agents (Extended Abstract)",
+      "year": 2026,
+      "url": "https://doi.org/10.24963/IJCAI.2026/925",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/kdd/TangKHNMS26": {
+      "title": "LLMSynthor: Macro-Aligned Micro-Records Synthesis with Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818965",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/wacv/ZhangJC25": {
+      "title": "FastVideoEdit: Leveraging Consistency Models for Efficient Text-to-Video Editing",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/WACV61041.2025.00360",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/www/TaiWHCHDKXHWLLW26": {
+      "title": "VeritasFi: An Adaptable, Multi-tiered RAG Framework for Multi-modal Financial Question Answering",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792795",
+      "area": "retrieval-agents-evaluation"
+    }
+  },
+  "people": [
+    {
+      "name": "Blake A. Richards",
+      "author": "https://dblp.org/pid/70/10850",
+      "work": "https://dblp.org/rec/conf/iclr/RalambomihantaA26",
+      "id": "PPL3796",
+      "scholar": "1CPY1LsAAAAJ"
+    },
+    {
+      "name": "Derek Nowrouzezahrai",
+      "author": "https://dblp.org/pid/30/4225",
+      "work": "https://dblp.org/rec/conf/iclr/LiuFBNPL23",
+      "id": "PPL3797",
+      "homepage": "https://cim.mcgill.ca/~derek/",
+      "scholar": "nCZ2PMcAAAAJ"
+    },
+    {
+      "name": "Doina Precup",
+      "author": "https://dblp.org/pid/p/DoinaPrecup",
+      "work": "https://dblp.org/rec/conf/ijcai/LanctotLKBGDMBK26",
+      "id": "PPL3798",
+      "scholar": "j54VcVEAAAAJ"
+    },
+    {
+      "name": "Fuyuan Lyu",
+      "author": "A5079054140",
+      "work": "W4388514618",
+      "id": "PPL3799"
+    },
+    {
+      "name": "Haolun Wu",
+      "author": "A5028155508",
+      "work": "W4382396965",
+      "id": "PPL3800"
+    },
+    {
+      "name": "James J. Clark",
+      "author": "https://dblp.org/pid/60/4425",
+      "work": "https://dblp.org/rec/conf/wacv/ZhangJC25",
+      "id": "PPL3801"
+    },
+    {
+      "name": "Joelle Pineau",
+      "author": "https://dblp.org/pid/p/JoellePineau",
+      "work": "https://dblp.org/rec/conf/icml/KapoorBKLRCHBBB24",
+      "id": "PPL3802",
+      "scholar": "CEt6_mMAAAAJ"
+    },
+    {
+      "name": "Kaleem Siddiqi",
+      "author": "https://dblp.org/pid/s/KaleemSiddiqi",
+      "work": "https://dblp.org/rec/conf/iclr/MondalPRSR24",
+      "id": "PPL3803"
+    },
+    {
+      "name": "Lijun Sun",
+      "author": "https://dblp.org/pid/89/6423-1",
+      "work": "https://dblp.org/rec/conf/kdd/TangKHNMS26",
+      "id": "PPL3804",
+      "homepage": "https://www.mcgill.ca/civil/lijun-sun",
+      "scholar": "qi4IEtkAAAAJ"
+    },
+    {
+      "name": "Mark Coates",
+      "author": "https://dblp.org/pid/c/MarkCoates",
+      "work": "https://dblp.org/rec/conf/iclr/HuangXZCHZ26",
+      "id": "PPL3805",
+      "scholar": "qxWORNoAAAAJ"
+    },
+    {
+      "name": "Meng Cao",
+      "author": "https://dblp.org/pid/67/833-3",
+      "work": "https://dblp.org/rec/conf/emnlp/ErnstSCWC25",
+      "id": "PPL3806"
+    },
+    {
+      "name": "Mingyuan Xia",
+      "author": "A5049740011",
+      "work": "W2999900776",
+      "id": "PPL3807"
+    },
+    {
+      "name": "Siva Reddy",
+      "author": "A5102886212",
+      "work": "W4313459318",
+      "id": "PPL3808"
+    },
+    {
+      "name": "Sivan Milton",
+      "author": "A5052381685",
+      "work": "W4313459318",
+      "id": "PPL3809"
+    },
+    {
+      "name": "Timothy J. O'Donnell",
+      "author": "https://dblp.org/pid/89/3188",
+      "work": "https://dblp.org/rec/conf/acl/PastiOOCV26",
+      "id": "PPL3810",
+      "scholar": "iYjXhYwAAAAJ"
+    },
+    {
+      "name": "Xinyu Wang",
+      "author": "https://dblp.org/pid/68/1277-61",
+      "work": "https://dblp.org/rec/conf/www/TaiWHCHDKXHWLLW26",
+      "id": "PPL3811"
+    }
+  ]
+}

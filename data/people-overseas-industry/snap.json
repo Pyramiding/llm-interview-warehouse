@@ -1,0 +1,24 @@
+{
+  "team": "snap",
+  "organization": {
+    "label": "Snap Research",
+    "group": "international",
+    "url": "https://research.snap.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/sigir/JeonBZL26": {
+      "title": "ATVG: Agentic System for Factually Grounded Travel Advertisement Video Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808387",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Xiao Bai",
+      "author": "https://dblp.org/pid/99/4833-2",
+      "work": "https://dblp.org/rec/conf/sigir/JeonBZL26",
+      "id": "PPL3641"
+    }
+  ]
+}

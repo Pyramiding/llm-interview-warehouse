@@ -1,0 +1,25 @@
+{
+  "team": "mistral",
+  "organization": {
+    "label": "Mistral AI",
+    "group": "international",
+    "url": "https://mistral.ai/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/iclr/ManinisCGKCXCSH25": {
+      "title": "TIPS: Text-Image Pretraining with Spatial awareness",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/ManinisCGKCXCSH25",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Soham Ghosh",
+      "author": "https://dblp.org/pid/42/11314-1",
+      "work": "https://dblp.org/rec/conf/iclr/ManinisCGKCXCSH25",
+      "id": "PPL3630",
+      "scholar": "QkZ8ZHEAAAAJ"
+    }
+  ]
+}

@@ -371,7 +371,7 @@
     },
     "allenai": {
       "label": "Allen Institute for AI（Ai2）",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://allenai.org/"
     },
     "sakana": {
@@ -466,27 +466,27 @@
     },
     "crfm": {
       "label": "斯坦福大学 CRFM",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://crfm.stanford.edu/"
     },
     "berkeley-sky": {
       "label": "UC Berkeley Sky Computing Lab",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://sky.cs.berkeley.edu/"
     },
     "mit-han": {
       "label": "MIT HAN Lab",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://hanlab.mit.edu/"
     },
     "mila": {
       "label": "Mila — 魁北克人工智能研究院",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://mila.quebec/"
     },
     "amii": {
       "label": "Alberta Machine Intelligence Institute（Amii）",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.amii.ca/"
     },
     "linkedin": {
@@ -561,7 +561,7 @@
     },
     "princeton": {
       "label": "普林斯顿大学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.cs.princeton.edu/"
     },
     "kaldi": {
@@ -571,32 +571,32 @@
     },
     "umass-ciir": {
       "label": "UMass Amherst / CIIR",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://ciir.cs.umass.edu/"
     },
     "cmu-lti": {
       "label": "卡内基梅隆大学 / Language Technologies Institute",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.lti.cs.cmu.edu/"
     },
     "waterloo-ir": {
       "label": "滑铁卢大学 / 信息检索",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://cs.uwaterloo.ca/"
     },
     "cornell-ai": {
       "label": "康奈尔大学 / 机器学习与信息检索",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.cs.cornell.edu/"
     },
     "uva-ir": {
       "label": "阿姆斯特丹大学 / 信息检索",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://irlab.science.uva.nl/"
     },
     "ucl": {
       "label": "伦敦大学学院 / 机器学习与数据科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.ucl.ac.uk/computer-science/"
     },
     "yahoo": {
@@ -611,12 +611,12 @@
     },
     "ucsd": {
       "label": "加州大学圣迭戈分校 / 计算机科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://cse.ucsd.edu/"
     },
     "grouplens": {
       "label": "明尼苏达大学 / GroupLens",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://grouplens.org/"
     },
     "lenskit": {
@@ -626,47 +626,47 @@
     },
     "nyu": {
       "label": "纽约大学 / 人工智能研究",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://cds.nyu.edu/"
     },
     "edinburgh": {
       "label": "爱丁堡大学 / Informatics",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.ed.ac.uk/informatics"
     },
     "oxford-vgg": {
       "label": "牛津大学 / VGG",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.robots.ox.ac.uk/~vgg/"
     },
     "freiburg": {
       "label": "弗赖堡大学 / 计算机视觉",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://lmb.informatik.uni-freiburg.de/"
     },
     "toronto": {
       "label": "多伦多大学 / 计算机科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://web.cs.toronto.edu/"
     },
     "berkeley-vision": {
       "label": "UC Berkeley / 视觉研究",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://bair.berkeley.edu/"
     },
     "yale": {
       "label": "耶鲁大学 / 计算机科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://cpsc.yale.edu/"
     },
     "washington": {
       "label": "华盛顿大学 / 计算机科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.cs.washington.edu/"
     },
     "mcgill": {
       "label": "麦吉尔大学 / 计算机科学",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://www.cs.mcgill.ca/"
     },
     "you": {
@@ -676,12 +676,12 @@
     },
     "illinois": {
       "label": "伊利诺伊大学厄巴纳-香槟分校 / 数据挖掘",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://siebelschool.illinois.edu/"
     },
     "bar-ilan": {
       "label": "巴伊兰大学 / 自然语言处理",
-      "group": "international",
+      "group": "academic-international",
       "url": "https://dsai.biu.ac.il/"
     },
     "baidu-search": {

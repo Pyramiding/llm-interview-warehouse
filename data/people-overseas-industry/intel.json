@@ -1,0 +1,266 @@
+{
+  "team": "intel",
+  "organization": {
+    "label": "Intel / Intel Labs",
+    "group": "international",
+    "url": "https://www.intel.com/content/www/us/en/research/about-labs.html"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/asplos/GuKULSMID25": {
+      "title": "PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3676641.3716267",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/conf/cvpr/DaiDSHWQHSWGSYZ22": {
+      "title": "BigDL 2.0: Seamless Scaling of AI Pipelines from Laptops to Distributed Cluster",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/CVPR52688.2022.02076",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/dac/DasBMKMPPRBNB25": {
+      "title": "Machine Learning-Driven STL Generation for Enhancing Functional Safety of E/E Systems",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/DAC63849.2025.11132095",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/eacl/TianSLYLZ26": {
+      "title": "FLAT-LLM: Fine-grained Low-rank Activation Space Transformation for Large Language Model Compression",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-EACL.156",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/eccv/IsikdoganNWMSM20": {
+      "title": "SemifreddoNets: Partially Frozen Neural Networks for Efficient Computer Vision Systems",
+      "year": 2020,
+      "url": "https://doi.org/10.1007/978-3-030-58583-9_12",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/eccv/RobertsWZDLRMRTLHSK26": {
+      "title": "SPEAR: A Simulator for Photorealistic Embodied AI Research",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37627-5_5",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/hpca/KimXHWLAFWK26": {
+      "title": "LiLo: Harnessing the on-Chip Accelerators in Intel CPUs for Compressed LLM Inference Acceleration",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/HPCA68181.2026.11408577",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/conf/iclr/MahbubKX26": {
+      "title": "PRISM: Enhancing PRotein Inverse Folding through Fine- Grained Retrieval on Structure-Sequence Multimodal Representations",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/MahbubKX26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/MeschederDLBSHL26": {
+      "title": "Sharp Monocular View Synthesis in Less Than a Second",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/MeschederDLBSHL26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhouZLGFKTH26": {
+      "title": "Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ZhouZLGFKTH26",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/icra/WofkRMK23": {
+      "title": "Monocular Visual-Inertial Depth Estimation",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/ICRA48891.2023.10161013",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/iros/SharmaGGHNG21": {
+      "title": "PG-RRT: A Gaussian Mixture Model Driven, Kinematically Constrained Bi-directional RRT for Robot Path Planning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/IROS51168.2021.9636134",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/isca/ManPWXSK26": {
+      "title": "Scalable Synthesis of Distributed Llm Workloads Through Symbolic Tensor Graphs",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/ISCA66397.2026.00170",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/naacl/MahmudTPCCWAJ25": {
+      "title": "AutoParLLM: GNN-guided Context Generation for Zero-Shot Code Parallelization using LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.NAACL-LONG.593",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/nips/0003AS0BLWL24": {
+      "title": "Toward Efficient Inference for Mixture of Experts",
+      "year": 2024,
+      "url": "https://dblp.org/rec/conf/nips/0003AS0BLWL24",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/conf/nips/KollingVT25": {
+      "title": "Large Language Models as Model Organisms for Human Associative Learning",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/nips/KollingVT25",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/nips/KusumbaPMKBY25": {
+      "title": "EraseFlow: Learning Concept Erasure Policies via GFlowNet-Driven Alignment",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/nips/KusumbaPMKBY25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/recsys/XueWZPBKMDZ23": {
+      "title": "Graph Enhanced Feature Engineering for Privacy Preserving Recommendation Systems",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3626221.3627290",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/sc/DharumanHBFHSZW24": {
+      "title": "MProt-DPO: Breaking the ExaFLOPS Barrier for Multimodal Protein Design Workflows with Direct Preference Optimization",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/SC41406.2024.00013",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/conf/sc/HossainBAUKVDGL23": {
+      "title": "Demonstration of Portable Performance of Scientific Machine Learning on High Performance Computing Systems",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3624062.3624138",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Arnab Raha",
+      "author": "https://dblp.org/pid/69/10426",
+      "work": "https://dblp.org/rec/conf/dac/DasBMKMPPRBNB25",
+      "id": "PPL3514"
+    },
+    {
+      "name": "Chyuan-Tyng Wu",
+      "author": "https://dblp.org/pid/172/9613",
+      "work": "https://dblp.org/rec/conf/eccv/IsikdoganNWMSM20",
+      "id": "PPL3515"
+    },
+    {
+      "name": "Hai Li",
+      "author": "https://dblp.org/pid/30/5330-8",
+      "work": "https://dblp.org/rec/conf/eacl/TianSLYLZ26",
+      "id": "PPL3516"
+    },
+    {
+      "name": "Hsien-Hsin S. Lee",
+      "author": "https://dblp.org/pid/168/5992",
+      "work": "https://dblp.org/rec/conf/nips/0003AS0BLWL24",
+      "id": "PPL3517",
+      "homepage": "https://mathgenealogy.org/id.php?id=132896",
+      "scholar": "0EMCChEAAAAJ"
+    },
+    {
+      "name": "Ke Ding",
+      "author": "https://dblp.org/pid/79/1585-6",
+      "work": "https://dblp.org/rec/conf/recsys/XueWZPBKMDZ23",
+      "id": "PPL3518"
+    },
+    {
+      "name": "Kyle Min",
+      "author": "https://dblp.org/pid/218/5498-1",
+      "work": "https://dblp.org/rec/conf/nips/KusumbaPMKBY25",
+      "id": "PPL3519",
+      "scholar": "OEM7mQUAAAAJ"
+    },
+    {
+      "name": "María Jesús Garzarán",
+      "author": "https://dblp.org/pid/95/6451",
+      "work": "https://dblp.org/rec/conf/sc/DharumanHBFHSZW24",
+      "id": "PPL3520"
+    },
+    {
+      "name": "Matthias Müller",
+      "author": "https://dblp.org/pid/169/4686-1",
+      "work": "https://dblp.org/rec/conf/eccv/RobertsWZDLRMRTLHSK26",
+      "id": "PPL3521",
+      "scholar": "AeMLOMEAAAAJ"
+    },
+    {
+      "name": "Michael Galkin",
+      "author": "https://dblp.org/pid/160/8154",
+      "work": "https://dblp.org/rec/conf/iclr/ZhouZLGFKTH26",
+      "id": "PPL3522"
+    },
+    {
+      "name": "Paras Sharma",
+      "author": "https://dblp.org/pid/273/2766-1",
+      "work": "https://dblp.org/rec/conf/iros/SharmaGGHNG21",
+      "id": "PPL3523"
+    },
+    {
+      "name": "Ravi Motwani",
+      "author": "https://dblp.org/pid/31/1944",
+      "work": "https://dblp.org/rec/conf/recsys/XueWZPBKMDZ23",
+      "id": "PPL3524"
+    },
+    {
+      "name": "Ravi R. Iyer",
+      "author": "https://dblp.org/pid/i/RaviRIyer",
+      "work": "https://dblp.org/rec/conf/asplos/GuKULSMID25",
+      "id": "PPL3525",
+      "scholar": "2rO3ZvEAAAAJ"
+    },
+    {
+      "name": "Ren Wang",
+      "author": "https://dblp.org/pid/29/50-1",
+      "work": "https://dblp.org/rec/conf/hpca/KimXHWLAFWK26",
+      "id": "PPL3526"
+    },
+    {
+      "name": "René Ranftl",
+      "author": "https://dblp.org/pid/119/1600",
+      "work": "https://dblp.org/rec/conf/icra/WofkRMK23",
+      "id": "PPL3527",
+      "scholar": "cwKg158AAAAJ"
+    },
+    {
+      "name": "Souvik Kundu",
+      "author": "https://dblp.org/pid/349/5507",
+      "work": "https://dblp.org/rec/conf/iclr/MahbubKX26",
+      "id": "PPL3528"
+    },
+    {
+      "name": "Srinivas Sridharan",
+      "author": "https://dblp.org/pid/13/4967-2",
+      "work": "https://dblp.org/rec/conf/isca/ManPWXSK26",
+      "id": "PPL3529"
+    },
+    {
+      "name": "Stephan R. Richter",
+      "author": "https://dblp.org/pid/169/4708",
+      "work": "https://dblp.org/rec/conf/iclr/MeschederDLBSHL26",
+      "id": "PPL3530"
+    },
+    {
+      "name": "Subrata Goswami",
+      "author": "https://dblp.org/pid/228/6726-3",
+      "work": "https://dblp.org/rec/conf/sc/HossainBAUKVDGL23",
+      "id": "PPL3531"
+    },
+    {
+      "name": "Theodore L. Willke",
+      "author": "https://dblp.org/pid/40/3641",
+      "work": "https://dblp.org/rec/conf/naacl/MahmudTPCCWAJ25",
+      "id": "PPL3532",
+      "scholar": "l0SYN0EAAAAJ"
+    },
+    {
+      "name": "Vy A. Vo",
+      "author": "https://dblp.org/pid/275/3855",
+      "work": "https://dblp.org/rec/conf/nips/KollingVT25",
+      "id": "PPL3533",
+      "scholar": "wBjwb8IAAAAJ"
+    },
+    {
+      "name": "Xin Qiu",
+      "author": "https://dblp.org/pid/83/7479-6",
+      "work": "https://dblp.org/rec/conf/cvpr/DaiDSHWQHSWGSYZ22",
+      "id": "PPL3534"
+    }
+  ]
+}

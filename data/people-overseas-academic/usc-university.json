@@ -1,0 +1,90 @@
+{
+  "team": "usc-university",
+  "organization": {
+    "label": "University of Southern California",
+    "group": "academic-international",
+    "url": "https://www.usc.edu/"
+  },
+  "works": {
+    "W2174492417": {
+      "title": "ABC-CNN: An Attention Based Convolutional Neural Network for Visual Question Answering",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1511.05960",
+      "area": "computer-vision"
+    },
+    "W2575940230": {
+      "title": "VideoSet: A large-scale compressed video quality dataset based on JND measurement",
+      "year": 2017,
+      "url": "https://doi.org/10.1016/j.jvcir.2017.04.009",
+      "area": "computer-vision"
+    },
+    "W2801693445": {
+      "title": "SPG-Net: Segmentation Prediction and Guidance Network for Image Inpainting",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1805.03356",
+      "area": "computer-vision"
+    },
+    "W2963265330": {
+      "title": "Every Pixel Counts ++: Joint Learning of Geometry and Motion with 3D Holistic Understanding",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/tpami.2019.2930258",
+      "area": "computer-vision"
+    },
+    "W2980046802": {
+      "title": "Central Server Free Federated Learning over Single-sided Trust Social Networks",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1910.04956",
+      "area": "classic-machine-learning"
+    },
+    "W3154667344": {
+      "title": "FedGraphNN: A Federated Learning System and Benchmark for Graph Neural Networks",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2104.07145",
+      "area": "graph-learning-and-mining"
+    }
+  },
+  "people": [
+    {
+      "name": "Conghui Tan",
+      "author": "A5101874795",
+      "work": "W2980046802",
+      "id": "PPL4104"
+    },
+    {
+      "name": "Haiqiang Wang",
+      "author": "A5064418389",
+      "work": "W2575940230",
+      "id": "PPL4105"
+    },
+    {
+      "name": "Kan Chen",
+      "author": "A5100636631",
+      "work": "W2174492417",
+      "id": "PPL4106"
+    },
+    {
+      "name": "Keshav Balasubramanian",
+      "author": "A5054449875",
+      "work": "W3154667344",
+      "id": "PPL4107"
+    },
+    {
+      "name": "Ram Nevatia",
+      "author": "A5080385311",
+      "work": "W2963265330",
+      "id": "PPL4108"
+    },
+    {
+      "name": "Yuhang Song",
+      "author": "A5000849272",
+      "work": "W2801693445",
+      "id": "PPL4109"
+    },
+    {
+      "name": "Zhenheng Yang",
+      "author": "A5029181844",
+      "work": "W2963265330",
+      "id": "PPL4110"
+    }
+  ]
+}

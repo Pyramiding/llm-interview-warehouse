@@ -1,0 +1,30 @@
+{
+  "team": "kyoto",
+  "organization": {
+    "label": "京都大学",
+    "group": "academic-international",
+    "url": "https://www.kyoto-u.ac.jp/en"
+  },
+  "works": {
+    "W4414834075": {
+      "title": "Hgformer: Hyperbolic Graph Transformer for Recommendation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.15693",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Ningkang Chang",
+      "author": "A5163456960",
+      "work": "W4414834075",
+      "id": "PPL4024"
+    },
+    {
+      "name": "Xingrun Li",
+      "author": "A5102930219",
+      "work": "W4414834075",
+      "id": "PPL4025"
+    }
+  ]
+}

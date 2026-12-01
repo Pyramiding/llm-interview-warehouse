@@ -1,0 +1,66 @@
+{
+  "team": "nyu-university",
+  "organization": {
+    "label": "纽约大学",
+    "group": "academic-international",
+    "url": "https://www.nyu.edu/"
+  },
+  "works": {
+    "W4382118690": {
+      "title": "Dual Contrastive Learning for Efficient Static Feature Representation in Sequential Recommendations",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tkde.2023.3289469",
+      "area": "recommender-systems"
+    },
+    "W4396818380": {
+      "title": "PLLaVA : Parameter-free LLaVA Extension from Images to Videos for Video Dense Captioning",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.16994",
+      "area": "computer-vision"
+    },
+    "W4403022803": {
+      "title": "SCINet: Spatial and Contrast Interactive Super-Resolution Assisted Infrared UAV Target Detection",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3471786",
+      "area": "computer-vision"
+    },
+    "W4417299422": {
+      "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.15585",
+      "area": "retrieval-agents-evaluation"
+    }
+  },
+  "people": [
+    {
+      "name": "Alexander Tuzhilin",
+      "author": "A5016384155",
+      "work": "W4382118690",
+      "id": "PPL4130"
+    },
+    {
+      "name": "Felix Juefei-Xu",
+      "author": "A5034751153",
+      "work": "W4417299422",
+      "id": "PPL4131"
+    },
+    {
+      "name": "Jinrui Fang",
+      "author": "A5113411977",
+      "work": "W4403022803",
+      "id": "PPL4132"
+    },
+    {
+      "name": "Pan Li",
+      "author": "A5100620224",
+      "work": "W4382118690",
+      "id": "PPL4133"
+    },
+    {
+      "name": "Yilin Zhao",
+      "author": "A5100702068",
+      "work": "W4396818380",
+      "id": "PPL4134"
+    }
+  ]
+}

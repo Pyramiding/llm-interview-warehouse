@@ -1,0 +1,96 @@
+{
+  "team": "waseda",
+  "organization": {
+    "label": "早稻田大学",
+    "group": "academic-international",
+    "url": "https://www.waseda.jp/top/en"
+  },
+  "works": {
+    "W2953915809": {
+      "title": "Deep Learning for Fine-Grained Image Analysis: A Survey",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1907.03069",
+      "area": "classic-machine-learning"
+    },
+    "W3020465598": {
+      "title": "BTR: A Feature-Based Bayesian Task Recommendation Scheme for Crowdsourcing System",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tcss.2020.2986836",
+      "area": "recommender-systems"
+    },
+    "W3081605498": {
+      "title": "Deep 3D Object Detection Networks Using LiDAR Data: A Review",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/jsen.2020.3020626",
+      "area": "computer-vision"
+    },
+    "W3187089511": {
+      "title": "LLA: Loss-aware label assignment for dense pedestrian detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neucom.2021.07.094",
+      "area": "computer-vision"
+    },
+    "W4399795391": {
+      "title": "HoLLMwood: Unleashing the Creativity of Large Language Models in Screenwriting via Role Playing",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.11683",
+      "area": "model-architecture"
+    },
+    "W7161135341": {
+      "title": "Active perception: Gaze-guided thinking for chart understanding",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.neucom.2026.133935",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Harutoshi Ogai",
+      "author": "A5082792511",
+      "work": "W3081605498",
+      "id": "PPL4016"
+    },
+    {
+      "name": "Osamu Yoshie",
+      "author": "A5048417175",
+      "work": "W3187089511",
+      "id": "PPL4017"
+    },
+    {
+      "name": "Quan Cui",
+      "author": "A5011432617",
+      "work": "W2953915809",
+      "id": "PPL4018"
+    },
+    {
+      "name": "Qun Jin",
+      "author": "A5061363755",
+      "work": "W3020465598",
+      "id": "PPL4019"
+    },
+    {
+      "name": "Shuwei Zhang",
+      "author": "A5100727563",
+      "work": "W3081605498",
+      "id": "PPL4020"
+    },
+    {
+      "name": "Yongliang Wang",
+      "author": "A5100431047",
+      "work": "W7161135341",
+      "id": "PPL4021"
+    },
+    {
+      "name": "Yutian Wu",
+      "author": "A5058675689",
+      "work": "W3081605498",
+      "id": "PPL4022"
+    },
+    {
+      "name": "Yuxiang Zhang",
+      "author": "A5114860701",
+      "work": "W4399795391",
+      "id": "PPL4023"
+    }
+  ]
+}

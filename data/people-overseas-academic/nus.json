@@ -1,0 +1,282 @@
+{
+  "team": "nus",
+  "organization": {
+    "label": "新加坡国立大学",
+    "group": "academic-international",
+    "url": "https://www.nus.edu.sg/"
+  },
+  "works": {
+    "W2274162699": {
+      "title": "Deep Learning at Scale and at Ease",
+      "year": 2016,
+      "url": "https://doi.org/10.1145/2996464",
+      "area": "classic-machine-learning"
+    },
+    "W2921900517": {
+      "title": "A Deep Learning System for Automated Angle-Closure Detection in Anterior Segment Optical Coherence Tomography Images",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.ajo.2019.02.028",
+      "area": "classic-machine-learning"
+    },
+    "W2962907114": {
+      "title": "Adversarial Training Towards Robust Multimedia Recommender System",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/tkde.2019.2893638",
+      "area": "recommender-systems"
+    },
+    "W3137963805": {
+      "title": "DeepViT: Towards Deeper Vision Transformer",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2103.11886",
+      "area": "computer-vision"
+    },
+    "W3190394743": {
+      "title": "Target Speaker Verification With Selective Auditory Attention for Single and Multi-Talker Speech",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/taslp.2021.3100682",
+      "area": "speech-and-audio"
+    },
+    "W3203457317": {
+      "title": "Comparative validation of machine learning algorithms for surgical workflow and skill analysis with the HeiChole benchmark",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.102770",
+      "area": "classic-machine-learning"
+    },
+    "W3212119484": {
+      "title": "Adversarial Domain Adaptation With Prototype-Based Normalized Output Conditioner",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3124674",
+      "area": "classic-machine-learning"
+    },
+    "W4214698081": {
+      "title": "Selective Listening by Synchronizing Speech With Lips",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/taslp.2022.3153258",
+      "area": "speech-and-audio"
+    },
+    "W4313887267": {
+      "title": "NeurAR: Neural Uncertainty for Autonomous 3D Reconstruction With Implicit Neural Representations",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/lra.2023.3235686",
+      "area": "computer-vision"
+    },
+    "W4366352743": {
+      "title": "Deep Long-Tailed Learning: A Survey",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tpami.2023.3268118",
+      "area": "computer-vision"
+    },
+    "W4379382445": {
+      "title": "UniFormer: Unifying Convolution and Self-Attention for Visual Recognition",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tpami.2023.3282631",
+      "area": "computer-vision"
+    },
+    "W4386065598": {
+      "title": "Towards Real-World Visual Tracking With Temporal Contexts",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tpami.2023.3307174",
+      "area": "computer-vision"
+    },
+    "W4393853379": {
+      "title": "Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2403.19708",
+      "area": "inference-systems"
+    },
+    "W4396818380": {
+      "title": "PLLaVA : Parameter-free LLaVA Extension from Images to Videos for Video Dense Captioning",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.16994",
+      "area": "computer-vision"
+    },
+    "W4401754921": {
+      "title": "LLMs for knowledge graph construction and reasoning: recent capabilities and future opportunities",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11280-024-01297-w",
+      "area": "graph-learning-and-mining"
+    },
+    "W4407375814": {
+      "title": "A Bi-Step Grounding Paradigm for Large Language Models in Recommendation Systems",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3716393",
+      "area": "recommender-systems"
+    },
+    "W4410096683": {
+      "title": "Paragraph-to-Image Generation with Information-Enriched Diffusion Model",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s11263-025-02435-1",
+      "area": "multimodal-models"
+    },
+    "W4411044459": {
+      "title": "Intra-Category Multi-Choice Preferences Learning and Assortment Recommendation in E-Commerce",
+      "year": 2025,
+      "url": "https://doi.org/10.1177/10591478251350853",
+      "area": "recommender-systems"
+    },
+    "W4415135960": {
+      "title": "ORV: 4D Occupancy-centric Robot Video Generation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.03079",
+      "area": "multimodal-models"
+    },
+    "W4417057049": {
+      "title": "Any2Caption: Interpreting Any Condition to Dense Caption for Enhancing Controllable Video Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11263-026-03121-6",
+      "area": "multimodal-models"
+    }
+  },
+  "people": [
+    {
+      "name": "Bin Gao",
+      "author": "A5102310660",
+      "work": "W4393853379",
+      "id": "PPL3976"
+    },
+    {
+      "name": "Bryan Hooi",
+      "author": "A5065675832",
+      "work": "W4366352743",
+      "id": "PPL3977"
+    },
+    {
+      "name": "Dapeng Hu",
+      "author": "A5027810114",
+      "work": "W3212119484",
+      "id": "PPL3978"
+    },
+    {
+      "name": "Djordje Jevdjic",
+      "author": "A5025453962",
+      "work": "W4393853379",
+      "id": "PPL3979"
+    },
+    {
+      "name": "Gimhee Lee",
+      "author": "A5035799940",
+      "work": "W4313887267",
+      "id": "PPL3980"
+    },
+    {
+      "name": "Jibin Wu",
+      "author": "A5018341980",
+      "work": "W3190394743",
+      "id": "PPL3981"
+    },
+    {
+      "name": "Junhao Zhang",
+      "author": "A5100664140",
+      "work": "W4379382445",
+      "id": "PPL3982"
+    },
+    {
+      "name": "Lin Xu",
+      "author": "A5084834945",
+      "work": "W4396818380",
+      "id": "PPL3983"
+    },
+    {
+      "name": "Mengqi Guo",
+      "author": "A5101622876",
+      "work": "W3203457317",
+      "id": "PPL3984"
+    },
+    {
+      "name": "Mike Zheng Shou",
+      "author": "A5068937750",
+      "work": "W4410096683",
+      "id": "PPL3985"
+    },
+    {
+      "name": "Puru Sharma",
+      "author": "A5053518180",
+      "work": "W4393853379",
+      "id": "PPL3986"
+    },
+    {
+      "name": "Qingxuan Kang",
+      "author": "A5087825345",
+      "work": "W4393853379",
+      "id": "PPL3987"
+    },
+    {
+      "name": "Ruijie Tao",
+      "author": "A5026034735",
+      "work": "W4214698081",
+      "id": "PPL3988"
+    },
+    {
+      "name": "See Kiong Ng",
+      "author": "A5110918847",
+      "work": "W4396818380",
+      "id": "PPL3989"
+    },
+    {
+      "name": "Shuicheng Yan",
+      "author": "A5100381753",
+      "work": "W4417057049",
+      "id": "PPL3990"
+    },
+    {
+      "name": "Shumin Deng",
+      "author": "A5060484186",
+      "work": "W4401754921",
+      "id": "PPL3991"
+    },
+    {
+      "name": "Tat‐Seng Chua",
+      "author": "A5089404640",
+      "work": "W2962907114",
+      "id": "PPL3992"
+    },
+    {
+      "name": "Tin Aung",
+      "author": "A5022464374",
+      "work": "W2921900517",
+      "id": "PPL3993"
+    },
+    {
+      "name": "Wei Wang",
+      "author": "A5100391659",
+      "work": "W2274162699",
+      "id": "PPL3994"
+    },
+    {
+      "name": "Wenjie Wang",
+      "author": "A5100368524",
+      "work": "W4407375814",
+      "id": "PPL3995"
+    },
+    {
+      "name": "Xiaobo Li",
+      "author": "A5100318743",
+      "work": "W4411044459",
+      "id": "PPL3996"
+    },
+    {
+      "name": "Zexu Pan",
+      "author": "A5060530570",
+      "work": "W4214698081",
+      "id": "PPL3997"
+    },
+    {
+      "name": "Zhaoxi Chen",
+      "author": "A5102022405",
+      "work": "W4415135960",
+      "id": "PPL3998"
+    },
+    {
+      "name": "Zihang Jiang",
+      "author": "A5072421286",
+      "work": "W3137963805",
+      "id": "PPL3999"
+    },
+    {
+      "name": "Ziyuan Huang",
+      "author": "A5075562531",
+      "work": "W4386065598",
+      "id": "PPL4000"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "team": "tum-university",
+  "organization": {
+    "label": "慕尼黑工业大学",
+    "group": "academic-international",
+    "url": "https://www.tum.de/"
+  },
+  "works": {
+    "W2910094941": {
+      "title": "The Liver Tumor Segmentation Benchmark (LiTS)",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.media.2022.102680",
+      "area": "computer-vision"
+    },
+    "W4289821985": {
+      "title": "Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/mnet.123.2100773",
+      "area": "graph-learning-and-mining"
+    },
+    "W4410393983": {
+      "title": "ST-LLM+: Graph Enhanced Spatio-Temporal Large Language Models for Traffic Prediction",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tkde.2025.3570705",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/acl/ZhouGSZLSCK26": {
+      "title": "CCTVBench: Contrastive Consistency Traffic VideoQA Benchmark for Multimodal LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1089",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/cvpr/ReichHALRCR26": {
+      "title": "Scene-Centric Unsupervised Video Panoptic Segmentation",
+      "year": 2026,
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Reich_Scene-Centric_Unsupervised_Video_Panoptic_Segmentation_CVPR_2026_paper.html",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/eccv/MaoCZDWSCXW26": {
+      "title": "SemCityLoc: Aerial 6DoF Localization Using Semantic 3D City Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37138-6_28",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/emnlp/EllingerFAG26": {
+      "title": "Granuscore: A Reference-Free Measure of Granularity for Text Analysis and Question Answering",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.emnlp-main.16/",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/YuanMZPKK26": {
+      "title": "Moral Lenses, Political Coordinates: Towards Ideological Positioning of Morally Conditioned LLMs",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.emnlp-main.262/",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/CasoloBK26": {
+      "title": "Identifiability Challenges in Sparse Linear Ordinary Differential Equations",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/52724c4ea3634f610b0ef0245ce5bd20-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/HolzschuhKRT26": {
+      "title": "P3D: Highly Scalable 3D Neural Surrogates for Physics Simulations with Global Context",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bf67feee86c1711d63cb4e6dc9998702-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/JeoungGWD25": {
+      "title": "Examining Alignment of Large Language Models through Representative Heuristics: the case of political stereotypes",
+      "year": 2025,
+      "url": "https://openreview.net/forum?id=7LGmXXZXtP",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/McGinnisSHFBSMC26": {
+      "title": "Beyond Uniformity: Regularizing Implicit Neural Representations through a Lipschitz Lens",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/655846cc914cb7ff977a1ada40866441-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/MillanDN26": {
+      "title": "Animating the Uncaptured: Humanoid Mesh Animation with Video Diffusion Models",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/23916f5e6753ea88d0924a1be0ad54c7-Abstract-Conference.html",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/conf/iclr/RecumGA26": {
+      "title": "Are Reasoning LLMs Robust to Interventions on their Chain-of-Thought?",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a03037317560b8c5f2fb4b6466d4c439-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/ScholtenXSG26": {
+      "title": "Model Collapse Is Not a Bug but a Feature in Machine Unlearning for LLMs",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/263da600dcd225dcb9ecaef8290e2012-Abstract-Conference.html",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/YauGEIJA26": {
+      "title": "Sequential Parallel Duality in Prefix Scannable Models",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4fef2f009c960581664363987fbe34d5-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ZaradoukasPK26": {
+      "title": "Reinforcement Unlearning via Group Relative Policy Optimization",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/71dbba3a3731f8eb9dcfa682460627a3-Abstract-Conference.html",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Angela Dai",
+      "author": "https://dblp.org/pid/149/1202",
+      "work": "https://dblp.org/rec/conf/iclr/MillanDN26",
+      "id": "PPL3886",
+      "scholar": "g-tGztMAAAAJ"
+    },
+    {
+      "name": "Bjoern Menze",
+      "author": "https://dblp.org/pid/74/6505",
+      "work": "https://dblp.org/rec/conf/iclr/McGinnisSHFBSMC26",
+      "id": "PPL3887",
+      "homepage": "https://www.dqbm.uzh.ch/en/research/menze/team/team-bjoern-menze.html",
+      "scholar": "Kv2QrQgAAAAJ"
+    },
+    {
+      "name": "Fabien Geyer",
+      "author": "A5020988053",
+      "work": "W4289821985",
+      "id": "PPL3888"
+    },
+    {
+      "name": "Florian Ettlinger",
+      "author": "A5022992674",
+      "work": "W2910094941",
+      "id": "PPL3889"
+    },
+    {
+      "name": "Georg Groh",
+      "author": "https://dblp.org/pid/09/5335",
+      "work": "https://dblp.org/rec/conf/emnlp/EllingerFAG26",
+      "id": "PPL3890"
+    },
+    {
+      "name": "Gjergji Kasneci",
+      "author": "https://dblp.org/pid/69/3216",
+      "work": "https://dblp.org/rec/conf/iclr/ZaradoukasPK26",
+      "id": "PPL3891",
+      "scholar": "Zbc8GK4AAAAJ"
+    },
+    {
+      "name": "Ivan Ezhov",
+      "author": "A5039935645",
+      "work": "W2910094941",
+      "id": "PPL3892"
+    },
+    {
+      "name": "Jana Diesner",
+      "author": "https://dblp.org/pid/40/3892",
+      "work": "https://dblp.org/rec/conf/iclr/JeoungGWD25",
+      "id": "PPL3893",
+      "scholar": "Ct83jG4AAAAJ"
+    },
+    {
+      "name": "Laura Leal-Taixé",
+      "author": "https://dblp.org/pid/47/8483",
+      "work": "https://dblp.org/rec/conf/cvpr/ReichHALRCR26",
+      "id": "PPL3894",
+      "homepage": "https://dvl.cit.tum.de/team/lealtaixe/",
+      "scholar": "tT2TC-UAAAAJ"
+    },
+    {
+      "name": "Marie Piraud",
+      "author": "A5005966038",
+      "work": "W2910094941",
+      "id": "PPL3895"
+    },
+    {
+      "name": "Matthias Nießner",
+      "author": "https://dblp.org/pid/84/8221",
+      "work": "https://dblp.org/rec/conf/iclr/MillanDN26",
+      "id": "PPL3896",
+      "scholar": "eUtEs6YAAAAJ"
+    },
+    {
+      "name": "Niki Kilbertus",
+      "author": "https://dblp.org/pid/202/1966",
+      "work": "https://dblp.org/rec/conf/iclr/CasoloBK26",
+      "id": "PPL3897"
+    },
+    {
+      "name": "Nils Thürey",
+      "author": "https://dblp.org/pid/42/478",
+      "work": "https://dblp.org/rec/conf/iclr/HolzschuhKRT26",
+      "id": "PPL3898",
+      "scholar": "GEehwv8AAAAJ"
+    },
+    {
+      "name": "Patrick Bilic",
+      "author": "A5019684149",
+      "work": "W2910094941",
+      "id": "PPL3899"
+    },
+    {
+      "name": "Rui Song",
+      "author": "https://dblp.org/pid/01/2743-7",
+      "work": "https://dblp.org/rec/conf/acl/ZhouGSZLSCK26",
+      "id": "PPL3900"
+    },
+    {
+      "name": "Stefanie Jegelka",
+      "author": "https://dblp.org/pid/38/7003",
+      "work": "https://dblp.org/rec/conf/iclr/YauGEIJA26",
+      "id": "PPL3901",
+      "homepage": "https://people.csail.mit.edu/stefje/",
+      "scholar": "gTWUZlsAAAAJ"
+    },
+    {
+      "name": "Stephan Günnemann",
+      "author": "https://dblp.org/pid/43/3011",
+      "work": "https://dblp.org/rec/conf/iclr/ScholtenXSG26",
+      "id": "PPL3902",
+      "scholar": "npqoAWwAAAAJ"
+    },
+    {
+      "name": "Suprosanna Shit",
+      "author": "A5018632773",
+      "work": "W2910094941",
+      "id": "PPL3903"
+    },
+    {
+      "name": "Yan Xia",
+      "author": "https://dblp.org/pid/17/6518-3",
+      "work": "https://dblp.org/rec/conf/eccv/MaoCZDWSCXW26",
+      "id": "PPL3904"
+    },
+    {
+      "name": "Zeynep Akata",
+      "author": "https://dblp.org/pid/117/4838",
+      "work": "https://dblp.org/rec/conf/iclr/RecumGA26",
+      "id": "PPL3905",
+      "scholar": "jQl9RtkAAAAJ"
+    },
+    {
+      "name": "Zheyu Zhang",
+      "author": "https://dblp.org/pid/172/0655-7",
+      "work": "https://dblp.org/rec/conf/emnlp/YuanMZPKK26",
+      "id": "PPL3906",
+      "homepage": "https://oooranz.github.io/",
+      "scholar": "iiK2yI8AAAAJ"
+    },
+    {
+      "name": "Ziyue Li",
+      "author": "A5029997962",
+      "work": "W4410393983",
+      "id": "PPL3907"
+    }
+  ]
+}

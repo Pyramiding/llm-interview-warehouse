@@ -413,6 +413,23 @@ test('domestic academic publication profiles appear under the university and aca
   await expect(page.getByRole('heading', {name: '没有找到匹配的资料'})).toBeVisible();
 });
 
+test('overseas publication profiles open under their company and university filters', async ({page}) => {
+  const focus = page.getByRole('combobox', {name: '人物专题'});
+  const team = page.getByRole('combobox', {name: '按公司或实验室'});
+  const detail = page.getByRole('dialog');
+  for (const [section, institution, label] of [
+    ['international-publications', 'google', 'Google'],
+    ['international-academia', 'stanford-university', '斯坦福大学'],
+  ]) {
+    await ready(page, '/?view=people&people_focus=' + section + '&people_team=' + institution + '#library');
+    await expect(focus).toHaveValue(section);
+    await expect(team).toHaveValue(institution);
+    await page.locator('.person-card').first().getByRole('button', {name: /代表作/}).click();
+    await expect(detail.getByText(new RegExp('机构为 ' + label))).toBeVisible();
+    await expect(detail.locator('a.secondary-button').first()).toHaveAttribute('href', /^https:\/\//);
+  }
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

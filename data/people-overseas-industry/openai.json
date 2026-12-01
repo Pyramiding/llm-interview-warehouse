@@ -1,0 +1,63 @@
+{
+  "team": "openai",
+  "organization": {
+    "label": "OpenAI",
+    "group": "international",
+    "url": "https://openai.com/research/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/icml/BurnsIKBGACEJLS24": {
+      "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+      "year": 2024,
+      "url": "https://dblp.org/rec/conf/icml/BurnsIKBGACEJLS24",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2210-05546": {
+      "title": "What does a deep neural network confidently perceive? The effective dimension of high certainty class manifolds and their low confidence boundaries",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2210.05546",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2305-13479": {
+      "title": "Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.13479",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2604-15851": {
+      "title": "DPrivBench: Benchmarking LLMs' Reasoning for Differential Privacy",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.15851",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "author": "https://dblp.org/pid/364/7026",
+      "work": "https://dblp.org/rec/conf/icml/BurnsIKBGACEJLS24",
+      "id": "PPL3561",
+      "homepage": "https://x.com/leopoldasch"
+    },
+    {
+      "name": "Miguel Castro",
+      "author": "https://dblp.org/pid/c/MiguelCastro",
+      "work": "https://dblp.org/rec/journals/corr/abs-2305-13479",
+      "id": "PPL3562",
+      "scholar": "0z_G4VkAAAAJ"
+    },
+    {
+      "name": "Om Thakkar",
+      "author": "https://dblp.org/pid/166/1707",
+      "work": "https://dblp.org/rec/journals/corr/abs-2604-15851",
+      "id": "PPL3563",
+      "scholar": "j5N3bKYAAAAJ"
+    },
+    {
+      "name": "Samuel S. Schoenholz",
+      "author": "https://dblp.org/pid/190/7108",
+      "work": "https://dblp.org/rec/journals/corr/abs-2210-05546",
+      "id": "PPL3564"
+    }
+  ]
+}

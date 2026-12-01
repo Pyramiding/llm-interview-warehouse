@@ -1,0 +1,323 @@
+{
+  "team": "samsung",
+  "organization": {
+    "label": "Samsung / Samsung Research",
+    "group": "international",
+    "url": "https://research.samsung.com/artificial-intelligence"
+  },
+  "works": {
+    "W2575940230": {
+      "title": "VideoSet: A large-scale compressed video quality dataset based on JND measurement",
+      "year": 2017,
+      "url": "https://doi.org/10.1016/j.jvcir.2017.04.009",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/aaai/LeeKRLVH26": {
+      "title": "FedP²EFT: Federated Learning to Personalize PEFT for Multilingual LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I27.39443",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/aaai/WangLCSBYF26": {
+      "title": "One-Step Generative Policies with Q-Learning: A Reformulation of MeanFlow",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I31.39885",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/acl/LeeKCHO26": {
+      "title": "SMILE-Next: Teaching Large Language Models to Detect, Classify, and Reason about Laughter",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.ACL-LONG.2023",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/asplos/QuinnNPSS0ZA25": {
+      "title": "Accelerating Retrieval-Augmented Generation",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3669940.3707264",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/cikm/Lim0K0LP23": {
+      "title": "MadSGM: Multivariate Anomaly Detection with Score-based Generative Models",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3583780.3614956",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/cvpr/ChenHSBKTTM26": {
+      "title": "Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/cvpr/ChenHSBKTTM26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/JeonCP023": {
+      "title": "Context-Based Trit-Plane Coding for Progressive Image Compression",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/CVPR52729.2023.01379",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/PunnappurathZZNGB26": {
+      "title": "Edit-aware RAW reconstruction",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/cvpr/PunnappurathZZNGB26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/eccv/BasiotiAFPF24": {
+      "title": "CIC-BART-SSA: Controllable Image Captioning with Structured Semantic Augmentation",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/978-3-031-72848-8_26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/eccv/KimLPAHLB26": {
+      "title": "RawGen: Learning Camera Raw Image Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37235-2_3",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/emnlp/ParkSCHHK25": {
+      "title": "TRUEBench: Can LLM Response Meet Real-world Constraints as Productivity Assistant?",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.776",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iccv/XieG0H23": {
+      "title": "HollowNeRF: Pruning Hashgrid-Based NeRFs with Trainable Collision Mitigation",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/ICCV51070.2023.00322",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/AhnSKKJLJ26": {
+      "title": "LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/AhnSKKJLJ26",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/conf/iclr/ChenZLPSMLYGZ26": {
+      "title": "Grounding-IQA: Grounding Multimodal Language Model for Image Quality Assessment",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ChenZLPSMLYGZ26",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/KimABKLAHSY25": {
+      "title": "Test-Time Ensemble via Linear Mode Connectivity: A Path to Better Adaptation",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/KimABKLAHSY25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/iclr/ReichmanAH26": {
+      "title": "Emotions Where Art Thou: Understanding and Characterizing the Emotional Latent Space of Large Language Models",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ReichmanAH26",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/TherienJKORB26": {
+      "title": "μLO: Compute-Efficient Meta-Generalization of Learned Optimizers",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/TherienJKORB26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icra/ChangJHCKPC25": {
+      "title": "OPPA: Online Planner's Parameter Adaptation for Enhanced Mobile Robot Navigation",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ICRA55743.2025.11128768",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/iros/Limoyo0RKD24": {
+      "title": "PhotoBot: Reference-Guided Interactive Photography via Natural Language",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/IROS58592.2024.10801790",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/iros/ParkJYLK021": {
+      "title": "ChangeSim: Towards End-to-End Online Scene Change Detection in Industrial Indoor Environments",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/IROS51168.2021.9636350",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/iros/ParkKKSKH25": {
+      "title": "Novel Cable Driven Fitness Gym Devices for Whole Body Weight Training",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/IROS60139.2025.11247430",
+      "area": "language-vision-robotics"
+    },
+    "https://dblp.org/rec/conf/naacl/YuSHKCCJLGY25": {
+      "title": "Correcting Negative Bias in Large Language Models through Negative Attention Score Alignment",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.NAACL-LONG.503",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/sigir/LyuCJLTHL26": {
+      "title": "Exploring Test-time Scaling via Prediction Merging on Large-Scale Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3809740",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Boris Knyazev",
+      "author": "https://dblp.org/pid/181/5675-1",
+      "work": "https://dblp.org/rec/conf/iclr/TherienJKORB26",
+      "id": "PPL3535",
+      "homepage": "https://github.com/bknyaz",
+      "scholar": "Dp9VFB0AAAAJ"
+    },
+    {
+      "name": "Da Li",
+      "author": "https://dblp.org/pid/43/4804-1",
+      "work": "https://dblp.org/rec/conf/aaai/WangLCSBYF26",
+      "id": "PPL3536"
+    },
+    {
+      "name": "Enrique Sanchez",
+      "author": "https://dblp.org/pid/119/1475",
+      "work": "https://dblp.org/rec/conf/cvpr/ChenHSBKTTM26",
+      "id": "PPL3537"
+    },
+    {
+      "name": "Hyunkyu Park",
+      "author": "https://dblp.org/pid/416/5120",
+      "work": "https://dblp.org/rec/conf/icra/ChangJHCKPC25",
+      "id": "PPL3538"
+    },
+    {
+      "name": "Jeong-Hoon Park",
+      "author": "A5100688345",
+      "work": "W2575940230",
+      "id": "PPL3539"
+    },
+    {
+      "name": "Jimmy Li",
+      "author": "https://dblp.org/pid/83/9965-1",
+      "work": "https://dblp.org/rec/conf/iros/Limoyo0RKD24",
+      "id": "PPL3540"
+    },
+    {
+      "name": "Junyong Lee",
+      "author": "https://dblp.org/pid/125/6057-1",
+      "work": "https://dblp.org/rec/conf/eccv/KimLPAHLB26",
+      "id": "PPL3541",
+      "scholar": "sOWWNQcAAAAJ"
+    },
+    {
+      "name": "Kangwook Lee",
+      "author": "https://dblp.org/pid/88/9826-4",
+      "work": "https://dblp.org/rec/conf/iclr/AhnSKKJLJ26",
+      "id": "PPL3542"
+    },
+    {
+      "name": "Kwangpyo Choi",
+      "author": "https://dblp.org/pid/225/1469",
+      "work": "https://dblp.org/rec/conf/cvpr/JeonCP023",
+      "id": "PPL3543"
+    },
+    {
+      "name": "Larry Heck",
+      "author": "https://dblp.org/pid/81/5380",
+      "work": "https://dblp.org/rec/conf/iclr/ReichmanAH26",
+      "id": "PPL3544",
+      "homepage": "https://mathgenealogy.org/id.php?id=57460",
+      "scholar": "33ZWJmEAAAAJ"
+    },
+    {
+      "name": "Lee Hyun",
+      "author": "https://dblp.org/pid/315/0961-1",
+      "work": "https://dblp.org/rec/conf/acl/LeeKCHO26",
+      "id": "PPL3545",
+      "scholar": "21Fo7cwAAAAJ"
+    },
+    {
+      "name": "Luxi Zhao",
+      "author": "https://dblp.org/pid/193/6037-2",
+      "work": "https://dblp.org/rec/conf/cvpr/PunnappurathZZNGB26",
+      "id": "PPL3546"
+    },
+    {
+      "name": "Minjin Choi",
+      "author": "https://dblp.org/pid/418/1116",
+      "work": "https://dblp.org/rec/conf/emnlp/ParkSCHHK25",
+      "id": "PPL3547"
+    },
+    {
+      "name": "Minyoung Kim",
+      "author": "https://dblp.org/pid/34/5733-1",
+      "work": "https://dblp.org/rec/conf/aaai/LeeKRLVH26",
+      "id": "PPL3548",
+      "scholar": "tKpOSMsAAAAJ"
+    },
+    {
+      "name": "Mohamed Ashraf Abdelsalam",
+      "author": "https://dblp.org/pid/332/0937",
+      "work": "https://dblp.org/rec/conf/eccv/BasiotiAFPF24",
+      "id": "PPL3549"
+    },
+    {
+      "name": "Sahng-Min Yoo",
+      "author": "https://dblp.org/pid/240/2137",
+      "work": "https://dblp.org/rec/conf/iros/ParkJYLK021",
+      "id": "PPL3550"
+    },
+    {
+      "name": "Seungju Han",
+      "author": "https://dblp.org/pid/08/3308",
+      "work": "https://dblp.org/rec/conf/iclr/KimABKLAHSY25",
+      "id": "PPL3551",
+      "scholar": "k6JrBF8AAAAJ"
+    },
+    {
+      "name": "Seungyong Hyung",
+      "author": "https://dblp.org/pid/123/6458",
+      "work": "https://dblp.org/rec/conf/iros/ParkKKSKH25",
+      "id": "PPL3552"
+    },
+    {
+      "name": "Sewon Park",
+      "author": "https://dblp.org/pid/322/5828",
+      "work": "https://dblp.org/rec/conf/cikm/Lim0K0LP23",
+      "id": "PPL3553"
+    },
+    {
+      "name": "Sukhan Lee",
+      "author": "https://dblp.org/pid/81/6765-2",
+      "work": "https://dblp.org/rec/conf/asplos/QuinnNPSS0ZA25",
+      "id": "PPL3554"
+    },
+    {
+      "name": "Wenbo Li",
+      "author": "https://dblp.org/pid/51/3185-1",
+      "work": "https://dblp.org/rec/conf/iclr/ChenZLPSMLYGZ26",
+      "id": "PPL3555"
+    },
+    {
+      "name": "Wonje Choi",
+      "author": "https://dblp.org/pid/416/6677",
+      "work": "https://dblp.org/rec/conf/icra/ChangJHCKPC25",
+      "id": "PPL3556"
+    },
+    {
+      "name": "Xue (Steve) Liu",
+      "author": "https://dblp.org/pid/l/XueLiu",
+      "work": "https://dblp.org/rec/conf/sigir/LyuCJLTHL26",
+      "id": "PPL3557",
+      "scholar": "rfLIRakAAAAJ"
+    },
+    {
+      "name": "Yongtae G. Kim",
+      "author": "https://dblp.org/pid/153/7596-1",
+      "work": "https://dblp.org/rec/conf/iros/ParkKKSKH25",
+      "id": "PPL3558"
+    },
+    {
+      "name": "Youngjune Gwon",
+      "author": "https://dblp.org/pid/51/2783",
+      "work": "https://dblp.org/rec/conf/naacl/YuSHKCCJLGY25",
+      "id": "PPL3559",
+      "homepage": "https://mathgenealogy.org/id.php?id=192261",
+      "scholar": "sTCpJnkAAAAJ"
+    },
+    {
+      "name": "Zhihong Pan",
+      "author": "https://dblp.org/pid/59/4950-1",
+      "work": "https://dblp.org/rec/conf/iccv/XieG0H23",
+      "id": "PPL3560"
+    }
+  ]
+}

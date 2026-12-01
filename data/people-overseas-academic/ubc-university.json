@@ -1,0 +1,36 @@
+{
+  "team": "ubc-university",
+  "organization": {
+    "label": "不列颠哥伦比亚大学",
+    "group": "academic-international",
+    "url": "https://www.ubc.ca/"
+  },
+  "works": {
+    "W3088256830": {
+      "title": "RGGNet: Tolerance Aware LiDAR-Camera Online Calibration With Geometric Deep Learning and Generative Model",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/lra.2020.3026958",
+      "area": "classic-machine-learning"
+    },
+    "W4364302664": {
+      "title": "Towards Fairness-Aware Federated Learning",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tnnls.2023.3263594",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Cyril Leung",
+      "author": "A5027298172",
+      "work": "W4364302664",
+      "id": "PPL4141"
+    },
+    {
+      "name": "Kaiwen Yuan",
+      "author": "A5016673975",
+      "work": "W3088256830",
+      "id": "PPL4142"
+    }
+  ]
+}

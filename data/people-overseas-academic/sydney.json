@@ -1,0 +1,180 @@
+{
+  "team": "sydney",
+  "organization": {
+    "label": "悉尼大学",
+    "group": "academic-international",
+    "url": "https://www.sydney.edu.au/"
+  },
+  "works": {
+    "W2950141105": {
+      "title": "MMDetection: Open MMLab Detection Toolbox and Benchmark",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1906.07155",
+      "area": "computer-vision"
+    },
+    "W3099106497": {
+      "title": "Stochastic Client Selection for Federated Learning With Volatile Clients",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/jiot.2022.3172113",
+      "area": "classic-machine-learning"
+    },
+    "W3164543136": {
+      "title": "Temporal-Channel Transformer for 3D Lidar-Based Video Object Detection for Autonomous Driving",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcsvt.2021.3082763",
+      "area": "computer-vision"
+    },
+    "W3195541832": {
+      "title": "Bilinear Graph Networks for Visual Question Answering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tnnls.2021.3104937",
+      "area": "computer-vision"
+    },
+    "W4214817912": {
+      "title": "GhostNets on Heterogeneous Devices via Cheap Operations",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s11263-022-01575-y",
+      "area": "computer-vision"
+    },
+    "W4226502176": {
+      "title": "Semi-supervised medical image segmentation via a tripled-uncertainty guided mean teacher model with contrastive learning",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.media.2022.102447",
+      "area": "computer-vision"
+    },
+    "W4315705623": {
+      "title": "ViTAEv2: Vision Transformer Advanced by Exploring Inductive Bias for Image Recognition and Beyond",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s11263-022-01739-w",
+      "area": "computer-vision"
+    },
+    "W4366982391": {
+      "title": "Multi-target Knowledge Distillation via Student Self-reflection",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s11263-023-01792-z",
+      "area": "computer-vision"
+    },
+    "W4389576338": {
+      "title": "Flash-LLM: Enabling Cost-Effective and Highly-Efficient Large Generative Model Inference with Unstructured Sparsity",
+      "year": 2023,
+      "url": "https://doi.org/10.14778/3626292.3626303",
+      "area": "inference-systems"
+    },
+    "W4389893572": {
+      "title": "SMLP4Rec: An Efficient All-MLP Architecture for Sequential Recommendations",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3637871",
+      "area": "recommender-systems"
+    },
+    "W4403318601": {
+      "title": "On Efficient Training of Large-Scale Deep Learning Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3700439",
+      "area": "classic-machine-learning"
+    },
+    "W7161303093": {
+      "title": "Do We Really Need External Tools to Mitigate Hallucinations? SIRA: Shared-Prefix Internal Reconstruction of Attribution",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.14621",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Albert Y. Zomaya",
+      "author": "A5015993565",
+      "work": "W3099106497",
+      "id": "PPL4034"
+    },
+    {
+      "name": "Baosheng Yu",
+      "author": "A5085309099",
+      "work": "W4366982391",
+      "id": "PPL4035"
+    },
+    {
+      "name": "Chang Xu",
+      "author": "A5001529504",
+      "work": "W4214817912",
+      "id": "PPL4036"
+    },
+    {
+      "name": "Dalu Guo",
+      "author": "A5102911075",
+      "work": "W3195541832",
+      "id": "PPL4037"
+    },
+    {
+      "name": "Donglin Zhuang",
+      "author": "A5051047559",
+      "work": "W4389576338",
+      "id": "PPL4038"
+    },
+    {
+      "name": "Haojun Xia",
+      "author": "A5005527086",
+      "work": "W4389576338",
+      "id": "PPL4039"
+    },
+    {
+      "name": "Luping Zhou",
+      "author": "A5100643784",
+      "work": "W4226502176",
+      "id": "PPL4040"
+    },
+    {
+      "name": "Muyang Li",
+      "author": "A5100783920",
+      "work": "W4389893572",
+      "id": "PPL4041"
+    },
+    {
+      "name": "Qiming Zhang",
+      "author": "A5100639013",
+      "work": "W4315705623",
+      "id": "PPL4042"
+    },
+    {
+      "name": "Shuaiwen Leon Song",
+      "author": "A5043209884",
+      "work": "W4389576338",
+      "id": "PPL4043"
+    },
+    {
+      "name": "Shuyang Sun",
+      "author": "A5025536307",
+      "work": "W2950141105",
+      "id": "PPL4044"
+    },
+    {
+      "name": "Tian Qin",
+      "author": "A5103262975",
+      "work": "W7161303093",
+      "id": "PPL4045"
+    },
+    {
+      "name": "Yan Sun",
+      "author": "A5103206720",
+      "work": "W4403318601",
+      "id": "PPL4046"
+    },
+    {
+      "name": "Yufei Xu",
+      "author": "A5042154277",
+      "work": "W4315705623",
+      "id": "PPL4047"
+    },
+    {
+      "name": "Zhenxun Yuan",
+      "author": "A5091914347",
+      "work": "W3164543136",
+      "id": "PPL4048"
+    },
+    {
+      "name": "Zhongzhu Zhou",
+      "author": "A5069302961",
+      "work": "W4389576338",
+      "id": "PPL4049"
+    }
+  ]
+}

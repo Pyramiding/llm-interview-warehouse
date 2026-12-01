@@ -1,0 +1,54 @@
+{
+  "team": "unsw",
+  "organization": {
+    "label": "新南威尔士大学",
+    "group": "academic-international",
+    "url": "https://www.unsw.edu.au/"
+  },
+  "works": {
+    "W2944413666": {
+      "title": "DeepStore: An Interaction-Aware Wide&Deep Model for Store Site Recommendation With Attentional Spatial Embeddings",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/jiot.2019.2916143",
+      "area": "recommender-systems"
+    },
+    "W4391566611": {
+      "title": "DF-DRUNet: A decoder fusion model for automatic road extraction leveraging remote sensing images and GPS trajectory data",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.jag.2023.103632",
+      "area": "computer-vision"
+    },
+    "W4403936887": {
+      "title": "Temporal Insights for Group-Based Fraud Detection on e-Commerce Platforms",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3485127",
+      "area": "graph-learning-and-mining"
+    }
+  },
+  "people": [
+    {
+      "name": "Bingnan Li",
+      "author": "A5000632849",
+      "work": "W4391566611",
+      "id": "PPL4080"
+    },
+    {
+      "name": "Lina Yao",
+      "author": "A5052731721",
+      "work": "W2944413666",
+      "id": "PPL4081"
+    },
+    {
+      "name": "Samsung Lim",
+      "author": "A5077603565",
+      "work": "W4391566611",
+      "id": "PPL4082"
+    },
+    {
+      "name": "Wenjie Zhang",
+      "author": "A5100385498",
+      "work": "W4403936887",
+      "id": "PPL4083"
+    }
+  ]
+}

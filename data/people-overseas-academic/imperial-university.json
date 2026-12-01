@@ -1,0 +1,102 @@
+{
+  "team": "imperial-university",
+  "organization": {
+    "label": "帝国理工学院",
+    "group": "academic-international",
+    "url": "https://www.imperial.ac.uk/"
+  },
+  "works": {
+    "W3093394156": {
+      "title": "A global benchmark of algorithms for segmenting the left atrium from late gadolinium-enhanced cardiac magnetic resonance imaging",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.media.2020.101832",
+      "area": "computer-vision"
+    },
+    "W3109798544": {
+      "title": "Coupled Network for Robust Pedestrian Detection With Gated Multi-Layer Feature Extraction and Deformable Occlusion Handling",
+      "year": 2020,
+      "url": "https://doi.org/10.1109/tip.2020.3038371",
+      "area": "computer-vision"
+    },
+    "W4381785967": {
+      "title": "Generative Joint Source-Channel Coding for Semantic Image Transmission",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/jsac.2023.3288243",
+      "area": "computer-vision"
+    },
+    "W4382203217": {
+      "title": "Comprehensive Graph Gradual Pruning for Sparse Training in Graph Neural Networks",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tnnls.2023.3282049",
+      "area": "graph-learning-and-mining"
+    },
+    "W4386575214": {
+      "title": "Multi-site, Multi-domain Airway Tree Modeling",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.102957",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Chen Chen",
+      "author": "A5100418433",
+      "work": "W3093394156",
+      "id": "PPL4087"
+    },
+    {
+      "name": "Daniel Rueckert",
+      "author": "A5006461848",
+      "work": "W3093394156",
+      "id": "PPL4088"
+    },
+    {
+      "name": "Danilo P. Mandic",
+      "author": "A5103001848",
+      "work": "W4382203217",
+      "id": "PPL4089"
+    },
+    {
+      "name": "Matthieu Komorowski",
+      "author": "A5068686133",
+      "work": "W4386575214",
+      "id": "PPL4090"
+    },
+    {
+      "name": "Pier Luigi Dragotti",
+      "author": "A5053203917",
+      "work": "W4381785967",
+      "id": "PPL4091"
+    },
+    {
+      "name": "Shuman Jia",
+      "author": "A5080786473",
+      "work": "W3093394156",
+      "id": "PPL4092"
+    },
+    {
+      "name": "Tianrui Liu",
+      "author": "A5102949546",
+      "work": "W3109798544",
+      "id": "PPL4093"
+    },
+    {
+      "name": "Tze-Yang Tung",
+      "author": "A5064236204",
+      "work": "W4381785967",
+      "id": "PPL4094"
+    },
+    {
+      "name": "Wenjia Bai",
+      "author": "A5059823739",
+      "work": "W3093394156",
+      "id": "PPL4095"
+    },
+    {
+      "name": "Xueqi Ma",
+      "author": "A5073642517",
+      "work": "W4382203217",
+      "id": "PPL4096"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "team": "oracle",
+  "organization": {
+    "label": "Oracle / Oracle Labs",
+    "group": "international",
+    "url": "https://labs.oracle.com/pls/apex/r/labs/labs/intro"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/PetersonBP20": {
+      "title": "Verb Class Induction with Partial Supervision",
+      "year": 2020,
+      "url": "https://doi.org/10.1609/AAAI.V34I05.6385",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/emnlp/ShaierKO24": {
+      "title": "Adaptive Question Answering: Enhancing Language Model Proficiency for Addressing Knowledge Conflicts with Source Citations",
+      "year": 2024,
+      "url": "https://doi.org/10.18653/V1/2024.EMNLP-MAIN.956",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/iclr/LiCLY26": {
+      "title": "DRPO: Efficient Reasoning via Decoupled Reward Policy Optimization",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/LiCLY26",
+      "area": "classic-machine-learning"
+    }
+  },
+  "people": [
+    {
+      "name": "Ari Kobren",
+      "author": "https://dblp.org/pid/162/8983",
+      "work": "https://dblp.org/rec/conf/emnlp/ShaierKO24",
+      "id": "PPL3627",
+      "homepage": "https://github.com/akobre01"
+    },
+    {
+      "name": "Daniel W. Peterson",
+      "author": "https://dblp.org/pid/218/7313",
+      "work": "https://dblp.org/rec/conf/aaai/PetersonBP20",
+      "id": "PPL3628"
+    },
+    {
+      "name": "Ming Lin",
+      "author": "https://dblp.org/pid/54/3286-2",
+      "work": "https://dblp.org/rec/conf/iclr/LiCLY26",
+      "id": "PPL3629",
+      "scholar": "08qZeTUAAAAJ"
+    }
+  ]
+}

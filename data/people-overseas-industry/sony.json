@@ -1,0 +1,112 @@
+{
+  "team": "sony",
+  "organization": {
+    "label": "Sony / Sony Research",
+    "group": "international",
+    "url": "https://research.sony/"
+  },
+  "works": {
+    "W3213330817": {
+      "title": "Data Poisoning Attacks on Federated Machine Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jiot.2021.3128646",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/emnlp/ChoudharyHHFS25": {
+      "title": "Exploring Context Strategies in LLMs for Discourse-Aware Machine Translation",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.1324",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/iclr/LiCAB0X25": {
+      "title": "GenDataAgent: On-the-fly Dataset Augmentation with Synthetic Data",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/iclr/LiCAB0X25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-17866": {
+      "title": "DAD4TS: Data-Augmentation-Oriented Diffusion Model for Time-Series Forecasting with Small-Scale Data",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.17866",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-19247": {
+      "title": "Structuring Open-Ended NAS: Semi-Automated Design Knowledge Structuring with LLMs for Efficient Neural Architecture Search",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.19247",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-25424": {
+      "title": "Adaptive Oscillatory Inductive Bias for Modeling Sharp Prosodic Dynamics in Diffusion-Based TTS",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.25424",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-08990": {
+      "title": "AI-Guided Learning: Research on Knowledge and Skill Acquisition Support Methods Using Deep Learning Audio-Video Processing Techniques",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.08990",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-13549": {
+      "title": "ELMA: Benchmarking Anaphoric Compositions for Long-Term Text-to-Motion Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.13549",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Jerone Theodore Alexander Andrews",
+      "author": "https://dblp.org/pid/222/2713",
+      "work": "https://dblp.org/rec/conf/iclr/LiCAB0X25",
+      "id": "PPL3601"
+    },
+    {
+      "name": "Kazuki Kawamura",
+      "author": "https://dblp.org/pid/274/8293-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-08990",
+      "id": "PPL3602",
+      "scholar": "p-Ux6fcAAAAJ"
+    },
+    {
+      "name": "Lingjuan Lyu",
+      "author": "A5052577882",
+      "work": "W3213330817",
+      "id": "PPL3603"
+    },
+    {
+      "name": "Masahiro Suzuki",
+      "author": "https://dblp.org/pid/32/2024-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-17866",
+      "id": "PPL3604"
+    },
+    {
+      "name": "Masaki Hamada",
+      "author": "https://dblp.org/pid/52/1623-1",
+      "work": "https://dblp.org/rec/conf/emnlp/ChoudharyHHFS25",
+      "id": "PPL3605",
+      "scholar": "jcMEUhkAAAAJ"
+    },
+    {
+      "name": "Nirmesh J. Shah",
+      "author": "https://dblp.org/pid/136/3651",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-25424",
+      "id": "PPL3606"
+    },
+    {
+      "name": "Takashi Shibuya",
+      "author": "https://dblp.org/pid/23/6390-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-13549",
+      "id": "PPL3607",
+      "homepage": "https://github.com/yahshibu",
+      "scholar": "XCRO260AAAAJ"
+    },
+    {
+      "name": "Takeshi Ohashi",
+      "author": "https://dblp.org/pid/73/5879-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-19247",
+      "id": "PPL3608"
+    }
+  ]
+}

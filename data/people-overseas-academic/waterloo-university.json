@@ -1,0 +1,78 @@
+{
+  "team": "waterloo-university",
+  "organization": {
+    "label": "滑铁卢大学",
+    "group": "academic-international",
+    "url": "https://uwaterloo.ca/"
+  },
+  "works": {
+    "W2769298630": {
+      "title": "Modeling Past and Future for Neural Machine Translation",
+      "year": 2018,
+      "url": "https://doi.org/10.1162/tacl_a_00011",
+      "area": "natural-language-processing"
+    },
+    "W4386488973": {
+      "title": "MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages",
+      "year": 2023,
+      "url": "https://doi.org/10.1162/tacl_a_00595",
+      "area": "information-retrieval"
+    },
+    "W4400668356": {
+      "title": "MetaFood CVPR 2024 Challenge on Physically Informed 3D Food Reconstruction: Methods and Results",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2407.09285",
+      "area": "computer-vision"
+    },
+    "W4406153408": {
+      "title": "LLM-Powered Static Binary Taint Analysis",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3711816",
+      "area": "model-architecture"
+    },
+    "W4412158322": {
+      "title": "🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1162/coli.a.16",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Freda Shi",
+      "author": "A5037519114",
+      "work": "W4412158322",
+      "id": "PPL4135"
+    },
+    {
+      "name": "Lili Mou",
+      "author": "A5024821632",
+      "work": "W2769298630",
+      "id": "PPL4136"
+    },
+    {
+      "name": "Nandan Thakur",
+      "author": "A5052977545",
+      "work": "W4386488973",
+      "id": "PPL4137"
+    },
+    {
+      "name": "Odunayo Ogundepo",
+      "author": "A5013749071",
+      "work": "W4386488973",
+      "id": "PPL4138"
+    },
+    {
+      "name": "Yuhao Chen",
+      "author": "A5100321260",
+      "work": "W4400668356",
+      "id": "PPL4139"
+    },
+    {
+      "name": "Zhenyang Xu",
+      "author": "A5080550560",
+      "work": "W4406153408",
+      "id": "PPL4140"
+    }
+  ]
+}
