@@ -24,11 +24,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2019.2903661"
     },
+    "W3134566480": {
+      "title": "Learning Causal Temporal Relation and Feature Discrimination for Anomaly Detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3062192",
+      "area": "graph-learning-and-mining"
+    },
     "W3196756430": {
       "title": "AP-10K: A Benchmark for Animal Pose Estimation in the Wild",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2108.12617"
+    },
+    "W3204874618": {
+      "title": "FedProc: Prototypical contrastive federated learning on non-IID data",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.future.2023.01.019",
+      "area": "classic-machine-learning"
+    },
+    "W4205423013": {
+      "title": "Privacy‐preserving federated learning based on multi‐key homomorphic encryption",
+      "year": 2022,
+      "url": "https://doi.org/10.1002/int.22818",
+      "area": "classic-machine-learning"
     },
     "W4220791861": {
       "title": "Recurrent Neural Networks for Snapshot Compressive Imaging",
@@ -42,11 +60,41 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tcyb.2022.3163294"
     },
+    "W4226047321": {
+      "title": "ShieldFL: Mitigating Model Poisoning Attacks in Privacy-Preserving Federated Learning",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tifs.2022.3169918",
+      "area": "classic-machine-learning"
+    },
+    "W4289656845": {
+      "title": "Privacy-Preserving Byzantine-Robust Federated Learning via Blockchain Systems",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tifs.2022.3196274",
+      "area": "classic-machine-learning"
+    },
     "W4309915768": {
       "title": "Mitosis domain generalization in histopathology images — The MIDOG challenge",
       "year": 2022,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1016/j.media.2022.102699"
+    },
+    "W4311461310": {
+      "title": "TETFN: A text enhanced transformer fusion network for multimodal sentiment analysis",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.patcog.2022.109259",
+      "area": "natural-language-processing"
+    },
+    "W4327785494": {
+      "title": "SuperYOLO: Super Resolution Assisted Object Detection in Multimodal Remote Sensing Imagery",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tgrs.2023.3258666",
+      "area": "computer-vision"
+    },
+    "W4391376377": {
+      "title": "SCTransNet: Spatial-Channel Cross Transformer Network for Infrared Small Target Detection",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3383649",
+      "area": "computer-vision"
     },
     "W4403022803": {
       "title": "SCINet: Spatial and Contrast Interactive Super-Resolution Assisted Infrared UAV Target Detection",
@@ -163,6 +211,60 @@
       "author": "A5065194313",
       "work": "W3196756430",
       "id": "PPL2870"
+    },
+    {
+      "name": "Jiaqing Zhang",
+      "author": "A5090736129",
+      "work": "W4327785494",
+      "id": "PPL5955"
+    },
+    {
+      "name": "Jing Ma",
+      "author": "A5040179664",
+      "work": "W4205423013",
+      "id": "PPL5956"
+    },
+    {
+      "name": "Jinhui Liu",
+      "author": "A5100766359",
+      "work": "W4311461310",
+      "id": "PPL5957"
+    },
+    {
+      "name": "Peng Wu",
+      "author": "A5032693575",
+      "work": "W3134566480",
+      "id": "PPL5958"
+    },
+    {
+      "name": "Shuai Yuan",
+      "author": "A5067544845",
+      "work": "W4391376377",
+      "id": "PPL5959"
+    },
+    {
+      "name": "Xutong Mu",
+      "author": "A5047436969",
+      "work": "W3204874618",
+      "id": "PPL5960"
+    },
+    {
+      "name": "Yinbin Miao",
+      "author": "A5102885964",
+      "work": "W4289656845",
+      "id": "PPL5961"
+    },
+    {
+      "name": "Yumin Tian",
+      "author": "A5011720185",
+      "work": "W4311461310",
+      "id": "PPL5962"
+    },
+    {
+      "name": "Zhuoran Ma",
+      "author": "A5056761518",
+      "work": "W4226047321",
+      "id": "PPL5963"
     }
   ]
 }

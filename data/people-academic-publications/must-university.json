@@ -1,0 +1,96 @@
+{
+  "team": "must-university",
+  "organization": {
+    "label": "澳门科技大学",
+    "group": "academic-domestic",
+    "url": "https://www.must.edu.mo/"
+  },
+  "works": {
+    "W3041100787": {
+      "title": "Blockchain-Federated-Learning and Deep Learning Models for COVID-19 Detection Using CT Imaging",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jsen.2021.3076767",
+      "area": "classic-machine-learning"
+    },
+    "W3178367256": {
+      "title": "Graph Neural Networks for Anomaly Detection in Industrial Internet of Things",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jiot.2021.3094295",
+      "area": "graph-learning-and-mining"
+    },
+    "W4225269870": {
+      "title": "Towards risk-aware artificial intelligence and machine learning systems: An overview",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.dss.2022.113800",
+      "area": "classic-machine-learning"
+    },
+    "W4387951721": {
+      "title": "Infrared Small and Dim Target Detection With Transformer Under Complex Backgrounds",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3326396",
+      "area": "computer-vision"
+    },
+    "W4405268957": {
+      "title": "Self-improving generative foundation model for synthetic medical image generation and clinical applications",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41591-024-03359-y",
+      "area": "model-architecture"
+    },
+    "W4409098775": {
+      "title": "LLM Fine-Tuning: Concepts, Opportunities, and Challenges",
+      "year": 2025,
+      "url": "https://doi.org/10.3390/bdcc9040087",
+      "area": "training-alignment"
+    }
+  },
+  "people": [
+    {
+      "name": "Deyu Meng",
+      "author": "A5091017287",
+      "work": "W4387951721",
+      "id": "PPL6135"
+    },
+    {
+      "name": "Fei Lin",
+      "author": "A5076562339",
+      "work": "W4409098775",
+      "id": "PPL6136"
+    },
+    {
+      "name": "Felix T.S. Chan",
+      "author": "A5091374591",
+      "work": "W4225269870",
+      "id": "PPL6137"
+    },
+    {
+      "name": "Hong‐Ning Dai",
+      "author": "A5072659343",
+      "work": "W3178367256",
+      "id": "PPL6138"
+    },
+    {
+      "name": "Kang Zhang",
+      "author": "A5100432232",
+      "work": "W4405268957",
+      "id": "PPL6139"
+    },
+    {
+      "name": "Meng‐Hua Zhu",
+      "author": "A5026089279",
+      "work": "W4405268957",
+      "id": "PPL6140"
+    },
+    {
+      "name": "Olivia Monteiro",
+      "author": "A5050743339",
+      "work": "W4405268957",
+      "id": "PPL6141"
+    },
+    {
+      "name": "Wenyong Wang",
+      "author": "A5028467074",
+      "work": "W3041100787",
+      "id": "PPL6142"
+    }
+  ]
+}

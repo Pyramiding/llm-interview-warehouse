@@ -1,0 +1,84 @@
+{
+  "team": "pingan-company",
+  "organization": {
+    "label": "中国平安 / Ping An",
+    "group": "domestic",
+    "url": "https://www.pingan.cn/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/acl/JiXH020": {
+      "title": "A Neural Transition-based Joint Model for Disease Named Entity Recognition and Normalization",
+      "year": 2021,
+      "url": "https://doi.org/10.18653/V1/2021.ACL-LONG.219",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/kdd/LiuLS0HX21": {
+      "title": "Dialogue Based Disease Screening Through Domain Customized Reinforcement Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1145/3447548.3467255",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2308-03422": {
+      "title": "Prompt Guided Copy Mechanism for Conversational Question Answering",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2308.03422",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2409-17610": {
+      "title": "ZALM3: Zero-Shot Enhancement of Vision-Language Alignment via In-Context Information in Multi-Turn Multimodal Medical Dialogue",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.17610",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2509-20807": {
+      "title": "Federated Domain Generalization with Domain-specific Soft Prompts Generation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.20807",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-10122": {
+      "title": "ProbPlug: A Plugin Uncertainty Network for Reliable Confidence in LLM Binary Classification",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.10122",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Gang Hu",
+      "author": "https://dblp.org/pid/24/1820-1",
+      "work": "https://dblp.org/rec/conf/kdd/LiuLS0HX21",
+      "id": "PPL5137"
+    },
+    {
+      "name": "Tian Xia",
+      "author": "https://dblp.org/pid/90/4765-4",
+      "work": "https://dblp.org/rec/conf/acl/JiXH020",
+      "id": "PPL5138"
+    },
+    {
+      "name": "Xingzhi Sun",
+      "author": "https://dblp.org/pid/49/2892-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2409-17610",
+      "id": "PPL5139"
+    },
+    {
+      "name": "Yiming Gao",
+      "author": "https://dblp.org/pid/354/7347",
+      "work": "https://dblp.org/rec/journals/corr/abs-2308-03422",
+      "id": "PPL5140"
+    },
+    {
+      "name": "Zhangcheng Huang",
+      "author": "https://dblp.org/pid/254/6073-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2509-20807",
+      "id": "PPL5141"
+    },
+    {
+      "name": "Zuheng Kang",
+      "author": "https://dblp.org/pid/323/5542",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-10122",
+      "id": "PPL5142"
+    }
+  ]
+}

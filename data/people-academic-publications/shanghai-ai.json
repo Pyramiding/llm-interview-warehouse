@@ -6,6 +6,12 @@
     "url": "https://www.shlab.org.cn/"
   },
   "works": {
+    "W3176826217": {
+      "title": "DGL-LifeSci: An Open-Source Toolkit for Deep Learning on Graphs in Life Science",
+      "year": 2021,
+      "url": "https://doi.org/10.1021/acsomega.1c04017",
+      "area": "classic-machine-learning"
+    },
     "W3213647938": {
       "title": "Tip-Adapter: Training-free CLIP-Adapter for Better Vision-Language Modeling",
       "year": 2021,
@@ -42,11 +48,35 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.media.2022.102642"
     },
+    "W4311726887": {
+      "title": "RTMDet: An Empirical Study of Designing Real-Time Object Detectors",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2212.07784",
+      "area": "computer-vision"
+    },
     "W4320002812": {
       "title": "Object Detection in 20 Years: A Survey",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/jproc.2023.3238524"
+    },
+    "W4327486298": {
+      "title": "RTMPose: Real-Time Multi-Person Pose Estimation based on MMPose",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.07399",
+      "area": "computer-vision"
+    },
+    "W4376122449": {
+      "title": "MultiModal-GPT: A Vision and Language Model for Dialogue with Humans",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.04790",
+      "area": "natural-language-processing"
+    },
+    "W4377121462": {
+      "title": "PMC-VQA: Visual Instruction Tuning for Medical Visual Question Answering",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.10415",
+      "area": "multimodal-models"
     },
     "W4380136355": {
       "title": "StreetSurf: Extending Multi-view Implicit Surface Reconstruction to Street Views",
@@ -60,6 +90,30 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2023.3303397"
     },
+    "W4386555501": {
+      "title": "ImageBind-LLM: Multi-modality Instruction Tuning",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2309.03905",
+      "area": "training-alignment"
+    },
+    "W4386790226": {
+      "title": "CLIP-Adapter: Better Vision-Language Models with Feature Adapters",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s11263-023-01891-x",
+      "area": "multimodal-models"
+    },
+    "W4388685775": {
+      "title": "SPHINX: The Joint Mixing of Weights, Tasks, and Visual Embeddings for Multi-modal Large Language Models",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.07575",
+      "area": "model-architecture"
+    },
+    "W4389157024": {
+      "title": "Beyond Hallucinations: Enhancing LVLMs through Hallucination-Aware Direct Preference Optimization",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.16839",
+      "area": "training-alignment"
+    },
     "W4389764468": {
       "title": "A Survey of Reasoning with Foundation Models",
       "year": 2023,
@@ -71,6 +125,12 @@
       "year": 2024,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2401.02361"
+    },
+    "W4390722773": {
+      "title": "Latte: Latent Diffusion Transformer for Video Generation",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2401.03048",
+      "area": "multimodal-models"
     },
     "W4390824300": {
       "title": "Promoting interactions between cognitive science and large language models",
@@ -90,17 +150,41 @@
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2403.08604"
     },
+    "W4393305455": {
+      "title": "ChatEDA: A Large Language Model Powered Autonomous Agent for EDA",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tcad.2024.3383347",
+      "area": "model-architecture"
+    },
+    "W4393967358": {
+      "title": "CameraCtrl: Enabling Camera Control for Text-to-Video Generation",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.02101",
+      "area": "multimodal-models"
+    },
     "W4396936305": {
       "title": "USFM: A universal ultrasound foundation model generalized to tasks and organs towards label efficient image analysis",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://doi.org/10.1016/j.media.2024.103202"
     },
+    "W4399154429": {
+      "title": "RSMamba: Remote Sensing Image Classification With State Space Model",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/lgrs.2024.3407111",
+      "area": "computer-vision"
+    },
     "W4400377049": {
       "title": "InternLM-XComposer-2.5: A Versatile Large Vision Language Model Supporting Long-Contextual Input and Output",
       "year": 2024,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2407.03320"
+    },
+    "W4401109681": {
+      "title": "End-to-End Autonomous Driving: Challenges and Frontiers",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3435937",
+      "area": "computer-vision"
     },
     "W4404132771": {
       "title": "PGSR: Planar-Based Gaussian Splatting for Efficient and High-Fidelity Surface Reconstruction",
@@ -114,6 +198,18 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2412.05271"
     },
+    "W4405695475": {
+      "title": "LaVie: High-Quality Video Generation with Cascaded Latent Diffusion Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11263-024-02295-1",
+      "area": "multimodal-models"
+    },
+    "W4407359482": {
+      "title": "Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.06703",
+      "area": "model-architecture"
+    },
     "W4410104114": {
       "title": "MultiPerG: Multiple Periodic Geography convolution for next POI recommendation",
       "year": 2025,
@@ -126,17 +222,53 @@
       "area": "model-architecture",
       "url": "https://doi.org/10.1162/coli.a.16"
     },
+    "W4413447271": {
+      "title": "Towards generalist foundation model for radiology by leveraging web-scale 2D&3D medical data",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41467-025-62385-7",
+      "area": "model-architecture"
+    },
+    "W4415237773": {
+      "title": "VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2503.21755",
+      "area": "multimodal-models"
+    },
+    "W4415956903": {
+      "title": "Quantifying the reasoning abilities of LLMs on clinical cases",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41467-025-64769-1",
+      "area": "model-architecture"
+    },
     "W4416053382": {
       "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
       "year": 2025,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2504.10479"
     },
+    "W4416064191": {
+      "title": "F1: A Vision-Language-Action Model Bridging Understanding and Generation to Actions",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.06951",
+      "area": "multimodal-models"
+    },
     "W4417299422": {
       "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
       "year": 2025,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2504.15585"
+    },
+    "W7108068597": {
+      "title": "VideoChat: chat-centric video understanding",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s11432-024-4321-9",
+      "area": "computer-vision"
+    },
+    "W7133667965": {
+      "title": "Lumina-mGPT: Flexible Photorealistic Autoregressive Text-to-Image Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11263-026-02795-2",
+      "area": "multimodal-models"
     }
   },
   "people": [
@@ -379,6 +511,192 @@
       "author": "A5078048178",
       "work": "W4405172832",
       "id": "PPL2488"
+    },
+    {
+      "name": "Bowen Chen",
+      "author": "A5039934912",
+      "work": "W4399154429",
+      "id": "PPL5675"
+    },
+    {
+      "name": "Chengqi Lyu",
+      "author": "A5067731176",
+      "work": "W4311726887",
+      "id": "PPL5676"
+    },
+    {
+      "name": "Dian Zheng",
+      "author": "A5101337706",
+      "work": "W4415237773",
+      "id": "PPL5677"
+    },
+    {
+      "name": "Dongyang Liu",
+      "author": "A5128188529",
+      "work": "W7133667965",
+      "id": "PPL5678"
+    },
+    {
+      "name": "Haian Huang",
+      "author": "A5058287590",
+      "work": "W4311726887",
+      "id": "PPL5679"
+    },
+    {
+      "name": "Hao He",
+      "author": "A5100382845",
+      "work": "W4393967358",
+      "id": "PPL5680"
+    },
+    {
+      "name": "Haoyuan Wu",
+      "author": "A5013166877",
+      "work": "W4393305455",
+      "id": "PPL5681"
+    },
+    {
+      "name": "Jiaming Han",
+      "author": "A5005276003",
+      "work": "W4386555501",
+      "id": "PPL5682"
+    },
+    {
+      "name": "Kuikun Liu",
+      "author": "A5050684712",
+      "work": "W4376122449",
+      "id": "PPL5683"
+    },
+    {
+      "name": "Miao Zheng",
+      "author": "A5101461801",
+      "work": "W4376122449",
+      "id": "PPL5684"
+    },
+    {
+      "name": "Min Dou",
+      "author": "A5002832266",
+      "work": "W4416053382",
+      "id": "PPL5685"
+    },
+    {
+      "name": "Mufei Li",
+      "author": "A5078010996",
+      "work": "W3176826217",
+      "id": "PPL5686"
+    },
+    {
+      "name": "Pengcheng Qiu",
+      "author": "A5103203558",
+      "work": "W4415956903",
+      "id": "PPL5687"
+    },
+    {
+      "name": "Penghao Wu",
+      "author": "A5003904263",
+      "work": "W4401109681",
+      "id": "PPL5688"
+    },
+    {
+      "name": "Qi Lv",
+      "author": "A5100393398",
+      "work": "W4416064191",
+      "id": "PPL5689"
+    },
+    {
+      "name": "Qian Zhao",
+      "author": "A5078092645",
+      "work": "W4376122449",
+      "id": "PPL5690"
+    },
+    {
+      "name": "Runze Liu",
+      "author": "A5024600997",
+      "work": "W4407359482",
+      "id": "PPL5691"
+    },
+    {
+      "name": "Teli Ma",
+      "author": "A5100853963",
+      "work": "W4386790226",
+      "id": "PPL5692"
+    },
+    {
+      "name": "Weidi Xie",
+      "author": "A5053549250",
+      "work": "W4413447271",
+      "id": "PPL5693"
+    },
+    {
+      "name": "Wenwei Zhang",
+      "author": "A5100619686",
+      "work": "W4376122449",
+      "id": "PPL5694"
+    },
+    {
+      "name": "Wenwen Qu",
+      "author": "A5021406773",
+      "work": "W4416053382",
+      "id": "PPL5695"
+    },
+    {
+      "name": "Xiaoman Zhang",
+      "author": "A5100605589",
+      "work": "W4377121462",
+      "id": "PPL5696"
+    },
+    {
+      "name": "Xinyuan Chen",
+      "author": "A5100664512",
+      "work": "W4390722773",
+      "id": "PPL5697"
+    },
+    {
+      "name": "Yaohui Wang",
+      "author": "A5100672233",
+      "work": "W4405695475",
+      "id": "PPL5698"
+    },
+    {
+      "name": "Yinan He",
+      "author": "A5159964247",
+      "work": "W7108068597",
+      "id": "PPL5699"
+    },
+    {
+      "name": "Yining Li",
+      "author": "A5021727271",
+      "work": "W4327486298",
+      "id": "PPL5700"
+    },
+    {
+      "name": "Yizhuo Li",
+      "author": "A5159850360",
+      "work": "W7108068597",
+      "id": "PPL5701"
+    },
+    {
+      "name": "Yuwei Guo",
+      "author": "A5092473985",
+      "work": "W4393967358",
+      "id": "PPL5702"
+    },
+    {
+      "name": "Zhaoyang Liu",
+      "author": "A5031937253",
+      "work": "W4416053382",
+      "id": "PPL5703"
+    },
+    {
+      "name": "Zhiyuan Zhao",
+      "author": "A5100575091",
+      "work": "W4389157024",
+      "id": "PPL5704"
+    },
+    {
+      "name": "Ziyi Lin",
+      "author": "A5100752519",
+      "work": "W4388685775",
+      "id": "PPL5705"
     }
   ]
 }

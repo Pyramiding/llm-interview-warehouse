@@ -430,6 +430,23 @@ test('overseas publication profiles open under their company and university filt
   }
 });
 
+test('domestic leadership profiles can be found by a representative work and expose sources', async ({page}) => {
+  await ready(page, '/?view=people#library');
+  await page.getByRole('link', {name: '国内领军人物', exact: true}).click();
+  await expect(page.getByRole('combobox', {name: '人物专题'})).toHaveValue('domestic-leaders');
+  await page.getByRole('searchbox', {name: '搜索人物'}).fill('Deep Learning Face Representation by Joint Identification');
+  await page.getByRole('heading', {name: /汤晓鸥/}).getByRole('button').click();
+  const profile = page.getByRole('dialog');
+  await expect(profile.getByRole('heading', {name: '研究方向'})).toBeVisible();
+  await expect(profile.getByRole('heading', {name: '主要代表作'})).toBeVisible();
+  await expect(profile.getByRole('link', {name: 'Deep Learning Face Representation by Joint Identification-Verification'}))
+    .toHaveAttribute('href', 'https://arxiv.org/abs/1406.4773');
+  await expect(profile.getByRole('heading', {name: '履历亮点'})).toBeVisible();
+  await expect(profile.getByRole('link', {name: /履历出处/}).first()).toHaveAttribute('href', /ie\.cuhk\.edu\.hk\/in-memory/);
+  await page.reload();
+  await expect(profile.getByRole('heading', {name: /汤晓鸥/})).toBeVisible();
+});
+
 test('embedded data works when all data-file requests fail', async ({page}) => {
   let dataRequests = 0;
   await page.route('**/data/*.json*', route => { dataRequests++; return route.abort(); });

@@ -18,11 +18,41 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tnnls.2019.2920905"
     },
+    "W3126516421": {
+      "title": "An end-to-end heterogeneous graph representation learning-based framework for drug–target interaction prediction",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/bib/bbaa430",
+      "area": "graph-learning-and-mining"
+    },
+    "W3128944770": {
+      "title": "Mean-shift outlier detection and filtering",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.patcog.2021.107874",
+      "area": "graph-learning-and-mining"
+    },
+    "W3136526008": {
+      "title": "Embedding Graph Auto-Encoder for Graph Clustering",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tnnls.2022.3158654",
+      "area": "graph-learning-and-mining"
+    },
     "W3156028762": {
       "title": "Mobile App Cross-Domain Recommendation with Multi-Graph Neural Network",
       "year": 2021,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3442201"
+    },
+    "W3172124183": {
+      "title": "DeepShip: An underwater acoustic benchmark dataset and a separable convolution based autoencoder for classification",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.eswa.2021.115270",
+      "area": "speech-and-audio"
+    },
+    "W3198168376": {
+      "title": "Graph representation learning in bioinformatics: trends, methods and applications",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/bib/bbab340",
+      "area": "graph-learning-and-mining"
     },
     "W4210777104": {
       "title": "MsEmoTTS: Multi-Scale Emotion Transfer, Prediction, and Control for Emotional Speech Synthesis",
@@ -30,17 +60,47 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2022.3145293"
     },
+    "W4220822815": {
+      "title": "A Novel Representation Learning for Dynamic Graphs Based on Graph Convolutional Networks",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tcyb.2022.3159661",
+      "area": "graph-learning-and-mining"
+    },
     "W4285040393": {
       "title": "Mutual consistency learning for semi-supervised medical image segmentation",
       "year": 2022,
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.media.2022.102530"
     },
+    "W4296551003": {
+      "title": "Multi-stage image denoising with the wavelet transform",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.patcog.2022.109050",
+      "area": "computer-vision"
+    },
     "W4298017177": {
       "title": "VISinger: Variational Inference with Adversarial Learning for End-to-End Singing Voice Synthesis",
       "year": 2021,
       "area": "speech-and-audio",
       "url": "https://arxiv.org/abs/2110.08813"
+    },
+    "W4402774937": {
+      "title": "Physics-informed Neural Networks (PINN) for computational solid mechanics: Numerical frameworks and applications",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.tws.2024.112495",
+      "area": "classic-machine-learning"
+    },
+    "W4404623641": {
+      "title": "Multilingual entity alignment by abductive knowledge reasoning on multiple knowledge graphs",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.engappai.2024.109660",
+      "area": "graph-learning-and-mining"
+    },
+    "W4407152340": {
+      "title": "SkyEyeGPT: Unifying remote sensing vision-language tasks via instruction tuning with large language model",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.isprsjprs.2025.01.020",
+      "area": "training-alignment"
     },
     "W4407590260": {
       "title": "Diffusion Models for Molecules: A Survey of Methods and Tasks",
@@ -139,6 +199,66 @@
       "author": "A5100701166",
       "work": "W3156028762",
       "id": "PPL3017"
+    },
+    {
+      "name": "Chao Gao",
+      "author": "A5086236078",
+      "work": "W4220822815",
+      "id": "PPL5936"
+    },
+    {
+      "name": "Chunwei Tian",
+      "author": "A5010248697",
+      "work": "W4296551003",
+      "id": "PPL5937"
+    },
+    {
+      "name": "Haoteng Hu",
+      "author": "A5102520973",
+      "work": "W4402774937",
+      "id": "PPL5938"
+    },
+    {
+      "name": "Hongyuan Zhang",
+      "author": "A5100607664",
+      "work": "W3136526008",
+      "id": "PPL5939"
+    },
+    {
+      "name": "Jiajie Peng",
+      "author": "A5084343474",
+      "work": "W3126516421",
+      "id": "PPL5940"
+    },
+    {
+      "name": "Jiawei Yang",
+      "author": "A5100381073",
+      "work": "W3128944770",
+      "id": "PPL5941"
+    },
+    {
+      "name": "Muhammad Irfan",
+      "author": "A5102876008",
+      "work": "W3172124183",
+      "id": "PPL5942"
+    },
+    {
+      "name": "Muhammad Usman Akhtar",
+      "author": "A5068825654",
+      "work": "W4404623641",
+      "id": "PPL5943"
+    },
+    {
+      "name": "Yang Zhan",
+      "author": "A5101458421",
+      "work": "W4407152340",
+      "id": "PPL5944"
+    },
+    {
+      "name": "Zhu‐Hong You",
+      "author": "A5019805735",
+      "work": "W3198168376",
+      "id": "PPL5945"
     }
   ]
 }

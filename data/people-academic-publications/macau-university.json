@@ -12,6 +12,18 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmm.2019.2902097"
     },
+    "W3128918602": {
+      "title": "Low-Rank Tensor Graph Learning for Multi-View Subspace Clustering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcsvt.2021.3055625",
+      "area": "graph-learning-and-mining"
+    },
+    "W3133741656": {
+      "title": "Network-wide traffic signal control optimization using a multi-agent deep reinforcement learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.trc.2021.103059",
+      "area": "classic-machine-learning"
+    },
     "W4210827199": {
       "title": "Meta-Path Based Neighbors for Behavioral Target Generalization in Sequential Recommendation",
       "year": 2022,
@@ -24,11 +36,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-022-01575-y"
     },
+    "W4285124290": {
+      "title": "Hyperspectral Image Transformer Classification Networks",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tgrs.2022.3171551",
+      "area": "computer-vision"
+    },
+    "W4296551003": {
+      "title": "Multi-stage image denoising with the wavelet transform",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.patcog.2022.109050",
+      "area": "computer-vision"
+    },
     "W4399152130": {
       "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4406236959": {
+      "title": "A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions",
+      "year": 2025,
+      "url": "https://doi.org/10.1162/coli_a_00549",
+      "area": "model-architecture"
     },
     "W4406237009": {
       "title": "Salute the Classic: Revisiting Challenges of Machine Translation in the Age of Large Language Models",
@@ -104,6 +134,54 @@
       "author": "A5066286956",
       "work": "W4210827199",
       "id": "PPL3083"
+    },
+    {
+      "name": "Bob Zhang",
+      "author": "A5048088901",
+      "work": "W4296551003",
+      "id": "PPL6111"
+    },
+    {
+      "name": "Junchao Wu",
+      "author": "A5036827870",
+      "work": "W4406236959",
+      "id": "PPL6112"
+    },
+    {
+      "name": "Lidia Sam Chao",
+      "author": "A5025832925",
+      "work": "W4406236959",
+      "id": "PPL6113"
+    },
+    {
+      "name": "Weijia Cao",
+      "author": "A5068188193",
+      "work": "W4285124290",
+      "id": "PPL6114"
+    },
+    {
+      "name": "Xiaofei Yang",
+      "author": "A5019505603",
+      "work": "W4285124290",
+      "id": "PPL6115"
+    },
+    {
+      "name": "Yicong Zhou",
+      "author": "A5009595085",
+      "work": "W3128918602",
+      "id": "PPL6116"
+    },
+    {
+      "name": "Yulin Yuan",
+      "author": "A5100299978",
+      "work": "W4406236959",
+      "id": "PPL6117"
+    },
+    {
+      "name": "Zhenning Li",
+      "author": "A5101552930",
+      "work": "W3133741656",
+      "id": "PPL6118"
     }
   ]
 }

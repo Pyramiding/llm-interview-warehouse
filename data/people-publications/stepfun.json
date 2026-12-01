@@ -36,6 +36,12 @@
       "area": "natural-language-processing",
       "url": "https://arxiv.org/abs/2511.00850"
     },
+    "W4416665644": {
+      "title": "Learning to Compress: Unlocking the Potential of Large Language Models for Text Representation",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2511.17129",
+      "area": "model-architecture"
+    },
     "W4417515309": {
       "title": "DialogueReason: Rule-Based RL Sparks Dialogue Reasoning in LLMs",
       "year": 2025,
@@ -48,11 +54,23 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2603.28547"
     },
+    "W7154631176": {
+      "title": "SpatialEvo: Self-Evolving Spatial Intelligence via Deterministic Geometric Environments",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.14144",
+      "area": "computer-vision"
+    },
     "W7161251955": {
       "title": "Head Forcing: Long Autoregressive Video Generation via Head Heterogeneity",
       "year": 2026,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2605.14487"
+    },
+    "W7163360553": {
+      "title": "SenseJudge: Human-Centric Preference-Driven Judgment Framework",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.03189",
+      "area": "speech-and-audio"
     },
     "W7165187599": {
       "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting",
@@ -66,11 +84,53 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2606.20506"
     },
+    "W7165947554": {
+      "title": "ShutterMuse: Capture-Time Photography Guidance with MLLMs",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.25763",
+      "area": "computer-vision"
+    },
+    "W7214758355": {
+      "title": "Precise Editing and Flexible Referencing for Interactable Worlds",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.34470",
+      "area": "computer-vision"
+    },
+    "W7214885690": {
+      "title": "Reshaping Rollout Workloads for Asynchronous RL Post-Training on Heterogeneous Accelerators",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.36899",
+      "area": "training-alignment"
+    },
     "W7220464508": {
       "title": "DyadMem: A Long-Term Memory Benchmark of How Agents Work with Users",
       "year": 2026,
       "area": "speech-and-audio",
       "url": "https://arxiv.org/abs/2610.03020"
+    },
+    "W7221756003": {
+      "title": "High-Fidelity Song Generation with Joint Discrete and Continuous Modeling",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.15802",
+      "area": "speech-and-audio"
+    },
+    "W7237033602": {
+      "title": "ArcTrace: Black-Box Ownership Verification of LLM-Based Forecasting Models via Learned Numeric Preferences",
+      "year": 2026,
+      "url": "https://doi.org/10.21203/rs.3.rs-11528359/v1",
+      "area": "training-alignment"
+    },
+    "W7240052858": {
+      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.34584",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-33472": {
+      "title": "Qwen-Image-PE: Learning Visual Design for Text-to-Image Prompt Enhancement",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.33472",
+      "area": "multimodal-models"
     }
   },
   "people": [
@@ -217,6 +277,132 @@
       "author": "A5075221287",
       "work": "W4417515309",
       "id": "PPL1728"
+    },
+    {
+      "name": "Binxing Jiao",
+      "author": "A5045811313",
+      "work": "W4416665644",
+      "id": "PPL5025"
+    },
+    {
+      "name": "Chao Yan",
+      "author": "A5158690161",
+      "work": "W7221756003",
+      "id": "PPL5026"
+    },
+    {
+      "name": "Fanyi Wang",
+      "author": "A5070831046",
+      "work": "W7220464508",
+      "id": "PPL5027"
+    },
+    {
+      "name": "Hao Nie",
+      "author": "A5153659641",
+      "work": "W7214885690",
+      "id": "PPL5028"
+    },
+    {
+      "name": "Hongbo Peng",
+      "author": "A5123154718",
+      "work": "W7154631176",
+      "id": "PPL5029"
+    },
+    {
+      "name": "Hongxing Li",
+      "author": "A5133742324",
+      "work": "W7154631176",
+      "id": "PPL5030"
+    },
+    {
+      "name": "Jiayu Li",
+      "author": "A5139334058",
+      "work": "W7165947554",
+      "id": "PPL5031"
+    },
+    {
+      "name": "Kangheng Lin",
+      "author": "A5133761326",
+      "work": "W7154631176",
+      "id": "PPL5032"
+    },
+    {
+      "name": "Kun Yan",
+      "author": "https://dblp.org/pid/24/6483-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-33472",
+      "id": "PPL5033"
+    },
+    {
+      "name": "Liujian Tang",
+      "author": "A5143760756",
+      "work": "W7220464508",
+      "id": "PPL5034"
+    },
+    {
+      "name": "Tengda Guo",
+      "author": "A5101089157",
+      "work": "W7220464508",
+      "id": "PPL5035"
+    },
+    {
+      "name": "Wentao Qiu",
+      "author": "A5133284181",
+      "work": "W7220464508",
+      "id": "PPL5036"
+    },
+    {
+      "name": "Xiangwen Kong",
+      "author": "A5137728285",
+      "work": "W7163360553",
+      "id": "PPL5037"
+    },
+    {
+      "name": "Xinyao Liao",
+      "author": "A5112471126",
+      "work": "W7214758355",
+      "id": "PPL5038"
+    },
+    {
+      "name": "Yingxiu Zhao",
+      "author": "A5022916584",
+      "work": "W7154631176",
+      "id": "PPL5039"
+    },
+    {
+      "name": "Yuanwei Lu",
+      "author": "A5085189326",
+      "work": "W7240052858",
+      "id": "PPL5040"
+    },
+    {
+      "name": "Yuhong Dai",
+      "author": "A5128152975",
+      "work": "W7154631176",
+      "id": "PPL5041"
+    },
+    {
+      "name": "Yukang Shi",
+      "author": "A5025258583",
+      "work": "W7154631176",
+      "id": "PPL5042"
+    },
+    {
+      "name": "Zhiyue Wu",
+      "author": "A5158747256",
+      "work": "W7221756003",
+      "id": "PPL5043"
+    },
+    {
+      "name": "Zhong Xinyu",
+      "author": "A5087060230",
+      "work": "W7220464508",
+      "id": "PPL5044"
+    },
+    {
+      "name": "Zuo Bai",
+      "author": "A5008300079",
+      "work": "W7237033602",
+      "id": "PPL5045"
     }
   ]
 }

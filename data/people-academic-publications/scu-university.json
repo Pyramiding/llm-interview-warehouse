@@ -6,11 +6,47 @@
     "url": "https://www.scu.edu.cn/"
   },
   "works": {
+    "W3151867486": {
+      "title": "Measuring Diversity in Graph Learning: A Unified Framework for Structured Multi-View Clustering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tkde.2021.3068461",
+      "area": "graph-learning-and-mining"
+    },
+    "W3152765238": {
+      "title": "Siamese Network for RGB-D Salient Object Detection and Beyond",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tpami.2021.3073689",
+      "area": "computer-vision"
+    },
+    "W3165716503": {
+      "title": "Feature Encoding With Autoencoders for Weakly Supervised Anomaly Detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tnnls.2021.3086137",
+      "area": "graph-learning-and-mining"
+    },
+    "W3207673409": {
+      "title": "Real-world single image super-resolution: A brief review",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.inffus.2021.09.005",
+      "area": "computer-vision"
+    },
     "W4226502176": {
       "title": "Semi-supervised medical image segmentation via a tripled-uncertainty guided mean teacher model with contrastive learning",
       "year": 2022,
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.media.2022.102447"
+    },
+    "W4282937884": {
+      "title": "Unsupervised Contrastive Cross-modal Hashing",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tpami.2022.3177356",
+      "area": "computer-vision"
+    },
+    "W4285504424": {
+      "title": "Predicting Mortality in Intensive Care Unit Patients With Heart Failure Using an Interpretable Machine Learning Model: Retrospective Cohort Study",
+      "year": 2022,
+      "url": "https://doi.org/10.2196/38082",
+      "area": "classic-machine-learning"
     },
     "W4288809219": {
       "title": "Transformer-based unsupervised contrastive learning for histopathological image classification",
@@ -91,6 +127,54 @@
       "author": "A5100733310",
       "work": "W4226502176",
       "id": "PPL3115"
+    },
+    {
+      "name": "Chao Ren",
+      "author": "A5028800313",
+      "work": "W3207673409",
+      "id": "PPL6119"
+    },
+    {
+      "name": "Honggang Chen",
+      "author": "A5021067690",
+      "work": "W3207673409",
+      "id": "PPL6120"
+    },
+    {
+      "name": "Jiancheng Lv",
+      "author": "A5073535763",
+      "work": "W3151867486",
+      "id": "PPL6121"
+    },
+    {
+      "name": "Jili Li",
+      "author": "A5101728259",
+      "work": "W4285504424",
+      "id": "PPL6122"
+    },
+    {
+      "name": "Keren Fu",
+      "author": "A5042631401",
+      "work": "W3152765238",
+      "id": "PPL6123"
+    },
+    {
+      "name": "Peng Hu",
+      "author": "A5082233466",
+      "work": "W4282937884",
+      "id": "PPL6124"
+    },
+    {
+      "name": "Shudong Huang",
+      "author": "A5101577578",
+      "work": "W3151867486",
+      "id": "PPL6125"
+    },
+    {
+      "name": "Yingjie Zhou",
+      "author": "A5037482637",
+      "work": "W3165716503",
+      "id": "PPL6126"
     }
   ]
 }

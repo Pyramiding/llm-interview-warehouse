@@ -4,7 +4,9 @@
 
 [国内高校与科研院所](people-by-team.md#teams-academic-domestic) · [在网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
 
-共收录 4142 位，其中大模型专题 1346 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
+[国内领军人物详档](people-domestic-leaders.md) · [网页版查详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders#library)
+
+共收录 6143 位，其中大模型专题 1760 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
 
 [国内企业论文作者名录](people-publications.md) · [国内学术论文作者名录](people-academia.md) · [海外企业论文作者名录](people-overseas-industry.md) · [海外学术论文作者名录](people-overseas-academia.md)
 
@@ -22,9 +24,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture#library)
 
-[查本方向 174 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-publications#library)
+[查本方向 269 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-publications#library)
 
-[查本方向 191 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-academia#library)
+[查本方向 294 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=domestic-academia#library)
 
 [查本方向 70 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=model-architecture&people_focus=international-publications#library)
 
@@ -89,9 +91,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment#library)
 
-[查本方向 36 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=domestic-publications#library)
+[查本方向 52 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=domestic-publications#library)
 
-[查本方向 22 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=domestic-academia#library)
+[查本方向 33 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=domestic-academia#library)
 
 [查本方向 9 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=training-alignment&people_focus=international-publications#library)
 
@@ -140,9 +142,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation#library)
 
-[查本方向 9 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=domestic-publications#library)
+[查本方向 26 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=domestic-publications#library)
 
-[查本方向 51 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=domestic-academia#library)
+[查本方向 79 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=domestic-academia#library)
 
 [查本方向 26 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=retrieval-agents-evaluation&people_focus=international-publications#library)
 
@@ -189,9 +191,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems#library)
 
-[查本方向 18 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=domestic-publications#library)
+[查本方向 36 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=domestic-publications#library)
 
-[查本方向 12 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=domestic-academia#library)
+[查本方向 14 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=domestic-academia#library)
 
 [查本方向 18 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=inference-systems&people_focus=international-publications#library)
 
@@ -221,9 +223,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models#library)
 
-[查本方向 169 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-publications#library)
+[查本方向 239 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-publications#library)
 
-[查本方向 109 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-academia#library)
+[查本方向 154 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=domestic-academia#library)
 
 [查本方向 48 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=multimodal-models&people_focus=international-publications#library)
 
@@ -284,7 +286,7 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=chinese-models#library)
 
-[查本方向 45 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=chinese-models&people_focus=domestic-publications#library)
+[查本方向 54 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=chinese-models&people_focus=domestic-publications#library)
 
 [查本方向 2 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=chinese-models&people_focus=domestic-academia#library)
 
@@ -362,9 +364,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning#library)
 
-[查本方向 178 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=domestic-publications#library)
+[查本方向 274 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=domestic-publications#library)
 
-[查本方向 181 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=domestic-academia#library)
+[查本方向 345 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=domestic-academia#library)
 
 [查本方向 121 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=classic-machine-learning&people_focus=international-publications#library)
 
@@ -400,6 +402,8 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=language-vision-robotics#library)
 
+[查本方向 1 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=language-vision-robotics&people_focus=domestic-publications#library)
+
 [查本方向 20 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=language-vision-robotics&people_focus=international-publications#library)
 
 - <a id="ppl100"></a>**李飞飞 Fei-Fei Li**。发起并领导 ImageNet 项目。大规模带标注的图像及配套评测促进了视觉算法的统一比较，也为早期深度卷积网络提供了训练数据。 [个人主页](https://cs.stanford.edu/people/feifeili/) · [ImageNet 数据集论文](https://collaborate.princeton.edu/en/publications/imagenet-a-large-scale-hierarchical-image-database/)
@@ -420,9 +424,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval#library)
 
-[查本方向 29 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-publications#library)
+[查本方向 48 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-publications#library)
 
-[查本方向 26 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-academia#library)
+[查本方向 31 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-academia#library)
 
 [查本方向 16 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=international-publications#library)
 
@@ -488,9 +492,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising#library)
 
-[查本方向 30 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-publications#library)
+[查本方向 57 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-publications#library)
 
-[查本方向 25 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-academia#library)
+[查本方向 27 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-academia#library)
 
 [查本方向 52 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=international-publications#library)
 
@@ -529,9 +533,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems#library)
 
-[查本方向 182 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-publications#library)
+[查本方向 320 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-publications#library)
 
-[查本方向 207 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-academia#library)
+[查本方向 272 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-academia#library)
 
 [查本方向 17 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=international-publications#library)
 
@@ -620,9 +624,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing#library)
 
-[查本方向 35 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-publications#library)
+[查本方向 86 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-publications#library)
 
-[查本方向 53 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-academia#library)
+[查本方向 119 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-academia#library)
 
 [查本方向 15 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=international-publications#library)
 
@@ -694,9 +698,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision#library)
 
-[查本方向 271 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-publications#library)
+[查本方向 529 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-publications#library)
 
-[查本方向 340 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-academia#library)
+[查本方向 639 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-academia#library)
 
 [查本方向 67 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=international-publications#library)
 
@@ -748,6 +752,7 @@
 - <a id="ppl440"></a>**林倞 Liang Lin**。中山大学教授，长期研究计算机视觉。与合作者利用上下文建模改进人体解析，将人体结构和相邻区域的信息用于细粒度像素分割。 [机构人物页](https://cse.sysu.edu.cn/teacher/LinLiang) · [Google Scholar](https://scholar.google.com/citations?user=Nav8m8gAAAAJ) · [Human Parsing with Contextualized Convolutional Neural Network](https://pubmed.ncbi.nlm.nih.gov/26955019/)
 - <a id="ppl441"></a>**李厚强 Houqiang Li**。中国科学技术大学教授，研究视频编码与理解。参与 SignBERT+，用手部结构先验做自监督预训练，再迁移到手语识别任务。 [机构人物页](https://ustc-slr.github.io/author/houqiang-li/) · [Google Scholar](https://scholar.google.com/citations?user=7sFMIKoAAAAJ) · [SignBERT+: Hand-Model-Aware Self-Supervised Pre-Training for Sign Language Understanding](https://arxiv.org/abs/2305.04868)
 - <a id="ppl442"></a>**卢湖川 Huchuan Lu**。大连理工大学教授，研究视觉跟踪和图像理解。与合作者将可适应目标和场景的空间约束引入相关滤波器，用于连续帧中的目标定位。 [机构人物页](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/index.htm) · [Google Scholar](https://scholar.google.com/citations?user=D3nE0agAAAAJ) · [Visual Tracking via Adaptive Spatially-Regularized Correlation Filters](https://faculty.dlut.edu.cn/Huchuan_Lu/zh_CN/lwcg/749978/content/267999.htm)
+- <a id="ppl6143"></a>**汤晓鸥 Xiaoou Tang**。香港中文大学多媒体实验室创办人。研究计算机视觉、人脸识别和图像理解，署名 DeepID 系列研究。 [机构人物页](https://research.cuhk.edu.hk/en/persons/xiaoou-tang/) · [DeepID 人脸表示论文](https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html)
 
 **跨领域人物**
 
@@ -788,9 +793,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio#library)
 
-[查本方向 88 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-publications#library)
+[查本方向 203 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-publications#library)
 
-[查本方向 57 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-academia#library)
+[查本方向 98 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-academia#library)
 
 [查本方向 14 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=international-publications#library)
 
@@ -826,9 +831,9 @@
 
 [在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining#library)
 
-[查本方向 53 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-publications#library)
+[查本方向 123 位国内企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-publications#library)
 
-[查本方向 106 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-academia#library)
+[查本方向 275 位国内学术论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-academia#library)
 
 [查本方向 7 位海外企业论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=international-publications#library)
 

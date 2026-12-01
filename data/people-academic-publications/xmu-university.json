@@ -24,11 +24,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1038/s41467-022-30695-9"
     },
+    "W3205266835": {
+      "title": "Exploring Multi-Stage Information Interactions for Multi-Source Neural Machine Translation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/taslp.2021.3120592",
+      "area": "natural-language-processing"
+    },
+    "W4226456028": {
+      "title": "FAIR1M: A benchmark dataset for fine-grained object recognition in high-resolution remote sensing imagery",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.isprsjprs.2021.12.004",
+      "area": "computer-vision"
+    },
     "W4281679347": {
       "title": "Bilingual attention based neural machine translation",
       "year": 2022,
       "area": "natural-language-processing",
       "url": "https://doi.org/10.1007/s10489-022-03563-8"
+    },
+    "W4289639899": {
+      "title": "Lattice Network for Lightweight Image Restoration",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tpami.2022.3194090",
+      "area": "computer-vision"
     },
     "W4318954855": {
       "title": "DDPNAS: Efficient Neural Architecture Search via Dynamic Distribution Pruning",
@@ -36,17 +54,41 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-023-01753-6"
     },
+    "W4320487288": {
+      "title": "Towards local visual modeling for image captioning",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.patcog.2023.109420",
+      "area": "computer-vision"
+    },
+    "W4382893306": {
+      "title": "Physics-informed neural networks with residual/gradient-based adaptive sampling methods for solving partial differential equations with sharp solutions",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10483-023-2994-7",
+      "area": "classic-machine-learning"
+    },
     "W4382998948": {
       "title": "LViT: Language Meets Vision Transformer in Medical Image Segmentation",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmi.2023.3291719"
     },
+    "W4384159609": {
+      "title": "nnFormer: Volumetric Medical Image Segmentation via a 3D Transformer",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3293771",
+      "area": "computer-vision"
+    },
     "W4385335882": {
       "title": "Multi-modal graph contrastive encoding for neural machine translation",
       "year": 2023,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1016/j.artint.2023.103986"
+    },
+    "W4385453555": {
+      "title": "Machine Learning for Large-Scale Optimization in 6G Wireless Networks",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/comst.2023.3300664",
+      "area": "classic-machine-learning"
     },
     "W4409045915": {
       "title": "MLLM-Selector: Necessity and Diversity-driven High-Value Data Selection for Enhanced Visual Instruction Tuning",
@@ -177,6 +219,54 @@
       "author": "A5100672514",
       "work": "W4382998948",
       "id": "PPL2887"
+    },
+    {
+      "name": "Cheng Wang",
+      "author": "A5100416961",
+      "work": "W4226456028",
+      "id": "PPL6103"
+    },
+    {
+      "name": "Jiansen Guo",
+      "author": "A5056822143",
+      "work": "W4384159609",
+      "id": "PPL6104"
+    },
+    {
+      "name": "Liqun Fu",
+      "author": "A5034563456",
+      "work": "W4385453555",
+      "id": "PPL6105"
+    },
+    {
+      "name": "Xiaoshuai Sun",
+      "author": "A5059926864",
+      "work": "W4320487288",
+      "id": "PPL6106"
+    },
+    {
+      "name": "Xiaotong Luo",
+      "author": "A5065798474",
+      "work": "W4289639899",
+      "id": "PPL6107"
+    },
+    {
+      "name": "Yinghao Zhang",
+      "author": "A5101638514",
+      "work": "W4384159609",
+      "id": "PPL6108"
+    },
+    {
+      "name": "Zhiping Mao",
+      "author": "A5102760408",
+      "work": "W4382893306",
+      "id": "PPL6109"
+    },
+    {
+      "name": "Ziyao Lu",
+      "author": "A5101967248",
+      "work": "W3205266835",
+      "id": "PPL6110"
     }
   ]
 }

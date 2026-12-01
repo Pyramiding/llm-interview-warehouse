@@ -24,11 +24,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tcsvt.2021.3082635"
     },
+    "W3181552969": {
+      "title": "Secure and Efficient Federated Learning for Smart Grid With Edge-Cloud Collaboration",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tii.2021.3095506",
+      "area": "classic-machine-learning"
+    },
+    "W4206495689": {
+      "title": "Deep Adversarial Subdomain Adaptation Network for Intelligent Fault Diagnosis",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tii.2022.3141783",
+      "area": "classic-machine-learning"
+    },
     "W4210777104": {
       "title": "MsEmoTTS: Multi-Scale Emotion Transfer, Prediction, and Control for Emotional Speech Synthesis",
       "year": 2022,
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2022.3145293"
+    },
+    "W4362496227": {
+      "title": "Learned Image Compression With Gaussian-Laplacian-Logistic Mixture Model and Concatenated Residual Modules",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3263099",
+      "area": "computer-vision"
     },
     "W4389821140": {
       "title": "iComMa: Inverting 3D Gaussian Splatting for Camera Pose Estimation via Comparing and Matching",
@@ -36,17 +54,41 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2312.09031"
     },
+    "W4391069054": {
+      "title": "Secure and privacy-preserving intrusion detection in wireless sensor networks: Federated learning with SCNN-Bi-LSTM for enhanced reliability",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.adhoc.2024.103407",
+      "area": "classic-machine-learning"
+    },
     "W4391756202": {
       "title": "Graph-enhanced and collaborative attention networks for session-based recommendation",
       "year": 2024,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.knosys.2024.111509"
     },
+    "W4392125748": {
+      "title": "EEG-Based Multimodal Emotion Recognition: A Machine Learning Perspective",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tim.2024.3369130",
+      "area": "computer-vision"
+    },
     "W4399152130": {
       "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4402124974": {
+      "title": "CRS-Diff: Controllable Remote Sensing Image Generation With Diffusion Model",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3453414",
+      "area": "multimodal-models"
+    },
+    "W4405907339": {
+      "title": "Hyper-YOLO: When Visual Object Detection Meets Hypergraph Computation",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3524377",
+      "area": "computer-vision"
     },
     "W7123359483": {
       "title": "A Systematic Survey on Large Language Models for Algorithm Design",
@@ -157,6 +199,54 @@
       "author": "A5100376513",
       "work": "W4389821140",
       "id": "PPL2921"
+    },
+    {
+      "name": "Datao Tang",
+      "author": "A5108978559",
+      "work": "W4402124974",
+      "id": "PPL6031"
+    },
+    {
+      "name": "Haisheng Fu",
+      "author": "A5034827277",
+      "work": "W4362496227",
+      "id": "PPL6032"
+    },
+    {
+      "name": "Huan Liu",
+      "author": "A5100339004",
+      "work": "W4392125748",
+      "id": "PPL6033"
+    },
+    {
+      "name": "Jiangang Huang",
+      "author": "A5038248896",
+      "work": "W4405907339",
+      "id": "PPL6034"
+    },
+    {
+      "name": "Mohamad Abou Houran",
+      "author": "A5068287117",
+      "work": "W4391069054",
+      "id": "PPL6035"
+    },
+    {
+      "name": "Shaoyi Du",
+      "author": "A5044668212",
+      "work": "W4405907339",
+      "id": "PPL6036"
+    },
+    {
+      "name": "Yanxu Liu",
+      "author": "A5101765454",
+      "work": "W4206495689",
+      "id": "PPL6037"
+    },
+    {
+      "name": "Zhou Su",
+      "author": "A5066407180",
+      "work": "W3181552969",
+      "id": "PPL6038"
     }
   ]
 }

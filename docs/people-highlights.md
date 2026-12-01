@@ -1,6 +1,6 @@
 # AI 领军人物与新一代大模型人物
 
-[人物目录](people.md) · [按公司或实验室](people-by-team.md)
+[人物目录](people.md) · [按公司或实验室](people-by-team.md) · [国内领军人物详档](people-domestic-leaders.md)
 
 [新一代大模型人物](#new-generation) · [90 后（出生年份已核实）](#nineties) · [AI 领军人物](#leaders)
 
@@ -109,7 +109,7 @@
 
 <a id="leaders"></a>
 
-## AI 领军人物（59 位）
+## AI 领军人物（60 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=leaders#library)
 
@@ -172,3 +172,4 @@
 - **[贾扬清 Yangqing Jia](people.md#ppl237)**。从 Caffe 到模型部署与推理系统，参与创立 Lepton AI。 [个人开发主页](https://github.com/jiayq) · [Caffe 论文](https://arxiv.org/abs/1408.5093) · [角色出处](https://daggerfs.com/) · [Lepton AI / DGX Cloud Lepton](people-by-team.md#team-lepton)
 - **[胡渊鸣 Yuanming Hu](people.md#ppl238)**。发起 Taichi 图形语言项目，创建太极图形相关研发团队。 [个人主页](https://yuanming.taichi.graphics/) · [Google Scholar](https://scholar.google.com/citations?user=MEHV_tIAAAAJ) · [Taichi 论文](https://doi.org/10.1145/3355089.3356506) · [角色出处](https://iiis.tsinghua.edu.cn/info/1148/4451.htm) · [太极图形 / Taichi Graphics](people-by-team.md#team-taichi)
 - **[Zhe Gan](people.md#ppl245)**。个人主页公开在 Apple Foundation Models 带领多模态研究与产品研发工作。 [个人主页](https://zhegan27.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E64XWyMAAAAJ) · [MM1 技术报告](https://arxiv.org/abs/2403.09611) · [角色出处](https://zhegan27.github.io/) · [Apple Machine Learning Research](people-by-team.md#team-apple) / [Microsoft Research](people-by-team.md#team-microsoft)
+- **[汤晓鸥 Xiaoou Tang](people.md#ppl6143)**。创办香港中文大学多媒体实验室，带领计算机视觉研究。 [机构人物页](https://research.cuhk.edu.hk/en/persons/xiaoou-tang/) · [DeepID 人脸表示论文](https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html) · [角色出处](https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/) · [香港中文大学 / 多媒体实验室](people-by-team.md#team-cuhk-mmlab)

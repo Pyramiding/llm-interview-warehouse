@@ -1,0 +1,24 @@
+{
+  "team": "dji-company",
+  "organization": {
+    "label": "大疆 / DJI",
+    "group": "domestic",
+    "url": "https://www.dji.com/cn"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/iros/LiZLS25": {
+      "title": "Multimodal Integrated Prediction and Decision-making with Adaptive Interaction Modality Explorations",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/IROS60139.2025.11247130",
+      "area": "language-vision-robotics"
+    }
+  },
+  "people": [
+    {
+      "name": "Sikang Liu",
+      "author": "https://dblp.org/pid/164/8488-2",
+      "work": "https://dblp.org/rec/conf/iros/LiZLS25",
+      "id": "PPL5069"
+    }
+  ]
+}

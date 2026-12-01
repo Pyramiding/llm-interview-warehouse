@@ -12,6 +12,12 @@
       "area": "inference-systems",
       "url": "https://arxiv.org/abs/2405.00263"
     },
+    "W4399555009": {
+      "title": "DomainRAG: A Chinese Benchmark for Evaluating Domain-specific Retrieval-Augmented Generation",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.05654",
+      "area": "retrieval-agents-evaluation"
+    },
     "W4399837530": {
       "title": "RichRAG: Crafting Rich Responses for Multi-faceted Queries in Retrieval-Augmented Generation",
       "year": 2024,
@@ -24,11 +30,29 @@
       "area": "model-architecture",
       "url": "https://doi.org/10.1007/s11432-024-4663-2"
     },
+    "W4403794771": {
+      "title": "Reward-Robust RLHF in LLMs",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.15360",
+      "area": "training-alignment"
+    },
     "W4403821502": {
       "title": "Uncertainty-aware Reward Model: Teaching Reward Models to Know What is Unknown",
       "year": 2024,
       "area": "natural-language-processing",
       "url": "https://arxiv.org/abs/2410.00847"
+    },
+    "W4404368469": {
+      "title": "From Novice to Expert: LLM Agent Policy Optimization via Step-wise Reinforcement Learning",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2411.03817",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4404391845": {
+      "title": "UniHR: Hierarchical Representation Learning for Unified Knowledge Graph Link Prediction",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2411.07019",
+      "area": "graph-learning-and-mining"
     },
     "W4405713891": {
       "title": "Baichuan4-Finance Technical Report",
@@ -65,6 +89,18 @@
       "year": 2025,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2506.01676"
+    },
+    "W4415108716": {
+      "title": "Efficient Medical VIE via Reinforcement Learning",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.13363",
+      "area": "classic-machine-learning"
+    },
+    "W4416243291": {
+      "title": "HierSearch: A Hierarchical Enterprise Deep Search Framework Integrating Local and Web Searches",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2508.08088",
+      "area": "information-retrieval"
     }
   },
   "people": [
@@ -163,6 +199,102 @@
       "author": "A5100767139",
       "work": "W4414849600",
       "id": "PPL1744"
+    },
+    {
+      "name": "Da Pan",
+      "author": "A5008372111",
+      "work": "W4414849600",
+      "id": "PPL5046"
+    },
+    {
+      "name": "Dongdong Kuang",
+      "author": "A5114335835",
+      "work": "W4406880731",
+      "id": "PPL5047"
+    },
+    {
+      "name": "Fengyu Zhang",
+      "author": "A5115596139",
+      "work": "W4406880731",
+      "id": "PPL5048"
+    },
+    {
+      "name": "Jialian Li",
+      "author": "A5102730595",
+      "work": "W4403794771",
+      "id": "PPL5049"
+    },
+    {
+      "name": "Lijun Liu",
+      "author": "A5067567400",
+      "work": "W4415108716",
+      "id": "PPL5050"
+    },
+    {
+      "name": "Mingan Lin",
+      "author": "A5045304707",
+      "work": "W4414849600",
+      "id": "PPL5051"
+    },
+    {
+      "name": "Mingyang Chen",
+      "author": "A5100450652",
+      "work": "W4404391845",
+      "id": "PPL5052"
+    },
+    {
+      "name": "Peidong Guo",
+      "author": "A5029129957",
+      "work": "W4399555009",
+      "id": "PPL5053"
+    },
+    {
+      "name": "Ruibin Xiong",
+      "author": "A5102311082",
+      "work": "W4404368469",
+      "id": "PPL5054"
+    },
+    {
+      "name": "Xinyu Guo",
+      "author": "A5101518209",
+      "work": "W4406880731",
+      "id": "PPL5055"
+    },
+    {
+      "name": "Yadong Li",
+      "author": "A5100348454",
+      "work": "W4406880731",
+      "id": "PPL5056"
+    },
+    {
+      "name": "Yan Yu",
+      "author": "A5003421192",
+      "work": "W4416243291",
+      "id": "PPL5057"
+    },
+    {
+      "name": "Yiping Zhang",
+      "author": "A5114418461",
+      "work": "W4403794771",
+      "id": "PPL5058"
+    },
+    {
+      "name": "Yuanbo Fang",
+      "author": "A5053328795",
+      "work": "W4414849600",
+      "id": "PPL5059"
+    },
+    {
+      "name": "Zehuan Li",
+      "author": "A5009600744",
+      "work": "W4414849600",
+      "id": "PPL5060"
+    },
+    {
+      "name": "Zenan Zhou",
+      "author": "A5080612265",
+      "work": "W4414849600",
+      "id": "PPL5061"
     }
   ]
 }

@@ -1,0 +1,120 @@
+{
+  "team": "lenovo-company",
+  "organization": {
+    "label": "联想 / Lenovo",
+    "group": "domestic",
+    "url": "https://www.lenovo.com.cn/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/WeiWYLXZZW26": {
+      "title": "ST-SAM: Multimodal Scene Text Segmentation with Dense Visual and Sparse Textual Prompts via SAM",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I13.38025",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhaoPCL23": {
+      "title": "Ensuring DNN Solution Feasibility for Optimization Problems with Linear Constraints",
+      "year": 2023,
+      "url": "https://dblp.org/rec/conf/iclr/ZhaoPCL23",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/nips/YuanOZLS25": {
+      "title": "OPTFM: A Scalable Multi-View Graph Transformer for Hierarchical Pre-Training in Combinatorial Optimization",
+      "year": 2025,
+      "url": "https://dblp.org/rec/conf/nips/YuanOZLS25",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2409-06067": {
+      "title": "MLLM-FL: Multimodal Large Language Model Assisted Federated Learning on Heterogeneous and Long-tailed Data",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.06067",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-02882": {
+      "title": "SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.02882",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-07897": {
+      "title": "LeJOT-AutoML: LLM-Driven Feature Engineering for Job Execution Time Prediction in Databricks Cost Optimization",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.07897",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-18432": {
+      "title": "Occluded Gait Recognition with Mixture of Experts: An Action Detection Perspective",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.18432",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-24664": {
+      "title": "Knowledge Diversion: A Novel Paradigm for Pre-training Decomposable Image Generation Models",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.24664",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Haiming Wang",
+      "author": "https://dblp.org/pid/97/604-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2409-06067",
+      "id": "PPL5111"
+    },
+    {
+      "name": "Hao Yuan",
+      "author": "https://dblp.org/pid/92/867-2",
+      "work": "https://dblp.org/rec/conf/nips/YuanOZLS25",
+      "id": "PPL5112"
+    },
+    {
+      "name": "Jin Wei",
+      "author": "https://dblp.org/pid/23/3338-4",
+      "work": "https://dblp.org/rec/conf/aaai/WeiWYLXZZW26",
+      "id": "PPL5113"
+    },
+    {
+      "name": "Qianying Wang",
+      "author": "https://dblp.org/pid/86/11012-2",
+      "work": "https://dblp.org/rec/conf/aaai/WeiWYLXZZW26",
+      "id": "PPL5114"
+    },
+    {
+      "name": "Tianyu Zhao",
+      "author": "https://dblp.org/pid/139/3492-2",
+      "work": "https://dblp.org/rec/conf/iclr/ZhaoPCL23",
+      "id": "PPL5115"
+    },
+    {
+      "name": "Xin Guo",
+      "author": "https://dblp.org/pid/17/1430-8",
+      "work": "https://dblp.org/rec/journals/corr/abs-2409-06067",
+      "id": "PPL5116"
+    },
+    {
+      "name": "Yihui Ren",
+      "author": "https://dblp.org/pid/424/9474",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-07897",
+      "id": "PPL5117"
+    },
+    {
+      "name": "Yong Rui",
+      "author": "https://dblp.org/pid/r/YongRui",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-24664",
+      "id": "PPL5118"
+    },
+    {
+      "name": "Zhiqiang He",
+      "author": "https://dblp.org/pid/99/5332-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-18432",
+      "id": "PPL5119"
+    },
+    {
+      "name": "Zijing Zhao",
+      "author": "https://dblp.org/pid/431/9846",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-02882",
+      "id": "PPL5120"
+    }
+  ]
+}

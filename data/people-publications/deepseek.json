@@ -35,6 +35,12 @@
       "year": 2026,
       "area": "inference-systems",
       "url": "https://arxiv.org/abs/2607.05147"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-28798": {
+      "title": "Primary ICD Category Prediction using LLM-based Probing",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.28798",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -181,6 +187,150 @@
       "author": "A5094077400",
       "work": "W4417525574",
       "id": "PPL1652"
+    },
+    {
+      "name": "Aixin Liu",
+      "author": "A5015078816",
+      "work": "W4414281281",
+      "id": "PPL4992"
+    },
+    {
+      "name": "Anyi Xu",
+      "author": "A5085432887",
+      "work": "W7167612858",
+      "id": "PPL4993"
+    },
+    {
+      "name": "Bei Feng",
+      "author": "A5016665033",
+      "work": "W4414281281",
+      "id": "PPL4994"
+    },
+    {
+      "name": "Chong Ruan",
+      "author": "A5016017027",
+      "work": "W4414281281",
+      "id": "PPL4995"
+    },
+    {
+      "name": "Guanting Chen",
+      "author": "https://dblp.org/pid/139/7342-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-28798",
+      "id": "PPL4996"
+    },
+    {
+      "name": "Haocheng Wang",
+      "author": "A5034335736",
+      "work": "W4417525574",
+      "id": "PPL4997"
+    },
+    {
+      "name": "Jiaqi Ni",
+      "author": "A5019579257",
+      "work": "W4414281281",
+      "id": "PPL4998"
+    },
+    {
+      "name": "Jingchang Chen",
+      "author": "A5003566311",
+      "work": "W4414281281",
+      "id": "PPL4999"
+    },
+    {
+      "name": "Jiping Yu",
+      "author": "A5055665761",
+      "work": "W7167612858",
+      "id": "PPL5000"
+    },
+    {
+      "name": "Kaichao You",
+      "author": "A5016284649",
+      "work": "W4414281281",
+      "id": "PPL5001"
+    },
+    {
+      "name": "Miaojun Wang",
+      "author": "A5026325208",
+      "work": "W4414281281",
+      "id": "PPL5002"
+    },
+    {
+      "name": "Qinyu Chen",
+      "author": "A5122939959",
+      "work": "W7167612858",
+      "id": "PPL5003"
+    },
+    {
+      "name": "Rui Tian",
+      "author": "A5101911995",
+      "work": "W7167612858",
+      "id": "PPL5004"
+    },
+    {
+      "name": "Runji Wang",
+      "author": "A5024300524",
+      "work": "W4414281281",
+      "id": "PPL5005"
+    },
+    {
+      "name": "Shirong Ma",
+      "author": "A5057030499",
+      "work": "W4417525574",
+      "id": "PPL5006"
+    },
+    {
+      "name": "Tongzheng Ren",
+      "author": "A5055015446",
+      "work": "W4392678661",
+      "id": "PPL5007"
+    },
+    {
+      "name": "Wenjun Gao",
+      "author": "A5004490418",
+      "work": "W4417525574",
+      "id": "PPL5008"
+    },
+    {
+      "name": "Wenkai Yang",
+      "author": "A5129652014",
+      "work": "W7167612858",
+      "id": "PPL5009"
+    },
+    {
+      "name": "Xuanyu Wang",
+      "author": "A5135316410",
+      "work": "W7167612858",
+      "id": "PPL5010"
+    },
+    {
+      "name": "Yixuan Wei",
+      "author": "A5135891388",
+      "work": "W7167612858",
+      "id": "PPL5011"
+    },
+    {
+      "name": "Yunfan Xiong",
+      "author": "A5046575444",
+      "work": "W7167612858",
+      "id": "PPL5012"
+    },
+    {
+      "name": "Zhewen Hao",
+      "author": "A5039093405",
+      "work": "W7167612858",
+      "id": "PPL5013"
+    },
+    {
+      "name": "Zhuoshu Li",
+      "author": "A5086080455",
+      "work": "W4392678661",
+      "id": "PPL5014"
+    },
+    {
+      "name": "Ziyi Gao",
+      "author": "A5006532556",
+      "work": "W4414281281",
+      "id": "PPL5015"
     }
   ]
 }

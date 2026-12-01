@@ -1,0 +1,115 @@
+{
+  "team": "didi",
+  "organization": {
+    "label": "滴滴 / DiDi AI Labs",
+    "group": "domestic",
+    "url": "https://www.didiglobal.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/icassp/SunWF0YZY21": {
+      "title": "FMA-ETA: Estimating Travel Time Entirely Based on FFN with Attention",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/ICASSP39728.2021.9414054",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/conf/kdd/Guo0SZKLLWMLL21": {
+      "title": "Learning from Imbalanced and Incomplete Supervision with Its Application to Ride-Sharing Liability Judgment",
+      "year": 2021,
+      "url": "https://doi.org/10.1145/3447548.3467305",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/kdd/XuLGZLNLBY18": {
+      "title": "Large-Scale Order Dispatch in On-Demand Ride-Hailing Platforms: A Learning and Planning Approach",
+      "year": 2018,
+      "url": "https://doi.org/10.1145/3219819.3219824",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/www/QiangLYSCZ26": {
+      "title": "Few-shot and Zero-shot Audience Expansion with User and Task Model Pre-training on Tabular Data",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792847",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2001-06846": {
+      "title": "SQLFlow: A Bridge between SQL and Machine Learning",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2001.06846",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2408-10479": {
+      "title": "An End-to-End Reinforcement Learning Based Approach for Micro-View Order-Dispatching in Ride-Hailing",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2408.10479",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2507-23309": {
+      "title": "PriorFusion: Unified Integration of Priors for Robust Road Perception in Autonomous Driving",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.23309",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2509-22661": {
+      "title": "Next Point-of-interest (POI) Recommendation Model Based on Multi-modal Spatio-temporal Context Feature Embedding",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.22661",
+      "area": "recommender-systems"
+    }
+  },
+  "people": [
+    {
+      "name": "Chen Zhong",
+      "author": "https://dblp.org/pid/98/10416-9",
+      "work": "https://dblp.org/rec/journals/corr/abs-2408-10479",
+      "id": "PPL5121"
+    },
+    {
+      "name": "Le Cui",
+      "author": "https://dblp.org/pid/151/9743-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2507-23309",
+      "id": "PPL5122",
+      "scholar": "hcIMwpUAAAAJ"
+    },
+    {
+      "name": "Liang Xie",
+      "author": "https://dblp.org/pid/81/2806-7",
+      "work": "https://dblp.org/rec/journals/corr/abs-2001-06846",
+      "id": "PPL5123"
+    },
+    {
+      "name": "Lingyu Zhang",
+      "author": "https://dblp.org/pid/35/10185-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2509-22661",
+      "id": "PPL5124"
+    },
+    {
+      "name": "Min Lu",
+      "author": "https://dblp.org/pid/34/3541-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2408-10479",
+      "id": "PPL5125"
+    },
+    {
+      "name": "Qun (Tracy) Li",
+      "author": "https://dblp.org/pid/246/2946",
+      "work": "https://dblp.org/rec/conf/kdd/Guo0SZKLLWMLL21",
+      "id": "PPL5126"
+    },
+    {
+      "name": "Zhe Yu",
+      "author": "https://dblp.org/pid/32/9128-1",
+      "work": "https://dblp.org/rec/conf/www/QiangLYSCZ26",
+      "id": "PPL5127"
+    },
+    {
+      "name": "Zheng Wang",
+      "author": "https://dblp.org/pid/w/ZhengWang10",
+      "work": "https://dblp.org/rec/conf/icassp/SunWF0YZY21",
+      "id": "PPL5128"
+    },
+    {
+      "name": "Zhixin Li",
+      "author": "https://dblp.org/pid/82/7406-6",
+      "work": "https://dblp.org/rec/conf/kdd/XuLGZLNLBY18",
+      "id": "PPL5129"
+    }
+  ]
+}

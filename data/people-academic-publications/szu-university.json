@@ -12,6 +12,24 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/comst.2020.2970550"
     },
+    "W3127100610": {
+      "title": "Federated Learning Over Wireless Device-to-Device Networks: Algorithms and Convergence Analysis",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jsac.2021.3118400",
+      "area": "classic-machine-learning"
+    },
+    "W3133858468": {
+      "title": "3D Multi-Attention Guided Multi-Task Learning Network for Automatic Gastric Tumor Segmentation and Lymph Node Classification",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tmi.2021.3062902",
+      "area": "classic-machine-learning"
+    },
+    "W3138725786": {
+      "title": "A survey: Deep learning for hyperspectral image classification with few labeled samples",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neucom.2021.03.035",
+      "area": "computer-vision"
+    },
     "W3185980597": {
       "title": "WaveCNet: Wavelet Integrated CNNs to Suppress Aliasing Effect for Noise-Robust Image Classification",
       "year": 2021,
@@ -59,6 +77,30 @@
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3568030"
+    },
+    "W4324291242": {
+      "title": "Dynamic Multi-Objective Optimization Framework With Interactive Evolution for Sequential Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tetci.2023.3251352",
+      "area": "recommender-systems"
+    },
+    "W4381785707": {
+      "title": "PR-PL: A Novel Prototypical Representation Based Pairwise Learning Framework for Emotion Recognition Using EEG Signals",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/taffc.2023.3288118",
+      "area": "computer-vision"
+    },
+    "W4389430914": {
+      "title": "Segment anything model for medical images?",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.103061",
+      "area": "computer-vision"
+    },
+    "W4400346353": {
+      "title": "Mobile robot localization: Current challenges and future prospective",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.cosrev.2024.100651",
+      "area": "computer-vision"
     },
     "W4416458930": {
       "title": "On-device large language models: a survey of model compression and system optimization",
@@ -143,6 +185,54 @@
       "author": "A5100633973",
       "work": "W4307203553",
       "id": "PPL3095"
+    },
+    {
+      "name": "Dong Ni",
+      "author": "A5065374358",
+      "work": "W4389430914",
+      "id": "PPL6079"
+    },
+    {
+      "name": "Hong Xing",
+      "author": "A5082807190",
+      "work": "W3127100610",
+      "id": "PPL6080"
+    },
+    {
+      "name": "Inam Ullah",
+      "author": "A5042119018",
+      "work": "W4400346353",
+      "id": "PPL6081"
+    },
+    {
+      "name": "Rushuang Zhou",
+      "author": "A5068909220",
+      "work": "W4381785707",
+      "id": "PPL6082"
+    },
+    {
+      "name": "Sen Jia",
+      "author": "A5035753061",
+      "work": "W3138725786",
+      "id": "PPL6083"
+    },
+    {
+      "name": "Yongtao Zhang",
+      "author": "A5100703416",
+      "work": "W3133858468",
+      "id": "PPL6084"
+    },
+    {
+      "name": "Yuhao Huang",
+      "author": "A5101740599",
+      "work": "W4389430914",
+      "id": "PPL6085"
+    },
+    {
+      "name": "Zexuan Zhu",
+      "author": "A5052762681",
+      "work": "W4324291242",
+      "id": "PPL6086"
     }
   ]
 }

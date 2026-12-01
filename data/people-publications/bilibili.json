@@ -1,0 +1,36 @@
+{
+  "team": "bilibili",
+  "organization": {
+    "label": "哔哩哔哩 / IndexTeam",
+    "group": "domestic",
+    "url": "https://github.com/index-tts/index-tts"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/ZhaoZSHZZL26": {
+      "title": "SABER: Switchable and Balanced Training for Efficient LLM Reasoning",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I41.40799",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/www/ZhangXLLFSLZW25": {
+      "title": "Efficient Integration of ASR with Large Language Models to Enhance Video Search at Scale",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3701716.3715220",
+      "area": "speech-and-audio"
+    }
+  },
+  "people": [
+    {
+      "name": "Li Lin",
+      "author": "https://dblp.org/pid/38/4000-17",
+      "work": "https://dblp.org/rec/conf/www/ZhangXLLFSLZW25",
+      "id": "PPL5109"
+    },
+    {
+      "name": "Qiang Zhang",
+      "author": "https://dblp.org/pid/72/3527-55",
+      "work": "https://dblp.org/rec/conf/aaai/ZhaoZSHZZL26",
+      "id": "PPL5110"
+    }
+  ]
+}

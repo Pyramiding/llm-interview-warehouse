@@ -30,6 +30,12 @@
       "area": "natural-language-processing",
       "url": "https://doi.org/10.1016/j.inffus.2020.04.003"
     },
+    "W3120227884": {
+      "title": "Accurate Decentralized Application Identification via Encrypted Traffic Analysis Using Graph Neural Networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tifs.2021.3050608",
+      "area": "graph-learning-and-mining"
+    },
     "W3175238080": {
       "title": "Anomaly Detection for Medical Images Using Self-Supervised and Translation-Consistent Features",
       "year": 2021,
@@ -41,6 +47,12 @@
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2023.3301502"
+    },
+    "W4385617624": {
+      "title": "Attention-aware temporal–spatial graph neural network with multi-sensor information fusion for fault diagnosis",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.knosys.2023.110891",
+      "area": "graph-learning-and-mining"
     },
     "W4386158527": {
       "title": "Exploring global information for session-based recommendation",
@@ -54,6 +66,18 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/tnnls.2023.3321076"
     },
+    "W4388681972": {
+      "title": "Traffic flow matrix-based graph neural network with attention mechanism for traffic flow prediction",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.inffus.2023.102146",
+      "area": "graph-learning-and-mining"
+    },
+    "W4388901570": {
+      "title": "Anti-UAV410: A Thermal Infrared Benchmark and Customized Scheme for Tracking Drones in the Wild",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tpami.2023.3335338",
+      "area": "computer-vision"
+    },
     "W4389723380": {
       "title": "HiBid: A Cross-Channel Constrained Bidding System With Budget Allocation by Hierarchical Offline Deep Reinforcement Learning",
       "year": 2023,
@@ -66,11 +90,29 @@
       "area": "model-architecture",
       "url": "https://doi.org/10.1016/j.xinn.2024.100579"
     },
+    "W4395069551": {
+      "title": "End-Edge-Cloud Collaborative Computing for Deep Learning: A Comprehensive Survey",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/comst.2024.3393230",
+      "area": "classic-machine-learning"
+    },
     "W4399152130": {
       "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2405.18361"
+    },
+    "W4401879614": {
+      "title": "Frequency-Aware Feature Fusion for Dense Image Prediction",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3449959",
+      "area": "computer-vision"
+    },
+    "W4402042542": {
+      "title": "The Dawn of Natural Language to SQL: Are We Fully Ready?",
+      "year": 2024,
+      "url": "https://doi.org/10.14778/3681954.3682003",
+      "area": "natural-language-processing"
     },
     "W4402705860": {
       "title": "Boosting Lossless Speculative Decoding via Feature Sampling and Partial Alignment Distillation",
@@ -205,6 +247,54 @@
       "author": "A5038171053",
       "work": "W4389723380",
       "id": "PPL2853"
+    },
+    {
+      "name": "Bo Huang",
+      "author": "A5062250669",
+      "work": "W4388901570",
+      "id": "PPL6023"
+    },
+    {
+      "name": "Chengliang Chai",
+      "author": "A5101797040",
+      "work": "W4402042542",
+      "id": "PPL6024"
+    },
+    {
+      "name": "Jinpeng Zhang",
+      "author": "A5100685019",
+      "work": "W3120227884",
+      "id": "PPL6025"
+    },
+    {
+      "name": "Liehuang Zhu",
+      "author": "A5100634361",
+      "work": "W3120227884",
+      "id": "PPL6026"
+    },
+    {
+      "name": "Linwei Chen",
+      "author": "A5132646749",
+      "work": "W4401879614",
+      "id": "PPL6027"
+    },
+    {
+      "name": "Te Han",
+      "author": "A5007290301",
+      "work": "W4385617624",
+      "id": "PPL6028"
+    },
+    {
+      "name": "Xiping Hu",
+      "author": "A5007941489",
+      "work": "W4388681972",
+      "id": "PPL6029"
+    },
+    {
+      "name": "Yingchao Wang",
+      "author": "A5101867156",
+      "work": "W4395069551",
+      "id": "PPL6030"
     }
   ]
 }

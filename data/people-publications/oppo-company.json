@@ -1,0 +1,73 @@
+{
+  "team": "oppo-company",
+  "organization": {
+    "label": "OPPO",
+    "group": "domestic",
+    "url": "https://www.oppo.com/cn/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/cvpr/00010LFKWSZL024": {
+      "title": "Practical Measurements of Translucent Materials with Inter-Pixel Translucency Prior",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPR52733.2024.01978",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/cvpr/YangZWZCLZD25": {
+      "title": "HEIE: MLLM-Based Hierarchical Explainable AIGC Image Implausibility Evaluator",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/CVPR52734.2025.00365",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2305-02541": {
+      "title": "Catch Missing Details: Image Reconstruction with Frequency Augmented Variational Autoencoder",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.02541",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2410-10835": {
+      "title": "DIIT: A Domain-Invariant Information Transfer Method for Industrial Cross-Domain Recommendation",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2410.10835",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-28784": {
+      "title": "ClearText-Video: A Large-Scale Text-Centric Video Dataset Bridging Video Restoration and Scene-Text Enhancement",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.28784",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Haoxiang Chen",
+      "author": "https://dblp.org/pid/385/7338",
+      "work": "https://dblp.org/rec/conf/cvpr/YangZWZCLZD25",
+      "id": "PPL5130"
+    },
+    {
+      "name": "Hongyu Sun",
+      "author": "https://dblp.org/pid/33/2079-1",
+      "work": "https://dblp.org/rec/conf/cvpr/00010LFKWSZL024",
+      "id": "PPL5131"
+    },
+    {
+      "name": "Jie Cai",
+      "author": "https://dblp.org/pid/95/3916-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-28784",
+      "id": "PPL5132"
+    },
+    {
+      "name": "Pengxiang Cheng",
+      "author": "https://dblp.org/pid/389/9740",
+      "work": "https://dblp.org/rec/journals/corr/abs-2410-10835",
+      "id": "PPL5133"
+    },
+    {
+      "name": "Yikang Li",
+      "author": "https://dblp.org/pid/174/6829-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2305-02541",
+      "id": "PPL5134",
+      "scholar": "9UWlxzsAAAAJ"
+    }
+  ]
+}

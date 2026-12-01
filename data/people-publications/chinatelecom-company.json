@@ -1,0 +1,144 @@
+{
+  "team": "chinatelecom-company",
+  "organization": {
+    "label": "中国电信 / China Telecom",
+    "group": "domestic",
+    "url": "https://www.chinatelecom.com.cn/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/ChengQHCZSKXLYL26": {
+      "title": "PHOTONS: Pose-Free Human-Centric Photo-Realistic Real-Time Novel View Synthesis from Sparse Views",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I48.42340",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/cvpr/DongZSWWZLCH23": {
+      "title": "Multi-Attention Transformer for Naturalistic Driving Action Recognition",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/CVPRW59228.2023.00574",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/conf/icassp/ChengLZSOC24": {
+      "title": "Enabling Secure Wireless Communications via Movable Antennas",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/ICASSP48485.2024.10447471",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/conf/iclr/ZhangZCLHLDR023": {
+      "title": "Towards Lightweight, Model-Agnostic and Diversity-Aware Active Anomaly Detection",
+      "year": 2023,
+      "url": "https://dblp.org/rec/conf/iclr/ZhangZCLHLDR023",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-1807-11205": {
+      "title": "Highly Scalable Deep Learning Training System with Mixed-Precision: Training ImageNet in Four Minutes",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1807.11205",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2304-13140": {
+      "title": "ESimCSE Unsupervised Contrastive Learning Jointly with UDA Semi-Supervised Learning for Large Label System Text Classification Mode",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2304.13140",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2603-24047": {
+      "title": "PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.24047",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2604-08983": {
+      "title": "AssemLM: Spatial Reasoning Multimodal Large Language Models for Robotic Assembly",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.08983",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-18710": {
+      "title": "Mosaic: Towards Efficient Training of Multimodal Models with Spatial Resource Multiplexing",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.18710",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-28425": {
+      "title": "After the Attacker Leaves: Benchmarking Carryover Attacks on LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.28425",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-41292": {
+      "title": "From Transcription to Reformulation: Defining and Benchmarking Grounded Generative Speech Recognition",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.41292",
+      "area": "speech-and-audio"
+    }
+  },
+  "people": [
+    {
+      "name": "Feng Jiang",
+      "author": "https://dblp.org/pid/75/1693-9",
+      "work": "https://dblp.org/rec/conf/aaai/ChengQHCZSKXLYL26",
+      "id": "PPL5098"
+    },
+    {
+      "name": "Hang Lv",
+      "author": "https://dblp.org/pid/277/2786",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-41292",
+      "id": "PPL5099"
+    },
+    {
+      "name": "Huanyu Li",
+      "author": "https://dblp.org/pid/410/2202",
+      "work": "https://dblp.org/rec/journals/corr/abs-2603-24047",
+      "id": "PPL5100"
+    },
+    {
+      "name": "Jian Zhao",
+      "author": "https://dblp.org/pid/70/2932-6",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-28425",
+      "id": "PPL5101"
+    },
+    {
+      "name": "Lu Ruan",
+      "author": "https://dblp.org/pid/345/8701",
+      "work": "https://dblp.org/rec/journals/corr/abs-2304-13140",
+      "id": "PPL5102"
+    },
+    {
+      "name": "Peng Chen",
+      "author": "https://dblp.org/pid/27/7017-28",
+      "work": "https://dblp.org/rec/conf/icassp/ChengLZSOC24",
+      "id": "PPL5103"
+    },
+    {
+      "name": "Qizhen Weng",
+      "author": "https://dblp.org/pid/222/1610-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-18710",
+      "id": "PPL5104"
+    },
+    {
+      "name": "Ruijie Zhao",
+      "author": "https://dblp.org/pid/354/8739",
+      "work": "https://dblp.org/rec/conf/cvpr/DongZSWWZLCH23",
+      "id": "PPL5105"
+    },
+    {
+      "name": "Wei He",
+      "author": "https://dblp.org/pid/20/6417-15",
+      "work": "https://dblp.org/rec/journals/corr/abs-1807-11205",
+      "id": "PPL5106"
+    },
+    {
+      "name": "Yuan Zhao",
+      "author": "https://dblp.org/pid/65/2105-14",
+      "work": "https://dblp.org/rec/conf/iclr/ZhangZCLHLDR023",
+      "id": "PPL5107"
+    },
+    {
+      "name": "Zhi Jing",
+      "author": "https://dblp.org/pid/412/4775",
+      "work": "https://dblp.org/rec/journals/corr/abs-2604-08983",
+      "id": "PPL5108"
+    }
+  ]
+}

@@ -30,6 +30,18 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/jiot.2022.3172113"
     },
+    "W3127190257": {
+      "title": "Client Selection for Federated Learning With Non-IID Data in Mobile Edge Computing",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/access.2021.3056919",
+      "area": "classic-machine-learning"
+    },
+    "W3128918602": {
+      "title": "Low-Rank Tensor Graph Learning for Multi-View Subspace Clustering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcsvt.2021.3055625",
+      "area": "graph-learning-and-mining"
+    },
     "W3136450870": {
       "title": "Discrimination-aware Network Pruning for Deep Model Compression",
       "year": 2021,
@@ -48,11 +60,23 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmm.2022.3156282"
     },
+    "W4292737460": {
+      "title": "Personalized Federated Learning on Non-IID Data via Group-based Meta-learning",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3558005",
+      "area": "classic-machine-learning"
+    },
     "W4313887688": {
       "title": "SpeechFormer++: A Hierarchical Efficient Framework for Paralinguistic Speech Processing",
       "year": 2023,
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2023.3235194"
+    },
+    "W4362654014": {
+      "title": "A Unified Transformer Framework for Group-Based Segmentation: Co-Segmentation, Co-Saliency Detection and Video Salient Object Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tmm.2023.3264883",
+      "area": "computer-vision"
     },
     "W4385638369": {
       "title": "Information Retrieval meets Large Language Models: A strategic report from Chinese IR community",
@@ -66,11 +90,35 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tim.2023.3304689"
     },
+    "W4387805855": {
+      "title": "Vision-Motion Codesign for Low-Level Trajectory Generation in Visual Servoing Systems",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tim.2023.3326234",
+      "area": "computer-vision"
+    },
     "W4389778207": {
       "title": "SideNet: Learning representations from interactive side information for zero-shot Chinese character recognition",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.patcog.2023.110208"
+    },
+    "W4393904438": {
+      "title": "Multi-hop Question Answering under Temporal Knowledge Editing",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.00492",
+      "area": "natural-language-processing"
+    },
+    "W4394699177": {
+      "title": "PGCN: Pyramidal Graph Convolutional Network for EEG Emotion Recognition",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tmm.2024.3385676",
+      "area": "graph-learning-and-mining"
+    },
+    "W4405399726": {
+      "title": "OCRBench: on the hidden mystery of OCR in large multimodal models",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11432-024-4235-6",
+      "area": "multimodal-models"
     },
     "W4414690224": {
       "title": "Dynamic Parameter Memory: Temporary LoRA-Enhanced LLM for Long-Sequence Emotion Recognition in Conversation",
@@ -187,6 +235,54 @@
       "author": "A5100605490",
       "work": "W4389778207",
       "id": "PPL2905"
+    },
+    {
+      "name": "Jinpeng Li",
+      "author": "A5100782319",
+      "work": "W4394699177",
+      "id": "PPL5999"
+    },
+    {
+      "name": "Keyuan Cheng",
+      "author": "A5111161669",
+      "work": "W4393904438",
+      "id": "PPL6000"
+    },
+    {
+      "name": "Lei Yang",
+      "author": "A5050067325",
+      "work": "W4292737460",
+      "id": "PPL6001"
+    },
+    {
+      "name": "Minghao Cheng",
+      "author": "A5032407636",
+      "work": "W4387805855",
+      "id": "PPL6002"
+    },
+    {
+      "name": "Mingxin Huang",
+      "author": "A5101787743",
+      "work": "W4405399726",
+      "id": "PPL6003"
+    },
+    {
+      "name": "Wenyu Zhang",
+      "author": "A5100385203",
+      "work": "W3127190257",
+      "id": "PPL6004"
+    },
+    {
+      "name": "Xiaolin Xiao",
+      "author": "A5004742453",
+      "work": "W3128918602",
+      "id": "PPL6005"
+    },
+    {
+      "name": "Yukun Su",
+      "author": "A5003812660",
+      "work": "W4362654014",
+      "id": "PPL6006"
     }
   ]
 }

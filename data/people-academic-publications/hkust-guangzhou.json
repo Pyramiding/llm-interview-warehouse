@@ -36,11 +36,41 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1016/j.inffus.2024.102606"
     },
+    "W4400409839": {
+      "title": "Efficiency Optimization Techniques in Privacy-Preserving Federated Learning With Homomorphic Encryption: A Brief Survey",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/jiot.2024.3382875",
+      "area": "classic-machine-learning"
+    },
+    "W4402042542": {
+      "title": "The Dawn of Natural Language to SQL: Are We Fully Ready?",
+      "year": 2024,
+      "url": "https://doi.org/10.14778/3681954.3682003",
+      "area": "natural-language-processing"
+    },
+    "W4402501200": {
+      "title": "SAM2-UNet: segment anything 2 makes strong encoder for natural and medical image segmentation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s44267-025-00106-w",
+      "area": "computer-vision"
+    },
     "W4407713029": {
       "title": "A Survey of Personalized Large Language Models: Progress and Future Directions",
       "year": 2025,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2502.11528"
+    },
+    "W4409683197": {
+      "title": "Vivim: A Video Vision Mamba for Ultrasound Video Segmentation",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tcsvt.2025.3563411",
+      "area": "computer-vision"
+    },
+    "W4412493813": {
+      "title": "SegMamba-V2: Long-Range Sequential Modeling Mamba for General 3-D Medical Image Segmentation",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tmi.2025.3589797",
+      "area": "computer-vision"
     },
     "W4417531173": {
       "title": "Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future",
@@ -53,6 +83,18 @@
       "year": 2025,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2511.19971"
+    },
+    "W7125135101": {
+      "title": "A Survey on Large Language Models for Code Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3747588",
+      "area": "model-architecture"
+    },
+    "W7128533478": {
+      "title": "Alignment of Diffusion Models: Fundamentals, Challenges, and Future",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3796982",
+      "area": "multimodal-models"
     }
   },
   "people": [
@@ -127,6 +169,54 @@
       "author": "A5113018339",
       "work": "W4417531173",
       "id": "PPL3063"
+    },
+    {
+      "name": "Boyan Li",
+      "author": "A5100771190",
+      "work": "W4402042542",
+      "id": "PPL6095"
+    },
+    {
+      "name": "Buhua Liu",
+      "author": "A5035387019",
+      "work": "W7128533478",
+      "id": "PPL6096"
+    },
+    {
+      "name": "Juyong Jiang",
+      "author": "A5007147042",
+      "work": "W7125135101",
+      "id": "PPL6097"
+    },
+    {
+      "name": "Qipeng Xie",
+      "author": "A5000977930",
+      "work": "W4400409839",
+      "id": "PPL6098"
+    },
+    {
+      "name": "Sunghun Kim",
+      "author": "A5100695700",
+      "work": "W7125135101",
+      "id": "PPL6099"
+    },
+    {
+      "name": "Wenxue Li",
+      "author": "A5019529238",
+      "work": "W4402501200",
+      "id": "PPL6100"
+    },
+    {
+      "name": "Yijun Yang",
+      "author": "A5101902225",
+      "work": "W4409683197",
+      "id": "PPL6101"
+    },
+    {
+      "name": "Zhaohu Xing",
+      "author": "A5046574605",
+      "work": "W4412493813",
+      "id": "PPL6102"
     }
   ]
 }

@@ -66,11 +66,29 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1016/j.patcog.2022.108777"
     },
+    "W3122718941": {
+      "title": "Few-Shot Learning by a Cascaded Framework With Shape-Constrained Pseudo Label Assessment for Whole Heart Segmentation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tmi.2021.3053008",
+      "area": "classic-machine-learning"
+    },
     "W3175515048": {
       "title": "PVT v2: Improved baselines with pyramid vision transformer",
       "year": 2022,
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s41095-022-0274-8"
+    },
+    "W3179066717": {
+      "title": "IPGN: Interactiveness Proposal Graph Network for Human-Object Interaction Detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3096333",
+      "area": "computer-vision"
+    },
+    "W3204017462": {
+      "title": "Cross-Epoch Learning for Weakly Supervised Anomaly Detection in Surveillance Videos",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lsp.2021.3117737",
+      "area": "graph-learning-and-mining"
     },
     "W3213744715": {
       "title": "Learnability of Quantum Neural Networks",
@@ -84,17 +102,59 @@
       "area": "graph-learning-and-mining",
       "url": "https://arxiv.org/abs/2111.07677"
     },
+    "W4205916020": {
+      "title": "ASTRAEA: A Fair Deep Learning Scheduler for Multi-Tenant GPU Clusters",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tpds.2021.3136245",
+      "area": "classic-machine-learning"
+    },
+    "W4221145554": {
+      "title": "Democratizing Contrastive Language-Image Pre-training: A CLIP Benchmark of Data, Model, and Supervision",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2203.05796",
+      "area": "computer-vision"
+    },
     "W4221166842": {
       "title": "UniFormer: Unified Transformer for Efficient Spatiotemporal Representation Learning",
       "year": 2022,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2201.04676"
     },
+    "W4225947081": {
+      "title": "Regularity Learning via Explicit Distribution Modeling for Skeletal Video Anomaly Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tcsvt.2023.3296118",
+      "area": "graph-learning-and-mining"
+    },
+    "W4282935002": {
+      "title": "Semi-supervised medical image segmentation via uncertainty rectified pyramid consistency",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.media.2022.102517",
+      "area": "computer-vision"
+    },
     "W4285428168": {
       "title": "LightViT: Towards Light-Weight Convolution-Free Vision Transformers",
       "year": 2022,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2207.05557"
+    },
+    "W4289656533": {
+      "title": "Partner-Specific Drug Repositioning Approach Based on Graph Convolutional Network",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/jbhi.2022.3194891",
+      "area": "graph-learning-and-mining"
+    },
+    "W4310078553": {
+      "title": "PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation for 3D Object Detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s11263-022-01710-9",
+      "area": "computer-vision"
+    },
+    "W4311727313": {
+      "title": "DETR4D: Direct Multi-View 3D Object Detection with Sparse Attention",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2212.07849",
+      "area": "computer-vision"
     },
     "W4378768661": {
       "title": "Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory",
@@ -108,6 +168,12 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2306.15195"
     },
+    "W4382766099": {
+      "title": "MIS-FM: 3D Medical Image Segmentation using Foundation Models Pretrained on a Large-Scale Unannotated Dataset",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.16925",
+      "area": "model-architecture"
+    },
     "W4386497700": {
       "title": "Sfnet: Faster and Accurate Semantic Segmentation Via Semantic Flow",
       "year": 2023,
@@ -120,11 +186,35 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2401.16420"
     },
+    "W4393241349": {
+      "title": "A General Scenario-Agnostic Reinforcement Learning for Traffic Signal Control",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tits.2024.3377106",
+      "area": "classic-machine-learning"
+    },
     "W4396936305": {
       "title": "USFM: A universal ultrasound foundation model generalized to tasks and organs towards label efficient image analysis",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://doi.org/10.1016/j.media.2024.103202"
+    },
+    "W4399666337": {
+      "title": "Fast-BEV: A Fast and Strong Bird’s-Eye View Perception Baseline",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3414835",
+      "area": "computer-vision"
+    },
+    "W4404132771": {
+      "title": "PGSR: Planar-Based Gaussian Splatting for Efficient and High-Fidelity Surface Reconstruction",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tvcg.2024.3494046",
+      "area": "computer-vision"
+    },
+    "W4404573363": {
+      "title": "GeoGround: A Unified Large Vision-Language Model for Remote Sensing Visual Grounding",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2411.11904",
+      "area": "multimodal-models"
     },
     "W4404856308": {
       "title": "RecRanker: Instruction Tuning Large Language Model as Ranker for Top-k Recommendation",
@@ -156,11 +246,23 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2511.13719"
     },
+    "W7117964748": {
+      "title": "SenseNova-MARS: Empowering Multimodal Agentic Reasoning and Search via Reinforcement Learning",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.24330",
+      "area": "classic-machine-learning"
+    },
     "W7125925965": {
       "title": "CAS-ViT: Convolutional Additive Self-Attention Vision Transformers for Efficient Mobile Applications",
       "year": 2026,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2026.3655121"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-35394": {
+      "title": "Rethinking Visual Token Compression for Video Large Language Models: A Simple Yet Strong Baseline",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.35394",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -403,6 +505,156 @@
       "author": "A5019098652",
       "work": "W2998293366",
       "id": "PPL1477"
+    },
+    {
+      "name": "Bei Wang",
+      "author": "A5100349945",
+      "work": "W4289656533",
+      "id": "PPL4906"
+    },
+    {
+      "name": "Chaoxu Guo",
+      "author": "A5101981769",
+      "work": "W4310078553",
+      "id": "PPL4907"
+    },
+    {
+      "name": "Dongliang Wang",
+      "author": "A5100689761",
+      "work": "W4225947081",
+      "id": "PPL4908"
+    },
+    {
+      "name": "Haisheng Su",
+      "author": "A5139865793",
+      "work": "W4225947081",
+      "id": "PPL4909"
+    },
+    {
+      "name": "Haomin Liu",
+      "author": "A5103188001",
+      "work": "W4404132771",
+      "id": "PPL4910"
+    },
+    {
+      "name": "Haoran Wang",
+      "author": "A5100324810",
+      "work": "W3179066717",
+      "id": "PPL4911"
+    },
+    {
+      "name": "Haoyuan Jiang",
+      "author": "A5101324341",
+      "work": "W4393241349",
+      "id": "PPL4912"
+    },
+    {
+      "name": "Jiafei Wu",
+      "author": "A5022066800",
+      "work": "W3204017462",
+      "id": "PPL4913"
+    },
+    {
+      "name": "Litong Feng",
+      "author": "A5039785210",
+      "work": "W4404573363",
+      "id": "PPL4914"
+    },
+    {
+      "name": "Nan Wang",
+      "author": "A5021425273",
+      "work": "W4404132771",
+      "id": "PPL4915"
+    },
+    {
+      "name": "Shangjin Zhai",
+      "author": "A5078568052",
+      "work": "W4404132771",
+      "id": "PPL4916"
+    },
+    {
+      "name": "Tao Song",
+      "author": "A5100459487",
+      "work": "W4282935002",
+      "id": "PPL4917"
+    },
+    {
+      "name": "Wayne Zhang",
+      "author": "A5057842914",
+      "work": "W4404573363",
+      "id": "PPL4918"
+    },
+    {
+      "name": "Weihao Gan",
+      "author": "A5032006890",
+      "work": "W4225947081",
+      "id": "PPL4919"
+    },
+    {
+      "name": "Wenji Wang",
+      "author": "A5101410311",
+      "work": "W3122718941",
+      "id": "PPL4920"
+    },
+    {
+      "name": "Wentao Liu",
+      "author": "https://dblp.org/pid/30/3943-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-35394",
+      "id": "PPL4921"
+    },
+    {
+      "name": "Xingcheng Zhang",
+      "author": "A5102773472",
+      "work": "W4391377114",
+      "id": "PPL4922"
+    },
+    {
+      "name": "Xinglong Liu",
+      "author": "A5115589085",
+      "work": "W4382766099",
+      "id": "PPL4923"
+    },
+    {
+      "name": "Xinliang Sun",
+      "author": "A5063232213",
+      "work": "W4289656533",
+      "id": "PPL4924"
+    },
+    {
+      "name": "Yangguang Li",
+      "author": "A5069733636",
+      "work": "W4399666337",
+      "id": "PPL4925"
+    },
+    {
+      "name": "Yinan Chen",
+      "author": "A5101713981",
+      "work": "W4282935002",
+      "id": "PPL4926"
+    },
+    {
+      "name": "Yong Xien Chng",
+      "author": "A5093549325",
+      "work": "W7117964748",
+      "id": "PPL4927"
+    },
+    {
+      "name": "Yufeng Cui",
+      "author": "A5052226444",
+      "work": "W4221145554",
+      "id": "PPL4928"
+    },
+    {
+      "name": "Zhipeng Luo",
+      "author": "A5031606307",
+      "work": "W4311727313",
+      "id": "PPL4929"
+    },
+    {
+      "name": "Zhisheng Ye",
+      "author": "A5103041352",
+      "work": "W4205916020",
+      "id": "PPL4930"
     }
   ]
 }

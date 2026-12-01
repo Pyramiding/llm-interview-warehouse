@@ -1,0 +1,157 @@
+{
+  "team": "chinamobile-company",
+  "organization": {
+    "label": "中国移动 / China Mobile",
+    "group": "domestic",
+    "url": "https://www.chinamobileltd.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/aaai/HaoLFCFWSYGLN26": {
+      "title": "CHASE: Contextual History for Adaptive and Simple Exploitation in Large Language Model Jailbreaking",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/AAAI.V40I1.36996",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/cikm/ZhangLZFDSZZ23": {
+      "title": "Multi-gate Mixture-of-Contrastive-Experts with Graph-based Gating Mechanism for TV Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3583780.3615488",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/icde/ChenCSWW25": {
+      "title": "EPAS: Efficient Online Log Parsing via Asynchronous Scheduling of LLM Queries",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ICDE65448.2025.00300",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/conf/mm/WangMZ24": {
+      "title": "Instance-aware Fine-grained Micro-action Recognition",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3664647.3688976",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2303-00498": {
+      "title": "Adaptive Hybrid Spatial-Temporal Graph Neural Network for Cellular Traffic Prediction",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.00498",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2406-18166": {
+      "title": "Start from Zero: Triple Set Prediction for Automatic Knowledge Graph Completion",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.18166",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2407-01065": {
+      "title": "Improve ROI with Causal Learning and Conformal Prediction",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2407.01065",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2505-03230": {
+      "title": "Joint Resource Management for Energy-efficient UAV-assisted SWIPT-MEC: A Deep Reinforcement Learning Approach",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.03230",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2601-06126": {
+      "title": "NL2Dashboard: A Lightweight and Controllable Framework for Generating Dashboards with LLMs",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2601.06126",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-09038": {
+      "title": "Personalization Meets Safety:Mechanisms,Risks,and Mitigations in Personalized LLMs",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.09038",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-11584": {
+      "title": "EnterpriseRAG: Benchmarking LLM Instruction Adherence and Robustness under Non-Ideal Enterprise Retrieval",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.11584",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-37276": {
+      "title": "Where Should the Evaluation Budget Go in LLM-Driven Agent Scaffold Evolution?",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.37276",
+      "area": "retrieval-agents-evaluation"
+    }
+  },
+  "people": [
+    {
+      "name": "Chao Deng",
+      "author": "https://dblp.org/pid/74/322-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-11584",
+      "id": "PPL5071"
+    },
+    {
+      "name": "Chen Wang",
+      "author": "https://dblp.org/pid/82/4206-136",
+      "work": "https://dblp.org/rec/conf/mm/WangMZ24",
+      "id": "PPL5072"
+    },
+    {
+      "name": "Cong Liang",
+      "author": "https://dblp.org/pid/407/7690",
+      "work": "https://dblp.org/rec/journals/corr/abs-2505-03230",
+      "id": "PPL5073"
+    },
+    {
+      "name": "Cong Zhang",
+      "author": "https://dblp.org/pid/18/2908-16",
+      "work": "https://dblp.org/rec/conf/cikm/ZhangLZFDSZZ23",
+      "id": "PPL5074"
+    },
+    {
+      "name": "Jia Chen",
+      "author": "https://dblp.org/pid/99/6879-37",
+      "work": "https://dblp.org/rec/conf/icde/ChenCSWW25",
+      "id": "PPL5075"
+    },
+    {
+      "name": "Jiao Yin",
+      "author": "https://dblp.org/pid/424/9866",
+      "work": "https://dblp.org/rec/conf/aaai/HaoLFCFWSYGLN26",
+      "id": "PPL5076"
+    },
+    {
+      "name": "Juan Zhao",
+      "author": "https://dblp.org/pid/32/757-9",
+      "work": "https://dblp.org/rec/journals/corr/abs-2303-00498",
+      "id": "PPL5077"
+    },
+    {
+      "name": "Kexin Yang",
+      "author": "https://dblp.org/pid/54/774-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2601-06126",
+      "id": "PPL5078"
+    },
+    {
+      "name": "Peng Ye",
+      "author": "https://dblp.org/pid/53/930-7",
+      "work": "https://dblp.org/rec/journals/corr/abs-2406-18166",
+      "id": "PPL5079"
+    },
+    {
+      "name": "Tao Tao",
+      "author": "https://dblp.org/pid/73/3197-8",
+      "work": "https://dblp.org/rec/journals/corr/abs-2407-01065",
+      "id": "PPL5080"
+    },
+    {
+      "name": "Xue Han",
+      "author": "https://dblp.org/pid/17/6400-18",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-09038",
+      "id": "PPL5081",
+      "scholar": "Rg4xqCgAAAAJ"
+    },
+    {
+      "name": "Yi Huang",
+      "author": "https://dblp.org/pid/15/6040-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-37276",
+      "id": "PPL5082"
+    }
+  ]
+}

@@ -24,17 +24,47 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3564282"
     },
+    "W3216470601": {
+      "title": "Loss Re-Scaling VQA: Revisiting the Language Prior Problem From a Class-Imbalance View",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3128322",
+      "area": "computer-vision"
+    },
+    "W4206765025": {
+      "title": "A Two-Stage Industrial Defect Detection Framework Based on Improved-YOLOv5 and Optimized-Inception-ResnetV2 Models",
+      "year": 2022,
+      "url": "https://doi.org/10.3390/app12020834",
+      "area": "computer-vision"
+    },
     "W4307168805": {
       "title": "On the User Behavior Leakage from Recommender System Exposure",
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3568954"
     },
+    "W4310596280": {
+      "title": "PUFA-GAN: A Frequency-Aware Generative Adversarial Network for 3D Point Cloud Upsampling",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tip.2022.3222918",
+      "area": "computer-vision"
+    },
     "W4365420704": {
       "title": "MM-FRec: Multi-Modal Enhanced Fashion Item Recommendation",
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tkde.2023.3266423"
+    },
+    "W4381198963": {
+      "title": "PUGAN: Physical Model-Guided Underwater Image Enhancement Using GAN With Dual-Discriminators",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3286263",
+      "area": "computer-vision"
+    },
+    "W4385338532": {
+      "title": "Client Selection in Federated Learning: Principles, Challenges, and Opportunities",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/jiot.2023.3299573",
+      "area": "classic-machine-learning"
     },
     "W4385638369": {
       "title": "Information Retrieval meets Large Language Models: A strategic report from Chinese IR community",
@@ -59,6 +89,12 @@
       "year": 2024,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2024.3395778"
+    },
+    "W4400822426": {
+      "title": "Semantic Gesticulator: Semantics-Aware Co-Speech Gesture Synthesis",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3658134",
+      "area": "speech-and-audio"
     },
     "W4412489709": {
       "title": "Joint bidding in ad auctions",
@@ -151,6 +187,54 @@
       "author": "A5050561793",
       "work": "W4396594800",
       "id": "PPL2990"
+    },
+    {
+      "name": "Huanle Zhang",
+      "author": "A5033390700",
+      "work": "W4385338532",
+      "id": "PPL6055"
+    },
+    {
+      "name": "Hui Yuan",
+      "author": "A5071576848",
+      "work": "W4310596280",
+      "id": "PPL6056"
+    },
+    {
+      "name": "Lei Meng",
+      "author": "A5100629169",
+      "work": "W4390105435",
+      "id": "PPL6057"
+    },
+    {
+      "name": "Qingzhe Gao",
+      "author": "A5056916607",
+      "work": "W4400822426",
+      "id": "PPL6058"
+    },
+    {
+      "name": "Runmin Cong",
+      "author": "A5091558139",
+      "work": "W4381198963",
+      "id": "PPL6059"
+    },
+    {
+      "name": "Xincheng Tian",
+      "author": "A5073652025",
+      "work": "W4206765025",
+      "id": "PPL6060"
+    },
+    {
+      "name": "Yangyang Guo",
+      "author": "A5054313646",
+      "work": "W3216470601",
+      "id": "PPL6061"
+    },
+    {
+      "name": "Zhuang Li",
+      "author": "A5100393958",
+      "work": "W4206765025",
+      "id": "PPL6062"
     }
   ]
 }

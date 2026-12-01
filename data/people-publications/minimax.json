@@ -23,6 +23,18 @@
       "year": 2026,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2605.20278"
+    },
+    "W7225251058": {
+      "title": "Quality Assessment of AI-Generated Visual Content: A Survey",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/ojid.2026.3750812",
+      "area": "computer-vision"
+    },
+    "W7239799869": {
+      "title": "COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.32482",
+      "area": "computer-vision"
     }
   },
   "people": [
@@ -109,6 +121,30 @@
       "author": "A5125121160",
       "work": "W7126241822",
       "id": "PPL1704"
+    },
+    {
+      "name": "Deming Ding",
+      "author": "A5123241633",
+      "work": "W7126241822",
+      "id": "PPL5021"
+    },
+    {
+      "name": "Liheng Feng",
+      "author": "A5110802188",
+      "work": "W7126241822",
+      "id": "PPL5022"
+    },
+    {
+      "name": "Xiang An",
+      "author": "A5075570318",
+      "work": "W7239799869",
+      "id": "PPL5023"
+    },
+    {
+      "name": "Yilun Jin",
+      "author": "A5160724389",
+      "work": "W7225251058",
+      "id": "PPL5024"
     }
   ]
 }

@@ -18,11 +18,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2020.3007074"
     },
+    "W3112688606": {
+      "title": "Annotation-efficient deep learning for automatic medical image segmentation",
+      "year": 2021,
+      "url": "https://doi.org/10.1038/s41467-021-26216-9",
+      "area": "computer-vision"
+    },
+    "W3120227884": {
+      "title": "Accurate Decentralized Application Identification via Encrypted Traffic Analysis Using Graph Neural Networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tifs.2021.3050608",
+      "area": "graph-learning-and-mining"
+    },
     "W3134119092": {
       "title": "MIGO-NAS: Towards Fast and Generalizable Neural Architecture Search",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2021.3065138"
+    },
+    "W3135695944": {
+      "title": "Graph Convolutional Network-Based Method for Fault Diagnosis Using a Hybrid of Measurement and Prior Knowledge",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcyb.2021.3059002",
+      "area": "graph-learning-and-mining"
     },
     "W3154627629": {
       "title": "Video Super-Resolution and Caching—An Edge-Assisted Adaptive Video Streaming Solution",
@@ -35,6 +53,18 @@
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-021-01466-8"
+    },
+    "W3168768468": {
+      "title": "Lyapunov-Guided Deep Reinforcement Learning for Stable Online Computation Offloading in Mobile-Edge Computing Networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/twc.2021.3085319",
+      "area": "classic-machine-learning"
+    },
+    "W4221150253": {
+      "title": "Graph Neural Networks for Wireless Communications: From Theory to Practice",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/twc.2022.3219840",
+      "area": "graph-learning-and-mining"
     },
     "W4306913475": {
       "title": "SDN: Semantic Decoupling Network for Temporal Language Grounding",
@@ -54,6 +84,12 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2023.3243048"
     },
+    "W4324056437": {
+      "title": "MDU-Net: multi-scale densely connected U-Net for biomedical image segmentation",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s13755-022-00204-9",
+      "area": "computer-vision"
+    },
     "W4387272106": {
       "title": "CLIP-VG: Self-Paced Curriculum Adapting of CLIP for Visual Grounding",
       "year": 2023,
@@ -71,6 +107,18 @@
       "year": 2023,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2311.07397"
+    },
+    "W4391345293": {
+      "title": "GIT-Mol: A multi-modal large language model for molecular science with graph, image, and text",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.compbiomed.2024.108073",
+      "area": "model-architecture"
+    },
+    "W4391661519": {
+      "title": "Advancing Spiking Neural Networks Toward Deep Residual Learning",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tnnls.2024.3355393",
+      "area": "classic-machine-learning"
     },
     "W4401450512": {
       "title": "A Comprehensive Study on Robustness of Image Classification Models: Benchmarking and Rethinking",
@@ -164,6 +212,54 @@
       "author": "A5100740564",
       "work": "W4313644222",
       "id": "PPL2977"
+    },
+    {
+      "name": "Jiawei Zhang",
+      "author": "A5004645356",
+      "work": "W4324056437",
+      "id": "PPL5983"
+    },
+    {
+      "name": "Khaled B. Letaief",
+      "author": "A5079052203",
+      "work": "W4221150253",
+      "id": "PPL5984"
+    },
+    {
+      "name": "Meng Shen",
+      "author": "A5047030842",
+      "work": "W3120227884",
+      "id": "PPL5985"
+    },
+    {
+      "name": "Pengfei Liu",
+      "author": "A5075163557",
+      "work": "W4391345293",
+      "id": "PPL5986"
+    },
+    {
+      "name": "Shanshan Wang",
+      "author": "A5100406237",
+      "work": "W3112688606",
+      "id": "PPL5987"
+    },
+    {
+      "name": "Suzhi Bi",
+      "author": "A5021492036",
+      "work": "W3168768468",
+      "id": "PPL5988"
+    },
+    {
+      "name": "Yifan Hu",
+      "author": "A5022522382",
+      "work": "W4391661519",
+      "id": "PPL5989"
+    },
+    {
+      "name": "Zhiwen Chen",
+      "author": "A5100741331",
+      "work": "W3135695944",
+      "id": "PPL5990"
     }
   ]
 }

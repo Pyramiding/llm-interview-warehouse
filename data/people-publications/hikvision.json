@@ -18,6 +18,12 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.3390/s20030704"
     },
+    "W3089104945": {
+      "title": "Identification and Classification of Atmospheric Particles Based on SEM Images Using Convolutional Neural Network with Attention Mechanism",
+      "year": 2020,
+      "url": "https://doi.org/10.1155/2020/9673724",
+      "area": "classic-machine-learning"
+    },
     "W3093319256": {
       "title": "PolarDet: a fast, more precise detector for rotated target in aerial images",
       "year": 2021,
@@ -29,6 +35,18 @@
       "year": 2020,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.3788/aos202040.1610001"
+    },
+    "W3167170291": {
+      "title": "TaxiInt: Predicting the Taxi Flow at Urban Traffic Hotspots Using Graph Convolutional Networks and the Trajectory Data",
+      "year": 2021,
+      "url": "https://doi.org/10.1155/2021/9956406",
+      "area": "graph-learning-and-mining"
+    },
+    "W3203457317": {
+      "title": "Comparative validation of machine learning algorithms for surgical workflow and skill analysis with the HeiChole benchmark",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.102770",
+      "area": "classic-machine-learning"
     },
     "W3204875270": {
       "title": "RPVNet: A Deep and Efficient Range-Point-Voxel Fusion Network for LiDAR Point Cloud Segmentation",
@@ -48,11 +66,47 @@
       "area": "speech-and-audio",
       "url": "https://arxiv.org/abs/2201.03313"
     },
+    "W4283257280": {
+      "title": "Efficient dual attention SlowFast networks for video action recognition",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.cviu.2022.103484",
+      "area": "computer-vision"
+    },
+    "W4285429197": {
+      "title": "Normalized Feature Distillation for Semantic Segmentation",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2207.05256",
+      "area": "computer-vision"
+    },
     "W4292973282": {
       "title": "Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks",
       "year": 2022,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tpami.2022.3200865"
+    },
+    "W4310526937": {
+      "title": "2C-Net: integrate image compression and classification via deep neural network",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s00530-022-01026-1",
+      "area": "classic-machine-learning"
+    },
+    "W4312713178": {
+      "title": "Exploring Implicit Domain-Invariant Features for Domain Adaptive Object Detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tcsvt.2022.3216611",
+      "area": "computer-vision"
+    },
+    "W4319596959": {
+      "title": "A Lightweight Siamese Neural Network for Building Change Detection Using Remote Sensing Images",
+      "year": 2023,
+      "url": "https://doi.org/10.3390/rs15040928",
+      "area": "classic-machine-learning"
+    },
+    "W4362660591": {
+      "title": "Robust water level measurement method based on computer vision",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.jhydrol.2023.129456",
+      "area": "computer-vision"
     },
     "W4376607822": {
       "title": "MTHM: Self-Supervised Multitask Anomaly Detection With Hard Example Mining",
@@ -72,6 +126,12 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1016/j.imavis.2024.105011"
     },
+    "W4405845395": {
+      "title": "Test-Time Adaptation With Self-Supervised Learning for Gaze Estimation",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tce.2024.3523486",
+      "area": "classic-machine-learning"
+    },
     "W4408250632": {
       "title": "Graph convolutional networks with multi-scale dynamics for traffic speed forecasting",
       "year": 2025,
@@ -83,6 +143,18 @@
       "year": 2025,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tnse.2025.3577628"
+    },
+    "W7162502051": {
+      "title": "Automated data synthesis and retrieval-augmented generation for legal large language models",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.knosys.2026.116267",
+      "area": "retrieval-agents-evaluation"
+    },
+    "https://dblp.org/rec/conf/cikm/0006WFJZ25": {
+      "title": "Decoder-only Pre-training Enhancement for Spatio-temporal Traffic Forecasting",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3746252.3761432",
+      "area": "information-retrieval"
     }
   },
   "people": [
@@ -217,6 +289,114 @@
       "author": "A5067752867",
       "work": "W3110042387",
       "id": "PPL1628"
+    },
+    {
+      "name": "Haiming Sun",
+      "author": "A5038725151",
+      "work": "W3203457317",
+      "id": "PPL4974"
+    },
+    {
+      "name": "Hong Zhong",
+      "author": "A5016260066",
+      "work": "W4283257280",
+      "id": "PPL4975"
+    },
+    {
+      "name": "Huanchang Chen",
+      "author": "A5102884026",
+      "work": "W3167170291",
+      "id": "PPL4976"
+    },
+    {
+      "name": "Jiang Zhu",
+      "author": "A5137103964",
+      "work": "W7162502051",
+      "id": "PPL4977"
+    },
+    {
+      "name": "Junyan Tong",
+      "author": "A5029753460",
+      "work": "W4362660591",
+      "id": "PPL4978"
+    },
+    {
+      "name": "Li Wang",
+      "author": "A5100336188",
+      "work": "W4310526937",
+      "id": "PPL4979"
+    },
+    {
+      "name": "Liqing Wei",
+      "author": "A5100892105",
+      "work": "W4283257280",
+      "id": "PPL4980"
+    },
+    {
+      "name": "Long Zhao",
+      "author": "A5101850043",
+      "work": "W3203457317",
+      "id": "PPL4981"
+    },
+    {
+      "name": "Pengwei Yin",
+      "author": "A5030811167",
+      "work": "W4405845395",
+      "id": "PPL4982"
+    },
+    {
+      "name": "Shicai Yang",
+      "author": "A5056516274",
+      "work": "W2963497947",
+      "id": "PPL4983"
+    },
+    {
+      "name": "Siqian Chen",
+      "author": "A5101020481",
+      "work": "W4283257280",
+      "id": "PPL4984"
+    },
+    {
+      "name": "Tao Liu",
+      "author": "A5100338105",
+      "work": "W4285429197",
+      "id": "PPL4985"
+    },
+    {
+      "name": "Tao Yu",
+      "author": "https://dblp.org/pid/67/1014-6",
+      "work": "https://dblp.org/rec/conf/cikm/0006WFJZ25",
+      "id": "PPL4986"
+    },
+    {
+      "name": "Weijie Chen",
+      "author": "A5100686044",
+      "work": "W4312713178",
+      "id": "PPL4987"
+    },
+    {
+      "name": "Wenqi Ren",
+      "author": "A5137133434",
+      "work": "W7162502051",
+      "id": "PPL4988"
+    },
+    {
+      "name": "Xiaoyang Wu",
+      "author": "A5058955480",
+      "work": "W4319596959",
+      "id": "PPL4989"
+    },
+    {
+      "name": "Xilu Liu",
+      "author": "A5017338976",
+      "work": "W3089104945",
+      "id": "PPL4990"
+    },
+    {
+      "name": "Zhenxiao Ge",
+      "author": "A5076729748",
+      "work": "W3203457317",
+      "id": "PPL4991"
     }
   ]
 }

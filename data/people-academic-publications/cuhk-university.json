@@ -24,11 +24,53 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/1612.01105"
     },
+    "W3013170474": {
+      "title": "Exploiting Deep Generative Prior for Versatile Image Restoration and Manipulation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tpami.2021.3115428",
+      "area": "computer-vision"
+    },
+    "W3125815192": {
+      "title": "ResLT: Residual Learning for Long-tailed Recognition",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tpami.2022.3174892",
+      "area": "computer-vision"
+    },
+    "W3127419657": {
+      "title": "Semantic Hierarchy Emerges in Deep Generative Representations for Scene Synthesis",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s11263-020-01429-5",
+      "area": "computer-vision"
+    },
+    "W3133744637": {
+      "title": "Graph-Based Semi-Supervised Learning: A Comprehensive Review",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tnnls.2022.3155478",
+      "area": "classic-machine-learning"
+    },
+    "W3150684546": {
+      "title": "Federated deep learning for detecting COVID-19 lung abnormalities in CT: a privacy-preserving multinational validation study",
+      "year": 2021,
+      "url": "https://doi.org/10.1038/s41746-021-00431-6",
+      "area": "classic-machine-learning"
+    },
     "W3160348851": {
       "title": "Audio-Visual Multi-Channel Integration and Recognition of Overlapped Speech",
       "year": 2021,
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2021.3078883"
+    },
+    "W3167689670": {
+      "title": "Reconfigurable Intelligent Surface Enabled Federated Learning: A Unified Communication-Learning Design Approach",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/twc.2021.3086116",
+      "area": "classic-machine-learning"
+    },
+    "W3180050267": {
+      "title": "Experience Report: Deep Learning-based System Log Analysis for Anomaly Detection",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2107.05908",
+      "area": "classic-machine-learning"
     },
     "W3195421467": {
       "title": "One Million Scenes for Autonomous Driving: ONCE Dataset",
@@ -90,6 +132,12 @@
       "area": "natural-language-processing",
       "url": "https://arxiv.org/abs/2303.13648"
     },
+    "W4366565380": {
+      "title": "Progressive-Hint Prompting Improves Reasoning in Large Language Models",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2304.09797",
+      "area": "training-alignment"
+    },
     "W4367721746": {
       "title": "MSMC-TTS: Multi-Stage Multi-Codebook VQ-VAE Based Neural TTS",
       "year": 2023,
@@ -101,6 +149,12 @@
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3594633"
+    },
+    "W4379141755": {
+      "title": "Generalist Vision Foundation Models for Medical Imaging: A Case Study of Segment Anything Model on Zero-Shot Medical Segmentation",
+      "year": 2023,
+      "url": "https://doi.org/10.3390/diagnostics13111947",
+      "area": "model-architecture"
     },
     "W4382404966": {
       "title": "Ambiguity-selective consistency regularization for mean-teacher semi-supervised medical image segmentation",
@@ -120,6 +174,12 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2401.16420"
     },
+    "W4391468387": {
+      "title": "A Survey on Generative Diffusion Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3361474",
+      "area": "multimodal-models"
+    },
     "W4398796510": {
       "title": "A Survey on Vision--Language--Action Models for Embodied AI",
       "year": 2026,
@@ -132,11 +192,29 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2024.3414342"
     },
+    "W4399978597": {
+      "title": "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3674501",
+      "area": "natural-language-processing"
+    },
     "W4400377049": {
       "title": "InternLM-XComposer-2.5: A Versatile Large Vision Language Model Supporting Long-Contextual Input and Output",
       "year": 2024,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2407.03320"
+    },
+    "W4400583111": {
+      "title": "LILAC: Log Parsing using LLMs with Adaptive Parsing Cache",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3643733",
+      "area": "model-architecture"
+    },
+    "W4401852105": {
+      "title": "3DSAM-adapter: Holistic adaptation of SAM from 2D to 3D for promptable tumor segmentation",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.media.2024.103324",
+      "area": "computer-vision"
     },
     "W4404856308": {
       "title": "RecRanker: Instruction Tuning Large Language Model as Ranker for Top-k Recommendation",
@@ -144,11 +222,23 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3705728"
     },
+    "W4405079446": {
+      "title": "LLM-based agentic systems in medicine and healthcare",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s42256-024-00944-1",
+      "area": "retrieval-agents-evaluation"
+    },
     "W4407713029": {
       "title": "A Survey of Personalized Large Language Models: Progress and Future Directions",
       "year": 2025,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2502.11528"
+    },
+    "W4411403346": {
+      "title": "A Comprehensive Overview of Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3744746",
+      "area": "model-architecture"
     },
     "W4417070084": {
       "title": "Can Large Language Models Be Query Optimizer for Relational Databases?",
@@ -401,6 +491,96 @@
       "author": "A5090627414",
       "work": "W4382404966",
       "id": "PPL2723"
+    },
+    {
+      "name": "Ceyuan Yang",
+      "author": "A5025976462",
+      "work": "W3127419657",
+      "id": "PPL5858"
+    },
+    {
+      "name": "Chuanyang Zheng",
+      "author": "A5114047453",
+      "work": "W4366565380",
+      "id": "PPL5859"
+    },
+    {
+      "name": "Hang Liu",
+      "author": "A5100338967",
+      "work": "W3167689670",
+      "id": "PPL5860"
+    },
+    {
+      "name": "Hanqun Cao",
+      "author": "A5036649546",
+      "work": "W4391468387",
+      "id": "PPL5861"
+    },
+    {
+      "name": "Jianing Qiu",
+      "author": "A5071693446",
+      "work": "W4405079446",
+      "id": "PPL5862"
+    },
+    {
+      "name": "Jiequan Cui",
+      "author": "A5016170160",
+      "work": "W3125815192",
+      "id": "PPL5863"
+    },
+    {
+      "name": "Peilun Shi",
+      "author": "A5066731960",
+      "work": "W4379141755",
+      "id": "PPL5864"
+    },
+    {
+      "name": "Qi Dou",
+      "author": "A5090516040",
+      "work": "W3150684546",
+      "id": "PPL5865"
+    },
+    {
+      "name": "Shi Qiu",
+      "author": "A5100736298",
+      "work": "W4411403346",
+      "id": "PPL5866"
+    },
+    {
+      "name": "Shizhan Gong",
+      "author": "A5056031374",
+      "work": "W4401852105",
+      "id": "PPL5867"
+    },
+    {
+      "name": "Xiaoyan Zhao",
+      "author": "A5101594431",
+      "work": "W4399978597",
+      "id": "PPL5868"
+    },
+    {
+      "name": "Xingang Pan",
+      "author": "A5052549072",
+      "work": "W3013170474",
+      "id": "PPL5869"
+    },
+    {
+      "name": "Zhihan Jiang",
+      "author": "A5068670072",
+      "work": "W4400583111",
+      "id": "PPL5870"
+    },
+    {
+      "name": "Zhuangbin Chen",
+      "author": "A5090114918",
+      "work": "W3180050267",
+      "id": "PPL5871"
+    },
+    {
+      "name": "Zixing Song",
+      "author": "A5036555049",
+      "work": "W3133744637",
+      "id": "PPL5872"
     }
   ]
 }

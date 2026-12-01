@@ -12,11 +12,53 @@
       "area": "information-retrieval",
       "url": "https://doi.org/10.1145/3184745"
     },
+    "W3126516421": {
+      "title": "An end-to-end heterogeneous graph representation learning-based framework for drug–target interaction prediction",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/bib/bbaa430",
+      "area": "graph-learning-and-mining"
+    },
+    "W3192495122": {
+      "title": "A survey of human-in-the-loop for machine learning",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.future.2022.05.014",
+      "area": "classic-machine-learning"
+    },
+    "W3194985512": {
+      "title": "DU-GAN: Generative Adversarial Networks With Dual-Domain U-Net-Based Discriminators for Low-Dose CT Denoising",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tim.2021.3128703",
+      "area": "computer-vision"
+    },
+    "W3199824684": {
+      "title": "CPT: a pre-trained unbalanced transformer for both Chinese language understanding and generation",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11432-021-3536-5",
+      "area": "natural-language-processing"
+    },
+    "W4221143972": {
+      "title": "Comprehensive Review of Deep Learning-Based 3D Point Cloud Completion Processing and Analysis",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tits.2022.3195555",
+      "area": "computer-vision"
+    },
+    "W4226158669": {
+      "title": "Improved LSTM-Based Time-Series Anomaly Detection in Rail Transit Operation Environments",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tii.2022.3164087",
+      "area": "graph-learning-and-mining"
+    },
     "W4288015057": {
       "title": "Practical Privacy Attacks on Vertical Federated Learning",
       "year": 2020,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2011.09290"
+    },
+    "W4290057940": {
+      "title": "MVSFormer: Multi-View Stereo by Learning Robust Image Features and Temperature-based Depth",
+      "year": 2022,
+      "url": "https://doi.org/10.48550/arxiv.2208.02541",
+      "area": "computer-vision"
     },
     "W4293732316": {
       "title": "Solve the Puzzle of Instance Segmentation in Videos: A Weakly Supervised Framework With Spatio-Temporal Collaboration",
@@ -42,17 +84,107 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tcsvt.2022.3218587"
     },
+    "W4323891945": {
+      "title": "Go Closer to See Better: Camouflaged Object Detection via Object Area Amplification and Figure-Ground Conversion",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tcsvt.2023.3255304",
+      "area": "computer-vision"
+    },
+    "W4361193179": {
+      "title": "Chat-REC: Towards Interactive and Explainable LLMs-Augmented Recommender System",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.14524",
+      "area": "recommender-systems"
+    },
+    "W4363652090": {
+      "title": "A first Chinese building height estimate at 10 m resolution (CNBH-10 m) using multi-source earth observations and machine learning",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.rse.2023.113578",
+      "area": "classic-machine-learning"
+    },
     "W4366400290": {
       "title": "InstructUIE: Multi-task Instruction Tuning for Unified Information Extraction",
       "year": 2023,
       "area": "training-alignment",
       "url": "https://arxiv.org/abs/2304.08085"
     },
+    "W4378464464": {
+      "title": "Evaluating the Performance of Large Language Models on GAOKAO Benchmark",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.12474",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4383215554": {
+      "title": "BayeSeg: Bayesian modeling for medical image segmentation with interpretable generalizability",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.media.2023.102889",
+      "area": "computer-vision"
+    },
+    "W4386273007": {
+      "title": "DISC-MedLLM: Bridging General Large Language Models and Real-World Medical Consultation",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2308.14346",
+      "area": "model-architecture"
+    },
+    "W4386942328": {
+      "title": "DISC-LawLLM: Fine-tuning Large Language Models for Intelligent Legal Services",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2309.11325",
+      "area": "training-alignment"
+    },
+    "W4388685765": {
+      "title": "To See is to Believe: Prompting GPT-4V for Better Visual Instruction Tuning",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.07574",
+      "area": "multimodal-models"
+    },
+    "W4388927818": {
+      "title": "PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.12397",
+      "area": "computer-vision"
+    },
     "W4389333300": {
       "title": "Collaborative and privacy-preserving retired battery sorting for profitable direct recycling via federated machine learning",
       "year": 2023,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1038/s41467-023-43883-y"
+    },
+    "W4389984066": {
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2312.10997",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4391614403": {
+      "title": "Generalized Video Anomaly Event Detection: Systematic Taxonomy and Comparison of Deep Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3645101",
+      "area": "graph-learning-and-mining"
+    },
+    "W4391867272": {
+      "title": "Atlantis: Aesthetic-oriented multiple granularities fusion network for joint multimodal aspect-based sentiment analysis",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.inffus.2024.102304",
+      "area": "natural-language-processing"
+    },
+    "W4392222991": {
+      "title": "CodeChameleon: Personalized Encryption Framework for Jailbreaking Large Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2402.16717",
+      "area": "model-architecture"
+    },
+    "W4393027028": {
+      "title": "EasyJailbreak: A Unified Framework for Jailbreaking Large Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2403.12171",
+      "area": "model-architecture"
+    },
+    "W4396820243": {
+      "title": "From Persona to Personalization: A Survey on Role-Playing Language Agents",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2404.18231",
+      "area": "speech-and-audio"
     },
     "W4396936305": {
       "title": "USFM: A universal ultrasound foundation model generalized to tasks and organs towards label efficient image analysis",
@@ -90,6 +222,12 @@
       "area": "training-alignment",
       "url": "https://arxiv.org/abs/2411.10442"
     },
+    "W4405093242": {
+      "title": "ClipSAM: CLIP and SAM collaboration for zero-shot anomaly segmentation",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.neucom.2024.129122",
+      "area": "graph-learning-and-mining"
+    },
     "W4406787072": {
       "title": "SeaFormer++: Squeeze-Enhanced Axial Transformer for Mobile Visual Recognition",
       "year": 2025,
@@ -107,6 +245,12 @@
       "year": 2025,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmm.2025.3535389"
+    },
+    "W4407937981": {
+      "title": "Context Perception Parallel Decoder for Scene Text Recognition",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tpami.2025.3545453",
+      "area": "computer-vision"
     },
     "W4410738219": {
       "title": "Heterophily-Aware Representation Learning on Heterogeneous Graphs",
@@ -126,6 +270,12 @@
       "area": "retrieval-agents-evaluation",
       "url": "https://arxiv.org/abs/2504.10157"
     },
+    "W4415276858": {
+      "title": "LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.13626",
+      "area": "multimodal-models"
+    },
     "W4416053382": {
       "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
       "year": 2025,
@@ -144,11 +294,23 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-025-02607-z"
     },
+    "W7125508211": {
+      "title": "Periodic Vibration Gaussian: Dynamic Urban Scene Reconstruction and Real-time Rendering",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11263-026-02740-3",
+      "area": "computer-vision"
+    },
     "W7130652904": {
       "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
       "year": 2026,
       "area": "retrieval-agents-evaluation",
       "url": "https://doi.org/10.1145/3797277"
+    },
+    "W7161640808": {
+      "title": "$$\\Delta $$-DiT: Accelerating Diffusion Transformers without Training via Denoising Property Alignment",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11263-026-02871-7",
+      "area": "computer-vision"
     }
   },
   "people": [
@@ -480,6 +642,306 @@
       "homepage": "https://zxwu.azurewebsites.net",
       "scholar": "7t12hVkAAAAJ",
       "id": "PPL2113"
+    },
+    {
+      "name": "Ben Fei",
+      "author": "A5074448929",
+      "work": "W4221143972",
+      "id": "PPL5372"
+    },
+    {
+      "name": "Cheng Jin",
+      "author": "A5100625873",
+      "work": "W4391867272",
+      "id": "PPL5373"
+    },
+    {
+      "name": "Chenjie Cao",
+      "author": "A5028833097",
+      "work": "W4290057940",
+      "id": "PPL5374"
+    },
+    {
+      "name": "Chun Gu",
+      "author": "A5136026271",
+      "work": "W7125508211",
+      "id": "PPL5375"
+    },
+    {
+      "name": "Dingkang Yang",
+      "author": "A5064280715",
+      "work": "W4391614403",
+      "id": "PPL5376"
+    },
+    {
+      "name": "Enyu Zhou",
+      "author": "A5087033501",
+      "work": "W4406800520",
+      "id": "PPL5377"
+    },
+    {
+      "name": "Hang Yan",
+      "author": "A5100856129",
+      "work": "W3199824684",
+      "id": "PPL5378"
+    },
+    {
+      "name": "Haozhe Xing",
+      "author": "A5019021630",
+      "work": "W4323891945",
+      "id": "PPL5379"
+    },
+    {
+      "name": "Huijie Lv",
+      "author": "A5104337938",
+      "work": "W4392222991",
+      "id": "PPL5380"
+    },
+    {
+      "name": "Jiangjie Chen",
+      "author": "A5044059576",
+      "work": "W4396820243",
+      "id": "PPL5381"
+    },
+    {
+      "name": "Jianjian Cao",
+      "author": "A5053949359",
+      "work": "W4405093242",
+      "id": "PPL5382"
+    },
+    {
+      "name": "Jinliu Pan",
+      "author": "A5104217086",
+      "work": "W4389984066",
+      "id": "PPL5383"
+    },
+    {
+      "name": "Junhao Shi",
+      "author": "A5004464759",
+      "work": "W4415276858",
+      "id": "PPL5384"
+    },
+    {
+      "name": "Junke Wang",
+      "author": "A5100772955",
+      "work": "W4388685765",
+      "id": "PPL5385"
+    },
+    {
+      "name": "Junping Zhang",
+      "author": "A5100696429",
+      "work": "W3194985512",
+      "id": "PPL5386"
+    },
+    {
+      "name": "Junqi Dai",
+      "author": "A5020636832",
+      "work": "W3199824684",
+      "id": "PPL5387"
+    },
+    {
+      "name": "Kangxiang Jia",
+      "author": "A5109666673",
+      "work": "W4389984066",
+      "id": "PPL5388"
+    },
+    {
+      "name": "Liang Song",
+      "author": "A5058393974",
+      "work": "W4391614403",
+      "id": "PPL5389"
+    },
+    {
+      "name": "Nan Zhong",
+      "author": "A5060167465",
+      "work": "W4388927818",
+      "id": "PPL5390"
+    },
+    {
+      "name": "Pengfang Qian",
+      "author": "A5046216363",
+      "work": "W4415276858",
+      "id": "PPL5391"
+    },
+    {
+      "name": "Pengtao Chen",
+      "author": "A5129726128",
+      "work": "W7161640808",
+      "id": "PPL5392"
+    },
+    {
+      "name": "Shangqi Gao",
+      "author": "A5011844226",
+      "work": "W4383215554",
+      "id": "PPL5393"
+    },
+    {
+      "name": "Shengbin Yue",
+      "author": "A5060428081",
+      "work": "W4386942328",
+      "id": "PPL5394"
+    },
+    {
+      "name": "Shengze Li",
+      "author": "A5000067683",
+      "work": "W4405093242",
+      "id": "PPL5395"
+    },
+    {
+      "name": "Wanben Wu",
+      "author": "A5005041895",
+      "work": "W4363652090",
+      "id": "PPL5396"
+    },
+    {
+      "name": "Weikang Zhou",
+      "author": "A5101028498",
+      "work": "W4393027028",
+      "id": "PPL5397"
+    },
+    {
+      "name": "Weiran Wang",
+      "author": "A5101432591",
+      "work": "W4406800520",
+      "id": "PPL5398"
+    },
+    {
+      "name": "Wen-Xiang Chen",
+      "author": "A5100687441",
+      "work": "W4406800520",
+      "id": "PPL5399"
+    },
+    {
+      "name": "Wenjuan Qin",
+      "author": "A5051210071",
+      "work": "W4406800520",
+      "id": "PPL5400"
+    },
+    {
+      "name": "Xiahai Zhuang",
+      "author": "A5011662977",
+      "work": "W4383215554",
+      "id": "PPL5401"
+    },
+    {
+      "name": "Xiangyang Liu",
+      "author": "A5100341808",
+      "work": "W4406800520",
+      "id": "PPL5402"
+    },
+    {
+      "name": "Xiaotian Zhang",
+      "author": "A5114860163",
+      "work": "W4378464464",
+      "id": "PPL5403"
+    },
+    {
+      "name": "Xingjiao Wu",
+      "author": "A5043728985",
+      "work": "W4391867272",
+      "id": "PPL5404"
+    },
+    {
+      "name": "Xinyu Gao",
+      "author": "A5101581913",
+      "work": "W4389984066",
+      "id": "PPL5405"
+    },
+    {
+      "name": "Yicheng Zou",
+      "author": "A5013258788",
+      "work": "W4406800520",
+      "id": "PPL5406"
+    },
+    {
+      "name": "Yitao Liu",
+      "author": "A5004252663",
+      "work": "W3199824684",
+      "id": "PPL5407"
+    },
+    {
+      "name": "Yixuan Sun",
+      "author": "A5029261205",
+      "work": "W3192495122",
+      "id": "PPL5408"
+    },
+    {
+      "name": "Yongkun Du",
+      "author": "A5102915298",
+      "work": "W4407937981",
+      "id": "PPL5409"
+    },
+    {
+      "name": "Yongyan Zheng",
+      "author": "A5067758524",
+      "work": "W4406800520",
+      "id": "PPL5410"
+    },
+    {
+      "name": "Yuhan Ding",
+      "author": "A5101256230",
+      "work": "W4405093242",
+      "id": "PPL5411"
+    },
+    {
+      "name": "Yujie Wang",
+      "author": "A5100373816",
+      "work": "W4226158669",
+      "id": "PPL5412"
+    },
+    {
+      "name": "Yun Xiong",
+      "author": "A5101359916",
+      "work": "W4361193179",
+      "id": "PPL5413"
+    },
+    {
+      "name": "Yunfan Gao",
+      "author": "A5102001778",
+      "work": "W4361193179",
+      "id": "PPL5414"
+    },
+    {
+      "name": "Yunfan Shao",
+      "author": "A5061237050",
+      "work": "W3199824684",
+      "id": "PPL5415"
+    },
+    {
+      "name": "Yurui Chen",
+      "author": "A5123702158",
+      "work": "W7125508211",
+      "id": "PPL5416"
+    },
+    {
+      "name": "Zhichao Geng",
+      "author": "A5039887394",
+      "work": "W3199824684",
+      "id": "PPL5417"
+    },
+    {
+      "name": "Zhihui Lu",
+      "author": "A5047344828",
+      "work": "W4226158669",
+      "id": "PPL5418"
+    },
+    {
+      "name": "Zhijie Bao",
+      "author": "A5133799422",
+      "work": "W4386273007",
+      "id": "PPL5419"
+    },
+    {
+      "name": "Zhizhong Huang",
+      "author": "A5057678811",
+      "work": "W3194985512",
+      "id": "PPL5420"
+    },
+    {
+      "name": "Zhongyu Wei",
+      "author": "A5011504177",
+      "work": "W3126516421",
+      "id": "PPL5421"
     }
   ]
 }

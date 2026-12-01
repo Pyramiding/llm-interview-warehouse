@@ -12,11 +12,59 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/jssc.2019.2953855"
     },
+    "W3127541398": {
+      "title": "Multi-task learning for gait-based identity recognition and emotion recognition using attention enhanced temporal graph convolutional network",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.patcog.2021.107868",
+      "area": "graph-learning-and-mining"
+    },
+    "W3132105662": {
+      "title": "Simultaneous Navigation and Radio Mapping for Cellular-Connected UAV With Deep Reinforcement Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/twc.2021.3056573",
+      "area": "classic-machine-learning"
+    },
+    "W3151784567": {
+      "title": "A novel IoT network intrusion detection approach based on Adaptive Particle Swarm Optimization Convolutional Neural Network",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.ins.2021.03.060",
+      "area": "classic-machine-learning"
+    },
     "W3216759837": {
       "title": "A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tkde.2021.3130191"
+    },
+    "W4212835306": {
+      "title": "A programmable diffractive deep neural network based on a digital-coding metasurface array",
+      "year": 2022,
+      "url": "https://doi.org/10.1038/s41928-022-00719-9",
+      "area": "classic-machine-learning"
+    },
+    "W4318162656": {
+      "title": "Cooperative USV–UAV marine search and rescue with visual navigation and reinforcement learning-based control",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.isatra.2023.01.007",
+      "area": "classic-machine-learning"
+    },
+    "W4366003071": {
+      "title": "An Unsupervised Machine Learning Algorithms: Comprehensive Review",
+      "year": 2023,
+      "url": "https://doi.org/10.12785/ijcds/130172",
+      "area": "classic-machine-learning"
+    },
+    "W4378194596": {
+      "title": "LRR-Net: An Interpretable Deep Unfolding Network for Hyperspectral Anomaly Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tgrs.2023.3279834",
+      "area": "computer-vision"
+    },
+    "W4386976808": {
+      "title": "Retrieve-Rewrite-Answer: A KG-to-Text Enhanced LLMs Framework for Knowledge Graph Question Answering",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2309.11206",
+      "area": "graph-learning-and-mining"
     },
     "W4389156632": {
       "title": "ChartLlama: A Multimodal LLM for Chart Understanding and Generation",
@@ -122,6 +170,60 @@
       "author": "A5088224164",
       "work": "W4411336874",
       "id": "PPL3029"
+    },
+    {
+      "name": "Che Liu",
+      "author": "A5014579261",
+      "work": "W4212835306",
+      "id": "PPL5974"
+    },
+    {
+      "name": "Chenyu Li",
+      "author": "A5100354331",
+      "work": "W4378194596",
+      "id": "PPL5975"
+    },
+    {
+      "name": "Samreen Naeem",
+      "author": "A5054962224",
+      "work": "W4366003071",
+      "id": "PPL5976"
+    },
+    {
+      "name": "Weijie Sheng",
+      "author": "A5060365994",
+      "work": "W3127541398",
+      "id": "PPL5977"
+    },
+    {
+      "name": "Xinde Li",
+      "author": "A5010863275",
+      "work": "W3127541398",
+      "id": "PPL5978"
+    },
+    {
+      "name": "Xiu Kan",
+      "author": "A5022337301",
+      "work": "W3151784567",
+      "id": "PPL5979"
+    },
+    {
+      "name": "Yike Wu",
+      "author": "A5032038161",
+      "work": "W4386976808",
+      "id": "PPL5980"
+    },
+    {
+      "name": "Yong Zeng",
+      "author": "A5082336235",
+      "work": "W3132105662",
+      "id": "PPL5981"
+    },
+    {
+      "name": "Yuanda Wang",
+      "author": "A5076608243",
+      "work": "W4318162656",
+      "id": "PPL5982"
     }
   ]
 }

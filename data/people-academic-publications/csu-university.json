@@ -6,6 +6,18 @@
     "url": "https://www.csu.edu.cn/"
   },
   "works": {
+    "W3109074851": {
+      "title": "KST-GCN: A Knowledge-Driven Spatial-Temporal Graph Convolutional Network for Traffic Forecasting",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tits.2021.3136287",
+      "area": "graph-learning-and-mining"
+    },
+    "W3135695944": {
+      "title": "Graph Convolutional Network-Based Method for Fault Diagnosis Using a Hybrid of Measurement and Prior Knowledge",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcyb.2021.3059002",
+      "area": "graph-learning-and-mining"
+    },
     "W3179429918": {
       "title": "A3T-GCN: Attention Temporal Graph Convolutional Network for Traffic Forecasting",
       "year": 2021,
@@ -24,11 +36,29 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1038/s41467-021-27137-3"
     },
+    "W4313147730": {
+      "title": "THAN: Multimodal Transportation Recommendation With Heterogeneous Graph Attention Networks",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tits.2022.3221370",
+      "area": "recommender-systems"
+    },
+    "W4387682254": {
+      "title": "Dif-Fusion: Toward High Color Fidelity in Infrared and Visible Image Fusion With Diffusion Models",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3322046",
+      "area": "multimodal-models"
+    },
     "W4414846003": {
       "title": "FilterLLM: Text-To-Distribution LLM for Billion-Scale Cold-Start Recommendation",
       "year": 2025,
       "area": "recommender-systems",
       "url": "https://arxiv.org/abs/2502.16924"
+    },
+    "W4416031380": {
+      "title": "Towards reasoning era: a survey of long chain-of-thought for reasoning large language models",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11432-025-4665-8",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -79,6 +109,54 @@
       "author": "A5084081579",
       "work": "W3184572086",
       "id": "PPL3123"
+    },
+    {
+      "name": "Aikun Xu",
+      "author": "A5048326658",
+      "work": "W4313147730",
+      "id": "PPL6047"
+    },
+    {
+      "name": "Chao Tao",
+      "author": "A5073640524",
+      "work": "W3109074851",
+      "id": "PPL6048"
+    },
+    {
+      "name": "Chunhua Yang",
+      "author": "A5108047088",
+      "work": "W3135695944",
+      "id": "PPL6049"
+    },
+    {
+      "name": "Jiamin Xu",
+      "author": "A5101553584",
+      "work": "W3135695944",
+      "id": "PPL6050"
+    },
+    {
+      "name": "Jun Yue",
+      "author": "A5064831469",
+      "work": "W4387682254",
+      "id": "PPL6051"
+    },
+    {
+      "name": "Libo Qin",
+      "author": "A5029082837",
+      "work": "W4416031380",
+      "id": "PPL6052"
+    },
+    {
+      "name": "Pu Wang",
+      "author": "A5100383517",
+      "work": "W3109074851",
+      "id": "PPL6053"
+    },
+    {
+      "name": "Tao Peng",
+      "author": "A5026259132",
+      "work": "W3135695944",
+      "id": "PPL6054"
     }
   ]
 }

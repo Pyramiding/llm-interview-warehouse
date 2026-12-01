@@ -18,17 +18,53 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1016/j.csl.2020.101114"
     },
+    "W3088890600": {
+      "title": "EEGdenoiseNet: a benchmark dataset for deep learning solutions of EEG denoising",
+      "year": 2021,
+      "url": "https://doi.org/10.1088/1741-2552/ac2bf8",
+      "area": "classic-machine-learning"
+    },
     "W3120182027": {
       "title": "Contextual Non-Local Alignment over Full-Scale Representation for Text-Based Person Search",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2101.03036"
     },
+    "W3126441351": {
+      "title": "FASTGNN: A Topological Information Protected Federated Learning Approach for Traffic Speed Forecasting",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tii.2021.3055283",
+      "area": "classic-machine-learning"
+    },
+    "W4288791681": {
+      "title": "Reasonable Effectiveness of Random Weighting: A Litmus Test for Multi-Task Learning",
+      "year": 2022,
+      "url": "https://doi.org/10.48550/arxiv.2111.10603",
+      "area": "classic-machine-learning"
+    },
+    "W4308349017": {
+      "title": "SpeechT5: Unified-Modal Encoder-Decoder Pre-Training for Spoken Language Processing",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2110.07205",
+      "area": "natural-language-processing"
+    },
     "W4367835739": {
       "title": "FedMed-GAN: Federated domain translation on unsupervised cross-modality brain image synthesis",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.neucom.2023.126282"
+    },
+    "W4387092545": {
+      "title": "GraspGPT: Leveraging Semantic Knowledge From a Large Language Model for Task-Oriented Grasping",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/lra.2023.3320012",
+      "area": "model-architecture"
+    },
+    "W4390056471": {
+      "title": "Mixture of Cluster-Conditional LoRA Experts for Vision-Language Instruction Tuning",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tip.2026.3678087",
+      "area": "training-alignment"
     },
     "W4390824300": {
       "title": "Promoting interactions between cognitive science and large language models",
@@ -41,6 +77,12 @@
       "year": 2024,
       "area": "recommender-systems",
       "url": "https://arxiv.org/abs/2402.02803"
+    },
+    "W4392457731": {
+      "title": "Digital Content Creation: An Analysis of the Impact of Recommendation Systems",
+      "year": 2024,
+      "url": "https://doi.org/10.1287/mnsc.2022.03655",
+      "area": "recommender-systems"
     },
     "W4408868317": {
       "title": "Prompt-Based Code Completion via Multi-Retrieval Augmented Generation",
@@ -127,6 +169,60 @@
       "author": "A5084537731",
       "work": "W4391632739",
       "id": "PPL2963"
+    },
+    {
+      "name": "Baijiong Lin",
+      "author": "A5059764469",
+      "work": "W4288791681",
+      "id": "PPL5927"
+    },
+    {
+      "name": "Chao Tang",
+      "author": "A5046737360",
+      "work": "W4387092545",
+      "id": "PPL5928"
+    },
+    {
+      "name": "Chenhan Zhang",
+      "author": "A5061304518",
+      "work": "W3126441351",
+      "id": "PPL5929"
+    },
+    {
+      "name": "Haoming Zhang",
+      "author": "A5002377377",
+      "work": "W3088890600",
+      "id": "PPL5930"
+    },
+    {
+      "name": "Junyi Ao",
+      "author": "A5077069016",
+      "work": "W4308349017",
+      "id": "PPL5931"
+    },
+    {
+      "name": "Kun Qian",
+      "author": "A5103156883",
+      "work": "W4392457731",
+      "id": "PPL5932"
+    },
+    {
+      "name": "Quanying Liu",
+      "author": "A5078854583",
+      "work": "W3088890600",
+      "id": "PPL5933"
+    },
+    {
+      "name": "Yunhao Gou",
+      "author": "A5070721407",
+      "work": "W4390056471",
+      "id": "PPL5934"
+    },
+    {
+      "name": "Zherui Li",
+      "author": "A5055295211",
+      "work": "W3088890600",
+      "id": "PPL5935"
     }
   ]
 }

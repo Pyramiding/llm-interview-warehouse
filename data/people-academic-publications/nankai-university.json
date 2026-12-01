@@ -6,17 +6,47 @@
     "url": "https://www.nankai.edu.cn/"
   },
   "works": {
+    "W3176482836": {
+      "title": "LayerCAM: Exploring Hierarchical Class Activation Maps for Localization",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3089943",
+      "area": "computer-vision"
+    },
+    "W3203699578": {
+      "title": "CoANet: Connectivity Attention Network for Road Extraction From Satellite Imagery",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3117076",
+      "area": "computer-vision"
+    },
+    "W3209984917": {
+      "title": "WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/jstsp.2022.3188113",
+      "area": "speech-and-audio"
+    },
     "W3216325077": {
       "title": "Semantic Edge Detection with Diverse Deep Supervision",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-021-01539-8"
     },
+    "W4225650823": {
+      "title": "Multimodal Sentiment Analysis With Image-Text Interaction Network",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tmm.2022.3160060",
+      "area": "natural-language-processing"
+    },
     "W4282827695": {
       "title": "Multiphysical graph neural network (MP-GNN) for COVID-19 drug design",
       "year": 2022,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1093/bib/bbac231"
+    },
+    "W4310595042": {
+      "title": "AAU-Net: An Adaptive Attention U-Net for Breast Lesions Segmentation in Ultrasound Images",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tmi.2022.3226268",
+      "area": "computer-vision"
     },
     "W4312364648": {
       "title": "IC9600: A Benchmark Dataset for Automatic Image Complexity Assessment",
@@ -30,11 +60,29 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/tdsc.2022.3220673"
     },
+    "W4313423934": {
+      "title": "Metapath-aggregated heterogeneous graph neural network for drug–target interaction prediction",
+      "year": 2023,
+      "url": "https://doi.org/10.1093/bib/bbac578",
+      "area": "graph-learning-and-mining"
+    },
+    "W4362602094": {
+      "title": "H2Former: An Efficient Hierarchical Hybrid Transformer for Medical Image Segmentation",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tmi.2023.3264513",
+      "area": "computer-vision"
+    },
     "W4377864950": {
       "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
       "year": 2023,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2305.12954"
+    },
+    "W4379958381": {
+      "title": "Uncertainty in Natural Language Processing: Sources, Quantification, and Applications",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.04459",
+      "area": "natural-language-processing"
     },
     "W4396918399": {
       "title": "Conv2Former: A Simple Transformer-Style ConvNet for Visual Recognition",
@@ -145,6 +193,60 @@
       "author": "A5102744907",
       "work": "W4377864950",
       "id": "PPL3004"
+    },
+    {
+      "name": "Along He",
+      "author": "A5015947934",
+      "work": "W4362602094",
+      "id": "PPL5946"
+    },
+    {
+      "name": "Chengyi Wang",
+      "author": "A5101863385",
+      "work": "W3209984917",
+      "id": "PPL5947"
+    },
+    {
+      "name": "Gongping Chen",
+      "author": "A5024534850",
+      "work": "W4310595042",
+      "id": "PPL5948"
+    },
+    {
+      "name": "Jie Mei",
+      "author": "A5008434944",
+      "work": "W3203699578",
+      "id": "PPL5949"
+    },
+    {
+      "name": "Jufeng Yang",
+      "author": "A5089409678",
+      "work": "W4225650823",
+      "id": "PPL5950"
+    },
+    {
+      "name": "Mei Li",
+      "author": "A5100745804",
+      "work": "W4313423934",
+      "id": "PPL5951"
+    },
+    {
+      "name": "Mengting Hu",
+      "author": "A5048141765",
+      "work": "W4379958381",
+      "id": "PPL5952"
+    },
+    {
+      "name": "Peng-Tao Jiang",
+      "author": "A5062345781",
+      "work": "W3176482836",
+      "id": "PPL5953"
+    },
+    {
+      "name": "Sihan Xu",
+      "author": "A5077412882",
+      "work": "W4313423934",
+      "id": "PPL5954"
     }
   ]
 }

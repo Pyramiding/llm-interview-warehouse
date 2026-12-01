@@ -36,11 +36,35 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-020-01407-x"
     },
+    "W3134912427": {
+      "title": "CDNet: Complementary Depth Network for RGB-D Salient Object Detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3060167",
+      "area": "computer-vision"
+    },
+    "W3194790201": {
+      "title": "Enhancing Geometric Factors in Model Learning and Inference for Object Detection and Instance Segmentation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcyb.2021.3095305",
+      "area": "computer-vision"
+    },
+    "W4210361933": {
+      "title": "VCRNet: Visual Compensation Restoration Network for No-Reference Image Quality Assessment",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tip.2022.3144892",
+      "area": "computer-vision"
+    },
     "W4291144017": {
       "title": "Personal or General? A Hybrid Strategy with Multi-factors for News Recommendation",
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3555373"
+    },
+    "W4292348086": {
+      "title": "Artificial Neural Networks for Microwave Computer-Aided Design: The State of the Art",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tmtt.2022.3197751",
+      "area": "classic-machine-learning"
     },
     "W4312458120": {
       "title": "Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition",
@@ -53,6 +77,24 @@
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tmm.2023.3276505"
+    },
+    "W4380353722": {
+      "title": "Prompt Injection attack against LLM-integrated Applications",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.05499",
+      "area": "model-architecture"
+    },
+    "W4406457466": {
+      "title": "A Simple Yet Effective Network Based on Vision Transformer for Camouflaged Object and Salient Object Detection",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tip.2025.3528347",
+      "area": "computer-vision"
+    },
+    "W4412400243": {
+      "title": "Advancing Code Coverage: Incorporating Program Analysis with Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3748505",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -127,6 +169,54 @@
       "author": "A5100615108",
       "work": "W3120540810",
       "id": "PPL3107"
+    },
+    {
+      "name": "Chao Hao",
+      "author": "A5109082726",
+      "work": "W4406457466",
+      "id": "PPL6087"
+    },
+    {
+      "name": "Chen Yang",
+      "author": "A5101465751",
+      "work": "W4412400243",
+      "id": "PPL6088"
+    },
+    {
+      "name": "Feng Feng",
+      "author": "A5028975396",
+      "work": "W4292348086",
+      "id": "PPL6089"
+    },
+    {
+      "name": "Qinghua Hu",
+      "author": "A5056686459",
+      "work": "W3194790201",
+      "id": "PPL6090"
+    },
+    {
+      "name": "Rongguang Ye",
+      "author": "A5067337261",
+      "work": "W3194790201",
+      "id": "PPL6091"
+    },
+    {
+      "name": "Wenda Jin",
+      "author": "A5031324242",
+      "work": "W3134912427",
+      "id": "PPL6092"
+    },
+    {
+      "name": "Yan Zheng",
+      "author": "A5100343287",
+      "work": "W4380353722",
+      "id": "PPL6093"
+    },
+    {
+      "name": "Zhaoqing Pan",
+      "author": "A5058087031",
+      "work": "W4210361933",
+      "id": "PPL6094"
     }
   ]
 }

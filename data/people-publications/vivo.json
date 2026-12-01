@@ -1,0 +1,79 @@
+{
+  "team": "vivo",
+  "organization": {
+    "label": "vivo AI Lab / 蓝心",
+    "group": "domestic",
+    "url": "https://github.com/vivo-ai-lab/BlueLM"
+  },
+  "works": {
+    "https://dblp.org/rec/journals/corr/abs-2206-14964": {
+      "title": "Improving Visual Speech Enhancement Network by Learning Audio-visual Affinity with Multi-head Attention",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2206.14964",
+      "area": "speech-and-audio"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2512-19107": {
+      "title": "FC-MIR: A Mobile Screen Awareness Framework for Intent-Aware Recommendation based on Frame-Compressed Multimodal Trajectory Reasoning",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.19107",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2604-22558": {
+      "title": "SOLAR-RL: Semi-Online Long-horizon Assignment Reinforcement Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.22558",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-26013": {
+      "title": "VISA: Agentic Self-Evolving Data Synthesis for Multimodal Instruction Following",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.26013",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-38748": {
+      "title": "Here the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.38748",
+      "area": "speech-and-audio"
+    }
+  },
+  "people": [
+    {
+      "name": "Binbin Chen",
+      "author": "https://dblp.org/pid/38/8396-6",
+      "work": "https://dblp.org/rec/journals/corr/abs-2206-14964",
+      "id": "PPL5092"
+    },
+    {
+      "name": "Jie Jia",
+      "author": "https://dblp.org/pid/38/5823-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2206-14964",
+      "id": "PPL5093"
+    },
+    {
+      "name": "Shuai Ren",
+      "author": "https://dblp.org/pid/04/4808-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2604-22558",
+      "id": "PPL5094"
+    },
+    {
+      "name": "Siming Zheng",
+      "author": "https://dblp.org/pid/235/1399-4",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-38748",
+      "id": "PPL5095",
+      "scholar": "zfYLLggAAAAJ"
+    },
+    {
+      "name": "Xiaoxin Chen",
+      "author": "https://dblp.org/pid/17/2084-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-26013",
+      "id": "PPL5096"
+    },
+    {
+      "name": "Zexing Wang",
+      "author": "https://dblp.org/pid/425/1742",
+      "work": "https://dblp.org/rec/journals/corr/abs-2512-19107",
+      "id": "PPL5097"
+    }
+  ]
+}

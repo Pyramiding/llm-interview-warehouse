@@ -18,6 +18,12 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2012.15460"
     },
+    "W3198168376": {
+      "title": "Graph representation learning in bioinformatics: trends, methods and applications",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/bib/bbab340",
+      "area": "graph-learning-and-mining"
+    },
     "W4200196407": {
       "title": "Automated and accurate assessment for postural abnormalities in patients with Parkinson’s disease based on Kinect and machine learning",
       "year": 2021,
@@ -29,6 +35,12 @@
       "year": 2022,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tnse.2022.3148276"
+    },
+    "W4225137532": {
+      "title": "Computer vision for road imaging and pothole detection: a state-of-the-art review of systems and algorithms",
+      "year": 2022,
+      "url": "https://doi.org/10.1093/tse/tdac026",
+      "area": "computer-vision"
     },
     "W4282935002": {
       "title": "Semi-supervised medical image segmentation via uncertainty rectified pyramid consistency",
@@ -42,11 +54,41 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tifs.2023.3239223"
     },
+    "W4361193179": {
+      "title": "Chat-REC: Towards Interactive and Explainable LLMs-Augmented Recommender System",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.14524",
+      "area": "recommender-systems"
+    },
+    "W4386824832": {
+      "title": "UAV Swarm Cooperative Target Search: A Multi-Agent Reinforcement Learning Approach",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tiv.2023.3316196",
+      "area": "classic-machine-learning"
+    },
+    "W4389984066": {
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2312.10997",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4400486881": {
+      "title": "Incorporating multi-perspective information into reinforcement learning to address multi-hop knowledge graph question answering",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.eswa.2024.124652",
+      "area": "graph-learning-and-mining"
+    },
     "W4406457650": {
       "title": "Mitigating the Tail Effect in Fraud Detection by Community Enhanced Multi-Relation Graph Neural Networks",
       "year": 2025,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tkde.2025.3530467"
+    },
+    "W4415276858": {
+      "title": "LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.13626",
+      "area": "multimodal-models"
     },
     "W7126106194": {
       "title": "Augmenting Large Language Model With Prompt Engineering and Supervised Fine-Tuning in Non-Small Cell Lung Cancer Tumor-Node-Metastasis Staging: Framework Development and Validation",
@@ -153,6 +195,54 @@
       "author": "A5017638299",
       "work": "W4406457650",
       "id": "PPL2951"
+    },
+    {
+      "name": "Chuanyang Gong",
+      "author": "A5008912124",
+      "work": "W4400486881",
+      "id": "PPL5991"
+    },
+    {
+      "name": "De-Shuang Huang",
+      "author": "A5060381913",
+      "work": "W3198168376",
+      "id": "PPL5992"
+    },
+    {
+      "name": "Haofen Wang",
+      "author": "A5039059501",
+      "work": "W4361193179",
+      "id": "PPL5993"
+    },
+    {
+      "name": "Nachuan Ma",
+      "author": "A5055996451",
+      "work": "W4225137532",
+      "id": "PPL5994"
+    },
+    {
+      "name": "Rui Fan",
+      "author": "A5038867899",
+      "work": "W4225137532",
+      "id": "PPL5995"
+    },
+    {
+      "name": "Senyu Fei",
+      "author": "A5134455452",
+      "work": "W4415276858",
+      "id": "PPL5996"
+    },
+    {
+      "name": "Yukai Hou",
+      "author": "A5101638053",
+      "work": "W4386824832",
+      "id": "PPL5997"
+    },
+    {
+      "name": "Yuxi Bi",
+      "author": "A5104217087",
+      "work": "W4389984066",
+      "id": "PPL5998"
     }
   ]
 }

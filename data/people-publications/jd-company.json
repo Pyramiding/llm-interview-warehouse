@@ -72,11 +72,23 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1145/3507902"
     },
+    "W3093960966": {
+      "title": "Fast and incremental loop closure detection with deep features and proximity graphs",
+      "year": 2022,
+      "url": "https://doi.org/10.1002/rob.22060",
+      "area": "computer-vision"
+    },
     "W3099106497": {
       "title": "Stochastic Client Selection for Federated Learning With Volatile Clients",
       "year": 2022,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/jiot.2022.3172113"
+    },
+    "W3122591556": {
+      "title": "AGRNet: Adaptive Graph Representation Learning and Reasoning for Face Parsing",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3113780",
+      "area": "graph-learning-and-mining"
     },
     "W3139081114": {
       "title": "Multilevel Graph Matching Networks for Deep Graph Similarity Learning",
@@ -102,11 +114,23 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2021.3098962"
     },
+    "W3195577467": {
+      "title": "L3DOC: Lifelong 3D Object Classification",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3106799",
+      "area": "computer-vision"
+    },
     "W3216759837": {
       "title": "A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tkde.2021.3130191"
+    },
+    "W4205223684": {
+      "title": "Global-Local Interplay in Semantic Alignment for Few-Shot Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcsvt.2021.3132912",
+      "area": "classic-machine-learning"
     },
     "W4210525157": {
       "title": "Tracker Meets Night: A Transformer Enhancer for UAV Tracking",
@@ -119,6 +143,12 @@
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tnnls.2023.3270479"
+    },
+    "W4225100109": {
+      "title": "A Practical Two-stage Ranking Framework for Cross-market Recommendation",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2204.12682",
+      "area": "recommender-systems"
     },
     "W4226087081": {
       "title": "An End-to-end Supervised Domain Adaptation Framework for Cross-Domain Change Detection",
@@ -156,6 +186,18 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tnnls.2022.3208313"
     },
+    "W4310285364": {
+      "title": "3DDesigner: Towards Photorealistic 3D Object Generation and Editing with Text-guided Diffusion Models",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2211.14108",
+      "area": "multimodal-models"
+    },
+    "W4312899164": {
+      "title": "Mixed-Order Relation-Aware Recurrent Neural Networks for Spatio-Temporal Forecasting",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tkde.2022.3222373",
+      "area": "classic-machine-learning"
+    },
     "W4317931697": {
       "title": "Graph Neural Networks for Natural Language Processing: A Survey",
       "year": 2023,
@@ -173,6 +215,12 @@
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1145/3580835"
+    },
+    "W4365420209": {
+      "title": "C 2 IMUFS: Complementary and Consensus Learning-Based Incomplete Multi-View Unsupervised Feature Selection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tkde.2023.3266595",
+      "area": "computer-vision"
     },
     "W4366352791": {
       "title": "Dual Vision Transformer",
@@ -203,6 +251,198 @@
       "year": 2024,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tpami.2024.3415112"
+    },
+    "W4410290064": {
+      "title": "Advancements in recommender systems: a comprehensive analysis based on data, algorithms, and evaluation",
+      "year": 2025,
+      "url": "https://doi.org/10.12928/ijio.v6i1.11107",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/aaai/LiLSWHY0WH24": {
+      "title": "The Causal Impact of Credit Lines on Spending Distributions",
+      "year": 2024,
+      "url": "https://doi.org/10.1609/AAAI.V38I1.27769",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/acl/QiDMH23": {
+      "title": "PragmatiCQA: A Dataset for Pragmatic Question Answering in Conversations",
+      "year": 2023,
+      "url": "https://doi.org/10.18653/V1/2023.FINDINGS-ACL.385",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/cikm/ZhangWLZQHJPLS23": {
+      "title": "BI-GCN: Bilateral Interactive Graph Convolutional Network for Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3583780.3615232",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/emnlp/000200W022": {
+      "title": "PRINCE: Prefix-Masked Decoding for Knowledge Enhanced Sequence-to-Sequence Pre-Training",
+      "year": 2022,
+      "url": "https://doi.org/10.18653/V1/2022.EMNLP-MAIN.171",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/emnlp/YinYFPL25": {
+      "title": "Rethinking Cross-Subject Data Splitting for Brain-to-Text Decoding",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/V1/2025.EMNLP-MAIN.289",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/iccv/WuGLLX23": {
+      "title": "Face Clustering via Graph Convolutional Networks with Confidence Edges",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/ICCV51070.2023.01919",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/conf/iclr/ChengWLHXSLLZ26": {
+      "title": "Sample Efficient Offline RL via T-Symmetry Enforced Latent State-Stitching",
+      "year": 2026,
+      "url": "https://dblp.org/rec/conf/iclr/ChengWLHXSLLZ26",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icra/ZhouWMLGFH24": {
+      "title": "3D-OAE: Occlusion Auto-Encoders for Self-Supervised Learning on Point Clouds",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/ICRA57147.2024.10610588",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/naacl/WangHMGH21": {
+      "title": "Variance-reduced First-order Meta-learning for Natural Language Processing Tasks",
+      "year": 2021,
+      "url": "https://doi.org/10.18653/V1/2021.NAACL-MAIN.206",
+      "area": "natural-language-processing"
+    },
+    "https://dblp.org/rec/conf/sigir/LuLHLX26": {
+      "title": "JARVIS: An Evidence-Grounded Retrieval System for Interpretable Deceptive Reviews Adjudication",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808429",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/sigir/PanY0WMZX25": {
+      "title": "Hierarchical User Long-term Behavior Modeling for Click-Through Rate Prediction",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3726302.3730207",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/conf/sigir/WangLQHXWZNWL26": {
+      "title": "Query-Attention Dual-Stream Framework with Cross-Category Transfer for Efficient Fine-Grained Interest Pre-Ranking",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808478",
+      "area": "information-retrieval"
+    },
+    "https://dblp.org/rec/conf/sigir/ZhangSSLCZWZX26": {
+      "title": "M²GR: Generative User Interest Modeling via Multi-Granularity Multi-Objective CoT for Industrial Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808461",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/conf/www/ZuCYPDCWZPLL26": {
+      "title": "Think Then Recommend: An LLM-Powered Multi-Agent Framework for Personalized Conversational Recommender System in E-Commerce",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3793050",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2104-12302": {
+      "title": "A unified Neural Network Approach to E-CommerceRelevance Learning",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2104.12302",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2112-05295": {
+      "title": "3D Scene Understanding at Urban Intersection using Stereo Vision and Digital Map",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2112.05295",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2307-01206": {
+      "title": "Confidence Ranking for CTR Prediction",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2307.01206",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2405-10835": {
+      "title": "A Unified Search and Recommendation Framework Based on Multi-Scenario Learning for Ranking in E-commerce",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2405.10835",
+      "area": "recommender-systems"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2406-08863": {
+      "title": "Self-supervised Graph Neural Network for Mechanical CAD Retrieval",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.08863",
+      "area": "graph-learning-and-mining"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2602-09066": {
+      "title": "Spectral Disentanglement and Enhancement: A Dual-domain Contrastive Framework for Representation Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2602.09066",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2604-05845": {
+      "title": "JD-BP: A Joint-Decision Generative Framework for Auto-Bidding and Pricing",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.05845",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2605-12138": {
+      "title": "Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.12138",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-28070": {
+      "title": "JD Oxygen AI Item Center (Oxygen AIIC) V1: An Industrial-Scale LLM/VLM-Centric Solution for Item Understanding, Management, and Applications",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.28070",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2607-00908": {
+      "title": "Beyond Activation Alignment:The Alignment-Diversity Tradeoff in Task-Aware LLM Quantization",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.00908",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-01053": {
+      "title": "Struct-GStream: Towards Efficient Free-Viewpoint Video Streaming at Low-Bitrates with Structured 3D Gaussians",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.01053",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2608-29322": {
+      "title": "Test-Time Scaling for Video Diffusion Models via Diagnosis-Guided Candidate Recycling",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.29322",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-21432": {
+      "title": "GVPO++: Group Variance Policy Optimization for LLM Post-Training and On-Policy Distillation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.21432",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-21672": {
+      "title": "Accelerating Dense LLMs via L0-regularized Mixture-of-Experts",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.21672",
+      "area": "model-architecture"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2609-36828": {
+      "title": "Calibrate the Decisions That Change the Future: On-Policy Post-Training Quantization for Multimodal Large Language Models",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.36828",
+      "area": "training-alignment"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-13066": {
+      "title": "Evolving Creatives with Clicks: CTR-Driven Advertising image Editing via Attribute Disentanglement and Preference Alignment",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.13066",
+      "area": "computational-advertising"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-13959": {
+      "title": "LACRM: LLM-Guided Mining of Directed Advertiser Competition Relationships in E-Commerce Advertising",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.13959",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -451,6 +691,268 @@
       "author": "A5102777227",
       "work": "W4301391975",
       "id": "PPL1260"
+    },
+    {
+      "name": "Ao Ma",
+      "author": "https://dblp.org/pid/98/6567-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-01053",
+      "id": "PPL4648",
+      "scholar": "m3ckYEoAAAAJ"
+    },
+    {
+      "name": "Baoli Li",
+      "author": "https://dblp.org/pid/377/7113",
+      "work": "https://dblp.org/rec/journals/corr/abs-2405-10835",
+      "id": "PPL4649"
+    },
+    {
+      "name": "Chang Li",
+      "author": "A5100429547",
+      "work": "W4310285364",
+      "id": "PPL4650"
+    },
+    {
+      "name": "Chao Xue",
+      "author": "https://dblp.org/pid/46/10074-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2607-00908",
+      "id": "PPL4651"
+    },
+    {
+      "name": "Dong Wei",
+      "author": "A5101459792",
+      "work": "W3093960966",
+      "id": "PPL4652"
+    },
+    {
+      "name": "Dongdong Wang",
+      "author": "https://dblp.org/pid/51/8880-5",
+      "work": "https://dblp.org/rec/conf/aaai/LiLSWHY0WH24",
+      "id": "PPL4653"
+    },
+    {
+      "name": "Eric Zhao",
+      "author": "https://dblp.org/pid/34/4111",
+      "work": "https://dblp.org/rec/journals/corr/abs-2104-12302",
+      "id": "PPL4654"
+    },
+    {
+      "name": "Fengxiang He",
+      "author": "A5100635369",
+      "work": "W4205223684",
+      "id": "PPL4655"
+    },
+    {
+      "name": "Hao Qi",
+      "author": "https://dblp.org/pid/24/8493-5",
+      "work": "https://dblp.org/rec/conf/cikm/ZhangWLZQHJPLS23",
+      "id": "PPL4656"
+    },
+    {
+      "name": "Haoran Xu",
+      "author": "https://dblp.org/pid/140/8357-3",
+      "work": "https://dblp.org/rec/conf/iclr/ChengWLHXSLLZ26",
+      "id": "PPL4657"
+    },
+    {
+      "name": "Heliang Zheng",
+      "author": "A5102507347",
+      "work": "W4310285364",
+      "id": "PPL4658"
+    },
+    {
+      "name": "Hongsen Liu",
+      "author": "A5005405389",
+      "work": "W3195577467",
+      "id": "PPL4659"
+    },
+    {
+      "name": "Jie He",
+      "author": "https://dblp.org/pid/28/4019-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-13959",
+      "id": "PPL4660"
+    },
+    {
+      "name": "Jinfeng Yi",
+      "author": "https://dblp.org/pid/117/4898",
+      "work": "https://dblp.org/rec/journals/corr/abs-2406-08863",
+      "id": "PPL4661",
+      "scholar": "lZxRZ84AAAAJ"
+    },
+    {
+      "name": "Jing Huang",
+      "author": "https://dblp.org/pid/14/4834-19",
+      "work": "https://dblp.org/rec/conf/acl/QiDMH23",
+      "id": "PPL4662",
+      "scholar": "ocPXoIkAAAAJ"
+    },
+    {
+      "name": "Junjie Shen",
+      "author": "https://dblp.org/pid/349/4492",
+      "work": "https://dblp.org/rec/journals/corr/abs-2605-12138",
+      "id": "PPL4663"
+    },
+    {
+      "name": "Junwei Bao",
+      "author": "https://dblp.org/pid/221/1287-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-21432",
+      "id": "PPL4664",
+      "scholar": "hcRREnsAAAAJ"
+    },
+    {
+      "name": "Kevin Huang",
+      "author": "https://dblp.org/pid/02/436-2",
+      "work": "https://dblp.org/rec/conf/naacl/WangHMGH21",
+      "id": "PPL4665",
+      "scholar": "3pu8FE0AAAAJ"
+    },
+    {
+      "name": "Long Chen",
+      "author": "https://dblp.org/pid/64/5725-29",
+      "work": "https://dblp.org/rec/conf/www/ZuCYPDCWZPLL26",
+      "id": "PPL4666"
+    },
+    {
+      "name": "Meng Chen",
+      "author": "https://dblp.org/pid/25/687-6",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-21672",
+      "id": "PPL4667"
+    },
+    {
+      "name": "Nan Qiao",
+      "author": "https://dblp.org/pid/356/8411",
+      "work": "https://dblp.org/rec/conf/sigir/PanY0WMZX25",
+      "id": "PPL4668"
+    },
+    {
+      "name": "Pei Wang",
+      "author": "https://dblp.org/pid/83/4555-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2307-01206",
+      "id": "PPL4669"
+    },
+    {
+      "name": "Peng Yuan",
+      "author": "https://dblp.org/pid/99/1838-2",
+      "work": "https://dblp.org/rec/conf/emnlp/000200W022",
+      "id": "PPL4670"
+    },
+    {
+      "name": "Qian Yu",
+      "author": "https://dblp.org/pid/16/3790-3",
+      "work": "https://dblp.org/rec/conf/emnlp/YinYFPL25",
+      "id": "PPL4671"
+    },
+    {
+      "name": "Rui Lin",
+      "author": "https://dblp.org/pid/37/5619-7",
+      "work": "https://dblp.org/rec/conf/sigir/LuLHLX26",
+      "id": "PPL4672"
+    },
+    {
+      "name": "Shanshan Zhao",
+      "author": "https://dblp.org/pid/02/7781-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2608-29322",
+      "id": "PPL4673"
+    },
+    {
+      "name": "Song Xu",
+      "author": "https://dblp.org/pid/98/3011-2",
+      "work": "https://dblp.org/rec/conf/emnlp/000200W022",
+      "id": "PPL4674",
+      "scholar": "kBl6KAYAAAAJ"
+    },
+    {
+      "name": "Wen Shi",
+      "author": "https://dblp.org/pid/02/3628-5",
+      "work": "https://dblp.org/rec/conf/sigir/ZhangSSLCZWZX26",
+      "id": "PPL4675"
+    },
+    {
+      "name": "Xiangyu Zhu",
+      "author": "A5100632822",
+      "work": "W4225100109",
+      "id": "PPL4676"
+    },
+    {
+      "name": "Xin Wen",
+      "author": "https://dblp.org/pid/42/4185-3",
+      "work": "https://dblp.org/rec/conf/icra/ZhouWMLGFH24",
+      "id": "PPL4677"
+    },
+    {
+      "name": "Xin Zhu",
+      "author": "https://dblp.org/pid/63/2408-8",
+      "work": "https://dblp.org/rec/journals/corr/abs-2604-05845",
+      "id": "PPL4678"
+    },
+    {
+      "name": "Xiuwen Yi",
+      "author": "A5013889855",
+      "work": "W4365420209",
+      "id": "PPL4679"
+    },
+    {
+      "name": "Xu Liu",
+      "author": "https://dblp.org/pid/93/3167-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2112-05295",
+      "id": "PPL4680",
+      "scholar": "goYe8xQAAAAJ"
+    },
+    {
+      "name": "Xuguang Liu",
+      "author": "A5101890306",
+      "work": "W4410290064",
+      "id": "PPL4681"
+    },
+    {
+      "name": "Yihao Wang",
+      "author": "https://dblp.org/pid/154/1923-4",
+      "work": "https://dblp.org/rec/conf/sigir/WangLQHXWZNWL26",
+      "id": "PPL4682"
+    },
+    {
+      "name": "Yinglu Liu",
+      "author": "A5057548821",
+      "work": "W3122591556",
+      "id": "PPL4683"
+    },
+    {
+      "name": "Yongyi Liao",
+      "author": "https://dblp.org/pid/400/6338-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-28070",
+      "id": "PPL4684",
+      "scholar": "0G12qP4AAAAJ"
+    },
+    {
+      "name": "Yu He",
+      "author": "https://dblp.org/pid/16/3418-31",
+      "work": "https://dblp.org/rec/journals/corr/abs-2609-36828",
+      "id": "PPL4685"
+    },
+    {
+      "name": "Yuhao Luo",
+      "author": "https://dblp.org/pid/10/10305-1",
+      "work": "https://dblp.org/rec/conf/iccv/WuGLLX23",
+      "id": "PPL4686",
+      "scholar": "W5pR1rMAAAAJ"
+    },
+    {
+      "name": "Zehua Zhang",
+      "author": "https://dblp.org/pid/76/2625-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-13066",
+      "id": "PPL4687"
+    },
+    {
+      "name": "Zheyi Pan",
+      "author": "A5026844462",
+      "work": "W4312899164",
+      "id": "PPL4688"
+    },
+    {
+      "name": "Zhichao Huang",
+      "author": "https://dblp.org/pid/153/7931-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2602-09066",
+      "id": "PPL4689",
+      "scholar": "oG8Kx-oAAAAJ"
     }
   ]
 }

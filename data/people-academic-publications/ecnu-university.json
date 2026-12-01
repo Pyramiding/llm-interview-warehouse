@@ -18,17 +18,53 @@
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2105.07944"
     },
+    "W3177788059": {
+      "title": "A two-stage physics-informed neural network method based on conserved quantities and applications in localized wave solutions",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jcp.2022.111053",
+      "area": "classic-machine-learning"
+    },
     "W3200427277": {
       "title": "Incorporating Link Prediction into Multi-Relational Item Graph Modeling for Session-based Recommendation",
       "year": 2021,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tkde.2021.3111436"
     },
+    "W4291034555": {
+      "title": "MST-GAT: A multimodal spatial–temporal graph attention network for time series anomaly detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.inffus.2022.08.011",
+      "area": "graph-learning-and-mining"
+    },
+    "W4312634749": {
+      "title": "Complex Knowledge Base Question Answering: A Survey",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tkde.2022.3223858",
+      "area": "natural-language-processing"
+    },
+    "W4319163914": {
+      "title": "A Comprehensive Survey of Few-shot Learning: Evolution, Applications, Challenges, and Opportunities",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3582688",
+      "area": "classic-machine-learning"
+    },
     "W4387977958": {
       "title": "TACFN: Transformer-Based Adaptive Cross-Modal Fusion Network for Multimodal Emotion Recognition",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.26599/air.2023.9150019"
+    },
+    "W4391867272": {
+      "title": "Atlantis: Aesthetic-oriented multiple granularities fusion network for joint multimodal aspect-based sentiment analysis",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.inffus.2024.102304",
+      "area": "natural-language-processing"
+    },
+    "W4393864430": {
+      "title": "Teaching Plan Generation and Evaluation With GPT-4: Unleashing the Potential of LLM in Instructional Design",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tlt.2024.3384765",
+      "area": "retrieval-agents-evaluation"
     },
     "W4395022471": {
       "title": "TextSquare: Scaling up Text-Centric Visual Instruction Tuning",
@@ -47,6 +83,12 @@
       "year": 2025,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmm.2025.3599020"
+    },
+    "W4413973334": {
+      "title": "TAB: Unified Benchmarking of Time Series Anomaly Detection Methods",
+      "year": 2025,
+      "url": "https://doi.org/10.14778/3746405.3746407",
+      "area": "graph-learning-and-mining"
     },
     "W4414587011": {
       "title": "MT$^{3}$: Scaling MLLM-based Text Image Machine Translation via Multi-Task Reinforcement Learning",
@@ -83,6 +125,12 @@
       "year": 2026,
       "area": "model-architecture",
       "url": "https://doi.org/10.1145/3796716"
+    },
+    "W7133311975": {
+      "title": "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.01145",
+      "area": "speech-and-audio"
     },
     "W7136958704": {
       "title": "Deepfake Generation and Detection: A Benchmark and Survey",
@@ -205,6 +253,66 @@
       "author": "A5070273121",
       "work": "W3003472620",
       "id": "PPL2835"
+    },
+    {
+      "name": "Bihao Hu",
+      "author": "A5073213890",
+      "work": "W4393864430",
+      "id": "PPL5964"
+    },
+    {
+      "name": "Chaoyue Ding",
+      "author": "A5032101339",
+      "work": "W4291034555",
+      "id": "PPL5965"
+    },
+    {
+      "name": "Jing Zhao",
+      "author": "A5065846668",
+      "work": "W4291034555",
+      "id": "PPL5966"
+    },
+    {
+      "name": "Luwei Xiao",
+      "author": "A5020264645",
+      "work": "W4391867272",
+      "id": "PPL5967"
+    },
+    {
+      "name": "Shiliang Sun",
+      "author": "A5047846625",
+      "work": "W4291034555",
+      "id": "PPL5968"
+    },
+    {
+      "name": "Shuning Lin",
+      "author": "A5035847327",
+      "work": "W3177788059",
+      "id": "PPL5969"
+    },
+    {
+      "name": "Xiangfei Qiu",
+      "author": "A5058572131",
+      "work": "W4413973334",
+      "id": "PPL5970"
+    },
+    {
+      "name": "Yisheng Song",
+      "author": "A5100653850",
+      "work": "W4319163914",
+      "id": "PPL5971"
+    },
+    {
+      "name": "Yunshi Lan",
+      "author": "A5090588589",
+      "work": "W4312634749",
+      "id": "PPL5972"
+    },
+    {
+      "name": "Yutao Yang",
+      "author": "A5108580953",
+      "work": "W7133311975",
+      "id": "PPL5973"
     }
   ]
 }

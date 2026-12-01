@@ -1,0 +1,1250 @@
+{
+  "PPL160": {
+    "research": "研究机器翻译、多语言自然语言处理与知识增强预训练，参与百度 ERNIE 系列。",
+    "works": [
+      {
+        "title": "ERNIE: Enhanced Representation through Knowledge Integration",
+        "url": "https://arxiv.org/abs/1904.09223",
+        "note": "把短语和实体级的掩码纳入语言预训练。"
+      },
+      {
+        "title": "ERNIE 3.0",
+        "url": "https://arxiv.org/abs/2107.02137",
+        "note": "在统一预训练框架中结合语言理解、生成和知识任务。"
+      },
+      {
+        "title": "ERNIE-M",
+        "url": "https://aclanthology.org/2021.emnlp-main.3/",
+        "note": "利用单语语料对齐跨语言语义，服务多语言理解。"
+      },
+      {
+        "title": "Baidu Neural Machine Translation Systems for WMT19",
+        "url": "https://aclanthology.org/W19-5341/",
+        "note": "署名作者。介绍百度参加 WMT19 的神经机器翻译系统、训练数据及评测。"
+      },
+      {
+        "title": "PLATO-XL: Exploring the Large-scale Pre-training of Dialogue Generation",
+        "url": "https://arxiv.org/abs/2109.09519",
+        "note": "署名作者。将大规模预训练用于中英开放域对话与知识对话。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2010 年",
+        "description": "加入百度。在个人履历中列出此前在东芝中国研发中心和微软亚洲研究院的经历。",
+        "url": "https://wuhuanlp.github.io/"
+      },
+      {
+        "period": "2014 年、2020 年",
+        "description": "分别担任 ACL 2014 与 AACL 2020 程序委员会联合主席。",
+        "url": "https://wuhuanlp.github.io/"
+      },
+      {
+        "period": "2020—2022 年",
+        "description": "参与组织自动同声传译研讨会与共享任务。",
+        "url": "https://wuhuanlp.github.io/"
+      },
+      {
+        "period": "2001",
+        "description": "获中国科学院自动化研究所模式识别与智能系统方向博士学位。",
+        "url": "https://wuhuanlp.github.io/"
+      },
+      {
+        "period": "2010",
+        "description": "加入百度。个人主页公开其自然语言处理和知识图谱技术研发经历。",
+        "url": "https://wuhuanlp.github.io/"
+      },
+      {
+        "period": "2014、2020",
+        "description": "个人主页列其分别担任 ACL 2014 与 AACL 2020 程序联合主席。",
+        "url": "https://wuhuanlp.github.io/"
+      }
+    ]
+  },
+  "PPL208": {
+    "research": "研究深度视觉表征、目标检测和高效视觉网络，在微软亚洲研究院与旷视推动过相关研发。",
+    "works": [
+      {
+        "title": "Deep Residual Learning for Image Recognition",
+        "url": "https://arxiv.org/abs/1512.03385",
+        "note": "用残差连接降低深层视觉网络的优化难度。"
+      },
+      {
+        "title": "Faster R-CNN",
+        "url": "https://arxiv.org/abs/1506.01497",
+        "note": "将候选区域网络与目标检测共享卷积特征。"
+      },
+      {
+        "title": "ShuffleNet",
+        "url": "https://arxiv.org/abs/1707.01083",
+        "note": "借助通道混洗和逐点分组卷积降低移动端计算量。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2003 年",
+        "description": "获西安交通大学博士学位，随后加入微软亚洲研究院。",
+        "url": "https://www.jiansun.org/"
+      },
+      {
+        "period": "2016 年 7 月",
+        "description": "加入旷视，担任首席科学家和研究院负责人。",
+        "url": "https://www.jiansun.org/"
+      },
+      {
+        "period": "2019 年 1 月",
+        "description": "出任西安交通大学人工智能学院院长。",
+        "url": "https://www.jiansun.org/"
+      }
+    ]
+  },
+  "PPL387": {
+    "research": "研究人脸识别、视觉表征与目标检测，从深度人脸表征拓展到可变形注意力。",
+    "works": [
+      {
+        "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+        "url": "https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html",
+        "note": "用身份分类监督学习可迁移的人脸特征。"
+      },
+      {
+        "title": "Deep Learning Face Representation by Joint Identification-Verification",
+        "url": "https://papers.neurips.cc/paper_files/paper/2014/hash/2f9d64528ced0ea456b16aa7268f3463-Abstract.html",
+        "note": "联合身份识别和同一人验证两类目标。"
+      },
+      {
+        "title": "Deformable DETR",
+        "url": "https://arxiv.org/abs/2010.04159",
+        "note": "用参考点附近的稀疏采样改善检测注意力的收敛。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2009 年 8 月",
+        "description": "加入香港中文大学电子工程系，起初担任助理教授。",
+        "url": "https://www.sensetime.com/en/investor_corp_governance"
+      },
+      {
+        "period": "2012 年",
+        "description": "获香港研究资助局 Early Career Award。",
+        "url": "https://www.sensetime.com/en/investor_corp_governance"
+      },
+      {
+        "period": "2016 年、2021 年",
+        "description": "商汤治理资料记录其联合创始人身份，分别列出出任董事与改任执行董事的时间。",
+        "url": "https://www.sensetime.com/en/investor_corp_governance"
+      }
+    ]
+  },
+  "PPL388": {
+    "research": "研究可变形视觉算子、目标检测与多视角感知，参与从 CNN 到视觉基础模型的多项工作。",
+    "works": [
+      {
+        "title": "Deformable Convolutional Networks",
+        "url": "https://arxiv.org/abs/1703.06211",
+        "note": "卷积在训练中学习采样位移，以适配目标的几何形变。"
+      },
+      {
+        "title": "Deformable DETR",
+        "url": "https://arxiv.org/abs/2010.04159",
+        "note": "以少量采样点建模多尺度图像特征。"
+      },
+      {
+        "title": "InternImage",
+        "url": "https://arxiv.org/abs/2211.05778",
+        "note": "以可变形卷积作为算子构建大规模视觉骨干。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2014—2019 年",
+        "description": "在微软亚洲研究院视觉计算组研究目标检测和视觉表征。",
+        "url": "https://jifengdai.org/"
+      },
+      {
+        "period": "2019—2022 年",
+        "description": "在商汤研究院任执行研究总监，研究视觉表征与自动驾驶。",
+        "url": "https://jifengdai.org/"
+      },
+      {
+        "period": "2022—2025 年",
+        "description": "在上海人工智能实验室参与组织与商汤研究院的多模态模型联合研究。",
+        "url": "https://jifengdai.org/"
+      }
+    ]
+  },
+  "PPL407": {
+    "research": "研究迁移学习、联邦学习和跨机构协作建模，连接机器学习方法与产业应用。",
+    "works": [
+      {
+        "title": "A Survey on Transfer Learning",
+        "url": "https://doi.org/10.1109/TKDE.2009.191",
+        "note": "梳理不同任务、领域与标注条件下的知识迁移方式。"
+      },
+      {
+        "title": "Federated Machine Learning: Concept and Applications",
+        "url": "https://arxiv.org/abs/1902.04885",
+        "note": "讨论横向、纵向联邦学习与联邦迁移学习的区别和应用。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2001—2012 年、2015—2023 年",
+        "description": "在香港科技大学计算机科学与工程系任教，履历记录不同阶段的院系职务。",
+        "url": "https://home.cse.ust.hk/~qyang/"
+      },
+      {
+        "period": "2012—2014 年",
+        "description": "担任华为诺亚方舟实验室创始主任。",
+        "url": "https://home.cse.ust.hk/~qyang/"
+      },
+      {
+        "period": "2018—2025 年",
+        "description": "担任微众银行首席人工智能官。",
+        "url": "https://home.cse.ust.hk/~qyang/"
+      }
+    ]
+  },
+  "PPL258": {
+    "research": "研究信息检索与学习排序，也参与语言理解、跨语言翻译和大模型智能体工作。",
+    "works": [
+      {
+        "title": "LETOR",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2007-40.pdf",
+        "note": "介绍用于评测信息检索排序算法的 LETOR 基准。"
+      },
+      {
+        "title": "A Short Introduction to Learning to Rank",
+        "url": "https://www.jstage.jst.go.jp/article/transinf/E94.D/10/E94.D_10_1854/_article",
+        "note": "从排序预测目标和训练方式介绍学习排序。"
+      },
+      {
+        "title": "Learning to Rank for Information Retrieval and Natural Language Processing",
+        "url": "https://link.springer.com/book/10.1007/978-3-031-02155-8",
+        "note": "将排序方法用于检索、自然语言处理和相关任务。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2001—2012 年",
+        "description": "在微软亚洲研究院开展机器学习、自然语言处理和信息检索研究。",
+        "url": "https://hangli-hl.github.io/"
+      },
+      {
+        "period": "2012—2017 年",
+        "description": "在华为诺亚方舟实验室工作。",
+        "url": "https://hangli-hl.github.io/"
+      },
+      {
+        "period": "2017—2022 年",
+        "description": "在字节跳动担任人工智能实验室负责人。",
+        "url": "https://hangli-hl.github.io/"
+      },
+      {
+        "period": "2022—2026 年",
+        "description": "个人履历列出其在字节跳动负责研究工作的经历。",
+        "url": "https://hangli-hl.github.io/"
+      }
+    ]
+  },
+  "PPL094": {
+    "research": "研究集成学习、多示例学习和基于树结构的学习方法，推动南京大学机器学习与数据挖掘研究。",
+    "works": [
+      {
+        "title": "Ensemble Methods: Foundations and Algorithms",
+        "url": "https://doi.org/10.1201/b12207",
+        "note": "系统讲解 Bagging、Boosting 和集成多样性的理论与实践。"
+      },
+      {
+        "title": "Deep Forest",
+        "url": "https://arxiv.org/abs/1702.08835",
+        "note": "以级联树集成实现分层表征学习。"
+      },
+      {
+        "title": "机器学习",
+        "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm",
+        "note": "2016 年出版，系统介绍监督学习、无监督学习与常用算法。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2000—2001 年",
+        "description": "2000 年获南京大学计算机科学博士学位，2001 年加入南京大学计算机科学与技术系。",
+        "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/resume_en.htm"
+      },
+      {
+        "period": "2016 年",
+        "description": "出版《机器学习》，南京大学个人主页提供书目与不同语言版本信息。",
+        "url": "https://cs.nju.edu.cn/zhouzh/"
+      },
+      {
+        "period": "2020 年",
+        "description": "与王魏、高尉和张利军合著出版《机器学习理论导引》。",
+        "url": "https://cs.nju.edu.cn/zhouzh/"
+      }
+    ]
+  },
+  "PPL375": {
+    "research": "研究高分辨率视觉表征、语义分割和姿态估计，代表工作包括 HRNet 及其分割应用。",
+    "works": [
+      {
+        "title": "Deep High-Resolution Representation Learning for Visual Recognition",
+        "url": "https://arxiv.org/abs/1908.07919",
+        "note": "让不同分辨率分支并行并多次融合，保留空间细节。"
+      },
+      {
+        "title": "Object-Contextual Representations for Semantic Segmentation",
+        "url": "https://www.microsoft.com/en-us/research/publication/object-contextual-representations-for-semantic-segmentation/",
+        "note": "把像素表示与所属对象区域的上下文联系起来。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2007—2021 年",
+        "description": "在微软亚洲研究院工作。IEEE CASS 简介列出其高级首席研究员经历。",
+        "url": "https://ieee-cas.org/contact/jingdong-wang"
+      },
+      {
+        "period": "2021 年",
+        "description": "离开微软亚洲研究院后加入百度，曾任计算机视觉首席科学家。",
+        "url": "https://ieee-cas.org/contact/jingdong-wang"
+      },
+      {
+        "period": "2025 年",
+        "description": "担任 ICCV 2025 大会程序主席。",
+        "url": "https://jingdongwang2017.github.io/"
+      }
+    ]
+  },
+  "PPL374": {
+    "research": "从事图像与视频检索、轻量视觉模型和科学计算基础模型研究。",
+    "works": [
+      {
+        "title": "GhostNet",
+        "url": "https://arxiv.org/abs/1911.11907",
+        "note": "用开销较小的线性运算生成附加特征图。"
+      },
+      {
+        "title": "Pangu-Weather",
+        "url": "https://arxiv.org/abs/2211.02556",
+        "note": "以三维神经网络建模全球天气状态及随时间的变化。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2002 年",
+        "description": "获伊利诺伊大学厄巴纳-香槟分校电子与计算机工程博士学位。",
+        "url": "https://www.qitian1987.com/index.html"
+      },
+      {
+        "period": "2018—2024 年",
+        "description": "曾任华为诺亚方舟实验室计算机视觉首席科学家。",
+        "url": "https://www.qitian1987.com/index.html"
+      },
+      {
+        "period": "2023 年",
+        "description": "参与盘古气象模型工作，研究结果发表于 Nature。",
+        "url": "https://doi.org/10.1038/s41586-023-06185-3"
+      }
+    ]
+  },
+  "PPL426": {
+    "research": "研究语音识别、说话人识别和复杂声学环境中的语音分离。",
+    "works": [
+      {
+        "title": "Single-Channel Multi-talker Speech Recognition with Permutation Invariant Training",
+        "url": "https://arxiv.org/abs/1707.06527",
+        "note": "把多个说话人输出的顺序歧义交给排列不变目标处理。"
+      },
+      {
+        "title": "WeSpeaker",
+        "url": "https://arxiv.org/abs/2210.17016",
+        "note": "提供说话人表征的训练、评测和部署工具。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2012 年",
+        "description": "获清华大学电子工程博士学位，同年加入上海交通大学计算机科学与工程系。",
+        "url": "https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian"
+      },
+      {
+        "period": "2015—2016 年",
+        "description": "在剑桥大学机器智能实验室开展语音研究。",
+        "url": "https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian"
+      },
+      {
+        "period": "2022 年",
+        "description": "上海交通大学 AudioCC 实验室履历记录其晋升为教授。",
+        "url": "https://audiocc.sjtu.edu.cn/zh/members/yanmin.qian"
+      }
+    ]
+  },
+  "PPL427": {
+    "research": "研究流式语音识别、语音合成与音频语言建模，参与建设中文语音开源工具和数据。",
+    "works": [
+      {
+        "title": "WeNet",
+        "url": "https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html",
+        "note": "提供流式与非流式端到端语音识别的同一套训练和部署工具。"
+      },
+      {
+        "title": "WenetSpeech",
+        "url": "https://arxiv.org/abs/2110.03370",
+        "note": "提供覆盖多种领域的普通话语音识别语料。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2021 年",
+        "description": "参与发布 WeNet 工业语音识别工具包，系统论文发表于 Interspeech。",
+        "url": "https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html"
+      },
+      {
+        "period": "2021 年",
+        "description": "参与发布一万小时以上多领域中文语音语料 WenetSpeech，论文公开说明构建及评测方法。",
+        "url": "https://arxiv.org/abs/2110.03370"
+      },
+      {
+        "period": "2026 年 6 月",
+        "description": "西工大 ASLP 主页记录团队与合作方开源多说话人语音转写模型 SoulX-Transcriber。",
+        "url": "https://lxie.npu-aslp.org/en/"
+      }
+    ]
+  },
+  "PPL422": {
+    "research": "研究中文信息处理、分词和句法分析，参与建设哈工大语言技术平台。",
+    "works": [
+      {
+        "title": "LTP: A Chinese Language Technology Platform",
+        "url": "https://aclanthology.org/C10-3004/",
+        "note": "将中文分词、词性标注、命名实体、依存句法等能力集成进工具。"
+      },
+      {
+        "title": "N-LTP",
+        "url": "https://aclanthology.org/2021.emnlp-demo.6/",
+        "note": "语言技术平台的神经网络版本，面向多项中文分析任务。"
+      }
+    ],
+    "career": [
+      {
+        "period": "1998 年",
+        "description": "在哈尔滨工业大学获得计算机应用技术博士学位。",
+        "url": "https://homepage.hit.edu.cn/liuting"
+      },
+      {
+        "period": "2010 年",
+        "description": "在 COLING 系统演示论文中介绍哈工大中文语言技术平台。",
+        "url": "https://aclanthology.org/C10-3004/"
+      },
+      {
+        "period": "2021 年",
+        "description": "哈尔滨工业大学人工智能研究院教师介绍列出中文信息处理、自然语言理解与社会计算方向。",
+        "url": "https://ai.hit.edu.cn/2021/0410/c13103a252717/pagem.htm"
+      },
+      {
+        "period": "2024 年",
+        "description": "哈尔滨工业大学成果页公开介绍语言技术平台各模块。",
+        "url": "https://ir.hit.edu.cn/2024/1025/c19627a357289/page.htm"
+      }
+    ]
+  },
+  "PPL428": {
+    "research": "研究中文自然语言处理、文本理解与语言表示学习，工作涵盖多标准分词和预训练模型。",
+    "works": [
+      {
+        "title": "Gated Recursive Neural Network for Chinese Word Segmentation",
+        "url": "https://aclanthology.org/P15-1168/",
+        "note": "用门控递归网络建模字符组成的候选结构。"
+      },
+      {
+        "title": "Adversarial Multi-Criteria Learning for Chinese Word Segmentation",
+        "url": "https://aclanthology.org/P17-1110/",
+        "note": "用对抗训练共享不同语料分词标准下的表示。"
+      },
+      {
+        "title": "自然语言处理导论",
+        "url": "https://xuanjing-huang.github.io/publication/intro-nlp-zh",
+        "note": "从基础任务及统计方法介绍自然语言处理。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2019 年",
+        "description": "担任全国计算语言学大会 CCL 2019 程序委员会联合主席。",
+        "url": "https://xuanjing-huang.github.io/"
+      },
+      {
+        "period": "2021 年",
+        "description": "担任 EMNLP 2021 程序委员会联合主席。",
+        "url": "https://xuanjing-huang.github.io/"
+      },
+      {
+        "period": "2023 年",
+        "description": "担任 SIGIR-AP 2023 程序委员会联合主席。",
+        "url": "https://xuanjing-huang.github.io/"
+      }
+    ]
+  },
+  "PPL392": {
+    "research": "研究视频理解、目标检测与视觉基础模型，参与推动 OpenMMLab 的视觉工具及评测建设。",
+    "works": [
+      {
+        "title": "Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition",
+        "url": "https://arxiv.org/abs/1801.07455",
+        "note": "利用关节间的空间边和时间边识别骨架序列中的动作。"
+      },
+      {
+        "title": "MMDetection",
+        "url": "https://arxiv.org/abs/1906.07155",
+        "note": "对常见目标检测器提供可组合实现和统一评测基线。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2012 年",
+        "description": "获麻省理工学院电子工程及计算机科学系博士学位。",
+        "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+      },
+      {
+        "period": "2014 年",
+        "description": "加入香港中文大学信息工程系任教。商汤集团公开资料也将其列为联合创始人。",
+        "url": "https://www.sensetime.com/en/investor_corp_governance"
+      },
+      {
+        "period": "2019 年",
+        "description": "参与发表 MMDetection 工具箱和基准论文。",
+        "url": "https://arxiv.org/abs/1906.07155"
+      }
+    ]
+  },
+  "PPL424": {
+    "research": "研究显著性检测、多尺度视觉骨干和弱监督、无监督图像分割。",
+    "works": [
+      {
+        "title": "Global Contrast Based Salient Region Detection",
+        "url": "https://mmcheng.net/salobj/",
+        "note": "利用图像的全局颜色对比及空间一致性估计显著区域。"
+      },
+      {
+        "title": "Res2Net",
+        "url": "https://arxiv.org/abs/1904.01169",
+        "note": "通过残差块内部的层次化连接增加多尺度感受野。"
+      },
+      {
+        "title": "Large-scale Unsupervised Semantic Segmentation",
+        "url": "https://arxiv.org/abs/2106.03149",
+        "note": "讨论从未标记的大规模图像集合学习语义分割。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2012 年",
+        "description": "获清华大学博士学位，随后在牛津大学开展计算机视觉研究。",
+        "url": "https://cc.nankai.edu.cn/2022/0602/c13526a455839/page.htm"
+      },
+      {
+        "period": "2014 年",
+        "description": "加入南开大学，从事媒体计算和计算机视觉研究。",
+        "url": "https://cc.nankai.edu.cn/2022/0602/c13526a455839/page.htm"
+      },
+      {
+        "period": "2016 年",
+        "description": "晋升为南开大学教授。",
+        "url": "https://cc.nankai.edu.cn/2022/0602/c13526a455839/page.htm"
+      }
+    ]
+  },
+  "PPL032": {
+    "research": "研究语言智能体怎样在推理、环境反馈与工具操作之间切换，以及怎样评估多轮任务的完成质量。",
+    "works": [
+      {
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "url": "https://arxiv.org/abs/2210.03629",
+        "note": "第一作者。让模型在执行外部操作的间隙生成推理步骤，用观察结果指导后续行动。"
+      },
+      {
+        "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+        "url": "https://arxiv.org/abs/2305.10601",
+        "note": "署名列首。把部分解答视为搜索节点，允许比较、扩展或回退不同解题路径。"
+      },
+      {
+        "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+        "url": "https://arxiv.org/abs/2406.12045",
+        "note": "第一作者。用用户交互、工具调用和业务规则共同检验智能体的行为。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2024",
+        "description": "获得普林斯顿大学计算机科学博士学位，随后加入 OpenAI，从事智能体研究。",
+        "url": "https://static.nfnews.com/content/202512/18/c12004113.html"
+      },
+      {
+        "period": "2025 年初",
+        "description": "个人学术主页列出在 OpenAI 参与的 Computer-Using Agent 与 Deep Research。",
+        "url": "https://ysymyth.github.io/"
+      },
+      {
+        "period": "2025-12",
+        "description": "腾讯宣布任命其为首席 AI 科学家，同时负责 AI Infra 部和大语言模型部。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_32195162"
+      },
+      {
+        "period": "2026-07",
+        "description": "腾讯成立混元基础模型部，公开报道显示该部门由其管理。",
+        "url": "https://static.nfnews.com/content/202607/24/c12658059.html"
+      }
+    ]
+  },
+  "PPL057": {
+    "research": "创立 DeepSeek，参与稀疏专家模型、高效训练与强化学习推理模型的技术研发和发布。",
+    "works": [
+      {
+        "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+        "url": "https://arxiv.org/abs/2405.04434",
+        "note": "署名作者。报告介绍 DeepSeekMoE 和多头潜在注意力对推理开销的影响。"
+      },
+      {
+        "title": "DeepSeek-V3 Technical Report",
+        "url": "https://arxiv.org/abs/2412.19437",
+        "note": "署名作者。报告披露 MoE、FP8 混合精度训练和训练计算配置。"
+      },
+      {
+        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2501.12948",
+        "note": "署名作者。研究强化学习如何提升数学、代码等任务的推理表现。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2010",
+        "description": "在浙江大学获得信息与通信工程硕士学位，学位研究聚焦视频目标跟踪。",
+        "url": "https://www.zjuce.com/news/list_27003_1101.html"
+      },
+      {
+        "period": "2023",
+        "description": "创立 DeepSeek。浙江大学公开校友资料记录了创立年份。",
+        "url": "https://www.zjuce.com/news/list_27003_1101.html"
+      },
+      {
+        "period": "2024-12",
+        "description": "以 DeepSeek 署名发布 V3 技术报告，公开训练、架构与评测信息。",
+        "url": "https://arxiv.org/abs/2412.19437"
+      }
+    ]
+  },
+  "PPL056": {
+    "research": "研究代码智能与大模型推理，代表工作覆盖代码预训练、数学强化学习和可验证任务的后训练。",
+    "works": [
+      {
+        "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+        "url": "https://aclanthology.org/2020.findings-emnlp.139/",
+        "note": "共同署名。用源代码与自然语言配对样本预训练，面向代码搜索和文档生成。"
+      },
+      {
+        "title": "DeepSeek-Coder: When the Large Language Model Meets Programming — The Rise of Code Intelligence",
+        "url": "https://arxiv.org/abs/2401.14196",
+        "note": "第一作者。介绍代码语料、仓库级上下文及带缺口的代码训练目标。"
+      },
+      {
+        "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+        "url": "https://www.nature.com/articles/s41586-025-09422-z",
+        "note": "列为共同贡献作者。研究以强化学习提升数学、代码与通用推理能力。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2018-08 至 2023-06",
+        "description": "在中山大学攻读计算机科学与技术博士，参与微软亚洲研究院联合培养。",
+        "url": "https://guoday.github.io/"
+      },
+      {
+        "period": "2023-07 至 2026-04",
+        "description": "在 DeepSeek 从事代码智能与推理研究。个人主页列有 DeepSeek-Coder、DeepSeekMath、DeepSeek-Prover、V3、R1 等项目。",
+        "url": "https://guoday.github.io/"
+      },
+      {
+        "period": "2026-05",
+        "description": "《财经》报道其加入字节跳动 Seed，从事智能体研究。",
+        "url": "https://yuanchuang.caijing.com.cn/2026/0508/5158438.shtml"
+      }
+    ]
+  },
+  "PPL053": {
+    "research": "早期研究语言预训练与长上下文架构，后来参与把模型能力扩展到长程推理和工具调用。",
+    "works": [
+      {
+        "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+        "url": "https://aclanthology.org/P19-1285/",
+        "note": "共同第一作者。通过跨片段复用状态和相对位置建模延伸模型上下文。"
+      },
+      {
+        "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+        "url": "https://arxiv.org/abs/1906.08237",
+        "note": "共同第一作者。通过对位置因子分解次序的排列，让自回归训练使用双向上下文信息。"
+      },
+      {
+        "title": "Kimi K2: Open Agentic Intelligence",
+        "url": "https://arxiv.org/abs/2507.20534",
+        "note": "署名作者。技术报告说明 MoE 模型对代码、工具使用与智能体任务的训练。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2015",
+        "description": "获清华大学学士学位，受唐杰指导。",
+        "url": "https://kimiyoung.github.io/"
+      },
+      {
+        "period": "2019",
+        "description": "获卡内基梅隆大学计算机科学博士学位，同年发表 Transformer-XL 和 XLNet。",
+        "url": "https://kimiyoung.github.io/"
+      },
+      {
+        "period": "2023",
+        "description": "回国共同创立月之暗面（Moonshot AI），开展基础模型及 Kimi 产品研发。",
+        "url": "https://www.channelnewsasia.com/east-asia/china-deepseek-zhipu-ai-moonshot-liang-wenfeng-yang-zhilin-tang-jie-6269866"
+      },
+      {
+        "period": "2025-07",
+        "description": "以 Moonshot AI 团队作者身份参与发布 Kimi K2 技术报告。",
+        "url": "https://arxiv.org/abs/2507.20534"
+      }
+    ]
+  },
+  "PPL050": {
+    "research": "研究学术搜索、图学习和知识工程，后将工作扩展到通用语言模型的预训练与开放发布。",
+    "works": [
+      {
+        "title": "ArnetMiner: Extraction and Mining of Academic Social Networks",
+        "url": "https://doi.org/10.1145/1401890.1402008",
+        "note": "第一作者。围绕学者、论文与合作网络做数据抽取、消歧和检索。"
+      },
+      {
+        "title": "GLM: General Language Model Pretraining with Autoregressive Blank Infilling",
+        "url": "https://aclanthology.org/2022.acl-long.26/",
+        "note": "署名作者。以自回归填空为核心训练目标组织文本理解和生成。"
+      },
+      {
+        "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+        "url": "https://arxiv.org/abs/2210.02414",
+        "note": "署名作者。公开 1300 亿参数的中英双语模型及训练经验。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2006",
+        "description": "获清华大学计算机科学与技术工学博士学位，参与建设的学术检索系统 AMiner 在同年上线。",
+        "url": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm"
+      },
+      {
+        "period": "2019",
+        "description": "与清华教师和校友共同创立智谱，机构后以 Z.ai 名称开展国际业务。",
+        "url": "https://www.channelnewsasia.com/east-asia/china-deepseek-zhipu-ai-moonshot-liang-wenfeng-yang-zhilin-tang-jie-6269866"
+      },
+      {
+        "period": "2019–2023",
+        "description": "清华大学院系资料列其承担知识发现与知识工程国家杰出青年科学基金项目。",
+        "url": "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm"
+      },
+      {
+        "period": "2022",
+        "description": "清华团队公开 GLM-130B 中英双语模型，技术网站同步介绍模型与开放计划。",
+        "url": "https://models.aminer.cn/glm-130b/index-cn.html"
+      }
+    ]
+  },
+  "PPL054": {
+    "research": "研究语言、多模态与智能体模型，重心包括开放权重模型、工具使用和基于交互反馈的后训练。",
+    "works": [
+      {
+        "title": "Qwen Technical Report",
+        "url": "https://arxiv.org/abs/2309.16609",
+        "note": "团队署名作者。报告覆盖通义千问的基础模型、对话模型与工具调用。"
+      },
+      {
+        "title": "Qwen2 Technical Report",
+        "url": "https://arxiv.org/abs/2407.10671",
+        "note": "署名作者。记录多语言语言模型、混合专家版本及能力评测。"
+      },
+      {
+        "title": "Qwen3 Technical Report",
+        "url": "https://arxiv.org/abs/2505.09388",
+        "note": "参与 Qwen3 系列。报告对比非思考与思考模式，并说明后训练和评测设置。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2023-09",
+        "description": "以阿里巴巴团队成员身份与合作者发表首代 Qwen 技术报告。",
+        "url": "https://arxiv.org/abs/2309.16609"
+      },
+      {
+        "period": "2025-05",
+        "description": "通义千问团队在 Qwen3 技术报告中公开多种稠密和混合专家模型。",
+        "url": "https://arxiv.org/abs/2505.09388"
+      },
+      {
+        "period": "2026-03",
+        "description": "公开宣布离开通义千问团队，个人学术主页后更新为独立研究者。",
+        "url": "https://www.reuters.com/world/asia-pacific/head-alibabas-qwen-ai-division-resigns-2026-03-04/"
+      }
+    ]
+  },
+  "PPL055": {
+    "research": "长期研究分布式数据处理和云计算，后参与基础模型训练、推理及其云端工程化。",
+    "works": [
+      {
+        "title": "SCOPE: Easy and Efficient Parallel Processing of Massive Data Sets",
+        "url": "https://doi.org/10.14778/1454159.1454166",
+        "note": "署名作者。微软的大规模并行数据处理研究，用高层语言表达批处理工作。"
+      },
+      {
+        "title": "Qwen3 Technical Report",
+        "url": "https://arxiv.org/abs/2505.09388",
+        "note": "署名作者。报告介绍 Qwen3 的架构、预训练、后训练和测评。"
+      },
+      {
+        "title": "从 Qwen 与 Wan 看大规模基础模型的系统挑战",
+        "url": "https://ai.columbia.edu/events/lecture-series-ai-jingren-zhou-cto-alibaba-cloud",
+        "note": "哥伦比亚大学公开演讲，讨论大规模训练、推理时延和服务可靠性。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2008",
+        "description": "在微软从事大规模分布式数据系统研究，参与发表 SCOPE 系统论文。",
+        "url": "https://doi.org/10.14778/1454159.1454166"
+      },
+      {
+        "period": "2025-11",
+        "description": "哥伦比亚大学演讲资料列其为阿里云 CTO，以及 Qwen 和 Wan 基础模型研发负责人。",
+        "url": "https://ai.columbia.edu/events/lecture-series-ai-jingren-zhou-cto-alibaba-cloud"
+      }
+    ]
+  },
+  "PPL191": {
+    "research": "研究多语言预训练、稀疏专家模型和推理效率，参与 DeepSeek 与小米 MiMo 的模型研发。",
+    "works": [
+      {
+        "title": "VECO: Variable and Flexible Cross-lingual Pre-training for Language Understanding and Generation",
+        "url": "https://arxiv.org/abs/2010.16046",
+        "note": "第一作者。研究怎样让一套跨语言预训练模型同时支持理解和生成。"
+      },
+      {
+        "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+        "url": "https://arxiv.org/abs/2405.04434",
+        "note": "署名作者。团队使用细粒度专家与潜在注意力降低大模型的推理开销。"
+      },
+      {
+        "title": "MiMo-V2-Flash Technical Report",
+        "url": "https://arxiv.org/abs/2601.02780",
+        "note": "报告列为核心团队成员。模型使用混合注意力和 MoE，面向代码、推理与智能体任务。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2021",
+        "description": "以阿里巴巴达摩院作者身份参与发表跨语言预训练工作 VECO。",
+        "url": "https://arxiv.org/abs/2010.16046"
+      },
+      {
+        "period": "2024",
+        "description": "署名 DeepSeek-V2 与 DeepSeek-V3 技术报告，参与大规模语言模型研究。",
+        "url": "https://arxiv.org/abs/2412.19437"
+      },
+      {
+        "period": "2025-12",
+        "description": "在小米生态大会以 MiMo 大模型负责人身份公开介绍 MiMo-V2-Flash。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_32194390"
+      }
+    ]
+  },
+  "PPL124": {
+    "research": "研究大规模神经机器翻译和基础模型，近期公开成果涉及长链推理与可验证的自动定理证明。",
+    "works": [
+      {
+        "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+        "url": "https://arxiv.org/abs/1609.08144",
+        "note": "第一作者。报告说明基于子词、注意力和深层序列模型的生产级神经机器翻译系统。"
+      },
+      {
+        "title": "Google's Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation",
+        "url": "https://research.google/pubs/googles-multilingual-neural-machine-translation-system-enabling-zero-shot-translation/",
+        "note": "署名作者。使用目标语言标记，在同一模型中支持多语种方向和零样本翻译。"
+      },
+      {
+        "title": "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving",
+        "url": "https://arxiv.org/abs/2507.23726",
+        "note": "署名作者。团队使用形式验证和长程推理来解决自动定理证明任务。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2016",
+        "description": "在谷歌团队发表生产级神经机器翻译技术报告，谷歌研究官网收录该工作。",
+        "url": "https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/"
+      },
+      {
+        "period": "2025-02 至 2025-03",
+        "description": "《科创板日报》报道其加入字节跳动 Seed，并在团队全员会上介绍基础研究方向。",
+        "url": "https://www.cls.cn/detail/1975683"
+      },
+      {
+        "period": "2025-07",
+        "description": "以 Seed 团队作者身份发表自动定理证明工作 Seed-Prover。",
+        "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+      }
+    ]
+  },
+  "PPL125": {
+    "research": "从少样本目标检测扩展到视觉语言理解、视频生成和可用于仿真的三维资产生成。",
+    "works": [
+      {
+        "title": "Few-shot Object Detection via Feature Reweighting",
+        "url": "https://arxiv.org/abs/1812.01866",
+        "note": "署名作者。根据少量支持样本调整特征权重，以适配目标检测中的新类别。"
+      },
+      {
+        "title": "Seed1.5-VL Technical Report",
+        "url": "https://arxiv.org/abs/2505.07062",
+        "note": "署名作者。报告覆盖通用视觉语言理解、视觉推理及测评。"
+      },
+      {
+        "title": "Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets",
+        "url": "https://arxiv.org/abs/2510.19944",
+        "note": "署名作者。团队从图像生成可用于物理仿真的三维资产，支撑交互式训练环境。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2014–2015",
+        "description": "在新加坡国立大学取得博士学位，随后在加州大学伯克利分校从事博士后阶段研究。",
+        "url": "https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/"
+      },
+      {
+        "period": "2020",
+        "description": "在新加坡国立大学任教，获该校工程青年研究者奖。",
+        "url": "https://cde.nus.edu.sg/ece/news/engineering-young-researcher-award-2020-dr-jiashi-feng/"
+      },
+      {
+        "period": "2025-02",
+        "description": "香港理工大学讲座资料列其为字节跳动视觉研究负责人，讲题聚焦从视频生成模型学习知识。",
+        "url": "https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/"
+      }
+    ]
+  },
+  "PPL148": {
+    "research": "从计算机视觉研发延伸到语言与语音基础模型，负责 MiniMax 的人工智能研发战略。",
+    "works": [
+      {
+        "title": "MiniMax-01: Scaling Foundation Models with Lightning Attention",
+        "url": "https://arxiv.org/abs/2501.08313",
+        "note": "署名作者。团队将线性注意力与常规注意力结合，用于长上下文基础模型。"
+      },
+      {
+        "title": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention",
+        "url": "https://arxiv.org/abs/2506.13585",
+        "note": "署名作者。报告讨论长推理预算下的注意力效率、强化学习和智能体任务表现。"
+      },
+      {
+        "title": "MiniMax-Speech: Intrinsic Zero-Shot Text-to-Speech with a Learnable Speaker Encoder",
+        "url": "https://arxiv.org/abs/2505.07916",
+        "note": "署名作者。通过可学习的说话人编码器支持零样本语音合成。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2010-06 至 2015-07",
+        "description": "先后获东南大学数学学士和中国科学院自动化研究所人工智能方向博士学位。",
+        "url": "https://ir.minimax.io/corporate-information/management"
+      },
+      {
+        "period": "创立 MiniMax 前（2026 年披露）",
+        "description": "在商汤任职逾六年，曾担任副总裁及研究院副院长。该履历由 MiniMax 投资者关系页披露。",
+        "url": "https://ir.minimax.io/corporate-information/management"
+      },
+      {
+        "period": "2021",
+        "description": "创立 MiniMax。港交所刊载的年报记载集团注册于 2021 年。",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042202118.pdf"
+      },
+      {
+        "period": "2026 年披露",
+        "description": "港交所刊载的公司资料及投资者关系页列其为 MiniMax 创始人、董事长、CEO 与 CTO。",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042202118.pdf"
+      }
+    ]
+  },
+  "PPL155": {
+    "research": "研究语言模型指令数据构造、复杂指令跟随和代码模型后训练，参与腾讯混元推理模型研究。",
+    "works": [
+      {
+        "title": "WizardLM: Empowering Large Pre-Trained Language Models to Follow Complex Instructions",
+        "url": "https://arxiv.org/abs/2304.12244",
+        "note": "第一作者。用 Evol-Instruct 扩展简单指令的复杂度、约束与推理步骤。"
+      },
+      {
+        "title": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
+        "url": "https://arxiv.org/abs/2306.08568",
+        "note": "署名作者。将自动指令演化方法用于代码模型训练。"
+      },
+      {
+        "title": "Hunyuan-A13B Technical Report",
+        "url": "https://arxiv.org/abs/2609.27284",
+        "note": "署名作者。报告披露稀疏专家架构、训练策略及推理评测。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2017-04 至 2018-04",
+        "description": "个人履历列其在微软亚洲研究院自然语言计算组任助理研究员。",
+        "url": "https://nlpxucan.github.io/"
+      },
+      {
+        "period": "2023-04",
+        "description": "在微软研究阶段发布 WizardLM，论文后来被 ICLR 2024 接收。",
+        "url": "https://nlpxucan.github.io/"
+      },
+      {
+        "period": "2025-05",
+        "description": "本人公开宣布加入腾讯混元，公开报道同日转述该公告。",
+        "url": "https://techcrunch.com/2025/05/13/tencent-hires-wizardlm-team-a-microsoft-ai-group-with-an-odd-history/"
+      }
+    ]
+  },
+  "PPL161": {
+    "research": "围绕机器翻译、知识增强预训练和多模态基础模型开展研究，并长期负责百度人工智能研发。",
+    "works": [
+      {
+        "title": "Baidu Neural Machine Translation Systems for WMT19",
+        "url": "https://aclanthology.org/W19-5341/",
+        "note": "署名作者。公开百度在 WMT19 中的机器翻译系统和实验结果。"
+      },
+      {
+        "title": "ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation",
+        "url": "https://arxiv.org/abs/2107.02137",
+        "note": "署名作者。以知识增强训练支持理解、生成与多任务迁移。"
+      },
+      {
+        "title": "ERNIE 5.0 Technical Report",
+        "url": "https://arxiv.org/abs/2602.04705",
+        "note": "署名作者。报告说明原生多模态模型对文本、图像、音频与视频的统一建模。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2010",
+        "description": "加入百度，个人主页记录其研究与管理工作覆盖自然语言处理、搜索及人工智能产品。",
+        "url": "https://haifengwang.net/"
+      },
+      {
+        "period": "2019",
+        "description": "出任百度首席技术官，个人主页列其负责人工智能核心技术研发。",
+        "url": "https://haifengwang.net/"
+      },
+      {
+        "period": "2026-02",
+        "description": "参与发布 ERNIE 5.0 技术报告，公开多模态模型的训练与评测方案。",
+        "url": "https://arxiv.org/abs/2602.04705"
+      }
+    ]
+  },
+  "PPL117": {
+    "research": "研究视觉语言模型，覆盖图像与文档理解、空间定位、长视频和基于视觉的智能体操作。",
+    "works": [
+      {
+        "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+        "url": "https://arxiv.org/abs/2308.12966",
+        "note": "署名作者。报告说明图文理解、文本识读与通过自然语言进行目标定位。"
+      },
+      {
+        "title": "Qwen2.5-VL Technical Report",
+        "url": "https://arxiv.org/abs/2502.13923",
+        "note": "署名作者。加强文档解析、视觉定位、动态分辨率与视频理解。"
+      },
+      {
+        "title": "Qwen3-VL Technical Report",
+        "url": "https://arxiv.org/abs/2511.21631",
+        "note": "署名作者。团队进一步扩展视觉语言模型的长上下文与复杂视觉推理能力。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2023-08",
+        "description": "参与发表首代通义千问视觉语言模型 Qwen-VL 报告。",
+        "url": "https://arxiv.org/abs/2308.12966"
+      },
+      {
+        "period": "2025-11",
+        "description": "作为署名作者发表 Qwen3-VL 报告，个人主页将 Qwen-VL 系列列为其主导方向。",
+        "url": "https://shuaibai623.github.io/"
+      }
+    ]
+  },
+  "PPL269": {
+    "research": "研究工业推荐系统中的排序、点击率预估和多模态用户建模，并推动推荐模型的开源评测与复现。",
+    "works": [
+      {
+        "title": "FuxiCTR",
+        "url": "https://github.com/reczoo/FuxiCTR",
+        "note": "提供可配置的点击率预估模型、训练流程和复现实验。"
+      },
+      {
+        "title": "BARS · Benchmarking for Recommender Systems",
+        "url": "https://openbenchmark.github.io/",
+        "note": "开放推荐模型评测，集中展示数据、基线和实验设置。"
+      },
+      {
+        "title": "Multimodal Pretraining, Adaptation, and Generation for Recommendation",
+        "url": "https://mmrec.github.io/",
+        "note": "与合作者介绍多模态预训练、适配和生成在推荐系统中的实践。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2016 年",
+        "description": "在香港中文大学取得计算机科学与工程博士学位，随后在华为开展工业推荐研究。",
+        "url": "https://jiemingzhu.github.io/"
+      },
+      {
+        "period": "2024 年",
+        "description": "与合作者在 KDD、The Web Conference 介绍多模态推荐的技术体系。",
+        "url": "https://mmrec.github.io/"
+      }
+    ]
+  },
+  "PPL320": {
+    "research": "研究电商广告点击率预估，重点从候选广告出发建模用户兴趣，以及从长行为序列提取与候选相关的历史信息。",
+    "works": [
+      {
+        "title": "Deep Interest Network for Click-Through Rate Prediction",
+        "url": "https://arxiv.org/abs/1706.06978",
+        "note": "DIN 按候选广告计算用户历史行为的权重，建模和展示候选相关的兴趣。"
+      },
+      {
+        "title": "Deep Interest Evolution Network for Click-Through Rate Prediction",
+        "url": "https://arxiv.org/abs/1809.03672",
+        "note": "DIEN 在行为序列中抽取兴趣，并用候选相关的门控机制建模兴趣演化。"
+      },
+      {
+        "title": "Practice on Long Sequential User Behavior Modeling for Click-Through Rate Prediction",
+        "url": "https://arxiv.org/abs/1905.09248",
+        "note": "论文使用记忆模块处理长行为序列，并讨论线上算力和延迟。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2017 年",
+        "description": "以阿里巴巴署名第一作者公开 DIN 预印本，记录电商广告点击率预估的线上实践。",
+        "url": "https://arxiv.org/abs/1706.06978"
+      },
+      {
+        "period": "2018—2019 年",
+        "description": "参与 DIEN，并继续参与阿里巴巴的长序列行为建模研究。",
+        "url": "https://arxiv.org/abs/1905.09248"
+      }
+    ]
+  },
+  "PPL316": {
+    "research": "研究信息检索和神经文本匹配，关注查询与文档的相关性建模，以及检索、问答和评价系统。",
+    "works": [
+      {
+        "title": "A Deep Relevance Matching Model for Ad-hoc Retrieval",
+        "url": "https://doi.org/10.1145/2983323.2983769",
+        "note": "DRMM 结合匹配直方图和词项门控，对查询与文档间的相关性建模。"
+      },
+      {
+        "title": "MatchZoo: A Learning, Practicing, and Developing System for Neural Text Matching",
+        "url": "https://doi.org/10.1145/3331184.3331403",
+        "note": "开源文本匹配工具覆盖排序、问答和释义识别，便于复现实验。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2009 年",
+        "description": "获中国科学院大学博士学位，随后进入中科院计算所从事信息检索研究。",
+        "url": "https://ict.cas.cn/sourcedb/cn/jssrck/201506/t20150605_4369430.html"
+      },
+      {
+        "period": "2015—2016 年",
+        "description": "在马萨诸塞大学阿默斯特分校访问，2016 年院所履历记为计算所研究员。",
+        "url": "https://ict.cas.cn/sourcedb/cn/jssrck/201506/t20150605_4369430.html"
+      },
+      {
+        "period": "2022 年",
+        "description": "计算所个人资料记录其合作研究获 ACM WSDM 最佳论文奖。",
+        "url": "https://ict.cas.cn/sourcedb/cn/jssrck/201506/t20150605_4369430.html"
+      }
+    ]
+  },
+  "PPL207": {
+    "research": "以机器学习、优化和时空预测解决出行平台问题，重点包括订单派发、司机供需匹配和多服务需求预测。",
+    "works": [
+      {
+        "title": "Large-Scale Order Dispatch in On-Demand Ride-Sharing Platforms",
+        "url": "https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a",
+        "note": "从历史订单学习司机和订单相匹配的长期价值，再用全局分配实现派单。"
+      },
+      {
+        "title": "Joint Predictions of Multi-Modal Ride-Hailing Demands",
+        "url": "https://arxiv.org/abs/2011.05602",
+        "note": "用多任务、多图学习联合预测不同出行服务的时空需求。"
+      },
+      {
+        "title": "Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning",
+        "url": "https://pubsonline.informs.org/doi/10.1287/inte.2020.1047",
+        "note": "给出滴滴平台将强化学习派单落到生产系统的案例。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2010 年",
+        "description": "获美国国家科学基金会 CAREER 奖，KDD 受邀报告履历列有该荣誉。",
+        "url": "https://www.kdd.org/kdd2019/applied-data-science-invited-speakers/view/transportation-a-data-driven-approach"
+      },
+      {
+        "period": "2019 年",
+        "description": "以滴滴 AI Labs 负责人身份作 KDD 应用数据科学邀请报告，介绍数据驱动出行。",
+        "url": "https://www.kdd.org/kdd2019/applied-data-science-invited-speakers/view/transportation-a-data-driven-approach"
+      }
+    ]
+  },
+  "PPL6143": {
+    "research": "研究人脸识别、图像理解和视觉表示学习，推动大规模人脸训练数据和深度特征在视觉任务中的应用。",
+    "works": [
+      {
+        "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+        "url": "https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html",
+        "note": "DeepID 通过大规模身份分类学习可用于人脸验证的深度表示。"
+      },
+      {
+        "title": "Deep Learning Face Representation by Joint Identification-Verification",
+        "url": "https://arxiv.org/abs/1406.4773",
+        "note": "联合训练身份识别和人脸验证，改善特征对同一身份与不同身份的区分能力。"
+      }
+    ],
+    "career": [
+      {
+        "period": "1998 年",
+        "description": "加入香港中文大学信息工程学系，开始在该校任教。",
+        "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
+      },
+      {
+        "period": "2001 年",
+        "description": "创建香港中文大学多媒体实验室 MMLab。",
+        "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
+      },
+      {
+        "period": "2014 年",
+        "description": "与合作者在 CVPR 发表 DeepID 人脸表示论文。",
+        "url": "https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html"
+      },
+      {
+        "period": "2023 年",
+        "description": "香港中文大学发布纪念资料，回顾其在计算机视觉研究和人才培养方面的工作。",
+        "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
+      }
+    ]
+  }
+}

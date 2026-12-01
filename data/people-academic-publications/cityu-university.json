@@ -18,6 +18,12 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/1808.09102"
     },
+    "W3023338037": {
+      "title": "Comparison of Full-Reference Image Quality Models for Optimization of Image Processing Systems",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s11263-020-01419-7",
+      "area": "computer-vision"
+    },
     "W3042856524": {
       "title": "A Graph Neural Network Framework for Social Recommendations",
       "year": 2020,
@@ -36,11 +42,35 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2021.3062184"
     },
+    "W3157502174": {
+      "title": "Underwater Image Enhancement via Medium Transmission-Guided Multi-Color Space Embedding",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3076367",
+      "area": "computer-vision"
+    },
+    "W4213425661": {
+      "title": "Applications of natural language processing in construction",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.autcon.2022.104169",
+      "area": "natural-language-processing"
+    },
     "W4319653773": {
       "title": "Towards Skilled Population Curriculum for Multi-Agent Reinforcement Learning",
       "year": 2023,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2302.03429"
+    },
+    "W4365128550": {
+      "title": "LDCNet: Limb Direction Cues-Aware Network for Flexible HPE in Industrial Behavioral Biometrics Systems",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tii.2023.3266366",
+      "area": "computer-vision"
+    },
+    "W4386319016": {
+      "title": "Large Separable Kernel Attention: Rethinking the Large Kernel Attention design in CNN",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.eswa.2023.121352",
+      "area": "computer-vision"
     },
     "W4389893572": {
       "title": "SMLP4Rec: An Efficient All-MLP Architecture for Sequential Recommendations",
@@ -48,17 +78,47 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3637871"
     },
+    "W4390575651": {
+      "title": "Causal Disentanglement Domain Generalization for time-series signal fault diagnosis",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.neunet.2024.106099",
+      "area": "classic-machine-learning"
+    },
     "W4391547698": {
       "title": "Text2NeRF: Text-Driven 3D Scene Generation With Neural Radiance Fields",
       "year": 2024,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tvcg.2024.3361502"
     },
+    "W4392796768": {
+      "title": "Permutation Equivariant Graph Framelets for Heterophilous Graph Learning",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tnnls.2024.3370918",
+      "area": "graph-learning-and-mining"
+    },
+    "W4396218945": {
+      "title": "\"It Felt Like Having a Second Mind\": Investigating Human-AI Co-creativity in Prewriting with Large Language Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3637361",
+      "area": "model-architecture"
+    },
+    "W4402404329": {
+      "title": "Multimodal Recommender Systems: A Survey",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3695461",
+      "area": "recommender-systems"
+    },
     "W4404856308": {
       "title": "RecRanker: Instruction Tuning Large Language Model as Ranker for Top-k Recommendation",
       "year": 2025,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3705728"
+    },
+    "W4413801490": {
+      "title": "RALLRec+: Retrieval augmented large language model recommendation with reasoning",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.eswa.2025.129508",
+      "area": "recommender-systems"
     },
     "W7123359483": {
       "title": "A Systematic Survey on Large Language Models for Algorithm Design",
@@ -190,6 +250,84 @@
       "author": "A5026082030",
       "work": "W4391547698",
       "id": "PPL2797"
+    },
+    {
+      "name": "Chongyi Li",
+      "author": "A5034122071",
+      "work": "W3157502174",
+      "id": "PPL5901"
+    },
+    {
+      "name": "Jianfei Li",
+      "author": "A5101776744",
+      "work": "W4392796768",
+      "id": "PPL5902"
+    },
+    {
+      "name": "Keyan Ding",
+      "author": "A5032086683",
+      "work": "W3023338037",
+      "id": "PPL5903"
+    },
+    {
+      "name": "Kin Wai Lau",
+      "author": "A5036176395",
+      "work": "W4386319016",
+      "id": "PPL5904"
+    },
+    {
+      "name": "Linshan Jia",
+      "author": "A5055896922",
+      "work": "W4390575651",
+      "id": "PPL5905"
+    },
+    {
+      "name": "Qian Wan",
+      "author": "A5059175473",
+      "work": "W4396218945",
+      "id": "PPL5906"
+    },
+    {
+      "name": "Qidong Liu",
+      "author": "A5027253238",
+      "work": "W4402404329",
+      "id": "PPL5907"
+    },
+    {
+      "name": "Ruigang Zheng",
+      "author": "A5073952026",
+      "work": "W4392796768",
+      "id": "PPL5908"
+    },
+    {
+      "name": "Sichun Luo",
+      "author": "A5036568215",
+      "work": "W4413801490",
+      "id": "PPL5909"
+    },
+    {
+      "name": "Tingting Liu",
+      "author": "A5100442033",
+      "work": "W4365128550",
+      "id": "PPL5910"
+    },
+    {
+      "name": "Xiaosheng Zhuang",
+      "author": "A5073172471",
+      "work": "W4392796768",
+      "id": "PPL5911"
+    },
+    {
+      "name": "Xiaowei Luo",
+      "author": "A5070975639",
+      "work": "W4213425661",
+      "id": "PPL5912"
+    },
+    {
+      "name": "Yuexiong Ding",
+      "author": "A5029917147",
+      "work": "W4213425661",
+      "id": "PPL5913"
     }
   ]
 }

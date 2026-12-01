@@ -24,6 +24,18 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2021.3068825"
     },
+    "W3166889027": {
+      "title": "Quantized Federated Learning Under Transmission Delay and Outage Constraints",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jsac.2021.3126081",
+      "area": "classic-machine-learning"
+    },
+    "W3190308053": {
+      "title": "Spatiotemporal consistency-enhanced network for video anomaly detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.patcog.2021.108232",
+      "area": "graph-learning-and-mining"
+    },
     "W3200427277": {
       "title": "Incorporating Link Prediction into Multi-Relational Item Graph Modeling for Session-based Recommendation",
       "year": 2021,
@@ -42,11 +54,41 @@
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/taslp.2022.3153258"
     },
+    "W4324128075": {
+      "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.05499",
+      "area": "computer-vision"
+    },
     "W4387344337": {
       "title": "Spatio-temporal Contrastive Learning-enhanced GNNs for Session-based Recommendation",
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3626091"
+    },
+    "W4390730779": {
+      "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
+      "year": 2026,
+      "url": "https://doi.org/10.1002/widm.70111",
+      "area": "model-architecture"
+    },
+    "W4392362609": {
+      "title": "Bias of AI-generated content: an examination of news produced by large language models",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41598-024-55686-2",
+      "area": "model-architecture"
+    },
+    "W4401567734": {
+      "title": "SAM-Assisted Remote Sensing Imagery Semantic Segmentation With Object and Boundary Constraints",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3443420",
+      "area": "computer-vision"
+    },
+    "W4401692204": {
+      "title": "A Survey on Graph Neural Networks and Graph Transformers in Computer Vision: A Task-Oriented Perspective",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3445463",
+      "area": "graph-learning-and-mining"
     },
     "W4415135960": {
       "title": "ORV: 4D Occupancy-centric Robot Video Generation",
@@ -133,6 +175,54 @@
       "author": "A5074292578",
       "work": "W3097072081",
       "id": "PPL3075"
+    },
+    {
+      "name": "Hongzhe Zhang",
+      "author": "A5109681510",
+      "work": "W4392362609",
+      "id": "PPL6063"
+    },
+    {
+      "name": "Jianwei Yang",
+      "author": "A5100632859",
+      "work": "W4324128075",
+      "id": "PPL6064"
+    },
+    {
+      "name": "Mutian Xu",
+      "author": "A5066673615",
+      "work": "W4401692204",
+      "id": "PPL6065"
+    },
+    {
+      "name": "Xianping Ma",
+      "author": "A5055382963",
+      "work": "W4401567734",
+      "id": "PPL6066"
+    },
+    {
+      "name": "Xiaoguang Han",
+      "author": "A5042771880",
+      "work": "W4401692204",
+      "id": "PPL6067"
+    },
+    {
+      "name": "Xiaoyu Wang",
+      "author": "A5100357613",
+      "work": "W3190308053",
+      "id": "PPL6068"
+    },
+    {
+      "name": "Yanmeng Wang",
+      "author": "A5101856072",
+      "work": "W3166889027",
+      "id": "PPL6069"
+    },
+    {
+      "name": "Yuheng Cheng",
+      "author": "A5113092680",
+      "work": "W4390730779",
+      "id": "PPL6070"
     }
   ]
 }

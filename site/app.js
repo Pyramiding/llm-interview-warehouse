@@ -679,6 +679,17 @@ function showRecord(record) {
   else if (layoffs) content += layoffDetails(record);
   else if (people) {
     content += section('研究简介', '<p>' + esc(record.summary) + '</p>');
+    if (record.leader_profile) {
+      const {research, works, career} = record.leader_profile;
+      content += section('研究方向', '<p>' + esc(research) + '</p>');
+      content += section('主要代表作', '<ul class="community-source-list">' + works.map(work =>
+        '<li>' + externalLink(work.url, work.title) + '<p>' + esc(work.note) + '</p></li>'
+      ).join('') + '</ul>');
+      content += section('履历亮点', '<ul class="community-source-list">' + career.map(event =>
+        '<li><strong>' + esc(event.period) + '</strong><p>' + esc(event.description) + ' · ' +
+        externalLink(event.url, '履历出处', '', event.period) + '</p></li>'
+      ).join('') + '</ul>');
+    }
     if (record.leadership) content += section('公开技术职责',
       '<p>' + esc(record.leadership.credit) + ' · ' + externalLink(record.leadership.url, '角色出处') + '</p>');
     if (record.born_1990s) content += section('出生年份',

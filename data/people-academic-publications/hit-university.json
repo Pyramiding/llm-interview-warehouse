@@ -54,11 +54,71 @@
       "area": "natural-language-processing",
       "url": "https://doi.org/10.1109/tnnls.2023.3264735"
     },
+    "W3124866053": {
+      "title": "RISTDnet: Robust Infrared Small Target Detection Network",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lgrs.2021.3050828",
+      "area": "computer-vision"
+    },
+    "W3126610359": {
+      "title": "Joint computation offloading and task caching for multi-user and multi-task MEC systems: reinforcement learning-based algorithms",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s11276-021-02554-w",
+      "area": "classic-machine-learning"
+    },
+    "W3128776197": {
+      "title": "Spatial-Spectral Transformer for Hyperspectral Image Classification",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/rs13030498",
+      "area": "computer-vision"
+    },
+    "W3128918602": {
+      "title": "Low-Rank Tensor Graph Learning for Multi-View Subspace Clustering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcsvt.2021.3055625",
+      "area": "graph-learning-and-mining"
+    },
+    "W3147262955": {
+      "title": "Deep Learning for Geophysics: Current and Future Trends",
+      "year": 2021,
+      "url": "https://doi.org/10.1029/2021rg000742",
+      "area": "classic-machine-learning"
+    },
+    "W3168491317": {
+      "title": "DS-TransUNet: Dual Swin Transformer U-Net for Medical Image Segmentation",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tim.2022.3178991",
+      "area": "computer-vision"
+    },
+    "W3194790201": {
+      "title": "Enhancing Geometric Factors in Model Learning and Inference for Object Detection and Instance Segmentation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcyb.2021.3095305",
+      "area": "computer-vision"
+    },
+    "W3201915713": {
+      "title": "Data augmentation approaches in natural language processing: A survey",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.aiopen.2022.03.001",
+      "area": "natural-language-processing"
+    },
     "W3203495278": {
       "title": "CCTrans: Simplifying and Improving Crowd Counting with Transformer",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2109.14483"
+    },
+    "W3209984917": {
+      "title": "WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/jstsp.2022.3188113",
+      "area": "speech-and-audio"
+    },
+    "W3210828003": {
+      "title": "Aspect-based sentiment analysis via affective knowledge enhanced graph convolutional networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.knosys.2021.107643",
+      "area": "graph-learning-and-mining"
     },
     "W4205884078": {
       "title": "Towards Learning Multi-Domain Crowd Counting",
@@ -66,17 +126,47 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tcsvt.2021.3137593"
     },
+    "W4206522033": {
+      "title": "Exploring Vision Transformers for Polarimetric SAR Image Classification",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tgrs.2021.3137383",
+      "area": "computer-vision"
+    },
     "W4283728202": {
       "title": "A Static and Dynamic Attention Framework for Multi Turn Dialogue Generation",
       "year": 2023,
       "area": "natural-language-processing",
       "url": "https://doi.org/10.1145/3522763"
     },
+    "W4295122555": {
+      "title": "Deep Residual Learning for Image Recognition: A Survey",
+      "year": 2022,
+      "url": "https://doi.org/10.3390/app12188972",
+      "area": "computer-vision"
+    },
+    "W4312688875": {
+      "title": "Deep Dual-Resolution Networks for Real-Time and Accurate Semantic Segmentation of Traffic Scenes",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tits.2022.3228042",
+      "area": "computer-vision"
+    },
+    "W4313229413": {
+      "title": "Multisource Data Reconstruction-Based Deep Unsupervised Hashing for Unisource Remote Sensing Image Retrieval",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tgrs.2022.3231215",
+      "area": "computer-vision"
+    },
     "W4313644222": {
       "title": "Exploring the Temporal Consistency of Arbitrary Style Transfer: A Channelwise Perspective",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tnnls.2022.3230084"
+    },
+    "W4321227311": {
+      "title": "Hierarchical Molecular Graph Self-Supervised Learning for property prediction",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s42004-023-00825-5",
+      "area": "classic-machine-learning"
     },
     "W4323064995": {
       "title": "API Usage Recommendation Via Multi-View Heterogeneous Graph Representation Learning",
@@ -96,11 +186,23 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tkde.2023.3266423"
     },
+    "W4366559955": {
+      "title": "Is ChatGPT Equipped with Emotional Dialogue Capabilities?",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2304.09582",
+      "area": "natural-language-processing"
+    },
     "W4383906838": {
       "title": "TopicAns: Topic-informed Architecture for Answer Recommendation on Technical Q&A Site",
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1145/3607189"
+    },
+    "W4385782081": {
+      "title": "Modality translation-based multimodal sentiment analysis under uncertain missing modalities",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.inffus.2023.101973",
+      "area": "natural-language-processing"
     },
     "W4386453436": {
       "title": "Attribute-Guided Collaborative Learning for Partial Person Re-Identification",
@@ -114,11 +216,35 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tpami.2023.3331389"
     },
+    "W4390242455": {
+      "title": "THItoGene: a deep learning method for predicting spatial transcriptomics from histological images",
+      "year": 2023,
+      "url": "https://doi.org/10.1093/bib/bbad464",
+      "area": "classic-machine-learning"
+    },
     "W4390601355": {
       "title": "Learning Prompt with Distribution-Based Feature Replay for Few-Shot Class-Incremental Learning",
       "year": 2024,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2401.01598"
+    },
+    "W4391407054": {
+      "title": "Give us the Facts: Enhancing Large Language Models With Knowledge Graphs for Fact-Aware Language Modeling",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3360454",
+      "area": "graph-learning-and-mining"
+    },
+    "W4391935863": {
+      "title": "ARS-DETR: Aspect Ratio-Sensitive Detection Transformer for Aerial Oriented Object Detection",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3364713",
+      "area": "computer-vision"
+    },
+    "W4391984607": {
+      "title": "Robust and Consistent Anchor Graph Learning for Multi-View Clustering",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3364663",
+      "area": "graph-learning-and-mining"
     },
     "W4398138244": {
       "title": "GridFormer: Residual Dense Transformer with Grid Structure for Image Restoration in Adverse Weather Conditions",
@@ -126,17 +252,41 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-024-02056-0"
     },
+    "W4399423533": {
+      "title": "TodyNet: Temporal dynamic graph neural network for multivariate time series classification",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.ins.2024.120914",
+      "area": "graph-learning-and-mining"
+    },
     "W4399912658": {
       "title": "Understanding the RoPE Extensions of Long-Context LLMs: An Attention Perspective",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2406.13282"
     },
+    "W4399938885": {
+      "title": "BinsFormer: Revisiting Adaptive Bins for Monocular Depth Estimation",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tip.2024.3416065",
+      "area": "computer-vision"
+    },
+    "W4400279352": {
+      "title": "Spectral-Spatial Mamba for Hyperspectral Image Classification",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/rs16132449",
+      "area": "computer-vision"
+    },
     "W4400582230": {
       "title": "ClarifyGPT: A Framework for Enhancing LLM-Based Code Generation via Requirements Clarification",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://doi.org/10.1145/3660810"
+    },
+    "W4401726555": {
+      "title": "A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3447085",
+      "area": "recommender-systems"
     },
     "W4404534210": {
       "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
@@ -162,6 +312,24 @@
       "area": "multimodal-models",
       "url": "https://doi.org/10.1109/tpami.2025.3532688"
     },
+    "W4407706848": {
+      "title": "FD-LLM: Large language model for fault diagnosis of complex equipment",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.aei.2025.103208",
+      "area": "model-architecture"
+    },
+    "W4411522868": {
+      "title": "Can LLMs Replace Human Evaluators? An Empirical Study of LLM-as-a-Judge in Software Engineering",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3728963",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4413299510": {
+      "title": "A Survey on Data Selection for LLM Instruction Tuning",
+      "year": 2025,
+      "url": "https://doi.org/10.1613/jair.1.17625",
+      "area": "training-alignment"
+    },
     "W4414810995": {
       "title": "Large language models meet text-centric multimodal sentiment analysis: a survey",
       "year": 2025,
@@ -173,6 +341,12 @@
       "year": 2025,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2505.19439"
+    },
+    "W4416031380": {
+      "title": "Towards reasoning era: a survey of long chain-of-thought for reasoning large language models",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11432-025-4665-8",
+      "area": "model-architecture"
     },
     "W7162685862": {
       "title": "LiveBrowseComp: Are Search Agents Searching, or Just Verifying What They Already Know?",
@@ -461,6 +635,240 @@
       "author": "A5101853932",
       "work": "W4390601355",
       "id": "PPL2324"
+    },
+    {
+      "name": "Ailiang Lin",
+      "author": "A5037470476",
+      "work": "W3168491317",
+      "id": "PPL5553"
+    },
+    {
+      "name": "Bin Liang",
+      "author": "A5063075000",
+      "work": "W3210828003",
+      "id": "PPL5554"
+    },
+    {
+      "name": "Bingzhi Chen",
+      "author": "A5055183002",
+      "work": "W3168491317",
+      "id": "PPL5555"
+    },
+    {
+      "name": "Bohan Li",
+      "author": "A5046087439",
+      "work": "W3201915713",
+      "id": "PPL5556"
+    },
+    {
+      "name": "Bolin Zhang",
+      "author": "A5100742249",
+      "work": "W4413299510",
+      "id": "PPL5557"
+    },
+    {
+      "name": "Dianhui Chu",
+      "author": "A5089932171",
+      "work": "W4385782081",
+      "id": "PPL5558"
+    },
+    {
+      "name": "Dongwei Ren",
+      "author": "A5051402211",
+      "work": "W3194790201",
+      "id": "PPL5559"
+    },
+    {
+      "name": "Guangming Lu",
+      "author": "A5030843117",
+      "work": "W3128918602",
+      "id": "PPL5560"
+    },
+    {
+      "name": "Hongwei Dong",
+      "author": "A5100708158",
+      "work": "W4206522033",
+      "id": "PPL5561"
+    },
+    {
+      "name": "Hongzhi Wang",
+      "author": "A5100396652",
+      "work": "W4399423533",
+      "id": "PPL5562"
+    },
+    {
+      "name": "Huaiyuan Liu",
+      "author": "A5101582612",
+      "work": "W4399423533",
+      "id": "PPL5563"
+    },
+    {
+      "name": "Huihui Pan",
+      "author": "A5053317950",
+      "work": "W4312688875",
+      "id": "PPL5564"
+    },
+    {
+      "name": "Ibrahim A. Elgendy",
+      "author": "A5030075164",
+      "work": "W3126610359",
+      "id": "PPL5565"
+    },
+    {
+      "name": "Jiayu Xu",
+      "author": "A5101443309",
+      "work": "W3168491317",
+      "id": "PPL5566"
+    },
+    {
+      "name": "Lin Lin",
+      "author": "A5100342036",
+      "work": "W4407706848",
+      "id": "PPL5567"
+    },
+    {
+      "name": "Lingbo Huang",
+      "author": "A5052817885",
+      "work": "W4400279352",
+      "id": "PPL5568"
+    },
+    {
+      "name": "Miao Zhang",
+      "author": "A5101137578",
+      "work": "W4401726555",
+      "id": "PPL5569"
+    },
+    {
+      "name": "Qiguang Chen",
+      "author": "A5103207823",
+      "work": "W4416031380",
+      "id": "PPL5570"
+    },
+    {
+      "name": "Qing Liao",
+      "author": "A5069241620",
+      "work": "W4391984607",
+      "id": "PPL5571"
+    },
+    {
+      "name": "Qingyu Hou",
+      "author": "A5028204191",
+      "work": "W3124866053",
+      "id": "PPL5572"
+    },
+    {
+      "name": "Ruifeng Xu",
+      "author": "A5026719663",
+      "work": "W3210828003",
+      "id": "PPL5573"
+    },
+    {
+      "name": "Ruiqi Wang",
+      "author": "A5020056709",
+      "work": "W4411522868",
+      "id": "PPL5574"
+    },
+    {
+      "name": "Sanyuan Chen",
+      "author": "A5079533447",
+      "work": "W3209984917",
+      "id": "PPL5575"
+    },
+    {
+      "name": "Shilong Wang",
+      "author": "A5100633955",
+      "work": "W4366559955",
+      "id": "PPL5576"
+    },
+    {
+      "name": "Sihao Zhang",
+      "author": "A5104346444",
+      "work": "W4407706848",
+      "id": "PPL5577"
+    },
+    {
+      "name": "Siwei Yu",
+      "author": "A5068775552",
+      "work": "W3147262955",
+      "id": "PPL5578"
+    },
+    {
+      "name": "Weixiang Zhao",
+      "author": "A5112119688",
+      "work": "W4366559955",
+      "id": "PPL5579"
+    },
+    {
+      "name": "Xiangzhan Yu",
+      "author": "A5072540013",
+      "work": "W3209984917",
+      "id": "PPL5580"
+    },
+    {
+      "name": "Xiao Ding",
+      "author": "A5111364945",
+      "work": "W4391407054",
+      "id": "PPL5581"
+    },
+    {
+      "name": "Xuan Zang",
+      "author": "A5087727212",
+      "work": "W4321227311",
+      "id": "PPL5582"
+    },
+    {
+      "name": "Yanpeng Tong",
+      "author": "A5016693249",
+      "work": "W4366559955",
+      "id": "PPL5583"
+    },
+    {
+      "name": "Ying Zeng",
+      "author": "A5085190039",
+      "work": "W4391935863",
+      "id": "PPL5584"
+    },
+    {
+      "name": "Yongyong Chen",
+      "author": "A5031480448",
+      "work": "W3128918602",
+      "id": "PPL5585"
+    },
+    {
+      "name": "Yuran Jia",
+      "author": "A5014202593",
+      "work": "W4390242455",
+      "id": "PPL5586"
+    },
+    {
+      "name": "Yushi Chen",
+      "author": "A5027034650",
+      "work": "W3128776197",
+      "id": "PPL5587"
+    },
+    {
+      "name": "Yutai Hou",
+      "author": "A5018432470",
+      "work": "W3201915713",
+      "id": "PPL5588"
+    },
+    {
+      "name": "Yuxi Sun",
+      "author": "A5033224121",
+      "work": "W4313229413",
+      "id": "PPL5589"
+    },
+    {
+      "name": "Zhaoquan Gu",
+      "author": "A5070856186",
+      "work": "W4295122555",
+      "id": "PPL5590"
+    },
+    {
+      "name": "Zhenyu Li",
+      "author": "A5050023810",
+      "work": "W4399938885",
+      "id": "PPL5591"
     }
   ]
 }

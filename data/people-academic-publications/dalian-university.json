@@ -24,6 +24,12 @@
       "area": "natural-language-processing",
       "url": "https://doi.org/10.1007/s13042-020-01176-6"
     },
+    "W3132864630": {
+      "title": "Jointly Modeling Motion and Appearance Cues for Robust RGB-T Tracking",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3060862",
+      "area": "computer-vision"
+    },
     "W3176254219": {
       "title": "Similarity Reasoning and Filtration for Image-Text Matching",
       "year": 2021,
@@ -35,6 +41,24 @@
       "year": 2022,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.patcog.2022.108628"
+    },
+    "W4285821234": {
+      "title": "Twin Adversarial Contrastive Learning for Underwater Image Enhancement and Beyond",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tip.2022.3190209",
+      "area": "classic-machine-learning"
+    },
+    "W4307900253": {
+      "title": "Rethinking general underwater object detection: Datasets, challenges, and solutions",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.neucom.2022.10.039",
+      "area": "computer-vision"
+    },
+    "W4324359913": {
+      "title": "Cascading Residual Graph Convolutional Network for Multi-Behavior Recommendation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3587693",
+      "area": "recommender-systems"
     },
     "W4385335882": {
       "title": "Multi-modal graph contrastive encoding for neural machine translation",
@@ -48,11 +72,23 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-023-01900-z"
     },
+    "W4389491034": {
+      "title": "CoCoNet: Coupled Contrastive Learning Network with Multi-level Feature Ensemble for Multi-modality Image Fusion",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s11263-023-01952-1",
+      "area": "classic-machine-learning"
+    },
     "W4389764468": {
       "title": "A Survey of Reasoning with Foundation Models",
       "year": 2023,
       "area": "model-architecture",
       "url": "https://doi.org/10.31219/osf.io/ac4sp"
+    },
+    "W4390343183": {
+      "title": "Deep reinforcement learning-based air combat maneuver decision-making: literature review, implementation tutorial and future direction",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10462-023-10620-2",
+      "area": "classic-machine-learning"
     }
   },
   "people": [
@@ -145,6 +181,54 @@
       "author": "A5026418544",
       "work": "W3049165041",
       "id": "PPL2936"
+    },
+    {
+      "name": "Chenping Fu",
+      "author": "A5025563877",
+      "work": "W4307900253",
+      "id": "PPL6039"
+    },
+    {
+      "name": "Haojie Li",
+      "author": "A5100616471",
+      "work": "W4324359913",
+      "id": "PPL6040"
+    },
+    {
+      "name": "Jinyuan Liu",
+      "author": "A5100675904",
+      "work": "W4389491034",
+      "id": "PPL6041"
+    },
+    {
+      "name": "Pengyu Zhang",
+      "author": "A5100653974",
+      "work": "W3132864630",
+      "id": "PPL6042"
+    },
+    {
+      "name": "Shuzhou Yang",
+      "author": "A5075107373",
+      "work": "W4285821234",
+      "id": "PPL6043"
+    },
+    {
+      "name": "Xin Fan",
+      "author": "A5057776894",
+      "work": "W4307900253",
+      "id": "PPL6044"
+    },
+    {
+      "name": "Xinwei Wang",
+      "author": "A5055535729",
+      "work": "W4390343183",
+      "id": "PPL6045"
+    },
+    {
+      "name": "Zhiying Jiang",
+      "author": "A5016996735",
+      "work": "W4285821234",
+      "id": "PPL6046"
     }
   ]
 }

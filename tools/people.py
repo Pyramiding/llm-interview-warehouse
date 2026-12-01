@@ -30,6 +30,7 @@ ACADEMIC_FOCUS = 'domestic-academia'
 PUBLICATIONS_FOCUS = 'domestic-publications'
 OVERSEAS_PUBLICATIONS_FOCUS = 'international-publications'
 OVERSEAS_ACADEMIC_FOCUS = 'international-academia'
+DOMESTIC_LEADERS_FOCUS = 'domestic-leaders'
 PUBLICATION_INDEXES = {
     'domestic': ('people-publications.md', '国内企业论文作者', PUBLICATIONS_FOCUS),
     ACADEMIC_TEAM_GROUP: ('people-academia.md', '国内学术论文作者', ACADEMIC_FOCUS),
@@ -49,6 +50,7 @@ FOCUS_LABELS = {
     ACADEMIC_FOCUS: TEAM_GROUPS[ACADEMIC_TEAM_GROUP],
     OVERSEAS_PUBLICATIONS_FOCUS: '海外企业 · 论文作者',
     OVERSEAS_ACADEMIC_FOCUS: TEAM_GROUPS[OVERSEAS_ACADEMIC_GROUP],
+    DOMESTIC_LEADERS_FOCUS: '国内领军人物',
 }
 INDUSTRY_AREAS = (
     'information-retrieval', 'computational-advertising', 'recommender-systems',
@@ -120,6 +122,7 @@ def load_people():
     areas, teams, people = data['areas'], data.get('teams', {}), data['people']
     for group, directory in PUBLICATION_DIRECTORIES.items():
         people.extend(load_publication_people(areas, teams, directory, group))
+    profiles = json.loads((ROOT / 'data/people-domestic-leaders.json').read_text())
     assert all(re.fullmatch(r'[a-z]+(?:-[a-z]+)*', key) and key not in SECTION_LABELS for key in areas)
     assert {area['section'] for area in areas.values()} == set(SECTION_LABELS)
     assert all(area['label'].strip() for area in areas.values())
@@ -154,6 +157,19 @@ def load_people():
         if 'leadership' in person:
             role = person['leadership']
             assert role['credit'].strip() and is_https(role['url']), f'Missing leadership source: {key}'
+        if key in profiles:
+            profile = profiles.pop(key)
+            groups = {teams[team]['group'] for team in person.get('affiliations', {})}
+            assert groups & {'domestic', ACADEMIC_TEAM_GROUP}, f'Missing domestic affiliation: {key}'
+            assert profile['research'].strip(), f'Missing research direction: {key}'
+            works, career = profile['works'], profile['career']
+            assert len(works) >= 2 and len({work['url'] for work in works}) == len(works), f'Missing or repeated work: {key}'
+            assert len(career) >= 2, f'Missing career highlights: {key}'
+            for work in works:
+                assert work['title'].strip() and work['note'].strip() and is_https(work['url']), f'Invalid representative work: {key}'
+            for event in career:
+                assert event['period'].strip() and event['description'].strip() and is_https(event['url']), f'Invalid career detail: {key}'
+            person['leader_profile'] = profile
         if 'born_1990s' in person:
             birth = person['born_1990s']
             assert type(birth['year']) is int and 1990 <= birth['year'] <= 1999, f'Invalid birth year: {key}'
@@ -175,6 +191,7 @@ def load_people():
         urls.add(url)
     assert {person['area'] for person in people} == set(areas), 'Empty area in people directory'
     assert {team for person in people for team in person.get('affiliations', {})} == set(teams), 'Empty team in people directory'
+    assert not profiles, f'Unknown person ID in leadership profiles: {list(profiles)}'
     return data
 
 
@@ -194,6 +211,8 @@ def person_focuses(person, teams):
     for group, (_, _, focus) in PUBLICATION_INDEXES.items():
         if group in groups and (person.get('publication_profile') or group in {ACADEMIC_TEAM_GROUP, OVERSEAS_ACADEMIC_GROUP}):
             focuses.append(focus)
+    if person.get('leader_profile'):
+        focuses.append(DOMESTIC_LEADERS_FOCUS)
     return focuses
 
 
@@ -219,6 +238,29 @@ def person_links(person):
     return ' · '.join(links)
 
 
+def build_domestic_leaders_index(areas, people):
+    profiles = [person for person in people if person.get('leader_profile')]
+    lines = [
+        '# 国内领军人物', '',
+        f'[网页版查人物详情]({people_url(focus=DOMESTIC_LEADERS_FOCUS)}) · [人物总目录](people.md) · [领军人物与新一代](people-highlights.md)', '',
+        f'收录 {len(profiles)} 位，附研究方向、代表作和有公开出处的履历。', '',
+        ' · '.join(f'[{person["title"]}](#{person["id"].lower()})' for person in profiles), '',
+    ]
+    for person in profiles:
+        profile = person['leader_profile']
+        key = person['id']
+        filters = urlencode({'view': 'people', 'people_focus': DOMESTIC_LEADERS_FOCUS, 'record': key})
+        lines.extend([f'<a id="{key.lower()}"></a>', '', f'## {person["title"]}', '',
+                      f'{areas[person["area"]]["label"]} · [网页版人物详情]({SITE_URL}?{filters}#library) · {person_links(person)}', '',
+                      '### 研究方向', '', profile['research'], '',
+                      '### 主要代表作', ''])
+        lines.extend(f'- {work["note"]} [{work["title"]}]({work["url"]})' for work in profile['works'])
+        lines.extend(['', '### 履历亮点', ''])
+        lines.extend(f'- **{event["period"]}** · {event["description"]} [出处]({event["url"]})' for event in profile['career'])
+        lines.append('')
+    (ROOT / 'docs/people-domestic-leaders.md').write_text('\n'.join(lines).rstrip() + '\n')
+
+
 def build_publication_index(areas, teams, people, group):
     path, label, focus = PUBLICATION_INDEXES[group]
     academic = group in {ACADEMIC_TEAM_GROUP, OVERSEAS_ACADEMIC_GROUP}
@@ -238,20 +280,28 @@ def build_publication_index(areas, teams, people, group):
             team = next(iter(person['affiliations']))
             if teams[team]['group'] == group:
                 grouped.setdefault(team, []).append(person)
+    total = sum(map(len, grouped.values()))
+    mixed_sources = overseas or any(
+        person['affiliations'][team]['url'].startswith('https://dblp.org/')
+        for team, rows in grouped.items() for person in rows
+    )
     lines = [
         f'# {label}名录', '',
         f'[{browse}]({people_url(focus=focus)}) · [人物总目录](people.md) · [{team_index}](people-by-team.md)', '',
-        f'收录 {sum(map(len, grouped.values()))} 位公开论文作者，覆盖 {len(grouped)} {institutions}。', '',
+        f'收录 {total} 位公开论文作者，覆盖 {len(grouped)} {institutions}。', '',
         (
-            '机构出处采用 [OpenAlex](https://openalex.org/) 的逐人论文署名，或 [DBLP](https://dblp.org/) 人物档案记载的主要机构。DBLP 条目的机构和代表作各有独立出处，论文方向按所附作品归类。' if overseas else
+            '机构出处采用 [OpenAlex](https://openalex.org/) 的逐人论文署名，或 [DBLP](https://dblp.org/) 人物档案记载的主要机构。DBLP 条目的机构和代表作各有独立出处，论文方向按所附作品归类。' if mixed_sources else
             '依据 [OpenAlex](https://openalex.org/) 的逐作者机构记录和论文来源整理。每条保留一篇代表作及其出版年份，机构对应论文发表时的署名。同名、单位拼接和联合机构的可疑匹配经筛除。方向依据所附论文归类，可能只覆盖个人研究的一部分。'
         ), '',
         author_links_note, '',
         ' · '.join(f'[{teams[team]["label"]}（{len(rows)}）](#publications-{team})' for team, rows in grouped.items()), '',
     ]
-    for team, rows in grouped.items():
-        lines.extend([f'<a id="publications-{team}"></a>', '', f'## {teams[team]["label"]}（{len(rows)} 位）', '',
-                      f'[在网页筛选]({people_url(team=team, focus=focus)})', ''])
+    def team_lines(team, rows):
+        return [f'<a id="publications-{team}"></a>', '', f'## {teams[team]["label"]}（{len(rows)} 位）', '',
+                f'[在网页筛选]({people_url(team=team, focus=focus)})', '']
+
+    def author_lines(team, rows):
+        entries = []
         for person in rows:
             title = person['title']
             topic = areas[person['area']]['label']
@@ -259,8 +309,28 @@ def build_publication_index(areas, teams, people, group):
             source = ''
             if affiliation_url not in {person['url'], person.get('author_url')}:
                 source = f' · [署名记录]({affiliation_url})'
-            lines.append(f'- **{title}** · {topic} · {person_links(person)}{source}')
-        lines.append('')
+            entries.append(f'- **{title}** · {topic} · {person_links(person)}{source}')
+        return [*entries, '']
+
+    if total > 1600:
+        parts = []
+        for team, rows in grouped.items():
+            if not parts or parts[-1][0] + len(rows) > 500:
+                parts.append((0, []))
+            size, members = parts[-1]
+            parts[-1] = (size + len(rows), [*members, (team, rows)])
+        for number, (_, members) in enumerate(parts, 1):
+            shard = f'{path.removesuffix(".md")}-part-{number}.md'
+            shard_lines = [f'# {label}（{number}/{len(parts)}）', '', f'[返回机构索引]({path})', '',
+                           ' · '.join(f'[{teams[team]["label"]}](#publications-{team})' for team, _ in members), '']
+            for team, rows in members:
+                heading = team_lines(team, rows)
+                lines.extend([*heading, f'[在 GitHub 查看作者名单]({shard}#publications-{team})', ''])
+                shard_lines.extend([*heading, *author_lines(team, rows)])
+            (ROOT / 'docs' / shard).write_text('\n'.join(shard_lines).rstrip() + '\n')
+    else:
+        for team, rows in grouped.items():
+            lines.extend(team_lines(team, rows) + author_lines(team, rows))
     (ROOT / 'docs' / path).write_text('\n'.join(lines).rstrip() + '\n')
 
 
@@ -305,7 +375,7 @@ def build_team_index(teams, people):
 def build_people_highlights(teams, people):
     lines = [
         '# AI 领军人物与新一代大模型人物', '',
-        '[人物目录](people.md) · [按公司或实验室](people-by-team.md)', '',
+        '[人物目录](people.md) · [按公司或实验室](people-by-team.md) · [国内领军人物详档](people-domestic-leaders.md)', '',
         ' · '.join(f'[{label}](#{focus})' for focus, label in HIGHLIGHT_LABELS.items()), '',
         '新一代人物按公开项目贡献收录。90 后入口按公开资料明确写出的 1990—1999 年出生年份整理。领军人物附已公开的技术职责、研究领导经历或创业出处。', '',
     ]
@@ -377,6 +447,7 @@ def build_people_index():
         '# 人物目录', '',
         f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
         f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
+        f'[国内领军人物详档](people-domestic-leaders.md) · [网页版查详情]({people_url(focus=DOMESTIC_LEADERS_FOCUS)})', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
         ' · '.join(f'[{label}名录]({path})' for path, label, _ in PUBLICATION_INDEXES.values()), '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',
@@ -409,4 +480,5 @@ def build_people_index():
         build_publication_index(areas, data['teams'], people, group)
     build_team_index(data.get('teams', {}), people)
     build_people_highlights(data.get('teams', {}), people)
+    build_domestic_leaders_index(areas, people)
     build_industry_index(areas, data.get('teams', {}), people)

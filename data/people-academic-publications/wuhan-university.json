@@ -42,6 +42,18 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s11263-020-01407-x"
     },
+    "W3134976640": {
+      "title": "A review of multimodal image matching: Methods and applications",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.inffus.2021.02.012",
+      "area": "computer-vision"
+    },
+    "W3137199127": {
+      "title": "Auto-AD: Autonomous Hyperspectral Anomaly Detection Network Based on Fully Convolutional Autoencoder",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tgrs.2021.3057721",
+      "area": "computer-vision"
+    },
     "W3157967435": {
       "title": "Learning deep semantic segmentation network under multiple weakly-supervised constraints for cross-domain remote sensing image semantic segmentation",
       "year": 2021,
@@ -54,11 +66,59 @@
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.ins.2021.05.022"
     },
+    "W3164160032": {
+      "title": "Deep Learning-based Anomaly Detection in Cyber-physical Systems: Progress and Opportunities",
+      "year": 2021,
+      "url": "https://doi.org/10.1145/3453155",
+      "area": "classic-machine-learning"
+    },
+    "W3170179936": {
+      "title": "Towards End-to-End Synthetic Speech Detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lsp.2021.3089437",
+      "area": "speech-and-audio"
+    },
+    "W3179323839": {
+      "title": "A deep learning method for building height estimation using high-resolution multi-view imagery over urban areas: A case study of 42 Chinese cities",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.rse.2021.112590",
+      "area": "classic-machine-learning"
+    },
+    "W3183600011": {
+      "title": "A deep translation (GAN) based change detection network for optical and SAR remote sensing images",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.isprsjprs.2021.07.007",
+      "area": "computer-vision"
+    },
     "W3195858154": {
       "title": "Stagewise Unsupervised Domain Adaptation With Adversarial Self-Training for Road Segmentation of Remote-Sensing Images",
       "year": 2021,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tgrs.2021.3104032"
+    },
+    "W3206476077": {
+      "title": "LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2110.08733",
+      "area": "computer-vision"
+    },
+    "W3208154594": {
+      "title": "A Normalized Gaussian Wasserstein Distance for Tiny Object Detection",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2110.13389",
+      "area": "computer-vision"
+    },
+    "W3209485964": {
+      "title": "Dynamic network embedding survey",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neucom.2021.03.138",
+      "area": "graph-learning-and-mining"
+    },
+    "W4210743106": {
+      "title": "Imbalanced data classification: A KNN and generative adversarial networks-based hybrid approach for intrusion detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.future.2022.01.026",
+      "area": "computer-vision"
     },
     "W4214763222": {
       "title": "DKDFN: Domain Knowledge-Guided deep collaborative fusion network for multimodal unitemporal remote sensing land cover classification",
@@ -72,6 +132,24 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1016/j.patcog.2022.108960"
     },
+    "W4283450732": {
+      "title": "UNetFormer: A UNet-like transformer for efficient semantic segmentation of remote sensing urban scene imagery",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.isprsjprs.2022.06.008",
+      "area": "computer-vision"
+    },
+    "W4311285712": {
+      "title": "Vaccine supply chain management: An intelligent system utilizing blockchain, IoT and machine learning",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jbusres.2022.113480",
+      "area": "classic-machine-learning"
+    },
+    "W4315490105": {
+      "title": "Deep Gradient Learning for Efficient Camouflaged Object Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s11633-022-1365-9",
+      "area": "computer-vision"
+    },
     "W4322706667": {
       "title": "Knowledge Graph Augmented Network Towards Multiview Representation Learning for Aspect-Based Sentiment Analysis",
       "year": 2023,
@@ -84,17 +162,71 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.inffus.2023.03.021"
     },
+    "W4380352301": {
+      "title": "PIXIU: A Large Language Model, Instruction Data and Evaluation Benchmark for Finance",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2306.05443",
+      "area": "retrieval-agents-evaluation"
+    },
     "W4382203217": {
       "title": "Comprehensive Graph Gradual Pruning for Sparse Training in Graph Neural Networks",
       "year": 2023,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tnnls.2023.3282049"
     },
+    "W4387105517": {
+      "title": "Heterogeneous Federated Learning: State-of-the-art and Research Challenges",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3625558",
+      "area": "classic-machine-learning"
+    },
+    "W4390848649": {
+      "title": "ChangeCLIP: Remote sensing change detection with multimodal vision-language representation learning",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.isprsjprs.2024.01.004",
+      "area": "classic-machine-learning"
+    },
+    "W4391467945": {
+      "title": "Spatiotemporal Enhancement and Interlevel Fusion Network for Remote Sensing Images Change Detection",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3360516",
+      "area": "computer-vision"
+    },
+    "W4391840810": {
+      "title": "Laser-Induced Skin-like Flexible Pressure Sensor for Artificial Intelligence Speech Recognition",
+      "year": 2024,
+      "url": "https://doi.org/10.1021/acsami.3c15844",
+      "area": "speech-and-audio"
+    },
+    "W4392640075": {
+      "title": "Performance assessment of machine learning algorithms for mapping of land use/land cover using remote sensing data",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.ejrs.2024.03.003",
+      "area": "classic-machine-learning"
+    },
+    "W4396621108": {
+      "title": "Diff-IF: Multi-modality image fusion via diffusion model with fusion knowledge prior",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.inffus.2024.102450",
+      "area": "multimodal-models"
+    },
     "W4399759382": {
       "title": "SkySenseGPT: A Fine-Grained Instruction Tuning Dataset and Model for Remote Sensing Vision-Language Understanding",
       "year": 2024,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2406.10100"
+    },
+    "W4400810737": {
+      "title": "MambaHSI: Spatial–Spectral Mamba for Hyperspectral Image Classification",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tgrs.2024.3430985",
+      "area": "computer-vision"
+    },
+    "W4404623641": {
+      "title": "Multilingual entity alignment by abductive knowledge reasoning on multiple knowledge graphs",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.engappai.2024.109660",
+      "area": "graph-learning-and-mining"
     },
     "W4404742642": {
       "title": "One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems",
@@ -330,6 +462,168 @@
       "author": "A5030274499",
       "work": "W4404742642",
       "id": "PPL2629"
+    },
+    {
+      "name": "Ge-Peng Ji",
+      "author": "A5001285878",
+      "work": "W4315490105",
+      "id": "PPL5792"
+    },
+    {
+      "name": "Guang Hua",
+      "author": "A5068604294",
+      "work": "W3170179936",
+      "id": "PPL5793"
+    },
+    {
+      "name": "Guotong Xue",
+      "author": "A5080417102",
+      "work": "W3209485964",
+      "id": "PPL5794"
+    },
+    {
+      "name": "Haijian Zhang",
+      "author": "A5003692319",
+      "work": "W3170179936",
+      "id": "PPL5795"
+    },
+    {
+      "name": "Hongwei Ding",
+      "author": "A5080389312",
+      "work": "W4210743106",
+      "id": "PPL5796"
+    },
+    {
+      "name": "Hui Hu",
+      "author": "A5100707165",
+      "work": "W4311285712",
+      "id": "PPL5797"
+    },
+    {
+      "name": "Jin Liu",
+      "author": "A5100327072",
+      "work": "W4404623641",
+      "id": "PPL5798"
+    },
+    {
+      "name": "Jinwang Wang",
+      "author": "A5057164374",
+      "work": "W3208154594",
+      "id": "PPL5799"
+    },
+    {
+      "name": "Junjue Wang",
+      "author": "A5062779308",
+      "work": "W3206476077",
+      "id": "PPL5800"
+    },
+    {
+      "name": "Libo Wang",
+      "author": "A5007419647",
+      "work": "W4283450732",
+      "id": "PPL5801"
+    },
+    {
+      "name": "Mang Ye",
+      "author": "A5008999954",
+      "work": "W4387105517",
+      "id": "PPL5802"
+    },
+    {
+      "name": "Qianqian Xie",
+      "author": "A5101868563",
+      "work": "W4380352301",
+      "id": "PPL5803"
+    },
+    {
+      "name": "Shaoyu Wang",
+      "author": "A5100770380",
+      "work": "W3137199127",
+      "id": "PPL5804"
+    },
+    {
+      "name": "Shenghui Fang",
+      "author": "A5088202494",
+      "work": "W4283450732",
+      "id": "PPL5805"
+    },
+    {
+      "name": "Sijun Dong",
+      "author": "A5047512987",
+      "work": "W4390848649",
+      "id": "PPL5806"
+    },
+    {
+      "name": "Xiaohui Cui",
+      "author": "A5009995771",
+      "work": "W4404623641",
+      "id": "PPL5807"
+    },
+    {
+      "name": "Xiaoliang Meng",
+      "author": "A5100937907",
+      "work": "W4390848649",
+      "id": "PPL5808"
+    },
+    {
+      "name": "Xinghua Li",
+      "author": "A5100626955",
+      "work": "W3183600011",
+      "id": "PPL5809"
+    },
+    {
+      "name": "Xingyu Jiang",
+      "author": "A5060407786",
+      "work": "W3134976640",
+      "id": "PPL5810"
+    },
+    {
+      "name": "Xiuwen Fang",
+      "author": "A5017072552",
+      "work": "W4387105517",
+      "id": "PPL5811"
+    },
+    {
+      "name": "Xunpeng Yi",
+      "author": "A5063351753",
+      "work": "W4396621108",
+      "id": "PPL5812"
+    },
+    {
+      "name": "Yanyuan Huang",
+      "author": "A5012827288",
+      "work": "W4391467945",
+      "id": "PPL5813"
+    },
+    {
+      "name": "Yapeng Li",
+      "author": "A5081701266",
+      "work": "W4400810737",
+      "id": "PPL5814"
+    },
+    {
+      "name": "Yinxia Cao",
+      "author": "A5072661100",
+      "work": "W3179323839",
+      "id": "PPL5815"
+    },
+    {
+      "name": "Yuan Luo",
+      "author": "A5100621073",
+      "work": "W3164160032",
+      "id": "PPL5816"
+    },
+    {
+      "name": "Yunfan Li",
+      "author": "A5101668906",
+      "work": "W4391840810",
+      "id": "PPL5817"
+    },
+    {
+      "name": "Zeeshan Zafar",
+      "author": "A5049550441",
+      "work": "W4392640075",
+      "id": "PPL5818"
     }
   ]
 }

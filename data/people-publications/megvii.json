@@ -6,6 +6,12 @@
     "url": "https://www.megvii.com/"
   },
   "works": {
+    "W1505701726": {
+      "title": "Naive-Deep Face Recognition: Touching the Limit of LFW Benchmark or Not?",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1501.04690",
+      "area": "computer-vision"
+    },
     "W2219124274": {
       "title": "Approaching human level facial landmark localization by deep learning",
       "year": 2015,
@@ -35,6 +41,12 @@
       "year": 2018,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/1805.00123"
+    },
+    "W2907715846": {
+      "title": "Rethinking on Multi-Stage Networks for Human Pose Estimation",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1901.00148",
+      "area": "computer-vision"
     },
     "W2914924014": {
       "title": "RPC: A Large-Scale Retail Product Checkout Dataset",
@@ -78,17 +90,53 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tpami.2021.3063496"
     },
+    "W3157914380": {
+      "title": "RepMLP: Re-parameterizing Convolutions into Fully-connected Layers for Image Recognition",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2105.01883",
+      "area": "computer-vision"
+    },
     "W3169317859": {
       "title": "Graph-MLP: Node Classification without Message Passing in Graph",
       "year": 2021,
       "area": "graph-learning-and-mining",
       "url": "https://arxiv.org/abs/2106.04051"
     },
+    "W3182809356": {
+      "title": "OIFlow: Occlusion-Inpainting Optical Flow Estimation by Unsupervised Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3093781",
+      "area": "classic-machine-learning"
+    },
     "W3184090563": {
       "title": "Delving deep into spatial pooling for squeeze-and-excitation networks",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1016/j.patcog.2021.108159"
+    },
+    "W3184164445": {
+      "title": "Filter pruning with a feature map entropy importance criterion for convolution neural networks compressing",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neucom.2021.07.034",
+      "area": "classic-machine-learning"
+    },
+    "W3199738066": {
+      "title": "Semi-Supervised Pixel-Level Scene Text Segmentation by Mutually Guided Network",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tip.2021.3113157",
+      "area": "computer-vision"
+    },
+    "W3206435284": {
+      "title": "Provably Improved Context-Based Offline Meta-RL with Attention and Contrastive Learning",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2102.10774",
+      "area": "classic-machine-learning"
+    },
+    "W4200629389": {
+      "title": "EPNet++: Cascade Bi-Directional Fusion for Multi-Modal 3D Object Detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tpami.2022.3228806",
+      "area": "computer-vision"
     },
     "W4377864950": {
       "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
@@ -108,6 +156,12 @@
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2312.06109"
     },
+    "W4392028652": {
+      "title": "Relation fusion propagation network for transductive few-shot learning",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.patcog.2024.110367",
+      "area": "classic-machine-learning"
+    },
     "W4399152130": {
       "title": "Is a 3D-Tokenized LLM the Key to Reliable Autonomous Driving?",
       "year": 2024,
@@ -120,11 +174,47 @@
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2409.03274"
     },
+    "W4403593146": {
+      "title": "Revisiting Prompt Pretraining of Vision-Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.06166",
+      "area": "multimodal-models"
+    },
     "W4404390452": {
       "title": "Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models",
       "year": 2024,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2411.02564"
+    },
+    "W4409473772": {
+      "title": "Multi-Frame Rolling Shutter Correction With Diffusion Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tcsvt.2025.3561031",
+      "area": "multimodal-models"
+    },
+    "W4413472157": {
+      "title": "Panacea+: Panoramic and Controllable Video Generation for Autonomous Driving",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tcsvt.2025.3601553",
+      "area": "multimodal-models"
+    },
+    "W4415135960": {
+      "title": "ORV: 4D Occupancy-centric Robot Video Generation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.03079",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2503-15024": {
+      "title": "Forensics-Bench: A Comprehensive Forgery Detection Benchmark Suite for Large Vision Language Models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2503.15024",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2506-05343": {
+      "title": "ContentV: Efficient Training of Video Generation Models with Limited Compute",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.05343",
+      "area": "multimodal-models"
     }
   },
   "people": [
@@ -307,6 +397,145 @@
       "author": "A5017575132",
       "work": "W2798542761",
       "id": "PPL1507"
+    },
+    {
+      "name": "Binyi Yin",
+      "author": "A5091558155",
+      "work": "W2907715846",
+      "id": "PPL4931"
+    },
+    {
+      "name": "Chuan Wang",
+      "author": "A5100443606",
+      "work": "W3199738066",
+      "id": "PPL4932"
+    },
+    {
+      "name": "Chunlong Xia",
+      "author": "A5040444122",
+      "work": "W3157914380",
+      "id": "PPL4933"
+    },
+    {
+      "name": "Fan Jia",
+      "author": "A5100659625",
+      "work": "W4413472157",
+      "id": "PPL4934"
+    },
+    {
+      "name": "Hao Luo",
+      "author": "A5071538550",
+      "work": "W2769346661",
+      "id": "PPL4935"
+    },
+    {
+      "name": "Hongyu Hao",
+      "author": "A5082843708",
+      "work": "W4392028652",
+      "id": "PPL4936"
+    },
+    {
+      "name": "Jiajun Liang",
+      "author": "A5035488063",
+      "work": "W4403593146",
+      "id": "PPL4937"
+    },
+    {
+      "name": "Kunming Luo",
+      "author": "A5101672879",
+      "work": "W3182809356",
+      "id": "PPL4938"
+    },
+    {
+      "name": "Mingbo Hong",
+      "author": "A5090432488",
+      "work": "W4409473772",
+      "id": "PPL4939"
+    },
+    {
+      "name": "Nianjin Ye",
+      "author": "A5083972141",
+      "work": "W3182809356",
+      "id": "PPL4940"
+    },
+    {
+      "name": "Qi Wu",
+      "author": "https://dblp.org/pid/96/3446-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2506-05343",
+      "id": "PPL4941"
+    },
+    {
+      "name": "Qi Yin",
+      "author": "A5044568872",
+      "work": "W1505701726",
+      "id": "PPL4942"
+    },
+    {
+      "name": "Qixiang Peng",
+      "author": "A5053343436",
+      "work": "W2907715846",
+      "id": "PPL4943"
+    },
+    {
+      "name": "Shichao Dong",
+      "author": "https://dblp.org/pid/67/8730-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2503-15024",
+      "id": "PPL4944",
+      "scholar": "A6dVGqEAAAAJ"
+    },
+    {
+      "name": "Tengteng Huang",
+      "author": "A5101753700",
+      "work": "W4200629389",
+      "id": "PPL4945"
+    },
+    {
+      "name": "Ting Jiang",
+      "author": "A5027774051",
+      "work": "W3184164445",
+      "id": "PPL4946"
+    },
+    {
+      "name": "Weilai Xiang",
+      "author": "A5017234039",
+      "work": "W2769346661",
+      "id": "PPL4947"
+    },
+    {
+      "name": "Yichen Wei",
+      "author": "A5101959185",
+      "work": "W2907715846",
+      "id": "PPL4948"
+    },
+    {
+      "name": "Yikang Ding",
+      "author": "A5013886309",
+      "work": "W4415135960",
+      "id": "PPL4949"
+    },
+    {
+      "name": "Yuanhao Huang",
+      "author": "A5024043542",
+      "work": "W3206435284",
+      "id": "PPL4950"
+    },
+    {
+      "name": "Yucheng Zhao",
+      "author": "A5113058534",
+      "work": "W4413472157",
+      "id": "PPL4951"
+    },
+    {
+      "name": "Yuyang Liu",
+      "author": "A5100373470",
+      "work": "W4404390452",
+      "id": "PPL4952"
+    },
+    {
+      "name": "Zhenyuan Chen",
+      "author": "A5049552251",
+      "work": "W4403593146",
+      "id": "PPL4953"
     }
   ]
 }

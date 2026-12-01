@@ -30,11 +30,23 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2508.08712"
     },
+    "W7106703338": {
+      "title": "DriveFlow: Rectified Flow Adaptation for Robust 3D Object Detection in Autonomous Driving",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2511.18713",
+      "area": "computer-vision"
+    },
     "W7128449306": {
       "title": "Longitudinal and Lateral Control for Discretionary Lane Change via Safe Multi-Agent Reinforcement Learning",
       "year": 2026,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tvt.2026.3662991"
+    },
+    "W7135206943": {
+      "title": "Beyond Single-Sample: Reliable Multi-Sample Distillation for Video Understanding",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.11423",
+      "area": "computer-vision"
     },
     "W7212279608": {
       "title": "X-AuT: Progressive Audio-Encoder Compression for Speech LLMs with Cross-Scale Distillation",
@@ -53,6 +65,18 @@
       "year": 2026,
       "area": "inference-systems",
       "url": "https://arxiv.org/abs/2610.02800"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2507-05227": {
+      "title": "NavigScene: Bridging Local Perception and Global Navigation for Beyond-Visual-Range Autonomous Driving",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.05227",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2606-20842": {
+      "title": "From Uncertainty to Stability and Fidelity: Guiding Sparse-View 3D Gaussian Splatting with Fisher Information",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.20842",
+      "area": "computer-vision"
     }
   },
   "people": [
@@ -151,6 +175,48 @@
       "author": "A5153935776",
       "work": "W7215132078",
       "id": "PPL1760"
+    },
+    {
+      "name": "Bo Xu",
+      "author": "https://dblp.org/pid/26/1194-31",
+      "work": "https://dblp.org/rec/journals/corr/abs-2507-05227",
+      "id": "PPL5062"
+    },
+    {
+      "name": "Caigao Jiang",
+      "author": "A5045901919",
+      "work": "W7215132078",
+      "id": "PPL5063"
+    },
+    {
+      "name": "Chaoda Zheng",
+      "author": "A5015757467",
+      "work": "W7106703338",
+      "id": "PPL5064"
+    },
+    {
+      "name": "Cheng Lu",
+      "author": "https://dblp.org/pid/91/1482-6",
+      "work": "https://dblp.org/rec/journals/corr/abs-2507-05227",
+      "id": "PPL5065"
+    },
+    {
+      "name": "Peipeng Chen",
+      "author": "A5031383306",
+      "work": "W7135206943",
+      "id": "PPL5066"
+    },
+    {
+      "name": "Yiming Zeng",
+      "author": "https://dblp.org/pid/430/9313",
+      "work": "https://dblp.org/rec/journals/corr/abs-2606-20842",
+      "id": "PPL5067"
+    },
+    {
+      "name": "Zetian Song",
+      "author": "A5102827286",
+      "work": "W7215132078",
+      "id": "PPL5068"
     }
   ]
 }

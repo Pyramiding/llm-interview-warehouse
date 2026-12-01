@@ -6,11 +6,41 @@
     "url": "https://www.westlake.edu.cn/"
   },
   "works": {
+    "W3127753524": {
+      "title": "Air-to-Air Visual Detection of Micro-UAVs: An Experimental Evaluation of Deep Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lra.2021.3056059",
+      "area": "classic-machine-learning"
+    },
+    "W4383340139": {
+      "title": "LogiQA 2.0—An Improved Dataset for Logical Reasoning in Natural Language Understanding",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/taslp.2023.3293046",
+      "area": "natural-language-processing"
+    },
+    "W4385970268": {
+      "title": "FusionAD: Multi-modality Fusion for Prediction and Planning Tasks of Autonomous Driving",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2308.01006",
+      "area": "computer-vision"
+    },
     "W4390573197": {
       "title": "Masked Modeling for Self-supervised Representation Learning on Vision and Beyond",
       "year": 2024,
       "area": "classic-machine-learning",
       "url": "https://arxiv.org/abs/2401.00897"
+    },
+    "W4391136507": {
+      "title": "A Survey on Evaluation of Large Language Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1145/3641289",
+      "area": "retrieval-agents-evaluation"
+    },
+    "W4391468387": {
+      "title": "A Survey on Generative Diffusion Models",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3361474",
+      "area": "multimodal-models"
     },
     "W4395481595": {
       "title": "Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation",
@@ -23,6 +53,12 @@
       "year": 2024,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2410.08565"
+    },
+    "W4410964376": {
+      "title": "Survey on Factuality in Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3742420",
+      "area": "model-architecture"
     },
     "W4414037010": {
       "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning",
@@ -105,6 +141,54 @@
       "author": "A5101728120",
       "work": "W4390573197",
       "id": "PPL3051"
+    },
+    {
+      "name": "Cunxiang Wang",
+      "author": "A5010758235",
+      "work": "W4391136507",
+      "id": "PPL6015"
+    },
+    {
+      "name": "Kaicheng Yu",
+      "author": "A5101195156",
+      "work": "W4385970268",
+      "id": "PPL6016"
+    },
+    {
+      "name": "Linyi Yang",
+      "author": "A5035082722",
+      "work": "W4391136507",
+      "id": "PPL6017"
+    },
+    {
+      "name": "Shiyu Zhao",
+      "author": "A5052346042",
+      "work": "W3127753524",
+      "id": "PPL6018"
+    },
+    {
+      "name": "Wenyang Gao",
+      "author": "A5035629029",
+      "work": "W4410964376",
+      "id": "PPL6019"
+    },
+    {
+      "name": "Zhangyang Gao",
+      "author": "A5060075172",
+      "work": "W4391468387",
+      "id": "PPL6020"
+    },
+    {
+      "name": "Zhenzhong Lan",
+      "author": "A5103239171",
+      "work": "W3127753524",
+      "id": "PPL6021"
+    },
+    {
+      "name": "Zhiyang Teng",
+      "author": "A5012543243",
+      "work": "W4383340139",
+      "id": "PPL6022"
     }
   ]
 }

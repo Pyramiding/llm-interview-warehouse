@@ -12,17 +12,47 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmm.2018.2876822"
     },
+    "W3127753524": {
+      "title": "Air-to-Air Visual Detection of Micro-UAVs: An Experimental Evaluation of Deep Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lra.2021.3056059",
+      "area": "classic-machine-learning"
+    },
+    "W3200528739": {
+      "title": "Collaborative Pushing and Grasping of Tightly Stacked Objects via Deep Reinforcement Learning",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/jas.2021.1004255",
+      "area": "classic-machine-learning"
+    },
     "W3211246039": {
       "title": "Dynamic Selective Network for RGB-D Salient Object Detection",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2021.3123548"
     },
+    "W4206982465": {
+      "title": "Age-Invariant Face Recognition by Multi-Feature Fusionand Decomposition with Self-attention",
+      "year": 2022,
+      "url": "https://doi.org/10.1145/3472810",
+      "area": "computer-vision"
+    },
+    "W4226109438": {
+      "title": "Towards Knowledge-Aware Video Captioning via Transitive Visual Relationship Detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tcsvt.2022.3169894",
+      "area": "computer-vision"
+    },
     "W4282009726": {
       "title": "Content-aware Recommendation via Dynamic Heterogeneous Graph Convolutional Network",
       "year": 2022,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.knosys.2022.109185"
+    },
+    "W4312183515": {
+      "title": "Improved YOLOv5 network for real-time multi-scale traffic sign detection",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s00521-022-08077-5",
+      "area": "computer-vision"
     },
     "W4312758889": {
       "title": "BAFN: Bi-Direction Attention Based Fusion Network for Multimodal Sentiment Analysis",
@@ -103,6 +133,54 @@
       "author": "A5070185855",
       "work": "W4282009726",
       "id": "PPL3132"
+    },
+    {
+      "name": "Bofeng Wu",
+      "author": "A5047021636",
+      "work": "W4226109438",
+      "id": "PPL6071"
+    },
+    {
+      "name": "Bolun Zheng",
+      "author": "A5063699066",
+      "work": "W4206982465",
+      "id": "PPL6072"
+    },
+    {
+      "name": "Dailin Lv",
+      "author": "A5015157950",
+      "work": "W3127753524",
+      "id": "PPL6073"
+    },
+    {
+      "name": "Junfan Wang",
+      "author": "A5075649212",
+      "work": "W4312183515",
+      "id": "PPL6074"
+    },
+    {
+      "name": "Wanzeng Kong",
+      "author": "A5003649465",
+      "work": "W4312758889",
+      "id": "PPL6075"
+    },
+    {
+      "name": "Yaoqi Sun",
+      "author": "A5048712886",
+      "work": "W4206982465",
+      "id": "PPL6076"
+    },
+    {
+      "name": "Yuxiang Yang",
+      "author": "A5042782010",
+      "work": "W3200528739",
+      "id": "PPL6077"
+    },
+    {
+      "name": "Zhekang Dong",
+      "author": "A5061517548",
+      "work": "W4312183515",
+      "id": "PPL6078"
     }
   ]
 }

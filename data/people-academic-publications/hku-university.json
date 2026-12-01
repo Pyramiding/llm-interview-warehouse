@@ -18,6 +18,18 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1007/s41095-022-0274-8"
     },
+    "W3181051035": {
+      "title": "R $^2$ LIVE: A Robust, Real-Time, LiDAR-Inertial-Visual Tightly-Coupled State Estimator and Mapping",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lra.2021.3095515",
+      "area": "computer-vision"
+    },
+    "W3183685035": {
+      "title": "Pixel-Level Extrinsic Self Calibration of High Resolution LiDAR and Camera in Targetless Environments",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/lra.2021.3098923",
+      "area": "computer-vision"
+    },
     "W3195311297": {
       "title": "ST3D++: Denoised Self-Training for Unsupervised Domain Adaptation on 3D Object Detection",
       "year": 2022,
@@ -30,17 +42,41 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tkde.2022.3144250"
     },
+    "W4229443124": {
+      "title": "Reinforcement learning for logistics and supply chain management: Methodologies, state of the art, and future opportunities",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.tre.2022.102712",
+      "area": "classic-machine-learning"
+    },
     "W4320843382": {
       "title": "A Reparameterized Discrete Diffusion Model for Text Generation",
       "year": 2023,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2302.05737"
     },
+    "W4362698359": {
+      "title": "Point‐LIO: Robust High‐Bandwidth Light Detection and Ranging Inertial Odometry",
+      "year": 2023,
+      "url": "https://doi.org/10.1002/aisy.202370029",
+      "area": "computer-vision"
+    },
+    "W4384159609": {
+      "title": "nnFormer: Volumetric Medical Image Segmentation via a 3D Transformer",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3293771",
+      "area": "computer-vision"
+    },
     "W4385656546": {
       "title": "CycleMLP: A MLP-Like Architecture for Dense Visual Predictions",
       "year": 2023,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tpami.2023.3303397"
+    },
+    "W4385965602": {
+      "title": "Radio2Text: Streaming Speech Recognition Using mmWave Radio Signals",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3610873",
+      "area": "speech-and-audio"
     },
     "W4386221015": {
       "title": "Context Autoencoder for Self-supervised Representation Learning",
@@ -66,11 +102,29 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2406.06525"
     },
+    "W4400613682": {
+      "title": "Deep learning for urban land use category classification: A review and experimental assessment",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.rse.2024.114290",
+      "area": "classic-machine-learning"
+    },
     "W4401202565": {
       "title": "ByteCheckpoint: A Unified Checkpointing System for Large Foundation Model Development",
       "year": 2024,
       "area": "model-architecture",
       "url": "https://arxiv.org/abs/2407.20143"
+    },
+    "W4401386967": {
+      "title": "DriveGPT4: Interpretable End-to-End Autonomous Driving Via Large Language Model",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/lra.2024.3440097",
+      "area": "model-architecture"
+    },
+    "W4401692204": {
+      "title": "A Survey on Graph Neural Networks and Graph Transformers in Computer Vision: A Task-Oriented Perspective",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3445463",
+      "area": "graph-learning-and-mining"
     },
     "W4402618489": {
       "title": "Quantum self-attention neural networks for text classification",
@@ -90,11 +144,35 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2501.08325"
     },
+    "W4406610920": {
+      "title": "T2I-CompBench++: An Enhanced and Comprehensive Benchmark for Compositional Text-to-Image Generation",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tpami.2025.3531907",
+      "area": "multimodal-models"
+    },
+    "W4408357561": {
+      "title": "Measuring gender and racial biases in large language models: Intersectional evidence from automated resume evaluation",
+      "year": 2025,
+      "url": "https://doi.org/10.1093/pnasnexus/pgaf089",
+      "area": "retrieval-agents-evaluation"
+    },
     "W4408841099": {
       "title": "NavCoT: Boosting LLM-Based Vision-and-Language Navigation via Learning Disentangled Reasoning",
       "year": 2025,
       "area": "model-architecture",
       "url": "https://doi.org/10.1109/tpami.2025.3554559"
+    },
+    "W4409134989": {
+      "title": "TransXNet: Learning Both Global and Local Dynamics With a Dual Dynamic Token Mixer for Visual Recognition",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tnnls.2025.3550979",
+      "area": "computer-vision"
+    },
+    "W4416051103": {
+      "title": "Dream 7B: Diffusion Large Language Models",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.15487",
+      "area": "model-architecture"
     },
     "W4417189833": {
       "title": "A Survey on Diffusion Models for Time Series and Spatio-Temporal Data",
@@ -113,6 +191,12 @@
       "year": 2025,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2512.14699"
+    },
+    "W4417517408": {
+      "title": "DanceGRPO: Unleashing GRPO on Visual Generation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.07818",
+      "area": "computer-vision"
     },
     "W7154220992": {
       "title": "Relax: An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
@@ -293,6 +377,90 @@
       "author": "A5122136707",
       "work": "W7202174808",
       "id": "PPL2777"
+    },
+    {
+      "name": "Chaoqi Chen",
+      "author": "A5007280855",
+      "work": "W4401692204",
+      "id": "PPL5887"
+    },
+    {
+      "name": "Chongjian Yuan",
+      "author": "A5041977264",
+      "work": "W3183685035",
+      "id": "PPL5888"
+    },
+    {
+      "name": "Dongjiao He",
+      "author": "A5016633668",
+      "work": "W4362698359",
+      "id": "PPL5889"
+    },
+    {
+      "name": "Hong-Yu Zhou",
+      "author": "A5100783219",
+      "work": "W4384159609",
+      "id": "PPL5890"
+    },
+    {
+      "name": "Jiacheng Ye",
+      "author": "A5102623311",
+      "work": "W4416051103",
+      "id": "PPL5891"
+    },
+    {
+      "name": "Jiafu An",
+      "author": "A5068513427",
+      "work": "W4408357561",
+      "id": "PPL5892"
+    },
+    {
+      "name": "Jiarong Lin",
+      "author": "A5086150473",
+      "work": "W3181051035",
+      "id": "PPL5893"
+    },
+    {
+      "name": "Kaiyi Huang",
+      "author": "A5080404996",
+      "work": "W4406610920",
+      "id": "PPL5894"
+    },
+    {
+      "name": "Meng Lou",
+      "author": "A5005569079",
+      "work": "W4409134989",
+      "id": "PPL5895"
+    },
+    {
+      "name": "Running Zhao",
+      "author": "A5057284689",
+      "work": "W4385965602",
+      "id": "PPL5896"
+    },
+    {
+      "name": "Yimo Yan",
+      "author": "A5072530346",
+      "work": "W4229443124",
+      "id": "PPL5897"
+    },
+    {
+      "name": "Zeyue Xue",
+      "author": "A5040083129",
+      "work": "W4417517408",
+      "id": "PPL5898"
+    },
+    {
+      "name": "Zhenhua Xu",
+      "author": "A5070461768",
+      "work": "W4401386967",
+      "id": "PPL5899"
+    },
+    {
+      "name": "Ziming Li",
+      "author": "A5101651746",
+      "work": "W4400613682",
+      "id": "PPL5900"
     }
   ]
 }

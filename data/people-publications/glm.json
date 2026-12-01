@@ -84,6 +84,12 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tkde.2025.3632394"
     },
+    "W7126106194": {
+      "title": "Augmenting Large Language Model With Prompt Engineering and Supervised Fine-Tuning in Non-Small Cell Lung Cancer Tumor-Node-Metastasis Staging: Framework Development and Validation",
+      "year": 2026,
+      "url": "https://doi.org/10.2196/77988",
+      "area": "training-alignment"
+    },
     "W7156754828": {
       "title": "AeSlides: Incentivizing Aesthetic Layout in LLM-Based Slide Generation via Verifiable Rewards",
       "year": 2026,
@@ -119,6 +125,18 @@
       "year": 2026,
       "area": "computer-vision",
       "url": "https://doi.org/10.3390/rs18172850"
+    },
+    "W7204499932": {
+      "title": "DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice",
+      "year": 2026,
+      "url": "https://doi.org/10.1186/s13020-026-01512-y",
+      "area": "model-architecture"
+    },
+    "W7214774229": {
+      "title": "ScopeIF: Improving Scope-Aware Precise Instruction-Following in Large Language Models via Graded Reward Modeling",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.32189",
+      "area": "model-architecture"
     },
     "W7215121376": {
       "title": "GFD-OPD: Guidance-Folded On-Policy Distillation of Diffusion Models Across Scales",
@@ -283,6 +301,36 @@
       "author": "A5087454508",
       "work": "W4411108312",
       "id": "PPL1678"
+    },
+    {
+      "name": "Chiyu Chen",
+      "author": "A5124192220",
+      "work": "W7126106194",
+      "id": "PPL5016"
+    },
+    {
+      "name": "Le Zhang",
+      "author": "A5148565809",
+      "work": "W7204499932",
+      "id": "PPL5017"
+    },
+    {
+      "name": "Xiaoying Ning",
+      "author": "A5153546718",
+      "work": "W7214774229",
+      "id": "PPL5018"
+    },
+    {
+      "name": "Xuancheng Huang",
+      "author": "A5103874857",
+      "work": "W7156754828",
+      "id": "PPL5019"
+    },
+    {
+      "name": "Ying Zhang",
+      "author": "A5153479473",
+      "work": "W7214774229",
+      "id": "PPL5020"
     }
   ]
 }

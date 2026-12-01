@@ -36,6 +36,18 @@
       "area": "natural-language-processing",
       "url": "https://arxiv.org/abs/2010.12405"
     },
+    "W3143551070": {
+      "title": "BIM security: A critical review and recommendations using encryption strategy and blockchain",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.autcon.2021.103682",
+      "area": "recommender-systems"
+    },
+    "W4221150253": {
+      "title": "Graph Neural Networks for Wireless Communications: From Theory to Practice",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/twc.2022.3219840",
+      "area": "graph-learning-and-mining"
+    },
     "W4281650445": {
       "title": "Unified route representation learning for multi-modal transportation recommendation with spatiotemporal pre-training",
       "year": 2022,
@@ -47,6 +59,12 @@
       "year": 2022,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.knosys.2022.109185"
+    },
+    "W4309674289": {
+      "title": "Survey of Hallucination in Natural Language Generation",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3571730",
+      "area": "natural-language-processing"
     },
     "W4309957684": {
       "title": "Latent Video Diffusion Models for High-Fidelity Long Video Generation",
@@ -65,6 +83,18 @@
       "year": 2023,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1109/tkde.2023.3250463"
+    },
+    "W4366492495": {
+      "title": "Zebra: When Temporal Graph Neural Networks Meet Temporal Personalized PageRank",
+      "year": 2023,
+      "url": "https://doi.org/10.14778/3583140.3583150",
+      "area": "graph-learning-and-mining"
+    },
+    "W4376312115": {
+      "title": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.06500",
+      "area": "multimodal-models"
     },
     "W4386148612": {
       "title": "LLMRec: Benchmarking Large Language Models on Recommendation Task",
@@ -113,6 +143,12 @@
       "year": 2024,
       "area": "multimodal-models",
       "url": "https://arxiv.org/abs/2410.10429"
+    },
+    "W4407245277": {
+      "title": "Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.04128",
+      "area": "speech-and-audio"
     },
     "W4414432428": {
       "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
@@ -311,6 +347,90 @@
       "author": "A5101353826",
       "work": "W4394708573",
       "id": "PPL2751"
+    },
+    {
+      "name": "Andrea Madotto",
+      "author": "A5061096363",
+      "work": "W4309674289",
+      "id": "PPL5873"
+    },
+    {
+      "name": "Etsuko Ishii",
+      "author": "A5010121592",
+      "work": "W4309674289",
+      "id": "PPL5874"
+    },
+    {
+      "name": "Moumita Das",
+      "author": "A5102778248",
+      "work": "W3143551070",
+      "id": "PPL5875"
+    },
+    {
+      "name": "Pascale Fung",
+      "author": "A5065856469",
+      "work": "W4309674289",
+      "id": "PPL5876"
+    },
+    {
+      "name": "Rita Frieske",
+      "author": "A5040690315",
+      "work": "W4309674289",
+      "id": "PPL5877"
+    },
+    {
+      "name": "Tiezheng Yu",
+      "author": "A5081246075",
+      "work": "W4309674289",
+      "id": "PPL5878"
+    },
+    {
+      "name": "Wenliang Dai",
+      "author": "A5108499414",
+      "work": "W4376312115",
+      "id": "PPL5879"
+    },
+    {
+      "name": "Xingyu Tao",
+      "author": "A5080030650",
+      "work": "W3143551070",
+      "id": "PPL5880"
+    },
+    {
+      "name": "Yan Xu",
+      "author": "A5100378208",
+      "work": "W4309674289",
+      "id": "PPL5881"
+    },
+    {
+      "name": "Ye Jin Bang",
+      "author": "A5038748527",
+      "work": "W4309674289",
+      "id": "PPL5882"
+    },
+    {
+      "name": "Yifei Shen",
+      "author": "A5114889635",
+      "work": "W4221150253",
+      "id": "PPL5883"
+    },
+    {
+      "name": "Yiming Li",
+      "author": "A5100346319",
+      "work": "W4366492495",
+      "id": "PPL5884"
+    },
+    {
+      "name": "Zhen Ye",
+      "author": "A5019978970",
+      "work": "W4407245277",
+      "id": "PPL5885"
+    },
+    {
+      "name": "Ziwei Ji",
+      "author": "A5010444468",
+      "work": "W4309674289",
+      "id": "PPL5886"
     }
   ]
 }

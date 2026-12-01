@@ -36,11 +36,29 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2020.2973513"
     },
+    "W3120940268": {
+      "title": "Efficient 3D Point Cloud Feature Learning for Large-Scale Place Recognition",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tip.2021.3136714",
+      "area": "computer-vision"
+    },
+    "W3122294042": {
+      "title": "Blockchain Assisted Decentralized Federated Learning (BLADE-FL): Performance Analysis and Resource Allocation",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tpds.2021.3138848",
+      "area": "classic-machine-learning"
+    },
     "W3128487205": {
       "title": "An Accurate and Lightweight Method for Human Body Image Super-Resolution",
       "year": 2021,
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tip.2021.3055737"
+    },
+    "W3139209346": {
+      "title": "Temperature-Constrained Reliability Optimization of Industrial Cyber-Physical Systems Using Machine Learning and Feedback Control",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tase.2021.3062408",
+      "area": "classic-machine-learning"
     },
     "W3175515048": {
       "title": "PVT v2: Improved baselines with pyramid vision transformer",
@@ -54,11 +72,41 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tcsvt.2021.3100842"
     },
+    "W4224138390": {
+      "title": "Multi-level graph learning network for hyperspectral image classification",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.patcog.2022.108705",
+      "area": "graph-learning-and-mining"
+    },
     "W4226152953": {
       "title": "Dual Convolutional Neural Networks for Low-Level Vision",
       "year": 2022,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1007/s11263-022-01583-y"
+    },
+    "W4319303166": {
+      "title": "One-Stage Cascade Refinement Networks for Infrared Small Target Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tgrs.2023.3243062",
+      "area": "computer-vision"
+    },
+    "W4367663280": {
+      "title": "Flexible Fusion Network for Multi-Modal Brain Tumor Segmentation",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/jbhi.2023.3271808",
+      "area": "computer-vision"
+    },
+    "W4385257519": {
+      "title": "Centralized Feature Pyramid for Object Detection",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tip.2023.3297408",
+      "area": "computer-vision"
+    },
+    "W4389352357": {
+      "title": "Context Disentangling and Prototype Inheriting for Robust Visual Grounding",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tpami.2023.3339628",
+      "area": "computer-vision"
     },
     "W4410616445": {
       "title": "Spatially adaptive pyramid feature fusion for scale-aware crowd counting",
@@ -127,6 +175,54 @@
       "author": "A5017096005",
       "work": "W2832876791",
       "id": "PPL3142"
+    },
+    {
+      "name": "Dong Zhang",
+      "author": "A5101818657",
+      "work": "W4385257519",
+      "id": "PPL6007"
+    },
+    {
+      "name": "Hengyi Yang",
+      "author": "A5035673271",
+      "work": "W4367663280",
+      "id": "PPL6008"
+    },
+    {
+      "name": "Jun Li",
+      "author": "A5100691319",
+      "work": "W3122294042",
+      "id": "PPL6009"
+    },
+    {
+      "name": "Junlong Zhou",
+      "author": "A5102905745",
+      "work": "W3139209346",
+      "id": "PPL6010"
+    },
+    {
+      "name": "Le Hui",
+      "author": "A5030769176",
+      "work": "W3120940268",
+      "id": "PPL6011"
+    },
+    {
+      "name": "Sheng Wan",
+      "author": "A5101525398",
+      "work": "W4224138390",
+      "id": "PPL6012"
+    },
+    {
+      "name": "Wei Tang",
+      "author": "A5101459385",
+      "work": "W4389352357",
+      "id": "PPL6013"
+    },
+    {
+      "name": "Yimian Dai",
+      "author": "A5101658016",
+      "work": "W4319303166",
+      "id": "PPL6014"
     }
   ]
 }

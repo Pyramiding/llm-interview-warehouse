@@ -1,0 +1,37 @@
+{
+  "team": "chinaunicom-company",
+  "organization": {
+    "label": "中国联通 / China Unicom",
+    "group": "domestic",
+    "url": "https://www.chinaunicom.com.cn/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/icmcs/Wang0ZLNX24": {
+      "title": "VS3D: A Vote-Based Semi-Supervised 3D Object Detection Framework for Point Clouds",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/ICME57554.2024.10687398",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2404-02411": {
+      "title": "A Unified Editing Method for Co-Speech Gesture Generation via Diffusion Inversion",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.02411",
+      "area": "speech-and-audio"
+    }
+  },
+  "people": [
+    {
+      "name": "Yang Zhao",
+      "author": "https://dblp.org/pid/50/2082-28",
+      "work": "https://dblp.org/rec/conf/icmcs/Wang0ZLNX24",
+      "id": "PPL5135"
+    },
+    {
+      "name": "Zeyu Zhao",
+      "author": "https://dblp.org/pid/183/9558-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2404-02411",
+      "id": "PPL5136",
+      "scholar": "MtgHJb0AAAAJ"
+    }
+  ]
+}

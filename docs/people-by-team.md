@@ -12,15 +12,15 @@
 
 ## 国内 AI 公司与实验室
 
-[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research) · [百度 / 网页搜索](#team-baidu-search) · [百度 / 视觉与机器翻译](#team-baidu-research) · [华为诺亚方舟实验室](#team-huawei-noah) · [美团 / 搜索、推荐与增长](#team-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#team-ant-graph) · [科大讯飞 / 语音与音频](#team-iflytek-speech) · [阿里巴巴达摩院](#team-alibaba-damo) · [腾讯 / 微信 AI](#team-wechat-ai) · [腾讯 AI Lab](#team-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#team-oppo) · [地平线](#team-horizon) · [Momenta](#team-momenta) · [小鹏 / 小鹏机器人](#team-xpeng) · [海康威视](#team-hikvision) · [网易游戏 / 网易伏羲](#team-netease-games) · [知乎 / 推荐技术](#team-zhihu-recsys) · [小米 / 语音与音频](#team-xiaomi-speech) · [微众银行 / FATE](#team-webank) · [字节跳动 / 抖音搜索与推荐](#team-bytedance-recsys) · [腾讯 / 平台与内容事业群](#team-tencent-pcg) · [腾讯广告](#team-tencent-ads) · [快手 / 搜索与推荐](#team-kuaishou-recsys) · [网易云音乐](#team-netease-cloud-music) · [腾讯 / 微信视觉](#team-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#team-bilibili-recsys) · [阿里巴巴 / Alibaba](#team-alibaba-company) · [蚂蚁集团 / Ant Group](#team-ant-company) · [百度 / Baidu](#team-baidu-company) · [字节跳动 / ByteDance](#team-bytedance-company) · [华为 / Huawei](#team-huawei-company) · [科大讯飞 / iFLYTEK](#team-iflytek-company) · [京东 / JD.com](#team-jd-company) · [快手 / Kuaishou](#team-kuaishou-company) · [美团 / Meituan](#team-meituan-company) · [网易 / NetEase](#team-netease-company) · [腾讯 / Tencent](#team-tencent-company) · [小米 / Xiaomi](#team-xiaomi-company)
+[DeepSeek](#team-deepseek) · [阿里巴巴 / 通义千问](#team-qwen) · [字节跳动 Seed](#team-seed) · [腾讯混元](#team-hunyuan) · [月之暗面 / Kimi](#team-kimi) · [智谱（Z.ai / GLM）](#team-glm) · [MiniMax](#team-minimax) · [百度文心 / ERNIE](#team-baidu) · [华为 / 盘古](#team-huawei) · [商汤科技](#team-sensetime) · [小米 / MiMo](#team-xiaomi) · [阶跃星辰](#team-stepfun) · [美团 / LongCat](#team-meituan) · [快手 / 可灵 AI](#team-kuaishou) · [百川智能](#team-baichuan) · [零一万物 / Yi](#team-yi) · [面壁智能 / OpenBMB（MiniCPM）](#team-openbmb) · [生数科技 / Vidu](#team-shengshu) · [京东 / JD AI Research](#team-jd) · [蚂蚁集团 / 百灵](#team-ant) · [科大讯飞 / 星火](#team-iflytek) · [小红书 / RedNote](#team-rednote) · [哔哩哔哩 / IndexTeam](#team-bilibili) · [网易有道 / 子曰](#team-netease) · [滴滴 / DiDi AI Labs](#team-didi) · [旷视科技 / Megvii Research](#team-megvii) · [智象未来 / HiDream.ai](#team-hidream) · [Manus / Butterfly Effect](#team-manus) · [阿里巴巴 / 钉钉与千问办公](#team-dingtalk) · [智元机器人 / AgiBot](#team-agibot) · [宇树科技 / Unitree](#team-unitree) · [vivo AI Lab / 蓝心](#team-vivo) · [Lepton AI / DGX Cloud Lepton](#team-lepton) · [太极图形 / Taichi Graphics](#team-taichi) · [阿里巴巴 / 搜索、广告与推荐](#team-alibaba-research) · [百度 / 网页搜索](#team-baidu-search) · [百度 / 视觉与机器翻译](#team-baidu-research) · [华为诺亚方舟实验室](#team-huawei-noah) · [美团 / 搜索、推荐与增长](#team-meituan-search-recsys) · [蚂蚁集团 / 图学习与风控](#team-ant-graph) · [科大讯飞 / 语音与音频](#team-iflytek-speech) · [阿里巴巴达摩院](#team-alibaba-damo) · [腾讯 / 微信 AI](#team-wechat-ai) · [腾讯 AI Lab](#team-tencent-ai-lab) · [OPPO 研究院 / OPPO US Research](#team-oppo) · [地平线](#team-horizon) · [Momenta](#team-momenta) · [小鹏 / 小鹏机器人](#team-xpeng) · [海康威视](#team-hikvision) · [网易游戏 / 网易伏羲](#team-netease-games) · [知乎 / 推荐技术](#team-zhihu-recsys) · [小米 / 语音与音频](#team-xiaomi-speech) · [微众银行 / FATE](#team-webank) · [字节跳动 / 抖音搜索与推荐](#team-bytedance-recsys) · [腾讯 / 平台与内容事业群](#team-tencent-pcg) · [腾讯广告](#team-tencent-ads) · [快手 / 搜索与推荐](#team-kuaishou-recsys) · [网易云音乐](#team-netease-cloud-music) · [腾讯 / 微信视觉](#team-wechat-vision) · [哔哩哔哩 / 搜索与推荐](#team-bilibili-recsys) · [阿里巴巴 / Alibaba](#team-alibaba-company) · [蚂蚁集团 / Ant Group](#team-ant-company) · [百度 / Baidu](#team-baidu-company) · [字节跳动 / ByteDance](#team-bytedance-company) · [寒武纪 / Cambricon](#team-cambricon-company) · [中国移动 / China Mobile](#team-chinamobile-company) · [中国电信 / China Telecom](#team-chinatelecom-company) · [中国联通 / China Unicom](#team-chinaunicom-company) · [大疆 / DJI](#team-dji-company) · [华为 / Huawei](#team-huawei-company) · [科大讯飞 / iFLYTEK](#team-iflytek-company) · [浪潮 / Inspur](#team-inspur-company) · [京东 / JD.com](#team-jd-company) · [快手 / Kuaishou](#team-kuaishou-company) · [联想 / Lenovo](#team-lenovo-company) · [美团 / Meituan](#team-meituan-company) · [网易 / NetEase](#team-netease-company) · [OPPO](#team-oppo-company) · [中国平安 / Ping An](#team-pingan-company) · [腾讯 / Tencent](#team-tencent-company) · [小米 / Xiaomi](#team-xiaomi-company)
 
 <a id="team-deepseek"></a>
 
-### DeepSeek（36 位）
+### DeepSeek（60 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=deepseek#library) · [团队官网或项目](https://github.com/deepseek-ai)
 
-[查本机构 24 位论文作者](people-publications.md#publications-deepseek)
+[查本机构 48 位论文作者](people-publications.md#publications-deepseek)
 
 - **[郭达雅 Daya Guo](people.md#ppl056)** · 署名 DeepSeekMath、DeepSeek-Coder 与 DeepSeek-R1，R1 的 Nature 论文列为共同贡献作者。 [个人主页](https://guoday.github.io/index.html) · [Google Scholar](https://scholar.google.com/citations?user=gCG4cPYAAAAJ) · [DeepSeek-R1 论文](https://www.nature.com/articles/s41586-025-09422-z)
 - **[梁文锋 Liang Wenfeng](people.md#ppl057)** · DeepSeek 创始人，署名 DeepSeek-V3 技术报告。 [机构人物页](https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=52646) · [DeepSeek-V3 技术报告](https://arxiv.org/abs/2412.19437)
@@ -117,11 +117,11 @@
 
 <a id="team-glm"></a>
 
-### 智谱（Z.ai / GLM）（37 位）
+### 智谱（Z.ai / GLM）（42 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=glm#library) · [团队官网或项目](https://github.com/zai-org)
 
-[查本机构 26 位论文作者](people-publications.md#publications-glm)
+[查本机构 31 位论文作者](people-publications.md#publications-glm)
 
 - **[唐杰 Jie Tang](people.md#ppl050)** · 署名 GLM、GLM-130B 和 GLM-5 等清华与智谱相关工作。 [个人主页](https://keg.cs.tsinghua.edu.cn/jietang/) · [GLM 论文](https://aclanthology.org/2022.acl-long.26/) · [团队或任职出处](https://arxiv.org/abs/2602.15763)
 - **[杜政晓 Zhengxiao Du](people.md#ppl051)** · 署名 GLM-130B 和 GLM-4.5V，多篇 GLM 相关报告公开可查。 [个人主页](https://zxdu.xyz/) · [Google Scholar](https://scholar.google.com/citations?user=A8x07E0AAAAJ) · [GLM-130B 项目](https://models.aminer.cn/glm-130b/index-cn.html) · [团队或任职出处](https://arxiv.org/abs/2507.01006)
@@ -137,11 +137,11 @@
 
 <a id="team-minimax"></a>
 
-### MiniMax（21 位）
+### MiniMax（25 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=minimax#library) · [团队官网或项目](https://www.minimax.io/)
 
-[查本机构 14 位论文作者](people-publications.md#publications-minimax)
+[查本机构 18 位论文作者](people-publications.md#publications-minimax)
 
 - **[闫俊杰 Junjie Yan](people.md#ppl148)** · 投资者关系页列为创始人、CEO 和 CTO，负责人工智能研发战略。 [机构人物页](https://ir.minimax.io/corporate-information/management) · [MiniMax-01 技术报告](https://arxiv.org/abs/2501.08313)
 - **[Guojun Zhang](people.md#ppl149)** · 曾在 MiniMax 从事大模型后训练，署名 MiniMax-01。 [个人主页](https://gordon-guojun-zhang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=p8Y0xJEAAAAJ) · [MiniMax-01 技术报告](https://arxiv.org/abs/2501.08313)
@@ -173,11 +173,11 @@
 
 <a id="team-sensetime"></a>
 
-### 商汤科技（45 位）
+### 商汤科技（70 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sensetime#library) · [团队官网或项目](https://www.sensetime.com/)
 
-[查本机构 40 位论文作者](people-publications.md#publications-sensetime)
+[查本机构 65 位论文作者](people-publications.md#publications-sensetime)
 
 - **[Kai Chen](people.md#ppl163)** · 个人主页记录在商汤管理计算机视觉研发团队，署名当时的 MMDetection 合作研究。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
 - **[Manyuan Zhang](people.md#ppl165)** · 个人主页记录曾在商汤从事计算机视觉研究。 [个人主页](https://manyuan97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ZYmcm0EAAAAJ) · [LongCat-Flash 技术报告](https://arxiv.org/abs/2509.01322)
@@ -196,11 +196,11 @@
 
 <a id="team-stepfun"></a>
 
-### 阶跃星辰（27 位）
+### 阶跃星辰（48 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=stepfun#library) · [团队官网或项目](https://www.stepfun.com/)
 
-[查本机构 24 位论文作者](people-publications.md#publications-stepfun)
+[查本机构 45 位论文作者](people-publications.md#publications-stepfun)
 
 - **[姜大昕 Daxin Jiang](people.md#ppl171)** · 阶跃星辰联合创始人，参与 Step 系列模型研究。 [学术作者页](https://dblp.org/pid/77/5094.html) · [Step-3 技术报告](https://arxiv.org/abs/2507.19427) · [团队或任职出处](https://www.scmp.com/tech/tech-trends/article/3269507/chinese-ai-can-benefit-bigger-models-more-data-says-start-founder)
 - **[Zili Wang](people.md#ppl172)** · 个人主页记载在 Step-3 的预训练分工。 [个人主页](https://commencement.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=E9zWgmwAAAAJ) · [Step-3 技术报告](https://arxiv.org/abs/2507.19427)
@@ -224,11 +224,11 @@
 
 <a id="team-baichuan"></a>
 
-### 百川智能（17 位）
+### 百川智能（33 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baichuan#library) · [团队官网或项目](https://www.baichuan-ai.com/)
 
-[查本机构 16 位论文作者](people-publications.md#publications-baichuan)
+[查本机构 32 位论文作者](people-publications.md#publications-baichuan)
 
 - **[王炳宁 Bingning Wang](people.md#ppl167)** · 署名百川智能的 Baichuan 2 技术报告。 [个人主页](https://www.bingning.wang/) · [Google Scholar](https://scholar.google.com/citations?user=wW00MTkAAAAJ) · [Baichuan 2 技术报告](https://arxiv.org/abs/2309.10305)
 
@@ -290,11 +290,11 @@
 
 <a id="team-rednote"></a>
 
-### 小红书 / RedNote（37 位）
+### 小红书 / RedNote（69 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=rednote#library) · [团队官网或项目](https://github.com/rednote-hilab)
 
-[查本机构 32 位论文作者](people-publications.md#publications-rednote)
+[查本机构 64 位论文作者](people-publications.md#publications-rednote)
 
 - **[Karl Luo](people.md#ppl205)** · 个人主页列为机器学习系统负责人，列出搜广推和 OneModel 工作。 [个人主页](https://whitelok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tKJPx-oAAAAJ) · [OneModel 排序模型论文](https://arxiv.org/abs/2608.18606)
 - **[Yinqi Zhang](people.md#ppl358)** · OneModel 论文列为小红书算法团队。 [学术作者页](https://dblp.org/pid/74/2371.html) · [OneModel：A Unified Foundation for Platform-Scale Multi-Scenario Ranking](https://arxiv.org/abs/2608.18606) · [团队或任职出处](https://arxiv.org/html/2608.18606v1)
@@ -304,9 +304,11 @@
 
 <a id="team-bilibili"></a>
 
-### 哔哩哔哩 / IndexTeam（1 位）
+### 哔哩哔哩 / IndexTeam（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bilibili#library) · [团队官网或项目](https://github.com/index-tts/index-tts)
+
+[查本机构 2 位论文作者](people-publications.md#publications-bilibili)
 
 - **[Siyi Zhou](people.md#ppl224)** · 署名哔哩哔哩 IndexTeam 的 IndexTTS2 语音合成系统。 [学术作者页](https://dblp.org/pid/329/1118.html) · [IndexTTS2](https://arxiv.org/abs/2506.21619) · [团队或任职出处](https://index-tts.github.io/index-tts2.github.io/)
 
@@ -320,20 +322,22 @@
 
 <a id="team-didi"></a>
 
-### 滴滴 / DiDi AI Labs（2 位）
+### 滴滴 / DiDi AI Labs（11 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=didi#library) · [团队官网或项目](https://www.didiglobal.com/)
+
+[查本机构 9 位论文作者](people-publications.md#publications-didi)
 
 - **[叶杰平 Jieping Ye](people.md#ppl207)** · 署名滴滴 AI Labs 参与的出行需求多图学习预测研究，并参与在线派单与调度研究。 [个人主页](https://www.yelabs.net/) · [Large-Scale Order Dispatch](https://www.kdd.org/kdd2018/accepted-papers/view/large-scale-order-dispatch-in-on-demand-ride-sharing-platforms-a-learning-a) · [团队或任职出处](https://arxiv.org/abs/2011.05602)
 - **[秦志伟 Zhiwei (Tony) Qin](people.md#ppl369)** · 论文发表时署名 DiDi Labs，并担任通讯作者。 [个人主页](https://tonyzqin.wordpress.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=ihrsE0sAAAAJ) · [Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning](https://doi.org/10.1287/inte.2020.1047) · [团队或任职出处](https://pubsonline.informs.org/doi/10.1287/inte.2020.1047)
 
 <a id="team-megvii"></a>
 
-### 旷视科技 / Megvii Research（36 位）
+### 旷视科技 / Megvii Research（59 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=megvii#library) · [团队官网或项目](https://www.megvii.com/)
 
-[查本机构 30 位论文作者](people-publications.md#publications-megvii)
+[查本机构 53 位论文作者](people-publications.md#publications-megvii)
 
 - **[张祥雨 Xiangyu Zhang](people.md#ppl203)** · 在旷视研究移动端视觉模型，署名 ShuffleNet。 [学术作者页](https://dblp.org/rec/conf/cvpr/ZhangZLS18.html) · [Google Scholar](https://scholar.google.com/citations?user=yuB-cfoAAAAJ) · [ShuffleNet](https://arxiv.org/abs/1707.01083)
 - **[孙剑 Jian Sun](people.md#ppl208)** · 曾任旷视首席科学家，与团队研究轻量目标检测器 ThunderNet。 [个人主页](https://www.jiansun.org/) · [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [团队或任职出处](https://openaccess.thecvf.com/content_ICCV_2019/html/Qin_ThunderNet_Towards_Real-Time_Generic_Object_Detection_on_Mobile_Devices_ICCV_2019_paper.html)
@@ -385,9 +389,11 @@
 
 <a id="team-vivo"></a>
 
-### vivo AI Lab / 蓝心（3 位）
+### vivo AI Lab / 蓝心（9 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=vivo#library) · [团队官网或项目](https://github.com/vivo-ai-lab/BlueLM)
+
+[查本机构 6 位论文作者](people-publications.md#publications-vivo)
 
 - **[Xudong Lu](people.md#ppl235)** · 署名 vivo 与合作机构的 BlueLM-V-3B 研究，列为第一作者。 [个人主页](https://lucky-lance.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=G9jWIggAAAAJ) · [BlueLM-V-3B](https://arxiv.org/abs/2411.10640) · [团队或任职出处](https://github.com/vivo-ai-lab/BlueLM)
 - **[Bo Li](people.md#ppl381)** · 个人主页列出 vivo 影像研究经历及此前腾讯优图经历。 [个人主页](https://libraboli.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=NVzQ87sAAAAJ) · [EditHF-1M](https://arxiv.org/abs/2603.14916)
@@ -447,10 +453,11 @@
 
 <a id="team-huawei-noah"></a>
 
-### 华为诺亚方舟实验室（6 位）
+### 华为诺亚方舟实验室（7 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huawei-noah#library) · [团队官网或项目](https://www.noahlab.com.hk/)
 
+- **[李航 Hang Li](people.md#ppl258)** · 个人主页记录 2012—2017 年在华为诺亚方舟实验室工作。 [个人主页](https://hangli-hl.github.io/) · [Learning to Rank: From Pairwise Approach to Listwise Approach](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2007-40.pdf)
 - **[朱杰明 Jieming Zhu](people.md#ppl269)** · 公开主页列有华为诺亚方舟实验室的推荐与广告研究。 [个人主页](https://jiemingzhu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=oNKerP8AAAAJ) · [FuxiCTR](https://github.com/reczoo/FuxiCTR)
 - **[Huifeng Guo](people.md#ppl319)** · 署名华为诺亚方舟实验室等团队的 DeepFM 研究。 [学术作者页](https://ijcai.org/authors/huifeng-guo/) · [Google Scholar](https://scholar.google.com/citations?user=jlBcPn8AAAAJ) · [DeepFM](https://ijcai.org/Proceedings/2017/239)
 - **[Ruiming Tang](people.md#ppl364)** · 署名华为诺亚方舟实验室等团队的 DeepFM，研究 CTR 预测和特征交互。 [学术作者页](https://dblp.org/pid/24/10003.html) · [Google Scholar](https://scholar.google.com/citations?user=vXbEJfQAAAAJ) · [OneRec-V2 Technical Report](https://arxiv.org/abs/2508.20900) · [团队或任职出处](https://ijcai.org/Proceedings/2017/239)
@@ -527,11 +534,11 @@
 
 <a id="team-horizon"></a>
 
-### 地平线（24 位）
+### 地平线（44 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=horizon#library) · [团队官网或项目](https://www.horizon.auto/)
 
-[查本机构 22 位论文作者](people-publications.md#publications-horizon)
+[查本机构 42 位论文作者](people-publications.md#publications-horizon)
 
 - **[Xuewu Lin](people.md#ppl389)** · 地平线维护 Sparse4D 官方项目并在引用中列出作者。 [个人开发主页](https://github.com/linxuewu) · [Sparse4D](https://arxiv.org/abs/2211.10581) · [团队或任职出处](https://github.com/HorizonRobotics/Sparse4D)
 - **[Tianwei Lin](people.md#ppl394)** · 个人主页列出地平线研究员身份。 [个人主页](https://wzmsltw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=9oQiDgsAAAAJ) · [Sparse4D](https://arxiv.org/abs/2211.10581)
@@ -546,22 +553,22 @@
 
 <a id="team-xpeng"></a>
 
-### 小鹏 / 小鹏机器人（18 位）
+### 小鹏 / 小鹏机器人（25 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xpeng#library) · [团队官网或项目](https://xpeng-robotics.github.io/)
 
-[查本机构 16 位论文作者](people-publications.md#publications-xpeng)
+[查本机构 23 位论文作者](people-publications.md#publications-xpeng)
 
 - **[张啸宇 Xiaoyu Zhang](people.md#ppl385)** · 个人主页列出小鹏机器人研究岗位。 [个人主页](https://fishmarch.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=GUbdeFsAAAAJ) · [Efficient Map Sparsification Based on 2D and 3D Discretized Grids](https://arxiv.org/abs/2303.10882)
 - **[Jiacheng Wei](people.md#ppl396)** · 小鹏机器人项目页列出团队和作者。 [个人主页](https://plusmultiply.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Dnp03EEAAAAJ) · [XPACE](https://arxiv.org/abs/2609.17372) · [团队或任职出处](https://xpeng-robotics.github.io/xpace/)
 
 <a id="team-hikvision"></a>
 
-### 海康威视（23 位）
+### 海康威视（41 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hikvision#library) · [团队官网或项目](https://www.hikvision.com/cn/)
 
-[查本机构 22 位论文作者](people-publications.md#publications-hikvision)
+[查本机构 40 位论文作者](people-publications.md#publications-hikvision)
 
 - **[程展展 Zhanzhan Cheng](people.md#ppl397)** · 论文首页记录海康威视研究院署名，个人主页列出萤石算法经历。 [个人主页](https://chengzhanzhan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=YrafmOUAAAAJ) · [Focusing Attention: Towards Accurate Text Recognition in Natural Images](https://arxiv.org/abs/1709.02054) · [团队或任职出处](https://arxiv.org/pdf/1709.02054)
 
@@ -670,127 +677,208 @@
 
 <a id="team-alibaba-company"></a>
 
-### 阿里巴巴 / Alibaba（162 位）
+### 阿里巴巴 / Alibaba（273 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=alibaba-company#library) · [团队官网或项目](https://www.alibabagroup.com/)
 
-[查本机构 162 位论文作者](people-publications.md#publications-alibaba-company)
+[查本机构 273 位论文作者](people-publications.md#publications-alibaba-company)
 
 
 <a id="team-ant-company"></a>
 
-### 蚂蚁集团 / Ant Group（69 位）
+### 蚂蚁集团 / Ant Group（127 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ant-company#library) · [团队官网或项目](https://www.antgroup.com/)
 
-[查本机构 69 位论文作者](people-publications.md#publications-ant-company)
+[查本机构 127 位论文作者](people-publications.md#publications-ant-company)
 
 
 <a id="team-baidu-company"></a>
 
-### 百度 / Baidu（146 位）
+### 百度 / Baidu（226 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=baidu-company#library) · [团队官网或项目](https://research.baidu.com/)
 
-[查本机构 146 位论文作者](people-publications.md#publications-baidu-company)
+[查本机构 226 位论文作者](people-publications.md#publications-baidu-company)
 
 
 <a id="team-bytedance-company"></a>
 
-### 字节跳动 / ByteDance（150 位）
+### 字节跳动 / ByteDance（234 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company#library) · [团队官网或项目](https://www.bytedance.com/)
 
-[查本机构 150 位论文作者](people-publications.md#publications-bytedance-company)
+[查本机构 234 位论文作者](people-publications.md#publications-bytedance-company)
+
+
+<a id="team-cambricon-company"></a>
+
+### 寒武纪 / Cambricon（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cambricon-company#library) · [团队官网或项目](https://www.cambricon.com/)
+
+[查本机构 1 位论文作者](people-publications.md#publications-cambricon-company)
+
+
+<a id="team-chinamobile-company"></a>
+
+### 中国移动 / China Mobile（12 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=chinamobile-company#library) · [团队官网或项目](https://www.chinamobileltd.com/)
+
+[查本机构 12 位论文作者](people-publications.md#publications-chinamobile-company)
+
+
+<a id="team-chinatelecom-company"></a>
+
+### 中国电信 / China Telecom（11 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=chinatelecom-company#library) · [团队官网或项目](https://www.chinatelecom.com.cn/)
+
+[查本机构 11 位论文作者](people-publications.md#publications-chinatelecom-company)
+
+
+<a id="team-chinaunicom-company"></a>
+
+### 中国联通 / China Unicom（2 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=chinaunicom-company#library) · [团队官网或项目](https://www.chinaunicom.com.cn/)
+
+[查本机构 2 位论文作者](people-publications.md#publications-chinaunicom-company)
+
+
+<a id="team-dji-company"></a>
+
+### 大疆 / DJI（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=dji-company#library) · [团队官网或项目](https://www.dji.com/cn)
+
+[查本机构 1 位论文作者](people-publications.md#publications-dji-company)
 
 
 <a id="team-huawei-company"></a>
 
-### 华为 / Huawei（91 位）
+### 华为 / Huawei（167 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=huawei-company#library) · [团队官网或项目](https://www.huawei.com/)
 
-[查本机构 91 位论文作者](people-publications.md#publications-huawei-company)
+[查本机构 167 位论文作者](people-publications.md#publications-huawei-company)
 
 
 <a id="team-iflytek-company"></a>
 
-### 科大讯飞 / iFLYTEK（37 位）
+### 科大讯飞 / iFLYTEK（67 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=iflytek-company#library) · [团队官网或项目](https://www.iflytek.com/)
 
-[查本机构 37 位论文作者](people-publications.md#publications-iflytek-company)
+[查本机构 67 位论文作者](people-publications.md#publications-iflytek-company)
+
+
+<a id="team-inspur-company"></a>
+
+### 浪潮 / Inspur（9 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=inspur-company#library) · [团队官网或项目](https://www.inspur.com/)
+
+[查本机构 9 位论文作者](people-publications.md#publications-inspur-company)
 
 
 <a id="team-jd-company"></a>
 
-### 京东 / JD.com（41 位）
+### 京东 / JD.com（83 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=jd-company#library) · [团队官网或项目](https://www.jd.com/)
 
-[查本机构 41 位论文作者](people-publications.md#publications-jd-company)
+[查本机构 83 位论文作者](people-publications.md#publications-jd-company)
 
 
 <a id="team-kuaishou-company"></a>
 
-### 快手 / Kuaishou（52 位）
+### 快手 / Kuaishou（98 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=kuaishou-company#library) · [团队官网或项目](https://www.kuaishou.com/)
 
-[查本机构 52 位论文作者](people-publications.md#publications-kuaishou-company)
+[查本机构 98 位论文作者](people-publications.md#publications-kuaishou-company)
+
+
+<a id="team-lenovo-company"></a>
+
+### 联想 / Lenovo（10 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=lenovo-company#library) · [团队官网或项目](https://www.lenovo.com.cn/)
+
+[查本机构 10 位论文作者](people-publications.md#publications-lenovo-company)
 
 
 <a id="team-meituan-company"></a>
 
-### 美团 / Meituan（59 位）
+### 美团 / Meituan（104 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=meituan-company#library) · [团队官网或项目](https://tech.meituan.com/)
 
-[查本机构 59 位论文作者](people-publications.md#publications-meituan-company)
+[查本机构 104 位论文作者](people-publications.md#publications-meituan-company)
 
 
 <a id="team-netease-company"></a>
 
-### 网易 / NetEase（34 位）
+### 网易 / NetEase（61 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=netease-company#library) · [团队官网或项目](https://www.netease.com/)
 
-[查本机构 34 位论文作者](people-publications.md#publications-netease-company)
+[查本机构 61 位论文作者](people-publications.md#publications-netease-company)
+
+
+<a id="team-oppo-company"></a>
+
+### OPPO（5 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=oppo-company#library) · [团队官网或项目](https://www.oppo.com/cn/)
+
+[查本机构 5 位论文作者](people-publications.md#publications-oppo-company)
+
+
+<a id="team-pingan-company"></a>
+
+### 中国平安 / Ping An（6 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pingan-company#library) · [团队官网或项目](https://www.pingan.cn/)
+
+[查本机构 6 位论文作者](people-publications.md#publications-pingan-company)
 
 
 <a id="team-tencent-company"></a>
 
-### 腾讯 / Tencent（158 位）
+### 腾讯 / Tencent（254 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tencent-company#library) · [团队官网或项目](https://www.tencent.com/)
 
-[查本机构 158 位论文作者](people-publications.md#publications-tencent-company)
+[查本机构 254 位论文作者](people-publications.md#publications-tencent-company)
 
 
 <a id="team-xiaomi-company"></a>
 
-### 小米 / Xiaomi（40 位）
+### 小米 / Xiaomi（76 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xiaomi-company#library) · [团队官网或项目](https://www.mi.com/)
 
-[查本机构 40 位论文作者](people-publications.md#publications-xiaomi-company)
+[查本机构 76 位论文作者](people-publications.md#publications-xiaomi-company)
 
 
 <a id="teams-academic-domestic"></a>
 
 ## 国内高校与科研院所
 
-[上海人工智能实验室](#team-shanghai-ai) · [北京智源人工智能研究院](#team-baai) · [中国人民大学 / 信息检索与数据科学](#team-ruc-ir) · [清华大学 / THUIR](#team-thuir) · [清华大学 / 自然语言处理](#team-tsinghua-nlp) · [中国科学院计算技术研究所](#team-ict-cas) · [上海交通大学 / 人工智能研究](#team-sjtu) · [中国科学技术大学 / 计算机科学](#team-ustc) · [复旦大学 / FudanNLP](#team-fudan-nlp) · [哈尔滨工业大学 / 社会计算与信息检索](#team-hit-scir) · [中国科学院自动化研究所](#team-casia) · [北京邮电大学 / 人工智能学院](#team-bupt-ai) · [南京大学 / 计算机学院](#team-nju-cs) · [香港科技大学 / 计算机科学与工程学系](#team-hkust-cse) · [清华大学 / 智能产业研究院](#team-tsinghua-air) · [北京大学 / 计算机相关院系](#team-pku-cs) · [北京航空航天大学 / 人工智能学院](#team-buaa-ai) · [浙江大学 / 计算机学院](#team-zju-cs) · [南京大学 / 自然语言处理组](#team-nju-nlp) · [南开大学 / 计算机视觉](#team-nankai-vision) · [北京大学 / 人工智能研究院](#team-pku-ai) · [西北工业大学 / 音频语音与语言处理](#team-nwpu-aslp) · [哈尔滨工业大学 / 计算机视觉](#team-hit-vision) · [复旦大学 / 视觉与学习](#team-fudan-vision) · [香港中文大学 / 系统工程与工程管理学系](#team-cuhk-se) · [香港科技大学（广州） / 数据科学与分析](#team-hkust-gz-data) · [复旦大学 / 知识工场实验室](#team-fudan-kw) · [华中科技大学 / 视觉实验室](#team-hust-vision) · [中山大学 / 人机智能融合实验室](#team-sysu-hcp) · [中国科学技术大学 / 视觉手语研究组](#team-ustc-ivc) · [大连理工大学 / 计算机视觉](#team-dlut-vision) · [南京大学 / LAMDA 强化学习实验室](#team-nju-ai-rl) · [北京理工大学](#team-bit-university) · [北京航空航天大学](#team-buaa-university) · [北京邮电大学](#team-bupt-university) · [香港城市大学](#team-cityu-university) · [中南大学](#team-csu-university) · [香港中文大学（深圳）](#team-cuhk-shenzhen) · [香港中文大学](#team-cuhk-university) · [大连理工大学](#team-dalian-university) · [华东师范大学](#team-ecnu-university) · [复旦大学](#team-fudan-university) · [杭州电子科技大学](#team-hdu-university) · [哈尔滨工业大学](#team-hit-university) · [香港大学](#team-hku-university) · [香港科技大学（广州）](#team-hkust-guangzhou) · [香港科技大学](#team-hkust-university) · [华中科技大学](#team-hust-university) · [澳门大学](#team-macau-university) · [南开大学](#team-nankai-university) · [南京大学](#team-nju-university) · [南京理工大学](#team-njust-university) · [西北工业大学](#team-nwpu-university) · [鹏城实验室](#team-pcl) · [北京大学](#team-peking-university) · [香港理工大学](#team-polyu-university) · [中国人民大学](#team-ruc-university) · [四川大学](#team-scu-university) · [华南理工大学](#team-scut-university) · [山东大学](#team-sdu-university) · [东南大学](#team-seu-university) · [上海科技大学](#team-shanghaitech-university) · [上海交通大学](#team-sjtu-university) · [南方科技大学](#team-sustech-university) · [中山大学](#team-sysu-university) · [深圳大学](#team-szu-university) · [天津大学](#team-tianjin-university) · [同济大学](#team-tongji-university) · [清华大学](#team-tsinghua-university) · [中国科学院大学](#team-ucas) · [电子科技大学](#team-uestc-university) · [中国科学技术大学](#team-ustc-university) · [西湖大学](#team-westlake-university) · [武汉大学](#team-wuhan-university) · [西安电子科技大学](#team-xidian-university) · [西安交通大学](#team-xjtu-university) · [厦门大学](#team-xmu-university) · [浙江大学](#team-zhejiang-university)
+[上海人工智能实验室](#team-shanghai-ai) · [北京智源人工智能研究院](#team-baai) · [中国人民大学 / 信息检索与数据科学](#team-ruc-ir) · [清华大学 / THUIR](#team-thuir) · [清华大学 / 自然语言处理](#team-tsinghua-nlp) · [中国科学院计算技术研究所](#team-ict-cas) · [上海交通大学 / 人工智能研究](#team-sjtu) · [中国科学技术大学 / 计算机科学](#team-ustc) · [复旦大学 / FudanNLP](#team-fudan-nlp) · [哈尔滨工业大学 / 社会计算与信息检索](#team-hit-scir) · [中国科学院自动化研究所](#team-casia) · [北京邮电大学 / 人工智能学院](#team-bupt-ai) · [南京大学 / 计算机学院](#team-nju-cs) · [香港科技大学 / 计算机科学与工程学系](#team-hkust-cse) · [清华大学 / 智能产业研究院](#team-tsinghua-air) · [北京大学 / 计算机相关院系](#team-pku-cs) · [北京航空航天大学 / 人工智能学院](#team-buaa-ai) · [浙江大学 / 计算机学院](#team-zju-cs) · [南京大学 / 自然语言处理组](#team-nju-nlp) · [南开大学 / 计算机视觉](#team-nankai-vision) · [北京大学 / 人工智能研究院](#team-pku-ai) · [西北工业大学 / 音频语音与语言处理](#team-nwpu-aslp) · [哈尔滨工业大学 / 计算机视觉](#team-hit-vision) · [复旦大学 / 视觉与学习](#team-fudan-vision) · [香港中文大学 / 系统工程与工程管理学系](#team-cuhk-se) · [香港科技大学（广州） / 数据科学与分析](#team-hkust-gz-data) · [复旦大学 / 知识工场实验室](#team-fudan-kw) · [华中科技大学 / 视觉实验室](#team-hust-vision) · [中山大学 / 人机智能融合实验室](#team-sysu-hcp) · [中国科学技术大学 / 视觉手语研究组](#team-ustc-ivc) · [大连理工大学 / 计算机视觉](#team-dlut-vision) · [南京大学 / LAMDA 强化学习实验室](#team-nju-ai-rl) · [香港中文大学 / 多媒体实验室](#team-cuhk-mmlab) · [北京理工大学](#team-bit-university) · [北京航空航天大学](#team-buaa-university) · [北京邮电大学](#team-bupt-university) · [香港城市大学](#team-cityu-university) · [中南大学](#team-csu-university) · [香港中文大学（深圳）](#team-cuhk-shenzhen) · [香港中文大学](#team-cuhk-university) · [大连理工大学](#team-dalian-university) · [华东师范大学](#team-ecnu-university) · [复旦大学](#team-fudan-university) · [杭州电子科技大学](#team-hdu-university) · [哈尔滨工业大学](#team-hit-university) · [香港大学](#team-hku-university) · [香港科技大学（广州）](#team-hkust-guangzhou) · [香港科技大学](#team-hkust-university) · [华中科技大学](#team-hust-university) · [澳门大学](#team-macau-university) · [澳门科技大学](#team-must-university) · [南开大学](#team-nankai-university) · [南京大学](#team-nju-university) · [南京理工大学](#team-njust-university) · [西北工业大学](#team-nwpu-university) · [鹏城实验室](#team-pcl) · [北京大学](#team-peking-university) · [香港理工大学](#team-polyu-university) · [中国人民大学](#team-ruc-university) · [四川大学](#team-scu-university) · [华南理工大学](#team-scut-university) · [山东大学](#team-sdu-university) · [东南大学](#team-seu-university) · [上海科技大学](#team-shanghaitech-university) · [上海交通大学](#team-sjtu-university) · [南方科技大学](#team-sustech-university) · [中山大学](#team-sysu-university) · [深圳大学](#team-szu-university) · [天津大学](#team-tianjin-university) · [同济大学](#team-tongji-university) · [清华大学](#team-tsinghua-university) · [中国科学院大学](#team-ucas) · [电子科技大学](#team-uestc-university) · [中国科学技术大学](#team-ustc-university) · [西湖大学](#team-westlake-university) · [武汉大学](#team-wuhan-university) · [西安电子科技大学](#team-xidian-university) · [西安交通大学](#team-xjtu-university) · [厦门大学](#team-xmu-university) · [浙江大学](#team-zhejiang-university)
 
 [在网页版筛选国内高校与科研院所](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library) · [查国内学术论文作者](people-academia.md)
 
 <a id="team-shanghai-ai"></a>
 
-### 上海人工智能实验室（42 位）
+### 上海人工智能实验室（73 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=shanghai-ai#library) · [团队官网或项目](https://www.shlab.org.cn/)
 
-[查本机构 40 位论文作者](people-academia.md#publications-shanghai-ai)
+[查本机构 71 位论文作者](people-academia.md#publications-shanghai-ai)
 
 - **[Kai Chen](people.md#ppl163)** · 个人主页记载曾在上海人工智能实验室负责大模型中心。 [个人主页](https://chenkai.site/) · [Google Scholar](https://scholar.google.com/citations?user=eGD0b7IAAAAJ) · [MMDetection](https://arxiv.org/abs/1906.07155)
 - **[Zhe Chen](people.md#ppl164)** · 与上海人工智能实验室等单位合作，署名 InternVL 系列。 [个人主页](https://czczup.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=j1rq_lYAAAAJ) · [InternVL](https://arxiv.org/abs/2312.14238) · [团队或任职出处](https://www.shlab.org.cn/news/5443856)
@@ -836,11 +924,11 @@
 
 <a id="team-ict-cas"></a>
 
-### 中国科学院计算技术研究所（33 位）
+### 中国科学院计算技术研究所（53 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ict-cas#library) · [团队官网或项目](https://www.ict.cas.cn/)
 
-[查本机构 32 位论文作者](people-academia.md#publications-ict-cas)
+[查本机构 52 位论文作者](people-academia.md#publications-ict-cas)
 
 - **[郭嘉丰 Jiafeng Guo](people.md#ppl316)** · 中科院计算所公开主页列有神经信息检索研究。 [机构人物页](https://english.ict.cas.cn/people/scien/bln/202303/t20230316_328312.html) · [A Deep Relevance Matching Model for Ad-hoc Retrieval](https://doi.org/10.1145/2983323.2983769)
 
@@ -885,11 +973,11 @@
 
 <a id="team-casia"></a>
 
-### 中国科学院自动化研究所（46 位）
+### 中国科学院自动化研究所（74 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=casia#library) · [团队官网或项目](https://www.ia.cas.cn/)
 
-[查本机构 45 位论文作者](people-academia.md#publications-casia)
+[查本机构 73 位论文作者](people-academia.md#publications-casia)
 
 - **[吴书 Shu Wu](people.md#ppl411)** · 中国科学院大学主页列明中国科学院自动化研究所工作及招生方向。 [机构人物页](https://people.ucas.edu.cn/~shuwu) · [Session-Based Recommendation with Graph Neural Networks](https://arxiv.org/abs/1811.00855)
 
@@ -903,10 +991,11 @@
 
 <a id="team-nju-cs"></a>
 
-### 南京大学 / 计算机学院（2 位）
+### 南京大学 / 计算机学院（3 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nju-cs#library) · [团队官网或项目](https://cs.nju.edu.cn/)
 
+- **[周志华 Zhi-Hua Zhou](people.md#ppl094)** · 南京大学计算机系公开主页介绍其机器学习研究和 LAMDA 课题组工作。 [个人主页](https://cs.nju.edu.cn/zhouzh/) · [Ensemble Methods: Foundations and Algorithms](https://doi.org/10.1201/b12207)
 - **[郑嘉琦 Jiaqi Zheng](people.md#ppl413)** · 南京大学计算机学院师资页和 KDD 论文署名均可核对。 [机构人物页](https://cs.nju.edu.cn/cs_en/98/a3/c55071a628899/page.htm) · [STATE: A Robust ATE Estimator of Heavy-Tailed Metrics for Variance Reduction in Online Controlled Experiments](https://arxiv.org/abs/2407.16337) · [团队或任职出处](https://arxiv.org/pdf/2407.16337)
 - **[王利民 Limin Wang](people.md#ppl438)** · 南京大学计算机学院师资页列为教授。 [个人主页](https://wanglimin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=HEuN8PcAAAAJ) · [Temporal Segment Networks for Action Recognition in Videos](https://arxiv.org/abs/1705.02953) · [团队或任职出处](https://cs.nju.edu.cn/cs_en/94/dc/c55069a627932/page.htm)
 
@@ -1064,418 +1153,435 @@
 
 - **[俞扬 Yang Yu](people.md#ppl443)** · 南京大学人工智能学院现任领导页列为副院长。 [职业主页](https://hub.baai.ac.cn/users/13802) · [NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/9cd828eb8dc81a84fb6bf89a94263e1b-Abstract-Datasets_and_Benchmarks.html) · [团队或任职出处](https://ai.nju.edu.cn/18403/listm.htm)
 
+<a id="team-cuhk-mmlab"></a>
+
+### 香港中文大学 / 多媒体实验室（1 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cuhk-mmlab#library) · [团队官网或项目](https://mmlab.ie.cuhk.edu.hk/)
+
+- **[汤晓鸥 Xiaoou Tang](people.md#ppl6143)** · 港中大纪念资料记录其于 2001 年创办多媒体实验室。 [机构人物页](https://research.cuhk.edu.hk/en/persons/xiaoou-tang/) · [DeepID 人脸表示论文](https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html) · [团队或任职出处](https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/)
+
 <a id="team-bit-university"></a>
 
-### 北京理工大学（18 位）
+### 北京理工大学（26 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bit-university#library) · [团队官网或项目](https://www.bit.edu.cn/)
 
-[查本机构 18 位论文作者](people-academia.md#publications-bit-university)
+[查本机构 26 位论文作者](people-academia.md#publications-bit-university)
 
 
 <a id="team-buaa-university"></a>
 
-### 北京航空航天大学（38 位）
+### 北京航空航天大学（68 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=buaa-university#library) · [团队官网或项目](https://www.buaa.edu.cn/)
 
-[查本机构 38 位论文作者](people-academia.md#publications-buaa-university)
+[查本机构 68 位论文作者](people-academia.md#publications-buaa-university)
 
 
 <a id="team-bupt-university"></a>
 
-### 北京邮电大学（35 位）
+### 北京邮电大学（62 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bupt-university#library) · [团队官网或项目](https://www.bupt.edu.cn/)
 
-[查本机构 35 位论文作者](people-academia.md#publications-bupt-university)
+[查本机构 62 位论文作者](people-academia.md#publications-bupt-university)
 
 
 <a id="team-cityu-university"></a>
 
-### 香港城市大学（20 位）
+### 香港城市大学（33 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cityu-university#library) · [团队官网或项目](https://www.cityu.edu.hk/)
 
-[查本机构 20 位论文作者](people-academia.md#publications-cityu-university)
+[查本机构 33 位论文作者](people-academia.md#publications-cityu-university)
 
 
 <a id="team-csu-university"></a>
 
-### 中南大学（8 位）
+### 中南大学（16 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=csu-university#library) · [团队官网或项目](https://www.csu.edu.cn/)
 
-[查本机构 8 位论文作者](people-academia.md#publications-csu-university)
+[查本机构 16 位论文作者](people-academia.md#publications-csu-university)
 
 
 <a id="team-cuhk-shenzhen"></a>
 
-### 香港中文大学（深圳）（12 位）
+### 香港中文大学（深圳）（20 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cuhk-shenzhen#library) · [团队官网或项目](https://www.cuhk.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-cuhk-shenzhen)
+[查本机构 20 位论文作者](people-academia.md#publications-cuhk-shenzhen)
 
 
 <a id="team-cuhk-university"></a>
 
-### 香港中文大学（38 位）
+### 香港中文大学（53 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=cuhk-university#library) · [团队官网或项目](https://www.cuhk.edu.hk/)
 
-[查本机构 38 位论文作者](people-academia.md#publications-cuhk-university)
+[查本机构 53 位论文作者](people-academia.md#publications-cuhk-university)
 
 
 <a id="team-dalian-university"></a>
 
-### 大连理工大学（15 位）
+### 大连理工大学（23 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=dalian-university#library) · [团队官网或项目](https://www.dlut.edu.cn/)
 
-[查本机构 15 位论文作者](people-academia.md#publications-dalian-university)
+[查本机构 23 位论文作者](people-academia.md#publications-dalian-university)
 
 
 <a id="team-ecnu-university"></a>
 
-### 华东师范大学（18 位）
+### 华东师范大学（28 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ecnu-university#library) · [团队官网或项目](https://www.ecnu.edu.cn/)
 
-[查本机构 18 位论文作者](people-academia.md#publications-ecnu-university)
+[查本机构 28 位论文作者](people-academia.md#publications-ecnu-university)
 
 
 <a id="team-fudan-university"></a>
 
-### 复旦大学（53 位）
+### 复旦大学（103 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=fudan-university#library) · [团队官网或项目](https://www.fudan.edu.cn/)
 
-[查本机构 53 位论文作者](people-academia.md#publications-fudan-university)
+[查本机构 103 位论文作者](people-academia.md#publications-fudan-university)
 
 
 <a id="team-hdu-university"></a>
 
-### 杭州电子科技大学（9 位）
+### 杭州电子科技大学（17 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hdu-university#library) · [团队官网或项目](https://www.hdu.edu.cn/)
 
-[查本机构 9 位论文作者](people-academia.md#publications-hdu-university)
+[查本机构 17 位论文作者](people-academia.md#publications-hdu-university)
 
 
 <a id="team-hit-university"></a>
 
-### 哈尔滨工业大学（46 位）
+### 哈尔滨工业大学（85 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hit-university#library) · [团队官网或项目](https://www.hit.edu.cn/)
 
-[查本机构 46 位论文作者](people-academia.md#publications-hit-university)
+[查本机构 85 位论文作者](people-academia.md#publications-hit-university)
 
 
 <a id="team-hku-university"></a>
 
-### 香港大学（26 位）
+### 香港大学（40 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hku-university#library) · [团队官网或项目](https://www.hku.hk/)
 
-[查本机构 26 位论文作者](people-academia.md#publications-hku-university)
+[查本机构 40 位论文作者](people-academia.md#publications-hku-university)
 
 
 <a id="team-hkust-guangzhou"></a>
 
-### 香港科技大学（广州）（12 位）
+### 香港科技大学（广州）（20 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hkust-guangzhou#library) · [团队官网或项目](https://www.hkust-gz.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-hkust-guangzhou)
+[查本机构 20 位论文作者](people-academia.md#publications-hkust-guangzhou)
 
 
 <a id="team-hkust-university"></a>
 
-### 香港科技大学（28 位）
+### 香港科技大学（42 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hkust-university#library) · [团队官网或项目](https://hkust.edu.hk/)
 
-[查本机构 28 位论文作者](people-academia.md#publications-hkust-university)
+[查本机构 42 位论文作者](people-academia.md#publications-hkust-university)
 
 
 <a id="team-hust-university"></a>
 
-### 华中科技大学（34 位）
+### 华中科技大学（63 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=hust-university#library) · [团队官网或项目](https://www.hust.edu.cn/)
 
-[查本机构 34 位论文作者](people-academia.md#publications-hust-university)
+[查本机构 63 位论文作者](people-academia.md#publications-hust-university)
 
 
 <a id="team-macau-university"></a>
 
-### 澳门大学（8 位）
+### 澳门大学（16 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=macau-university#library) · [团队官网或项目](https://www.um.edu.mo/)
 
-[查本机构 8 位论文作者](people-academia.md#publications-macau-university)
+[查本机构 16 位论文作者](people-academia.md#publications-macau-university)
+
+
+<a id="team-must-university"></a>
+
+### 澳门科技大学（8 位）
+
+[在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=must-university#library) · [团队官网或项目](https://www.must.edu.mo/)
+
+[查本机构 8 位论文作者](people-academia.md#publications-must-university)
 
 
 <a id="team-nankai-university"></a>
 
-### 南开大学（14 位）
+### 南开大学（23 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nankai-university#library) · [团队官网或项目](https://www.nankai.edu.cn/)
 
-[查本机构 14 位论文作者](people-academia.md#publications-nankai-university)
+[查本机构 23 位论文作者](people-academia.md#publications-nankai-university)
 
 
 <a id="team-nju-university"></a>
 
-### 南京大学（52 位）
+### 南京大学（98 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nju-university#library) · [团队官网或项目](https://www.nju.edu.cn/)
 
-[查本机构 52 位论文作者](people-academia.md#publications-nju-university)
+[查本机构 98 位论文作者](people-academia.md#publications-nju-university)
 
 
 <a id="team-njust-university"></a>
 
-### 南京理工大学（10 位）
+### 南京理工大学（18 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=njust-university#library) · [团队官网或项目](https://www.njust.edu.cn/)
 
-[查本机构 10 位论文作者](people-academia.md#publications-njust-university)
+[查本机构 18 位论文作者](people-academia.md#publications-njust-university)
 
 
 <a id="team-nwpu-university"></a>
 
-### 西北工业大学（13 位）
+### 西北工业大学（23 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=nwpu-university#library) · [团队官网或项目](https://www.nwpu.edu.cn/)
 
-[查本机构 13 位论文作者](people-academia.md#publications-nwpu-university)
+[查本机构 23 位论文作者](people-academia.md#publications-nwpu-university)
 
 
 <a id="team-pcl"></a>
 
-### 鹏城实验室（14 位）
+### 鹏城实验室（22 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=pcl#library) · [团队官网或项目](https://www.pcl.ac.cn/)
 
-[查本机构 14 位论文作者](people-academia.md#publications-pcl)
+[查本机构 22 位论文作者](people-academia.md#publications-pcl)
 
 
 <a id="team-peking-university"></a>
 
-### 北京大学（76 位）
+### 北京大学（134 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=peking-university#library) · [团队官网或项目](https://www.pku.edu.cn/)
 
-[查本机构 76 位论文作者](people-academia.md#publications-peking-university)
+[查本机构 134 位论文作者](people-academia.md#publications-peking-university)
 
 
 <a id="team-polyu-university"></a>
 
-### 香港理工大学（20 位）
+### 香港理工大学（33 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=polyu-university#library) · [团队官网或项目](https://www.polyu.edu.hk/)
 
-[查本机构 20 位论文作者](people-academia.md#publications-polyu-university)
+[查本机构 33 位论文作者](people-academia.md#publications-polyu-university)
 
 
 <a id="team-ruc-university"></a>
 
-### 中国人民大学（52 位）
+### 中国人民大学（88 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ruc-university#library) · [团队官网或项目](https://www.ruc.edu.cn/)
 
-[查本机构 52 位论文作者](people-academia.md#publications-ruc-university)
+[查本机构 88 位论文作者](people-academia.md#publications-ruc-university)
 
 
 <a id="team-scu-university"></a>
 
-### 四川大学（8 位）
+### 四川大学（16 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=scu-university#library) · [团队官网或项目](https://www.scu.edu.cn/)
 
-[查本机构 8 位论文作者](people-academia.md#publications-scu-university)
+[查本机构 16 位论文作者](people-academia.md#publications-scu-university)
 
 
 <a id="team-scut-university"></a>
 
-### 华南理工大学（18 位）
+### 华南理工大学（26 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=scut-university#library) · [团队官网或项目](https://www.scut.edu.cn/)
 
-[查本机构 18 位论文作者](people-academia.md#publications-scut-university)
+[查本机构 26 位论文作者](people-academia.md#publications-scut-university)
 
 
 <a id="team-sdu-university"></a>
 
-### 山东大学（13 位）
+### 山东大学（21 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sdu-university#library) · [团队官网或项目](https://www.sdu.edu.cn/)
 
-[查本机构 13 位论文作者](people-academia.md#publications-sdu-university)
+[查本机构 21 位论文作者](people-academia.md#publications-sdu-university)
 
 
 <a id="team-seu-university"></a>
 
-### 东南大学（12 位）
+### 东南大学（21 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seu-university#library) · [团队官网或项目](https://www.seu.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-seu-university)
+[查本机构 21 位论文作者](people-academia.md#publications-seu-university)
 
 
 <a id="team-shanghaitech-university"></a>
 
-### 上海科技大学（12 位）
+### 上海科技大学（20 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=shanghaitech-university#library) · [团队官网或项目](https://www.shanghaitech.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-shanghaitech-university)
+[查本机构 20 位论文作者](people-academia.md#publications-shanghaitech-university)
 
 
 <a id="team-sjtu-university"></a>
 
-### 上海交通大学（68 位）
+### 上海交通大学（122 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sjtu-university#library) · [团队官网或项目](https://www.sjtu.edu.cn/)
 
-[查本机构 68 位论文作者](people-academia.md#publications-sjtu-university)
+[查本机构 122 位论文作者](people-academia.md#publications-sjtu-university)
 
 
 <a id="team-sustech-university"></a>
 
-### 南方科技大学（12 位）
+### 南方科技大学（21 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sustech-university#library) · [团队官网或项目](https://www.sustech.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-sustech-university)
+[查本机构 21 位论文作者](people-academia.md#publications-sustech-university)
 
 
 <a id="team-sysu-university"></a>
 
-### 中山大学（29 位）
+### 中山大学（50 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=sysu-university#library) · [团队官网或项目](https://www.sysu.edu.cn/)
 
-[查本机构 29 位论文作者](people-academia.md#publications-sysu-university)
+[查本机构 50 位论文作者](people-academia.md#publications-sysu-university)
 
 
 <a id="team-szu-university"></a>
 
-### 深圳大学（12 位）
+### 深圳大学（20 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=szu-university#library) · [团队官网或项目](https://www.szu.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-szu-university)
+[查本机构 20 位论文作者](people-academia.md#publications-szu-university)
 
 
 <a id="team-tianjin-university"></a>
 
-### 天津大学（12 位）
+### 天津大学（20 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tianjin-university#library) · [团队官网或项目](https://www.tju.edu.cn/)
 
-[查本机构 12 位论文作者](people-academia.md#publications-tianjin-university)
+[查本机构 20 位论文作者](people-academia.md#publications-tianjin-university)
 
 
 <a id="team-tongji-university"></a>
 
-### 同济大学（15 位）
+### 同济大学（23 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tongji-university#library) · [团队官网或项目](https://www.tongji.edu.cn/)
 
-[查本机构 15 位论文作者](people-academia.md#publications-tongji-university)
+[查本机构 23 位论文作者](people-academia.md#publications-tongji-university)
 
 
 <a id="team-tsinghua-university"></a>
 
-### 清华大学（80 位）
+### 清华大学（141 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=tsinghua-university#library) · [团队官网或项目](https://www.tsinghua.edu.cn/)
 
-[查本机构 80 位论文作者](people-academia.md#publications-tsinghua-university)
+[查本机构 141 位论文作者](people-academia.md#publications-tsinghua-university)
 
 
 <a id="team-ucas"></a>
 
-### 中国科学院大学（47 位）
+### 中国科学院大学（82 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ucas#library) · [团队官网或项目](https://www.ucas.ac.cn/)
 
-[查本机构 47 位论文作者](people-academia.md#publications-ucas)
+[查本机构 82 位论文作者](people-academia.md#publications-ucas)
 
 
 <a id="team-uestc-university"></a>
 
-### 电子科技大学（27 位）
+### 电子科技大学（45 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=uestc-university#library) · [团队官网或项目](https://www.uestc.edu.cn/)
 
-[查本机构 27 位论文作者](people-academia.md#publications-uestc-university)
+[查本机构 45 位论文作者](people-academia.md#publications-uestc-university)
 
 
 <a id="team-ustc-university"></a>
 
-### 中国科学技术大学（61 位）
+### 中国科学技术大学（110 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=ustc-university#library) · [团队官网或项目](https://www.ustc.edu.cn/)
 
-[查本机构 61 位论文作者](people-academia.md#publications-ustc-university)
+[查本机构 110 位论文作者](people-academia.md#publications-ustc-university)
 
 
 <a id="team-westlake-university"></a>
 
-### 西湖大学（10 位）
+### 西湖大学（18 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=westlake-university#library) · [团队官网或项目](https://www.westlake.edu.cn/)
 
-[查本机构 10 位论文作者](people-academia.md#publications-westlake-university)
+[查本机构 18 位论文作者](people-academia.md#publications-westlake-university)
 
 
 <a id="team-wuhan-university"></a>
 
-### 武汉大学（34 位）
+### 武汉大学（61 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=wuhan-university#library) · [团队官网或项目](https://www.whu.edu.cn/)
 
-[查本机构 34 位论文作者](people-academia.md#publications-wuhan-university)
+[查本机构 61 位论文作者](people-academia.md#publications-wuhan-university)
 
 
 <a id="team-xidian-university"></a>
 
-### 西安电子科技大学（17 位）
+### 西安电子科技大学（26 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xidian-university#library) · [团队官网或项目](https://www.xidian.edu.cn/)
 
-[查本机构 17 位论文作者](people-academia.md#publications-xidian-university)
+[查本机构 26 位论文作者](people-academia.md#publications-xidian-university)
 
 
 <a id="team-xjtu-university"></a>
 
-### 西安交通大学（16 位）
+### 西安交通大学（24 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xjtu-university#library) · [团队官网或项目](https://www.xjtu.edu.cn/)
 
-[查本机构 16 位论文作者](people-academia.md#publications-xjtu-university)
+[查本机构 24 位论文作者](people-academia.md#publications-xjtu-university)
 
 
 <a id="team-xmu-university"></a>
 
-### 厦门大学（17 位）
+### 厦门大学（25 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=xmu-university#library) · [团队官网或项目](https://www.xmu.edu.cn/)
 
-[查本机构 17 位论文作者](people-academia.md#publications-xmu-university)
+[查本机构 25 位论文作者](people-academia.md#publications-xmu-university)
 
 
 <a id="team-zhejiang-university"></a>
 
-### 浙江大学（76 位）
+### 浙江大学（132 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zhejiang-university#library) · [团队官网或项目](https://www.zju.edu.cn/)
 
-[查本机构 76 位论文作者](people-academia.md#publications-zhejiang-university)
+[查本机构 132 位论文作者](people-academia.md#publications-zhejiang-university)
 
 
 <a id="teams-international"></a>

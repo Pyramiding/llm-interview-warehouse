@@ -918,6 +918,11 @@
       "label": "南京大学 / LAMDA 强化学习实验室",
       "group": "academic-domestic",
       "url": "https://lamda-rl.nju.edu.cn/"
+    },
+    "cuhk-mmlab": {
+      "label": "香港中文大学 / 多媒体实验室",
+      "url": "https://mmlab.ie.cuhk.edu.hk/",
+      "group": "academic-domestic"
     }
   },
   "people": [
@@ -3001,7 +3006,13 @@
       "evidence_url": "https://doi.org/10.1201/b12207",
       "aliases": [
         "Zhihua Zhou"
-      ]
+      ],
+      "affiliations": {
+        "nju-cs": {
+          "credit": "南京大学计算机系公开主页介绍其机器学习研究和 LAMDA 课题组工作。",
+          "url": "https://cs.nju.edu.cn/zhouzh/"
+        }
+      }
     },
     {
       "id": "PPL095",
@@ -7015,6 +7026,10 @@
         "microsoft": {
           "credit": "在微软亚洲研究院期间署名 ListNet 原始工作。",
           "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2007-40.pdf"
+        },
+        "huawei-noah": {
+          "credit": "个人主页记录 2012—2017 年在华为诺亚方舟实验室工作。",
+          "url": "https://hangli-hl.github.io/"
         }
       },
       "related_areas": [
@@ -11592,6 +11607,32 @@
           "credit": "南京大学人工智能学院现任领导页列为副院长。",
           "url": "https://ai.nju.edu.cn/18403/listm.htm"
         }
+      }
+    },
+    {
+      "id": "PPL6143",
+      "title": "汤晓鸥 Xiaoou Tang",
+      "area": "computer-vision",
+      "homepage_kind": "institution",
+      "url": "https://research.cuhk.edu.hk/en/persons/xiaoou-tang/",
+      "keywords": [
+        "人脸识别",
+        "DeepID",
+        "计算机视觉",
+        "MMLab"
+      ],
+      "summary": "香港中文大学多媒体实验室创办人。研究计算机视觉、人脸识别和图像理解，署名 DeepID 系列研究。",
+      "evidence_label": "DeepID 人脸表示论文",
+      "evidence_url": "https://openaccess.thecvf.com/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html",
+      "affiliations": {
+        "cuhk-mmlab": {
+          "credit": "港中大纪念资料记录其于 2001 年创办多媒体实验室。",
+          "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
+        }
+      },
+      "leadership": {
+        "credit": "创办香港中文大学多媒体实验室，带领计算机视觉研究。",
+        "url": "https://www.ie.cuhk.edu.hk/in-memory-of-prof-xiaoou-tang-1968-2023/"
       }
     }
   ]

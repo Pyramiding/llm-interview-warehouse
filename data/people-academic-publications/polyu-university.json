@@ -42,17 +42,59 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tnnls.2021.3068344"
     },
+    "W3161810785": {
+      "title": "Generative Adversarial Networks (GANs): Challenges, Solutions, and Future Directions",
+      "year": 2021,
+      "url": "https://doi.org/10.1145/3446374",
+      "area": "computer-vision"
+    },
+    "W3183219652": {
+      "title": "Mobile-assisted pronunciation learning with feedback from peers and/or automatic speech recognition: a mixed-methods study",
+      "year": 2021,
+      "url": "https://doi.org/10.1080/09588221.2021.1952272",
+      "area": "speech-and-audio"
+    },
     "W4206453098": {
       "title": "Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution",
       "year": 2022,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tkde.2022.3144250"
     },
+    "W4214513907": {
+      "title": "Machine learning in marketing: A literature review, conceptual framework, and research agenda",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jbusres.2022.02.049",
+      "area": "classic-machine-learning"
+    },
     "W4221014360": {
       "title": "Personalized knowledge-aware recommendation with collaborative and attentive graph convolutional networks",
       "year": 2022,
       "area": "recommender-systems",
       "url": "https://doi.org/10.1016/j.patcog.2022.108628"
+    },
+    "W4308650960": {
+      "title": "Blockchain-empowered Federated Learning: Challenges, Solutions, and Future Directions",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3570953",
+      "area": "classic-machine-learning"
+    },
+    "W4310804083": {
+      "title": "Restaurant survival prediction using customer-generated content: An aspect-based sentiment analysis of online reviews",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.tourman.2022.104707",
+      "area": "natural-language-processing"
+    },
+    "W4313529495": {
+      "title": "Maintenance planning recommendation of complex industrial equipment based on knowledge graph and graph neural network",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.ress.2022.109068",
+      "area": "recommender-systems"
+    },
+    "W4385627126": {
+      "title": "PromptFL: Let Federated Participants Cooperatively Learn Prompts Instead of Models – Federated Learning in Age of Foundation Model",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/tmc.2023.3302410",
+      "area": "model-architecture"
     },
     "W4385658818": {
       "title": "Contextualized Knowledge Graph Embedding for Explainable Talent Training Course Recommendation",
@@ -65,6 +107,12 @@
       "year": 2023,
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2308.14469"
+    },
+    "W4394994587": {
+      "title": "Recommender Systems in the Era of Large Language Models (LLMs)",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tkde.2024.3392335",
+      "area": "recommender-systems"
     },
     "W4414981037": {
       "title": "Refusal Falls off a Cliff: How Safety Alignment Fails in Reasoning?",
@@ -211,6 +259,84 @@
       "author": "A5060904431",
       "work": "W3123187387",
       "id": "PPL2817"
+    },
+    {
+      "name": "Divya Saxena",
+      "author": "A5054296164",
+      "work": "W3161810785",
+      "id": "PPL5914"
+    },
+    {
+      "name": "Eric W.T. Ngai",
+      "author": "A5080121059",
+      "work": "W4214513907",
+      "id": "PPL5915"
+    },
+    {
+      "name": "Hengyun Li",
+      "author": "A5064920618",
+      "work": "W4310804083",
+      "id": "PPL5916"
+    },
+    {
+      "name": "Huicai Gao",
+      "author": "A5047728789",
+      "work": "W4310804083",
+      "id": "PPL5917"
+    },
+    {
+      "name": "Jiatong Li",
+      "author": "A5101642273",
+      "work": "W4394994587",
+      "id": "PPL5918"
+    },
+    {
+      "name": "Juncen Zhu",
+      "author": "A5048128123",
+      "work": "W4308650960",
+      "id": "PPL5919"
+    },
+    {
+      "name": "Liqiao Xia",
+      "author": "A5007995577",
+      "work": "W4313529495",
+      "id": "PPL5920"
+    },
+    {
+      "name": "Pai Zheng",
+      "author": "A5079101040",
+      "work": "W4313529495",
+      "id": "PPL5921"
+    },
+    {
+      "name": "Tao Guo",
+      "author": "A5025430395",
+      "work": "W4385627126",
+      "id": "PPL5922"
+    },
+    {
+      "name": "Xiaowei Mei",
+      "author": "A5021817200",
+      "work": "W4394994587",
+      "id": "PPL5923"
+    },
+    {
+      "name": "Yunqing Liu",
+      "author": "A5114910997",
+      "work": "W4394994587",
+      "id": "PPL5924"
+    },
+    {
+      "name": "Zhiwei Wu",
+      "author": "A5013987090",
+      "work": "W3183219652",
+      "id": "PPL5925"
+    },
+    {
+      "name": "Zihuai Zhao",
+      "author": "A5015445950",
+      "work": "W4394994587",
+      "id": "PPL5926"
     }
   ]
 }

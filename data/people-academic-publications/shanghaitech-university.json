@@ -30,6 +30,12 @@
       "area": "computer-vision",
       "url": "https://arxiv.org/abs/2109.11159"
     },
+    "W3202260564": {
+      "title": "Federated Dropout—A Simple Approach for Enabling Federated Learning on Resource Constrained Devices",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/lwc.2022.3149783",
+      "area": "classic-machine-learning"
+    },
     "W4293211913": {
       "title": "Trustworthy Federated Learning via Blockchain",
       "year": 2022,
@@ -41,6 +47,36 @@
       "year": 2022,
       "area": "speech-and-audio",
       "url": "https://doi.org/10.1109/tdsc.2022.3220673"
+    },
+    "W4385453555": {
+      "title": "Machine Learning for Large-Scale Optimization in 6G Wireless Networks",
+      "year": 2023,
+      "url": "https://doi.org/10.1109/comst.2023.3300664",
+      "area": "classic-machine-learning"
+    },
+    "W4388685775": {
+      "title": "SPHINX: The Joint Mixing of Weights, Tasks, and Visual Embeddings for Multi-modal Large Language Models",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.07575",
+      "area": "model-architecture"
+    },
+    "W4401692204": {
+      "title": "A Survey on Graph Neural Networks and Graph Transformers in Computer Vision: A Task-Oriented Perspective",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tpami.2024.3445463",
+      "area": "graph-learning-and-mining"
+    },
+    "W4401836300": {
+      "title": "A review of deep-learning-based super-resolution: From methods to applications",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.patcog.2024.110935",
+      "area": "computer-vision"
+    },
+    "W4402582321": {
+      "title": "Interactive computer-aided diagnosis on medical image using large language models",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s44172-024-00271-8",
+      "area": "model-architecture"
     }
   },
   "people": [
@@ -115,6 +151,54 @@
       "author": "A5100727972",
       "work": "W4293211913",
       "id": "PPL3041"
+    },
+    {
+      "name": "Dingzhu Wen",
+      "author": "A5087111627",
+      "work": "W3202260564",
+      "id": "PPL6127"
+    },
+    {
+      "name": "Lixiang Lian",
+      "author": "A5005274577",
+      "work": "W4385453555",
+      "id": "PPL6128"
+    },
+    {
+      "name": "Longtian Qiu",
+      "author": "A5089497160",
+      "work": "W4388685775",
+      "id": "PPL6129"
+    },
+    {
+      "name": "Qiyuan Dai",
+      "author": "A5101339724",
+      "work": "W4401692204",
+      "id": "PPL6130"
+    },
+    {
+      "name": "Sheng Wang",
+      "author": "A5100777553",
+      "work": "W4402582321",
+      "id": "PPL6131"
+    },
+    {
+      "name": "Sibei Yang",
+      "author": "A5012166205",
+      "work": "W4401692204",
+      "id": "PPL6132"
+    },
+    {
+      "name": "Song Liu",
+      "author": "A5100394717",
+      "work": "W4401836300",
+      "id": "PPL6133"
+    },
+    {
+      "name": "Xuming He",
+      "author": "A5015970030",
+      "work": "W4388685775",
+      "id": "PPL6134"
     }
   ]
 }

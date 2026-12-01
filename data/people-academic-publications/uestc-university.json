@@ -42,6 +42,18 @@
       "area": "computer-vision",
       "url": "https://doi.org/10.1109/tmi.2020.3035253"
     },
+    "W3121087702": {
+      "title": "STGSN — A Spatial–Temporal Graph Neural Network framework for time-evolving social networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.knosys.2021.106746",
+      "area": "graph-learning-and-mining"
+    },
+    "W3128513378": {
+      "title": "Transformer models for text-based emotion detection: a review of BERT-based approaches",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s10462-021-09958-2",
+      "area": "computer-vision"
+    },
     "W3133451866": {
       "title": "Point-of-Interest Recommendation With Global and Local Context",
       "year": 2021,
@@ -53,6 +65,24 @@
       "year": 2021,
       "area": "computational-advertising",
       "url": "https://doi.org/10.1016/j.neucom.2021.02.036"
+    },
+    "W3136737181": {
+      "title": "Structured Graph Learning for Scalable Subspace Clustering: From Single View to Multiview",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tcyb.2021.3061660",
+      "area": "graph-learning-and-mining"
+    },
+    "W3163731277": {
+      "title": "Personalized recommendation system based on knowledge embedding and historical behavior",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s10489-021-02363-w",
+      "area": "recommender-systems"
+    },
+    "W3182020042": {
+      "title": "Knowledge base graph embedding module design for Visual question answering model",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.patcog.2021.108153",
+      "area": "graph-learning-and-mining"
     },
     "W3182809356": {
       "title": "OIFlow: Occlusion-Inpainting Optical Flow Estimation by Unsupervised Learning",
@@ -66,11 +96,65 @@
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1016/j.neucom.2021.07.034"
     },
+    "W3185895012": {
+      "title": "A bidirectional LSTM deep learning approach for intrusion detection",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.eswa.2021.115524",
+      "area": "classic-machine-learning"
+    },
+    "W3189403855": {
+      "title": "Multi-view Attributed Graph Clustering",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/tkde.2021.3101227",
+      "area": "graph-learning-and-mining"
+    },
+    "W3189601601": {
+      "title": "Interpretable learning based Dynamic Graph Convolutional Networks for Alzheimer’s Disease analysis",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.inffus.2021.07.013",
+      "area": "graph-learning-and-mining"
+    },
     "W4200132161": {
       "title": "PPPNE: Personalized proximity preserved network embedding",
       "year": 2021,
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1016/j.neucom.2021.11.059"
+    },
+    "W4210754462": {
+      "title": "Comparison of Random Forest and Support Vector Machine Classifiers for Regional Land Cover Mapping Using Coarse Resolution FY-3C Images",
+      "year": 2022,
+      "url": "https://doi.org/10.3390/rs14030574",
+      "area": "computer-vision"
+    },
+    "W4224215750": {
+      "title": "Adversarial attack and defense technologies in natural language processing: A survey",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.neucom.2022.04.020",
+      "area": "natural-language-processing"
+    },
+    "W4226092233": {
+      "title": "FedNI: Federated Graph Learning With Network Inpainting for Population-Based Disease Prediction",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tmi.2022.3188728",
+      "area": "graph-learning-and-mining"
+    },
+    "W4287322212": {
+      "title": "A Survey on Deep Semi-Supervised Learning",
+      "year": 2022,
+      "url": "https://doi.org/10.1109/tkde.2022.3220219",
+      "area": "classic-machine-learning"
+    },
+    "W4381598461": {
+      "title": "The multi-modal fusion in visual question answering: a review of attention mechanisms",
+      "year": 2023,
+      "url": "https://doi.org/10.7717/peerj-cs.1400",
+      "area": "computer-vision"
+    },
+    "W4386600428": {
+      "title": "Cryptanalysis of an image encryption algorithm using quantum chaotic map and DNA coding",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.eswa.2023.121514",
+      "area": "computer-vision"
     },
     "W4386952174": {
       "title": "UPL-SFDA: Uncertainty-Aware Pseudo Label Guided Source-Free Domain Adaptation for Medical Image Segmentation",
@@ -84,6 +168,12 @@
       "area": "graph-learning-and-mining",
       "url": "https://doi.org/10.1109/tkde.2023.3333824"
     },
+    "W4390706284": {
+      "title": "MSFlow: Multiscale Flow-Based Framework for Unsupervised Anomaly Detection",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/tnnls.2023.3344118",
+      "area": "graph-learning-and-mining"
+    },
     "W4392645473": {
       "title": "DMHomo: Learning Homography with Diffusion Models",
       "year": 2024,
@@ -95,6 +185,12 @@
       "year": 2024,
       "area": "classic-machine-learning",
       "url": "https://doi.org/10.1109/tnnls.2024.3377717"
+    },
+    "W4395047770": {
+      "title": "Deep reinforcement learning-based methods for resource scheduling in cloud computing: a review and future directions",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s10462-024-10756-9",
+      "area": "classic-machine-learning"
     },
     "W4408286550": {
       "title": "Bidirectional alignment text-embeddings with decoupled contrastive for sequential recommendation",
@@ -277,6 +373,114 @@
       "author": "A5019411747",
       "work": "W3184164445",
       "id": "PPL2685"
+    },
+    {
+      "name": "Bei Hui",
+      "author": "A5062224846",
+      "work": "W3163731277",
+      "id": "PPL5840"
+    },
+    {
+      "name": "Francisca Adoma Acheampong",
+      "author": "A5049147360",
+      "work": "W3128513378",
+      "id": "PPL5841"
+    },
+    {
+      "name": "Guangyao Zhou",
+      "author": "A5076644778",
+      "work": "W4395047770",
+      "id": "PPL5842"
+    },
+    {
+      "name": "Heping Wen",
+      "author": "A5060280108",
+      "work": "W4386600428",
+      "id": "PPL5843"
+    },
+    {
+      "name": "Liang Peng",
+      "author": "A5100612023",
+      "work": "W4226092233",
+      "id": "PPL5844"
+    },
+    {
+      "name": "Lizong Zhang",
+      "author": "A5036505077",
+      "work": "W3163731277",
+      "id": "PPL5845"
+    },
+    {
+      "name": "Shengjie Min",
+      "author": "A5046172956",
+      "work": "W3121087702",
+      "id": "PPL5846"
+    },
+    {
+      "name": "Shilin Qiu",
+      "author": "A5087082413",
+      "work": "W4224215750",
+      "id": "PPL5847"
+    },
+    {
+      "name": "Siyu Lu",
+      "author": "A5029777041",
+      "work": "W4381598461",
+      "id": "PPL5848"
+    },
+    {
+      "name": "Tesfaye Adugna",
+      "author": "A5005714773",
+      "work": "W4210754462",
+      "id": "PPL5849"
+    },
+    {
+      "name": "Wenfeng Zheng",
+      "author": "A5062384828",
+      "work": "W3182020042",
+      "id": "PPL5850"
+    },
+    {
+      "name": "Xiangli Yang",
+      "author": "A5074280063",
+      "work": "W4287322212",
+      "id": "PPL5851"
+    },
+    {
+      "name": "Xiaofeng Zhu",
+      "author": "A5037340898",
+      "work": "W3189601601",
+      "id": "PPL5852"
+    },
+    {
+      "name": "Yakubu Imrana",
+      "author": "A5000478201",
+      "work": "W3185895012",
+      "id": "PPL5853"
+    },
+    {
+      "name": "Yixuan Zhou",
+      "author": "A5103142223",
+      "work": "W4390706284",
+      "id": "PPL5854"
+    },
+    {
+      "name": "Yonghua Zhu",
+      "author": "A5108217303",
+      "work": "W3189601601",
+      "id": "PPL5855"
+    },
+    {
+      "name": "Zhao Kang",
+      "author": "A5052459660",
+      "work": "W3136737181",
+      "id": "PPL5856"
+    },
+    {
+      "name": "Zhiping Lin",
+      "author": "A5101736730",
+      "work": "W3189403855",
+      "id": "PPL5857"
     }
   ]
 }

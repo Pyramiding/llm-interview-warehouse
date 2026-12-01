@@ -1,0 +1,24 @@
+{
+  "team": "cambricon-company",
+  "organization": {
+    "label": "寒武纪 / Cambricon",
+    "group": "domestic",
+    "url": "https://www.cambricon.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/isca/DongBWYXXLZCG26": {
+      "title": "QiMeng-Tensify: Scaling Up Tensor Computation Optimization via Architecture-Aware LLM-Guided MCTS",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/ISCA66397.2026.00038",
+      "area": "model-architecture"
+    }
+  },
+  "people": [
+    {
+      "name": "Tianshi Chen",
+      "author": "https://dblp.org/pid/60/419-2",
+      "work": "https://dblp.org/rec/conf/isca/DongBWYXXLZCG26",
+      "id": "PPL5070"
+    }
+  ]
+}

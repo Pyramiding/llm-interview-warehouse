@@ -1,0 +1,108 @@
+{
+  "team": "inspur-company",
+  "organization": {
+    "label": "浪潮 / Inspur",
+    "group": "domestic",
+    "url": "https://www.inspur.com/"
+  },
+  "works": {
+    "https://dblp.org/rec/conf/acl/LiuXJWCJLZDL26": {
+      "title": "H-MAS: Hierarchical Multi-Agent Scheduling for Multi-Tenant LLM Serving",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1946",
+      "area": "inference-systems"
+    },
+    "https://dblp.org/rec/conf/icassp/RuanWWLY24": {
+      "title": "SBM: Smoothness-Based Minimization for Domain Generalization",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/ICASSP48485.2024.10446613",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/conf/icassp/ZhangZLZDL25": {
+      "title": "Improving Height Prediction for Vision-Based Roadside 3D Object Detection",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ICASSP49660.2025.10887593",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2406-15132": {
+      "title": "Younger: The First Dataset for Artificial Intelligence-Generated Neural Network Architecture",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.15132",
+      "area": "classic-machine-learning"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2508-20470": {
+      "title": "Droplet3D: Commonsense Priors from Videos Facilitate 3D Generation",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.20470",
+      "area": "computer-vision"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2512-16586": {
+      "title": "Yuan-TecSwin: A text conditioned Diffusion model with Swin-transformer blocks",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.16586",
+      "area": "multimodal-models"
+    },
+    "https://dblp.org/rec/journals/corr/abs-2610-02851": {
+      "title": "ByteSplat: Efficient Distributed 3D Gaussian Splatting Training via Intra- and Inter-GPU communication reduction",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.02851",
+      "area": "computer-vision"
+    }
+  },
+  "people": [
+    {
+      "name": "Cong Xu",
+      "author": "https://dblp.org/pid/47/4804-1",
+      "work": "https://dblp.org/rec/conf/acl/LiuXJWCJLZDL26",
+      "id": "PPL5083"
+    },
+    {
+      "name": "Fei Tang",
+      "author": "https://dblp.org/pid/60/406-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2406-15132",
+      "id": "PPL5084"
+    },
+    {
+      "name": "Hui Wei",
+      "author": "https://dblp.org/pid/38/7021-5",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-02851",
+      "id": "PPL5085"
+    },
+    {
+      "name": "Tengfei Zhang",
+      "author": "https://dblp.org/pid/64/5737-4",
+      "work": "https://dblp.org/rec/conf/icassp/ZhangZLZDL25",
+      "id": "PPL5086"
+    },
+    {
+      "name": "Tianyi Liang",
+      "author": "https://dblp.org/pid/137/6983-1",
+      "work": "https://dblp.org/rec/conf/icassp/RuanWWLY24",
+      "id": "PPL5087"
+    },
+    {
+      "name": "Tong Yu",
+      "author": "https://dblp.org/pid/32/1593-2",
+      "work": "https://dblp.org/rec/journals/corr/abs-2512-16586",
+      "id": "PPL5088"
+    },
+    {
+      "name": "Xiaochuan Li",
+      "author": "https://dblp.org/pid/10/8076-1",
+      "work": "https://dblp.org/rec/journals/corr/abs-2508-20470",
+      "id": "PPL5089"
+    },
+    {
+      "name": "Xiaohui Zhang",
+      "author": "https://dblp.org/pid/55/1332-17",
+      "work": "https://dblp.org/rec/journals/corr/abs-2610-02851",
+      "id": "PPL5090"
+    },
+    {
+      "name": "Zhenhua Guo",
+      "author": "https://dblp.org/pid/41/294-3",
+      "work": "https://dblp.org/rec/journals/corr/abs-2508-20470",
+      "id": "PPL5091"
+    }
+  ]
+}
