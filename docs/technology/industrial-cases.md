@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/technology.html?module=cases) · [返回仓库首页](../../README.md)
 
-[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md)
+[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md) · [复现记录](reproduction.md)
 
 共 124 个案例，按公开论文、技术报告和工程文章整理。每个案例记录设计、评价方式与落地约束。公开数值沿用来源中的模型、数据和实验口径。
 

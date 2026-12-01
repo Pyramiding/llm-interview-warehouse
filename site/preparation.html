@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-motion="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从一条大模型或算法岗 JD 出发，查看校招、社招备战清单、面经、案例、实战与模拟面试。">
+  <meta name="theme-color" content="#070b1b">
+  <meta name="site-version" content="__SITE_VERSION__">
+  <link rel="canonical" href="__SITE_URL__preparation.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./styles.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./technology.css?v=__SITE_VERSION__">
+  <title>岗位备战路线 · 大模型面经仓库</title>
+  <script type="module" src="./preparation.js?v=__SITE_VERSION__"></script>
+</head>
+<body class="technology-page" data-repo="__REPO_URL__">
+  <a class="skip-link" href="#preparation-content">跳到备战路线</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="大模型面经仓库首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-frame" d="M20 2 36 11v18L20 38 4 29V11Z"/><path d="m12 14 8-5 8 5-8 5Zm0 7 8 5 8-5m-16 7 8 5 8-5"/><path class="mark-accent" d="M20 19v14"/></svg>
+        <span class="brand-name">LLM<span class="brand-divider">/</span>INTERVIEW<span class="brand-sub">面经仓库</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="github-link" href="./?view=jobs#library">返回岗位</a>
+      </div>
+    </div>
+  </header>
+  <main class="page-shell technology-shell">
+    <section class="technology-hero" aria-labelledby="preparation-title">
+      <div class="technology-intro">
+        <h1 id="preparation-title">岗位<span class="title-accent">备战路线</span></h1>
+        <p>选一个方向，或从一条 JD 出发，查要补的技能、可练的项目和模拟面试题。</p>
+      </div>
+    </section>
+    <search hidden>
+      <form id="preparation-filter" class="technology-filter">
+        <div class="filter-field">
+          <label for="prep-direction">岗位方向</label>
+          <select name="direction" id="prep-direction"></select>
+        </div>
+        <div class="filter-field">
+          <label for="prep-stage">备战阶段</label>
+          <select name="stage" id="prep-stage"></select>
+        </div>
+        <div class="filter-field">
+          <label for="prep-company">公司</label>
+          <select name="company" id="prep-company"></select>
+        </div>
+        <div class="filter-field">
+          <label for="prep-job">选择一条 JD</label>
+          <select name="job" id="prep-job"></select>
+        </div>
+      </form>
+    </search>
+    <p id="preparation-status" role="status"></p>
+    <div id="preparation-content" tabindex="-1"></div>
+    <noscript>
+      <p>可在 GitHub 阅读各方向的准备清单和模拟题。<a href="__REPO_URL__/blob/main/docs/preparation/role-preparation.md">查看备战路线</a></p>
+    </noscript>
+    <footer class="technology-footer">
+      <a href="__REPO_URL__/blob/main/docs/preparation/role-preparation.md">在 GitHub 阅读</a>
+      <a href="./technology.html">团队与技术</a>
+      <a href="./technology.html?module=repro">复现记录</a>
+    </footer>
+  </main>
+  <script type="application/json" id="preparation-data">__PREPARATION_DATA__</script>
+</body>
+</html>

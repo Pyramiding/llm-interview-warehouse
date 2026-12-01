@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="按公司和方向查团队技术地图、工业案例、招聘技能与开源实战。">
+  <meta name="description" content="按公司和方向查团队技术地图、工业案例、岗位备战路线与实战复现记录。">
   <meta name="theme-color" content="#070b1b">
   <meta name="site-version" content="__SITE_VERSION__">
   <link rel="canonical" href="__SITE_URL__technology.html">
@@ -37,6 +37,8 @@
         <a data-module="cases" href="?module=cases"><strong>工业技术案例库</strong><span class="technology-count"></span></a>
         <a data-module="skills" href="?module=skills"><strong>JD 技能图谱</strong><span class="technology-count"></span></a>
         <a data-module="labs" href="?module=labs"><strong>开源实战与复现</strong><span class="technology-count"></span></a>
+        <a data-module="repro" href="?module=repro"><strong>复现记录</strong><span class="technology-count"></span></a>
+        <a data-entry="preparation" href="./preparation.html"><strong>岗位备战路线</strong><span class="technology-count">校招与实习 · 社招</span></a>
       </nav>
     </section>
 
@@ -71,16 +73,21 @@
             <label for="technology-job-status">投递状态</label>
             <select id="technology-job-status" name="job_status"></select>
           </div>
+          <div class="filter-field" hidden>
+            <label for="technology-run-status">复现状态</label>
+            <select id="technology-run-status" name="run_status"></select>
+          </div>
           <button type="button" class="secondary-button" id="technology-reset">清除筛选</button>
         </form>
       </search>
       <p id="technology-status" role="status"></p>
       <div id="technology-results" class="technology-results"></div>
       <nav class="technology-pagination" id="technology-pagination" aria-label="结果分页" hidden></nav>
-      <noscript><p>可以在 GitHub 阅读四个模块的完整索引。<a href="__REPO_URL__/tree/main/docs/technology">打开技术资料目录</a></p></noscript>
+      <noscript><p>可以在 GitHub 阅读完整索引。<a href="__REPO_URL__/tree/main/docs/technology">打开技术资料目录</a></p></noscript>
     </section>
     <footer class="technology-footer">
       <a id="technology-github" href="__REPO_URL__/tree/main/docs/technology">在 GitHub 阅读</a>
+      <a id="technology-contribute" href="__REPO_URL__/blob/main/docs/technology/reproduction.md#submit-record" hidden>提交复现记录</a>
       <a href="./">面经仓库首页</a>
     </footer>
   </main>

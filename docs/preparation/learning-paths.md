@@ -4,6 +4,8 @@
 
 先拿目标岗位的JD对照下表，选出要复习的专题。研究、训练、推理和应用岗位的侧重点不同，时间安排可以按自己的基础调整。
 
+可以在网页版选一条 JD，把技能、面经、案例、实验和模拟题放在同一条路线里。[打开岗位备战路线](https://pyramiding.github.io/llm-interview-warehouse/preparation.html) · [GitHub 备战清单](role-preparation.md)
+
 ## 五类岗位如何选题
 
 | 岗位 | 先复习 | 再补充 | 要准备的项目或实验 |

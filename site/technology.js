@@ -14,6 +14,7 @@ const pagination = $('#technology-pagination');
 const number = new Intl.NumberFormat('zh-CN');
 const percent = new Intl.NumberFormat('zh-CN', {style: 'percent', maximumFractionDigits: 1});
 const pageSize = module === 'teams' ? 15 : 8;
+const recordSection = module === 'repro' ? 'labs' : module;
 let recordId = params.get('record') || '';
 const page = Math.max(1, Number.parseInt(params.get('page'), 10) || 1);
 
@@ -99,6 +100,34 @@ function detailList(entries) {
   return list;
 }
 
+function runsFor(id) {
+  return data.runs[id] || [];
+}
+
+function runState(id) {
+  return runsFor(id)[0]?.status || 'unverified';
+}
+
+function renderRuns(id) {
+  const group = element('div', undefined, 'repro-history');
+  for (const [index, run] of runsFor(id).entries()) {
+    const detail = element('details', undefined, 'prep-disclosure');
+    detail.open = index === 0;
+    const summary = element('summary');
+    const date = element('time', run.date);
+    date.dateTime = run.date;
+    summary.append(date, ' · ' + data.run_labels[run.status]);
+    const command = element('pre', undefined, 'repro-command');
+    command.append(element('code', run.command));
+    detail.append(summary, detailList([
+      ['环境', run.environment], ['实际结果', run.result], ['验证范围与踩坑', run.scope], ['运行命令', command],
+    ]));
+    group.append(detail);
+  }
+  if (!group.childElementCount) group.append(element('p', '暂无公开实跑记录。可以查看原实验步骤，运行后提交验证结果。'));
+  return group;
+}
+
 function card(row) {
   const team = module === 'teams' ? row : teamMap.get(row.team);
   const article = element('article', undefined, 'technology-card');
@@ -108,6 +137,12 @@ function card(row) {
   const meta = element('p', undefined, 'technology-meta');
   meta.append(element('span', team.company), element('span', direction));
   if (module === 'teams') meta.append(element('span', kind));
+  if (module === 'repro') {
+    const state = runState(row.id);
+    const badge = element('span', data.run_labels[state], 'repro-state');
+    badge.dataset.state = state;
+    meta.append(badge);
+  }
   article.append(meta, element('h3', row.name || row.title), element('p', row.summary));
   if (module === 'cases') {
     article.append(detailList([['方案', row.design], ['评价', row.measurement], ['落地约束', row.constraint]]));
@@ -119,6 +154,7 @@ function card(row) {
       ['运行环境', row.environment], ['复现步骤', steps], ['验收', row.check], ['技术取舍', row.tradeoff],
     ]));
   }
+  if (module === 'repro') article.append(renderRuns(row.id));
   article.append(sourceList(row.refs));
   const links = [];
   if (module === 'teams') {
@@ -133,6 +169,8 @@ function card(row) {
   } else {
     links.push(anchor(team.name, moduleLink('teams', team.id)));
   }
+  if (module === 'labs') links.push(anchor('复现记录 · ' + data.run_labels[runState(row.id)], moduleLink('repro', row.id)));
+  if (module === 'repro') links.push(anchor('查看原实验步骤', moduleLink('labs', row.id)));
   if (links.length) article.append(linksList(links));
   return article;
 }
@@ -146,17 +184,24 @@ function showRecords(selected, tokens, currentPage) {
   const company = selected.get('company');
   const direction = selected.get('direction');
   const kind = selected.get('kind');
-  const rows = data[module].filter(row => {
+  const runStatus = selected.get('run_status');
+  const rows = data[recordSection].filter(row => {
     const team = module === 'teams' ? row : teamMap.get(row.team);
     return (!recordId || row.id === recordId)
       && (!company || team.company === company)
       && (!direction || team.direction === direction)
       && (!kind || team.kind === kind)
+      && (!runStatus || runState(row.id) === runStatus)
       && matches(tokens, [
         team.company, team.name, data.directions[team.direction], row.title, row.summary,
         row.design, row.environment, ...row.refs.map(ref => ref.title),
+        ...(module === 'repro' ? runsFor(row.id).flatMap(run => [run.environment, run.result, run.scope]) : []),
       ].join(' '));
   });
+  if (module === 'repro') {
+    const mostRecent = row => runsFor(row.id)[0]?.date || '';
+    rows.sort((a, b) => mostRecent(b).localeCompare(mostRecent(a)));
+  }
   const totalPages = Math.max(1, Math.ceil(rows.length / pageSize));
   const actualPage = Math.min(currentPage, totalPages);
   const start = (actualPage - 1) * pageSize;
@@ -259,14 +304,16 @@ function initialize() {
     cases: '从公开论文和工程文章看方案、评价方式和落地约束。文中数值沿用来源的实验口径。',
     skills: '统计本站 JD 的技能提及，每条对同一组技能计一次。包括历史及待确认记录，可按投递状态缩小样本。最近一批核验于 ' + data.jd_checked + '。',
     labs: '按官方文档整理环境、步骤和验收指标。可以按硬件条件挑选 CPU、单卡或多卡实验。',
+    repro: '按最近一次记录查看实验状态。实跑通过和部分验证均附环境、命令、观测结果与验证范围。',
   };
   const counts = {
     teams: [data.teams.length, '条 · ' + companyEntries.length + ' 家公司与机构'],
     cases: [data.cases.length, '个案例'],
     skills: [data.skills.length, '组技能 · ' + number.format(data.jobs.length) + ' 条 JD'],
     labs: [data.labs.length, '个实验'],
+    repro: [Object.keys(data.runs).length, '个实验有记录 · 共 ' + data.labs.length + ' 个'],
   };
-  for (const link of document.querySelectorAll('.technology-modules a')) {
+  for (const link of document.querySelectorAll('.technology-modules a[data-module]')) {
     const key = link.dataset.module;
     if (key === module) link.setAttribute('aria-current', 'page');
     const [count, label] = counts[key];
@@ -276,11 +323,11 @@ function initialize() {
   heading.textContent = data.modules[module];
   if (module !== 'teams') document.title = data.modules[module] + ' · 大模型面经仓库';
   $('#technology-description').textContent = descriptions[module];
-  const docs = {teams: 'team-map', cases: 'industrial-cases', skills: 'jd-skills', labs: 'open-source-labs'};
+  const docs = {teams: 'team-map', cases: 'industrial-cases', skills: 'jd-skills', labs: 'open-source-labs', repro: 'reproduction'};
   $('#technology-github').href = repo + '/blob/main/docs/technology/' + docs[module] + '.md';
 
   const isSkills = module === 'skills';
-  const scope = new Set(isSkills || module === 'teams' ? [] : data[module].map(row => row.team));
+  const scope = new Set(isSkills || module === 'teams' ? [] : data[recordSection].map(row => row.team));
   const visibleTeams = scope.size ? data.teams.filter(team => scope.has(team.id)) : data.teams;
   const companies = isSkills ? Object.entries(data.job_companies)
     : companyEntries.filter(([company]) => visibleTeams.some(team => team.company === company));
@@ -289,6 +336,10 @@ function initialize() {
   configureField('company', companies, '所有公司');
   configureField('direction', directions, '所有方向');
   if (module === 'teams') configureField('kind', Object.entries(data.kinds), '所有类型');
+  if (module === 'repro') {
+    configureField('run_status', Object.entries(data.run_labels), '所有复现状态');
+    $('#technology-contribute').hidden = false;
+  }
   if (isSkills) {
     configureField('job_type', [...new Set(data.jobs.map(job => job.type))].map(type => [type, type]), '所有招聘类型');
     configureField('job_status', Object.entries(data.job_statuses), '所有投递状态');

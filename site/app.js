@@ -609,6 +609,8 @@ function jobDetails(record) {
   content += section('优先条件', list(record.preferred));
   if (record.skills.length) content += section('技术关键词', '<p>' + esc(record.skills.join(' · ')) + '</p>');
   content += section('核验说明', '<p>' + esc(record.status_note) + '</p>', 'notes');
+  content += section('岗位备战',
+    '<a class="topic-link" href="./preparation.html?' + esc(new URLSearchParams({job: record.id}).toString()) + '">按这条 JD 准备</a>');
   const company = catalog.interviews.some(item => item.company_keys.includes(record.company_key));
   if (company) {
     content += section('同公司面经',

@@ -7,6 +7,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from urllib.parse import urlencode
 
+from preparation import RUN_LABELS, build_preparation_index, build_reproduction_index, load_runs
 from recruiting import ROOT, SITE_URL, STATUS_LABELS, is_https
 
 DIRECTIONS = {
@@ -22,6 +23,7 @@ MODULES = {
     'cases': ('工业技术案例库', 'industrial-cases.md'),
     'skills': ('JD 技能图谱', 'jd-skills.md'),
     'labs': ('开源实战与复现', 'open-source-labs.md'),
+    'repro': ('复现记录', 'reproduction.md'),
 }
 
 # The key used in recruiting and interview filters, followed by the people team's key.
@@ -266,6 +268,7 @@ def technology_catalog(recruiting, people_teams, interview_companies):
     return dict(
         data, directions=DIRECTIONS, kinds=TEAM_KINDS, modules={key: title for key, (title, _) in MODULES.items()},
         company_links=links, jobs=job_signals(recruiting), job_directions=recruiting['directions'],
+        runs=load_runs(data['labs']), run_labels=RUN_LABELS,
         job_companies={job['company_key']: job['company'] for job in recruiting['jobs']},
         job_statuses=STATUS_LABELS, jd_checked=max(job['accessed'] for job in recruiting['jobs']),
         skills=[dict(id=key, label=label, practice=f'docs/topics/{practice}') for key, label, _, practice in SKILL_RULES],
@@ -285,8 +288,11 @@ def directions_index(rows, teams):
     return ['## 按方向', '', ' · '.join(links), ''], ordered
 
 
-def build_technology_indexes(recruiting):
+def build_technology_indexes(recruiting, topics):
     data = load_technology()
+    build_preparation_index(recruiting, topics, data)
+    history = load_runs(data['labs'])
+    build_reproduction_index(data['labs'], history)
     teams = {row['id']: row for row in data['teams']}
     groups = defaultdict(list)
     for row in data['teams']:
@@ -347,6 +353,8 @@ def build_technology_indexes(recruiting):
                           f'**环境** · {row["environment"]}', ''])
             lines.extend(f'{i}. {step}' for i, step in enumerate(row['steps'], 1))
             lines.extend(['', f'**验收** · {row["check"]}', '', f'**技术取舍** · {row["tradeoff"]}', '', source_links(row), ''])
+            if row['id'] in history:
+                lines.extend([f'[查看运行记录](reproduction.md#{row["id"]})', ''])
     (out / MODULES['labs'][1]).write_text('\n'.join(lines).rstrip() + '\n')
 
     jobs = job_signals(recruiting)

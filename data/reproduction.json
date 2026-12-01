@@ -1,0 +1,137 @@
+[
+  {
+    "lab": "lab-build-fts-bm25-snippets",
+    "status": "passed",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，SQLite 3.54.0（FTS5，Python sqlite3）",
+    "command": "python3 tools/repro/search_checks.py fts-snippets",
+    "result": "4 条自建英文文档。标题加权时 car charger 的命中顺序为 [1, 2]，改为正文字段加权后为 [2, 1]。两条命中均保留文档 ID 和高亮片段。同义查询 automobile charger 与词形查询 car charging 均为 0 命中。",
+    "scope": "验证了 FTS5 建索引、参数绑定、BM25 调权、证据片段以及漏召对照。自建英文样本只适合检查行为，中文生产分词和同义词规则需要独立验证。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-fts5-weighted-bm25",
+    "status": "passed",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，SQLite 3.54.0（FTS5，Python sqlite3）",
+    "command": "python3 tools/repro/search_checks.py fts-weighted",
+    "result": "10 条商品文档和 5 个查询。结果集合全部一致，5 个查询的分数或名次有变化。usb charger 的前 3 名由 [2, 1, 9] 变为 [1, 2, 9]，两组 Hit@3 均为 5/5。CSV 写出并重新读回 30 条排序记录。",
+    "scope": "完整执行默认权重与标题权重 5.0 两个分支，按 rowid 打破并列并核查 CSV。实验数据和 CSV 由脚本在临时目录生成。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-ir-mrr-ndcg",
+    "status": "partial",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11 标准库",
+    "command": "python3 tools/repro/search_checks.py ir-reference",
+    "result": "在 3 个查询上，两个排序的平均 RR@10 均为 0.6111，nDCG@10 分别为 0.7212 和 0.6870。加入一个无命中查询后，平均 RR@10 均为 0.4583。单个查询 q1 的 RR@10 为 0.5，nDCG@10 为 0.669672。",
+    "scope": "只复核了计算公式、 graded relevance 与宏平均分母；未运行 ir-measures 的 CLI 和 Python API。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-ab-srm-proportions",
+    "status": "partial",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，NumPy 2.2.2，SciPy 1.16.2",
+    "command": "python3 tools/repro/search_checks.py ab-reference",
+    "result": "偏流组的 SRM p 值为 1.97×10⁻¹¹，两组转化率同为 10%。等分流且转化率不同的组，SRM p 为 1.0，转化差 5.00 个百分点，比例检验 p 为 0.000723。加入重复曝光后，按曝光统计的转化差为 4.29 个百分点，按用户仍为 5.00 个百分点。",
+    "scope": "运行了 SciPy 的卡方检验和三组事件口径对照。两比例 pooled z 检验用标准库直接计算，未调用 statsmodels。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-faiss-metric",
+    "status": "partial",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，NumPy 2.2.2",
+    "command": "python3 tools/repro/search_checks.py cosine-reference",
+    "result": "原始内积排序为 [0, 1, 2]，查询和文档做 L2 归一化后为 [1, 2, 0]。扩展样例剔除了 1 个零向量。",
+    "scope": "只复核教材里的 NumPy 基线和归一化行为，尚未执行 Faiss 的 IndexFlatIP 或 normalize_L2。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-tfidf-char-typo",
+    "status": "passed",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，NumPy 2.2.2，SciPy 1.16.2，scikit-learn 1.6.1",
+    "command": "python3 tools/repro/search_checks.py tfidf-typo",
+    "result": "50 条商品标题，20 对原始和扰动查询。原始查询两组均命中 20/20。扰动后词 n-gram 命中 12/20，字符 n-gram 命中 20/20。词特征 59 个、非零值 350 个，字符特征 291 个、非零值 3,530 个。扰动例 irranet AX412 的目标文档在字符方案排第 1，词方案未进前 5。",
+    "scope": "复验了两套 TfidfVectorizer、4 组 Recall@5、拼写错误例和稀疏索引开销。脚本另输出本机一次检索用时，样本量和规模有限，用时无法代表生产容量。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-applied-risk-precision-budget",
+    "status": "passed",
+    "environment": "macOS 27.2.1（arm64 CPU），Python 3.12.11，NumPy 2.2.2，SciPy 1.16.2，scikit-learn 1.6.1",
+    "command": "python3 tools/repro/search_checks.py risk-budget",
+    "result": "合成 14 天事件，前 7 天选得固定阈值 0.91325、共 698 条待审。留出集 7 天中有 5 天超过 100 条。第 11 天事件量翻倍后，固定阈值产生 198 条待审，每日 top-100 策略保留 100 条；当天两组命中分别为 40 条和 23 条。",
+    "scope": "阈值只在前 7 天选定。留出与压力对照均逐日保存待审、命中与漏报计数，另输出整体 Precision、Recall 和超容量天数。合成风险分与标签只用于演示容量取舍。",
+    "date": "2026-12-01"
+  },
+  {
+    "lab": "lab-build-gradient-accumulation",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，PyTorch 2.12.1、NumPy 2.2.2。",
+    "command": "python tools/repro/infra.py lab-build-gradient-accumulation",
+    "result": "64 条样本一次反传与 4 个均长微批的最大梯度差为 2.66e-15，更新后权重差为 1.39e-16。63 条样本按微批人数加权后梯度差为 1.78e-15。微批等权对照的梯度差为 0.0432，累积不缩放的梯度差为 25.97。",
+    "scope": "固定随机种子，在单线程 CPU 上比较 float64 线性回归。每种方案从同一组权重开始，均执行一次 SGD 更新。"
+  },
+  {
+    "lab": "lab-build-ddp-uneven",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，PyTorch 2.12.1、NumPy 2.2.2。",
+    "command": "python tools/repro/infra.py lab-build-ddp-uneven",
+    "result": "9 个样本被补齐为 10 次发放，ID 0 重复。采样器丢尾后剩 8 个不同样本。两个 rank 使用不同 epoch 时只覆盖 7 个 ID。DataLoader 自己丢尾时，rank 0 的批大小从 2、2、1 变为 2、2。",
+    "scope": "显式实例化两个 rank 的 DistributedSampler，并跑过 DataLoader 的两种丢尾设置。范围限于采样行为，无需启动进程组。"
+  },
+  {
+    "lab": "lab-build-checkpoint-resume",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，PyTorch 2.12.1、NumPy 2.2.2。",
+    "command": "python tools/repro/infra.py lab-build-checkpoint-resume",
+    "result": "连续训练与第 6 步保存、重建、恢复的 12 步损失和学习率逐步一致，最终权重最大差为 0。故意省略 Adam 状态恢复后，第 8 步损失首次出现差异。",
+    "scope": "CPU 小型 MLP 含 Dropout，保存并恢复模型、Adam、调度器、CPU RNG、全局步和样本指针。对照实验保留调度器学习率，以隔离优化器历史的影响。"
+  },
+  {
+    "lab": "lab-build-bytelevel-roundtrip",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，tokenizers 0.22.0。",
+    "command": "python tools/repro/infra.py lab-build-bytelevel-roundtrip",
+    "result": "两套 tokenizer 保存重载后均能逐字回解两条未见混排文本。配置词表上限 300 与 500，实际词表分别为 300 和 371。每百个 Unicode 字符分别产生 107.69 与 98.08 个 token，样例中的「单」由三枚同偏移 token 表示。",
+    "scope": "用 64 条自建中英混排样本训练。记录完整 token ID、偏移宽度分布与多 token 同偏移的示例。小语料的合并候选提前耗尽，第二套词表未达到上限。"
+  },
+  {
+    "lab": "lab-build-parquet-pruning",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，DuckDB 1.4.2。",
+    "command": "python tools/repro/infra.py lab-build-parquet-pruning",
+    "result": "两种布局查询均返回 5,000 行，按来源计数一致。两个文件均有 49 个行组，day 的 min/max 覆盖查询值的候选行组分别为 2 个和 49 个。单次查询耗时分别约 1.89 和 3.32 毫秒。",
+    "scope": "单线程生成 20 万行合成语料。保存排序版与固定哈希次序版，记录 EXPLAIN ANALYZE。行组数来自 Parquet 元数据，耗时是当次本机观测。"
+  },
+  {
+    "lab": "lab-applied-jiwer-wer-cer",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，JiWER 4.0.0。",
+    "command": "python tools/repro/infra.py lab-applied-jiwer-wer-cer",
+    "result": "英文 WER 从 4/9（44.44%）变为 2/9（22.22%），中文 CER 从 3/8（37.50%）变为 2/7（28.57%）。手算例检查到 1 次插入、1 次删除，空参考单独记录 2 次插入。",
+    "scope": "针对合成中英短句分别统计原始和规范化评分。规范化启用 NFKC、大小写折叠、去标点及合并空白。中文重点检查 CER，没有加中文分词。"
+  },
+  {
+    "lab": "lab-build-otel-trace",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，OpenTelemetry API 1.39.1、OpenTelemetry SDK 1.39.1。",
+    "command": "python tools/repro/infra.py lab-build-otel-trace",
+    "result": "控制台共导出 3 条 trace、10 条 span。正常请求包含检索、重排、生成，空检索在第一阶段结束。生成失败的 span 为 ERROR 并带 1 条 exception 事件，所有子 span 均能用 parent_id 关联到父请求。",
+    "scope": "用本机内存输出与 1 毫秒阶段延迟模拟器校验链路、时序和失败分支。无外部 collector。"
+  },
+  {
+    "lab": "lab-build-otel-metrics",
+    "date": "2026-12-01",
+    "status": "passed",
+    "environment": "macOS 27.2.1，Apple Silicon arm64 CPU，Python 3.12.12，OpenTelemetry SDK 1.39.1。",
+    "command": "python tools/repro/infra.py lab-build-otel-metrics",
+    "result": "计数器和直方图均覆盖 200 次模拟请求，记录 search 超时 10 次、chat 超时 5 次，总超时率 7.5%。4 个分组的 count、sum 与 bucket counts 都和注入值一致。",
+    "scope": "通过 InMemoryMetricReader 读取聚合，按 endpoint 和 status 两个属性区分分组，验证 10、50、100 毫秒区间及溢出桶。"
+  }
+]

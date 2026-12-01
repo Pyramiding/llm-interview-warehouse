@@ -20,6 +20,8 @@
 | [工业技术案例库](docs/technology/industrial-cases.md) | 系统设计、可核对的指标及评测边界 |
 | [JD 技能图谱](docs/technology/jd-skills.md) | 从站内 JD 提取技能词，分别查看校招、社招与实习样本 |
 | [开源实战与复现](docs/technology/open-source-labs.md) | 项目环境、运行步骤、验收指标和可对照的基线 |
+| [复现记录](docs/technology/reproduction.md) | 查已实跑、部分验证和暂无记录的实验，也可以提交运行结果 |
+| [岗位备战路线](docs/preparation/role-preparation.md) | 选岗位方向或一条 JD，串起技能、面经、案例、实战和模拟题 |
 
 ## 人物目录
 
@@ -48,6 +50,8 @@
 [国内高校与科研院所人物](docs/people-by-team.md#teams-academic-domestic) · [国内学术论文作者名录](docs/people-academia.md) · [网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
 
 ## 找岗位
+
+[打开岗位备战路线](https://pyramiding.github.io/llm-interview-warehouse/preparation.html) · [在 GitHub 查看准备清单](docs/preparation/role-preparation.md)。
 
 [打开岗位列表](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [在 GitHub 按公司、方向查岗位](docs/recruiting/README.md)。
 

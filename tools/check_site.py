@@ -4,6 +4,8 @@ from __future__ import annotations
 import json
 import re
 import tempfile
+from collections import defaultdict
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
@@ -41,12 +43,34 @@ class PageParser(HTMLParser):
             self.json_id = None
 
 
+def check_data_page(output, slug, data, version, ids, files):
+    page = (output / f'{slug}.html').read_text()
+    parser = PageParser()
+    parser.feed(page)
+    assert len(parser.ids) == len(set(parser.ids)), f'Duplicate {slug} HTML IDs'
+    marker = f'{slug}-data'
+    assert {marker, *ids} <= set(parser.ids), slug
+    payload = parser.embedded[marker]
+    assert '<' not in payload and json.loads(payload) == data, slug
+    assert not re.search(r'__[A-Z_]+__', page), f'Unresolved {slug} placeholder'
+    asset_paths = set()
+    for asset in parser.assets:
+        url = urlsplit(asset)
+        assert not url.scheme and not url.netloc and url.path.startswith('./'), asset
+        path = url.path[2:]
+        assert (output / path).is_file(), asset
+        assert parse_qs(url.query).get('v') == [version], asset
+        asset_paths.add(path)
+    assert set(files) <= asset_paths, slug
+
+
+
 def check_technology(output, recruiting, version):
     technology = json.loads((output / 'data/technology.json').read_text())
     source = json.loads((ROOT / 'data/technology.json').read_text())
     for section in ('teams', 'cases', 'labs'):
         assert technology[section] == source[section], section
-    assert set(technology['modules']) == {'teams', 'cases', 'skills', 'labs'}
+    assert set(technology['modules']) == {'teams', 'cases', 'skills', 'labs', 'repro'}
     assert len(technology['teams']) >= 100
 
     skills = {skill['id'] for skill in technology['skills']}
@@ -62,24 +86,65 @@ def check_technology(output, recruiting, version):
         assert set(published['skills']) <= skills, job['id']
         assert len(published['skills']) == len(set(published['skills'])), job['id']
 
-    page = (output / 'technology.html').read_text()
-    parser = PageParser()
-    parser.feed(page)
-    assert len(parser.ids) == len(set(parser.ids)), 'Duplicate technology HTML IDs'
-    assert {'technology-data', 'technology-status', 'technology-results'} <= set(parser.ids)
-    payload = parser.embedded['technology-data']
-    assert '<' not in payload and json.loads(payload) == technology
-    assert not re.search(r'__[A-Z_]+__', page), 'Unresolved technology placeholder'
+    run_labels = technology['run_labels']
+    assert set(run_labels) == {'passed', 'partial', 'failed', 'unverified'}
+    assert len(set(run_labels.values())) == len(run_labels)
+    lab_ids = {lab['id'] for lab in source['labs']}
+    expected_runs = defaultdict(list)
+    for run in json.loads((ROOT / 'data/reproduction.json').read_text()):
+        assert run['lab'] in lab_ids, run['lab']
+        assert run['status'] in run_labels and run['status'] != 'unverified', run
+        assert date.fromisoformat(run['date']).isoformat() == run['date'], run
+        for field in ('environment', 'command', 'result', 'scope'):
+            assert run[field].strip(), (run['lab'], field)
+        expected_runs[run['lab']].append(run)
+    assert technology['runs'] == {
+        lab: sorted(runs, key=lambda run: run['date'], reverse=True)
+        for lab, runs in expected_runs.items()
+    }
+    check_data_page(output, 'technology', technology, version, ('technology-status', 'technology-results'),
+                    ('technology.css', 'technology.js'))
+    return technology
 
-    asset_paths = set()
-    for asset in parser.assets:
-        url = urlsplit(asset)
-        assert not url.scheme and not url.netloc and url.path.startswith('./'), asset
-        path = url.path[2:]
-        assert (output / path).is_file(), asset
-        assert parse_qs(url.query).get('v') == [version], asset
-        asset_paths.add(path)
-    assert {'technology.css', 'technology.js'} <= asset_paths
+
+def check_preparation(output, catalog, technology, version):
+    preparation = json.loads((output / 'data/preparation.json').read_text())
+    source = json.loads((ROOT / 'data/preparation-routes.json').read_text())
+    assert preparation['directions'] == technology['job_directions']
+    assert preparation['routes'].keys() == preparation['directions'].keys()
+    assert preparation['companies'] == technology['job_companies']
+    assert preparation['jobs'] == technology['jobs']
+    assert preparation['skills'] == {row['id']: row['label'] for row in technology['skills']}
+    assert preparation['run_labels'] == technology['run_labels']
+    assert preparation['run_status'] == {lab: runs[0]['status'] for lab, runs in technology['runs'].items()}
+    assert set(preparation['stages']) == {'campus', 'experienced'}
+
+    topics = {row['id']: row for row in catalog['topics']}
+    titles = {section: {row['id']: row['title'] for row in technology[section]} for section in ('cases', 'labs')}
+    opened_interviews = [interview for interview in catalog['interviews'] if interview['verification'] == 'opened']
+    assert len(preparation['routes']) == len(source)
+    for route in source:
+        published = preparation['routes'][route['direction']]
+        for field in ('direction', 'goal', 'campus', 'experienced', 'drill', 'interview_topics'):
+            assert published[field] == route[field], (route['direction'], field)
+        for section, title_by_id in titles.items():
+            assert published[section] == [{'id': rid, 'title': title_by_id[rid]} for rid in route[section]]
+        assert published['practice'] == [topics[tid] for tid in route['practice']]
+        assert all((ROOT / topic['path']).is_file() for topic in published['practice'])
+        ranked_topics = route['interview_topics']
+        weights = dict(zip(ranked_topics, range(len(ranked_topics), 0, -1)))
+        expected_interviews = []
+        for interview in opened_interviews:
+            overlap = sum(weights.get(topic, 0) for topic in interview['topic_ids'])
+            if overlap:
+                expected_interviews.append(dict(id=interview['id'], title=interview['title'],
+                                                companies=interview['company_keys'],
+                                                date=interview.get('published') or '', overlap=overlap,
+                                                primary=ranked_topics[0] in interview['topic_ids']))
+        assert published['interviews'] == expected_interviews, route['direction']
+
+    check_data_page(output, 'preparation', preparation, version, ('preparation-status', 'preparation-content'),
+                    ('preparation.js',))
 
 
 def main():
@@ -107,7 +172,8 @@ def main():
     for source, published in zip(recruiting['jobs'], jobs):
         assert all(published[key] == value for key, value in source.items()), source['id']
     assert catalog['job_channels'] == recruiting['channels']
-    check_technology(output, recruiting, catalog['version'])
+    technology = check_technology(output, recruiting, catalog['version'])
+    check_preparation(output, catalog, technology, catalog['version'])
     discussion_data = json.loads((ROOT / 'data/discussions.json').read_text())
     assert catalog['discussion_categories'] == discussion_data['categories']
     assert len(catalog['discussions']) == len(discussion_data['discussions'])

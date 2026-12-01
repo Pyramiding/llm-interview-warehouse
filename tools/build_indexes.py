@@ -275,7 +275,7 @@ def build_facets(interviews, resources):
 
 def main():
     recruiting = build_recruiting_index({code for code, *_ in TOPICS})
-    build_technology_indexes(recruiting)
+    build_technology_indexes(recruiting, TOPICS)
     build_discussion_index()
     build_layoff_index(recruiting['jobs'])
     build_people_index()

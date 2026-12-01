@@ -15,6 +15,7 @@ from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
 from people import (FOCUS_LABELS, HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS,
                     TEAM_GROUPS, domestic_academic_teams, load_people, person_focuses)
+from preparation import route_catalog
 from recruiting import STATUS_LABELS, VERIFICATION_LABELS, load_recruiting
 from technology import technology_catalog
 
@@ -22,7 +23,8 @@ SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
 REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
 STATIC_FILES = ('index.html', 'styles.css', 'app.js', 'core.mjs', 'effects.mjs',
                 'analytics.mjs', 'analytics-config.json', 'favicon.svg',
-                'technology.html', 'technology.css', 'technology.js')
+                'technology.html', 'technology.css', 'technology.js',
+                'preparation.html', 'preparation.js')
 
 
 def encoded(value):
@@ -167,6 +169,7 @@ def build(output=ROOT / '_site'):
               for code, name, filename, description in TOPICS]
     topics += [dict(id='practice-code', name='手写与估算', count=counts['practice-code'], path='docs/preparation/coding-and-estimation.md'),
                dict(id='practice-projects', name='项目深挖与系统设计', count=counts['practice-projects'], path='docs/preparation/projects-and-system-design.md')]
+    preparation = route_catalog(technology, interviews, topics)
     catalog = dict(repo_url=REPO_URL, site_url=SITE_URL, stats=stats, topics=topics,
                    specialties=specialties, interviews=interviews, resources=resources, jobs=jobs,
                    discussion_categories=discussion_categories, discussions=discussions,
@@ -182,7 +185,7 @@ def build(output=ROOT / '_site'):
     assert len({item['id'] for item in all_records}) == len(all_records)
     assert all(item['body'] for item in questions)
     assets = {name: (ROOT / 'site' / name).read_bytes() for name in STATIC_FILES}
-    digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology)).encode())
+    digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology) + encoded(preparation)).encode())
     for name, content in sorted(assets.items()):
         digest.update(name.encode() + content)
     version = digest.hexdigest()[:12]
@@ -195,11 +198,11 @@ def build(output=ROOT / '_site'):
                     'PEOPLE_COUNT': str(len(people)),
                     'LAYOFF_CHECKED': layoff_data['checked'], 'LAYOFF_REDNOTE_SEARCH': REDNOTE_SEARCH_URL,
                     'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions),
-                    'TECHNOLOGY_DATA': script_json(technology)}
+                    'TECHNOLOGY_DATA': script_json(technology), 'PREPARATION_DATA': script_json(preparation)}
     output = Path(output)
     (output / 'data').mkdir(parents=True, exist_ok=True)
     for name, content in assets.items():
-        if name in {'index.html', 'app.js', 'technology.html'}:
+        if name in {'index.html', 'app.js', 'technology.html', 'preparation.html'}:
             text = content.decode()
             for key, value in replacements.items():
                 text = text.replace('__' + key + '__', value)
@@ -209,9 +212,10 @@ def build(output=ROOT / '_site'):
     (output / 'data/catalog.json').write_text(encoded(catalog) + '\n')
     (output / 'data/questions.json').write_text(encoded(questions) + '\n')
     (output / 'data/technology.json').write_text(encoded(technology) + '\n')
+    (output / 'data/preparation.json').write_text(encoded(preparation) + '\n')
     (output / '.nojekyll').write_text('')
     (output / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE_URL + 'sitemap.xml\n')
-    pages = (SITE_URL, SITE_URL + 'technology.html')
+    pages = (SITE_URL, SITE_URL + 'technology.html', SITE_URL + 'preparation.html')
     locations = ''.join(f'<url><loc>{xml_escape(url)}</loc></url>\n' for url in pages)
     (output / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

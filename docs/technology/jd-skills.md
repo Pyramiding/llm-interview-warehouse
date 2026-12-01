@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/technology.html?module=skills) · [返回仓库首页](../../README.md)
 
-[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md)
+[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md) · [复现记录](reproduction.md)
 
 从仓库 1342 条 JD 记录提取 143 组技能的提及，涵盖标题、职责、要求、优先项和已标注技能。每个技能在同一条记录中只计一次。一条 JD 可能同时命中方向总类与细分技能，例如分布式训练与 FSDP。历史、待确认及可投入口记录均有保留，网页版可按状态筛选。
 

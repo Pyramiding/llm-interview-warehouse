@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/technology.html?module=labs) · [返回仓库首页](../../README.md)
 
-[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md)
+[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md) · [复现记录](reproduction.md)
 
 共 109 个实验。按公开仓库或官方教程跑最小实验，记录依赖、版本及可检查的输出。
 
@@ -134,6 +134,8 @@
 
 [SQLite FTS5 文档](https://www.sqlite.org/fts5.html)
 
+[查看运行记录](reproduction.md#lab-build-fts-bm25-snippets)
+
 <a id="lab-applied-fts5-weighted-bm25"></a>
 
 ### SQLite FTS5 的标题权重怎样影响排序
@@ -153,6 +155,8 @@
 **技术取舍** · 加大标题权重会偏向短而相关的标题。中文需要额外的切分方案，并用真实查询复测。
 
 [SQLite FTS5 的 bm25 与列权重](https://sqlite.org/fts5.html#the_bm25_function)
+
+[查看运行记录](reproduction.md#lab-applied-fts5-weighted-bm25)
 
 <a id="lab-applied-faiss-ivf-nprobe"></a>
 
@@ -194,6 +198,8 @@
 
 [Faiss 内积、L2 与余弦距离](https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances)
 
+[查看运行记录](reproduction.md#lab-applied-faiss-metric)
+
 <a id="lab-applied-pyterrier-bm25-pl2"></a>
 
 ### 用 PyTerrier 在同一索引比较 BM25 与 PL2
@@ -234,6 +240,8 @@
 
 [scikit-learn 文本特征提取](https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction)
 
+[查看运行记录](reproduction.md#lab-applied-tfidf-char-typo)
+
 <a id="lab-applied-beir-nfcorpus-baseline"></a>
 
 ### 用 BEIR 检查密集检索在跨领域语料的表现
@@ -273,6 +281,8 @@
 **技术取舍** · 指标对 qrels 等级阈值和缺失标注敏感。切换阈值或标注集时应明确记录。
 
 [ir-measures CLI 与 API](https://ir-measur.es/en/latest/)
+
+[查看运行记录](reproduction.md#lab-applied-ir-mrr-ndcg)
 
 <a id="lab-applied-ranx-paired-significance"></a>
 
@@ -816,6 +826,8 @@
 
 [PyTorch 优化流程](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html)
 
+[查看运行记录](reproduction.md#lab-build-gradient-accumulation)
+
 <a id="lab-build-gloo-allreduce"></a>
 
 ### 用两进程 Gloo 检查 all_reduce 和 all_gather
@@ -855,6 +867,8 @@
 **技术取舍** · 训练中的重复补齐可能可接受，评测统计需按唯一样本计分。
 
 [DistributedSampler 文档](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.distributed.DistributedSampler)
+
+[查看运行记录](reproduction.md#lab-build-ddp-uneven)
 
 <a id="lab-build-cpu-threads"></a>
 
@@ -1178,6 +1192,8 @@
 
 [OpenTelemetry Python 手动埋点](https://opentelemetry.io/docs/languages/python/instrumentation/)
 
+[查看运行记录](reproduction.md#lab-build-otel-trace)
+
 <a id="lab-build-otel-metrics"></a>
 
 ### 用 OpenTelemetry 区分请求量、故障率与耗时分布
@@ -1197,6 +1213,8 @@
 **技术取舍** · 不同直方图区间影响尾延迟精度。先明确计量单位和目标 SLO，再调聚合视图。
 
 [OpenTelemetry Python Metrics](https://opentelemetry.io/docs/languages/python/instrumentation/#metrics)
+
+[查看运行记录](reproduction.md#lab-build-otel-metrics)
 
 <a id="lab-build-ray-map-batches"></a>
 
@@ -1278,6 +1296,8 @@
 
 [PyTorch 保存与加载](https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html)
 
+[查看运行记录](reproduction.md#lab-build-checkpoint-resume)
+
 <a id="lab-build-parquet-pruning"></a>
 
 ### 用 DuckDB 观察语料 Parquet 的列投影与行组裁剪
@@ -1297,6 +1317,8 @@
 **技术取舍** · 排序会增加构建成本。训练如果依赖随机混合，还要在下游单独控制采样次序。
 
 [DuckDB Parquet 支持](https://duckdb.org/docs/stable/data/parquet/overview) · [Parquet 元数据](https://duckdb.org/docs/stable/data/parquet/metadata)
+
+[查看运行记录](reproduction.md#lab-build-parquet-pruning)
 
 <a id="lab-build-gguf-perplexity"></a>
 
@@ -1445,6 +1467,8 @@
 **技术取舍** · 固定阈值和固定容量依赖不同的运营约束；做风险决策还需纳入漏报成本与审核时间。
 
 [Precision-Recall 阈值 API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_curve.html)
+
+[查看运行记录](reproduction.md#lab-applied-risk-precision-budget)
 
 <a id="lab-applied-catboost-categorical-time"></a>
 
@@ -1816,6 +1840,8 @@
 
 [JiWER 仓库及空参考规则](https://github.com/jitsi/jiwer)
 
+[查看运行记录](reproduction.md#lab-applied-jiwer-wer-cer)
+
 <a id="lab-applied-librosa-mel-resolution"></a>
 
 ### 改变 mel 特征步长，对比时间与频率分辨率
@@ -1940,6 +1966,8 @@
 **技术取舍** · 更大的词表可能降低序列长度，同时会增加 embedding 与输出投影参数。
 
 [Tokenizers 快速上手](https://huggingface.co/docs/tokenizers/main/en/quicktour) · [BpeTrainer](https://huggingface.co/docs/tokenizers/main/en/api/trainers)
+
+[查看运行记录](reproduction.md#lab-build-bytelevel-roundtrip)
 
 <a id="lab-build-left-padding"></a>
 
@@ -2249,3 +2277,5 @@
 **技术取舍** · 真实实验要同时观察去重、跨设备分组和样本比预期偏移；持续看指标时需采用有明确停止规则的方案。
 
 [statsmodels 比例检验](https://www.statsmodels.org/stable/generated/statsmodels.stats.proportion.proportions_ztest.html) · [SciPy 卡方检验](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chisquare.html)
+
+[查看运行记录](reproduction.md#lab-applied-ab-srm-proportions)

@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/technology.html?module=teams) · [返回仓库首页](../../README.md)
 
-[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md)
+[公司与团队技术地图](team-map.md) · [工业技术案例库](industrial-cases.md) · [JD 技能图谱](jd-skills.md) · [开源实战与复现](open-source-labs.md) · [复现记录](reproduction.md)
 
 共 246 条，覆盖 82 家公司和机构。每条标注公开团队、研究实验室或公开项目。点击每条出处可核对技术方向。网页版还能跳到站内同公司的岗位、面经和人物。
 
