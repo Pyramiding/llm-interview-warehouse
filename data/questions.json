@@ -882,6 +882,510 @@
     "kind": "topic"
   },
   {
+    "id": "G19",
+    "title": "上下文窗口 32K，怎样给一轮工具调用留出预算？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g19",
+    "kind": "topic"
+  },
+  {
+    "id": "G20",
+    "title": "结构化输出校验通过，为什么仍需要校验业务参数？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g20",
+    "kind": "topic"
+  },
+  {
+    "id": "G21",
+    "title": "工具参数以流式片段到达，执行器何时可以发起调用？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g21",
+    "kind": "topic"
+  },
+  {
+    "id": "G22",
+    "title": "两个模型输出格式一致，怎样灰度替换 Agent 的默认模型？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g22",
+    "kind": "topic"
+  },
+  {
+    "id": "G23",
+    "title": "怎样用 Prefix Caching 降低多轮 Agent 的输入成本？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g23",
+    "kind": "topic"
+  },
+  {
+    "id": "G24",
+    "title": "怎样设计调用层，让 Agent 能在不同模型供应商间切换？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g24",
+    "kind": "topic"
+  },
+  {
+    "id": "G25",
+    "title": "预约咨询室的 Agent 怎样决定哪几步要走固定流程？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g25",
+    "kind": "topic"
+  },
+  {
+    "id": "G26",
+    "title": "一份计划要调用四个工具，哪些节点可以并发？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g26",
+    "kind": "topic"
+  },
+  {
+    "id": "G27",
+    "title": "怎么评估把意图路由交给小模型是否划算？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g27",
+    "kind": "topic"
+  },
+  {
+    "id": "G28",
+    "title": "用户执行到一半改需求，怎样重排计划？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g28",
+    "kind": "topic"
+  },
+  {
+    "id": "G29",
+    "title": "Agent 连续查询却没有进展，如何定义进展判据？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g29",
+    "kind": "topic"
+  },
+  {
+    "id": "G30",
+    "title": "怎样同时控制 Agent 的费用、墙钟时间和外部动作数量？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g30",
+    "kind": "topic"
+  },
+  {
+    "id": "G31",
+    "title": "只读查询和业务写入为什么要分成两个工具？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g31",
+    "kind": "topic"
+  },
+  {
+    "id": "G32",
+    "title": "带版本号的写入被服务端拒绝，Agent 怎样继续？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g32",
+    "kind": "topic"
+  },
+  {
+    "id": "G33",
+    "title": "工具 schema 从可选城市改为必填，如何升级？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g33",
+    "kind": "topic"
+  },
+  {
+    "id": "G34",
+    "title": "如何设计能被 Agent 正确处理的工具错误？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g34",
+    "kind": "topic"
+  },
+  {
+    "id": "G35",
+    "title": "工具提交成功后网络断开，怎样判断要不要再发？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g35",
+    "kind": "topic"
+  },
+  {
+    "id": "G36",
+    "title": "批量工具只成功了一半，怎样组织下一次调用？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g36",
+    "kind": "topic"
+  },
+  {
+    "id": "G37",
+    "title": "MCP 初始化阶段会交换什么信息？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g37",
+    "kind": "topic"
+  },
+  {
+    "id": "G38",
+    "title": "导览知识库要暴露资源、模板和查询函数，怎样选 MCP 原语？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g38",
+    "kind": "topic"
+  },
+  {
+    "id": "G39",
+    "title": "MCP 工具列表发生变动，宿主如何刷新？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g39",
+    "kind": "topic"
+  },
+  {
+    "id": "G40",
+    "title": "本地进程和远程服务的 MCP 传输怎样选？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g40",
+    "kind": "topic"
+  },
+  {
+    "id": "G41",
+    "title": "用户授权的 MCP 能力怎样限定到目标服务和数据范围？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g41",
+    "kind": "topic"
+  },
+  {
+    "id": "G42",
+    "title": "跨服务 Agent 需要运行十分钟，中途还要补输入，怎么用 A2A 表达？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g42",
+    "kind": "topic"
+  },
+  {
+    "id": "G43",
+    "title": "用户的临时偏好和长期偏好分别怎么存？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g43",
+    "kind": "topic"
+  },
+  {
+    "id": "G44",
+    "title": "长会话压缩了十轮以后，如何核对用户的约束还在？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g44",
+    "kind": "topic"
+  },
+  {
+    "id": "G45",
+    "title": "为何仅扩大窗口，有时找不到放在中间的关键证据？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g45",
+    "kind": "topic"
+  },
+  {
+    "id": "G46",
+    "title": "共享检索缓存怎样绑定用户权限和资料版本？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g46",
+    "kind": "topic"
+  },
+  {
+    "id": "G47",
+    "title": "模型调用遇到 3 MB 工具回包，怎么缩减上下文又能复查？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g47",
+    "kind": "topic"
+  },
+  {
+    "id": "G48",
+    "title": "长期任务换窗口时，下一轮应该拿到怎样的交接记录？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g48",
+    "kind": "topic"
+  },
+  {
+    "id": "G49",
+    "title": "一本虚构展览手册有多版，检索结果怎样显示正确版本？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g49",
+    "kind": "topic"
+  },
+  {
+    "id": "G50",
+    "title": "检索还没有召回证据，怎样判断是分块、向量还是重排出了问题？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g50",
+    "kind": "topic"
+  },
+  {
+    "id": "G51",
+    "title": "同一个查询里有精确编号和改写后的自然语言，怎样结合检索？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g51",
+    "kind": "topic"
+  },
+  {
+    "id": "G52",
+    "title": "多跳检索第一跳拿到了两个同名场馆，下一跳怎么避免串线？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g52",
+    "kind": "topic"
+  },
+  {
+    "id": "G53",
+    "title": "同一句客服答复带了三个来源，怎样验证引用真的支持结论？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g53",
+    "kind": "topic"
+  },
+  {
+    "id": "G54",
+    "title": "检索不到证据时，什么时候补问，什么时候明确说查不到？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g54",
+    "kind": "topic"
+  },
+  {
+    "id": "G55",
+    "title": "两个独立子任务分别要 2 秒和 5 秒，合并要 1 秒，预计关键路径多长？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g55",
+    "kind": "topic"
+  },
+  {
+    "id": "G56",
+    "title": "子 Agent 的输出太长，主 Agent 最少要收到什么？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g56",
+    "kind": "topic"
+  },
+  {
+    "id": "G57",
+    "title": "分组调查的两个 Agent 得出不同结论，怎么合并？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g57",
+    "kind": "topic"
+  },
+  {
+    "id": "G58",
+    "title": "两个 Coding Agent 可能修改同一配置，怎样避免互相覆盖？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g58",
+    "kind": "topic"
+  },
+  {
+    "id": "G59",
+    "title": "父 Agent 已返回部分结果，怎样让仍在运行的子任务停下来？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g59",
+    "kind": "topic"
+  },
+  {
+    "id": "G60",
+    "title": "多 Agent 的收益来自分工还是更多计算，怎么做对照？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g60",
+    "kind": "topic"
+  },
+  {
+    "id": "G61",
+    "title": "用户可读取活动信息，但不能代其他人登记，权限应该在哪一层检查？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g61",
+    "kind": "topic"
+  },
+  {
+    "id": "G62",
+    "title": "怎样把网页和附件中的内容与 Agent 指令分开？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g62",
+    "kind": "topic"
+  },
+  {
+    "id": "G63",
+    "title": "人工批准过一次写入，为什么还要在执行前检查参数？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g63",
+    "kind": "topic"
+  },
+  {
+    "id": "G64",
+    "title": "第三方 MCP 工具的简介改变，如何控制更新影响？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g64",
+    "kind": "topic"
+  },
+  {
+    "id": "G65",
+    "title": "生产 Trace 应保留什么，怎样排障又减少个人信息？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g65",
+    "kind": "topic"
+  },
+  {
+    "id": "G66",
+    "title": "给执行器分配服务账号，怎样避免它成为所有用户的超级代理？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g66",
+    "kind": "topic"
+  },
+  {
+    "id": "G67",
+    "title": "任务看起来完成了，怎样用环境状态判定成功？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g67",
+    "kind": "topic"
+  },
+  {
+    "id": "G68",
+    "title": "如何校准 Agent 的 LLM 裁判？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g68",
+    "kind": "topic"
+  },
+  {
+    "id": "G69",
+    "title": "同一 Agent 跑 100 条任务，成功率升高了 3 个点，如何判断能不能上线？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g69",
+    "kind": "topic"
+  },
+  {
+    "id": "G70",
+    "title": "模型和 Harness 同时更新，怎样判断收益从哪来？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g70",
+    "kind": "topic"
+  },
+  {
+    "id": "G71",
+    "title": "怎样做影子流量测试，避免真的执行两次外部动作？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g71",
+    "kind": "topic"
+  },
+  {
+    "id": "G72",
+    "title": "上线后怎么观察 Agent 的失败，何时应暂停扩大流量？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g72",
+    "kind": "topic"
+  },
+  {
+    "id": "G73",
+    "title": "工作流的检查点要保存哪些内容，才能在重启后继续？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g73",
+    "kind": "topic"
+  },
+  {
+    "id": "G74",
+    "title": "队列消息已处理，确认回执却丢了，消费者怎么恢复？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g74",
+    "kind": "topic"
+  },
+  {
+    "id": "G75",
+    "title": "HTTP 流断开后，怎样让用户接回后台的长任务？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g75",
+    "kind": "topic"
+  },
+  {
+    "id": "G76",
+    "title": "下游返回限流，为什么不能让每一层都独立重试三次？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g76",
+    "kind": "topic"
+  },
+  {
+    "id": "G77",
+    "title": "用户等了 12 秒，Agent 自己只记录了 5 秒，怎样定位差额？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g77",
+    "kind": "topic"
+  },
+  {
+    "id": "G78",
+    "title": "容灾演练中如何证明暂停、恢复和人工确认不会造成重复写？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g78",
+    "kind": "topic"
+  },
+  {
+    "id": "G79",
+    "title": "同一个模型接上不同 Harness，哪些行为会随之变化？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g79",
+    "kind": "topic"
+  },
+  {
+    "id": "G80",
+    "title": "什么时候把流程写进 Skill，什么时候做成 Tool？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g80",
+    "kind": "topic"
+  },
+  {
+    "id": "G81",
+    "title": "一百个 Skills 都可能匹配用户请求，怎么管理加载顺序？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g81",
+    "kind": "topic"
+  },
+  {
+    "id": "G82",
+    "title": "Coding Agent 改完代码，如何证明修的是这次故障？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g82",
+    "kind": "topic"
+  },
+  {
+    "id": "G83",
+    "title": "怎样评估 SWE-bench 类用例在编码 Agent 上的可复现性？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g83",
+    "kind": "topic"
+  },
+  {
+    "id": "G84",
+    "title": "编码 Agent 需要终端，怎样控制执行范围并保留进展？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g84",
+    "kind": "topic"
+  },
+  {
+    "id": "G85",
+    "title": "为公共图书换读活动设计一个可预约 Agent，怎样验收？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g85",
+    "kind": "topic"
+  },
+  {
+    "id": "G86",
+    "title": "手写一个有向依赖图调度器，如何处理环和任务失败？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g86",
+    "kind": "topic"
+  },
+  {
+    "id": "G87",
+    "title": "手写事件续传时，收到序号 18、20、20，游标应该移到哪里？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g87",
+    "kind": "topic"
+  },
+  {
+    "id": "G88",
+    "title": "手写一次可控重试，如何区分最多三次尝试与总超时？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g88",
+    "kind": "topic"
+  },
+  {
+    "id": "G89",
+    "title": "如何复盘一次 Agent 找到了正确文档却给错了来源的问题？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g89",
+    "kind": "topic"
+  },
+  {
+    "id": "G90",
+    "title": "面试复盘时，怎样让“上线后成功率提高”成为可核对的结论？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g90",
+    "kind": "topic"
+  },
+  {
     "id": "I01",
     "title": "Prefill 与 decode 为什么瓶颈不同？",
     "path": "docs/topics/08-inference-and-serving.md",

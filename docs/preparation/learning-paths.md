@@ -18,6 +18,8 @@
 
 数字对应[专题导航](../../README.md)。此外还要复习编码、概率统计、线性代数、Linux及所用语言的基础。
 
+准备 Agent 开发岗时，可以先按方向选一组题，再练一轮完整的基础、项目与系统设计。 [Agent 开发专项](../topics/07-agents-and-tool-use.md#agent-development) · [Agent 与 RAG 模拟面试](../career/mock-interviews.md#mock-agent)
+
 ## 7天冲刺：已有项目基础
 
 每天留出复习概念、动手和模拟问答的时间。下面按已有项目基础安排；不熟悉的内容可以多留几天。

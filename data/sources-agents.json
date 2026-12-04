@@ -1,0 +1,275 @@
+[
+  {
+    "id": "AGT001",
+    "title": "A2A 协议规范",
+    "url": "https://a2a-protocol.org/latest/specification/",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "任务状态、产物、续接与取消。文档持续更新。"
+  },
+  {
+    "id": "AGT002",
+    "title": "AWS Builders' Library · Timeouts, retries, and backoff with jitter",
+    "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "多层重试、超时、有限退避和随机抖动。"
+  },
+  {
+    "id": "AGT003",
+    "title": "OpenAI Evaluation Best Practices",
+    "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "任务评测、裁判校准和持续回归。"
+  },
+  {
+    "id": "AGT004",
+    "title": "OpenAI Prompt Caching",
+    "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "前缀匹配、缓存用量和读取方式。"
+  },
+  {
+    "id": "AGT005",
+    "title": "Anthropic · Effective context engineering for AI agents",
+    "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "上下文预算、按需载入、压缩及长期运行。"
+  },
+  {
+    "id": "AGT006",
+    "title": "OpenAI Function Calling",
+    "url": "https://developers.openai.com/api/docs/guides/function-calling",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "函数调用、并行调用和流式参数事件。"
+  },
+  {
+    "id": "AGT007",
+    "title": "Anthropic · Effective harnesses for long-running agents",
+    "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+    "source_type": "official_docs",
+    "published": "2025-11-26",
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "跨上下文的可核对进展记录及验收。"
+  },
+  {
+    "id": "AGT008",
+    "title": "RFC 9110 · HTTP Semantics",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "HTTP 方法语义、幂等性和 If-Match 前置条件。"
+  },
+  {
+    "id": "AGT009",
+    "title": "AWS Builders' Library · Making retries safe with idempotent APIs",
+    "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "幂等调用标识、重试及异常交互。"
+  },
+  {
+    "id": "AGT010",
+    "title": "LangGraph Interrupts",
+    "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "暂停、恢复及涉及副作用的执行边界。"
+  },
+  {
+    "id": "AGT011",
+    "title": "Anthropic · Contextual Retrieval",
+    "url": "https://www.anthropic.com/research/contextual-retrieval",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "文档上下文、BM25、语义检索和重排的实验及限制。"
+  },
+  {
+    "id": "AGT012",
+    "title": "MCP 授权规范",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "MCP 2025-11-25 版的资源服务端和令牌校验。"
+  },
+  {
+    "id": "AGT013",
+    "title": "MCP 生命周期",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "MCP 2025-11-25 版的初始化与能力协商。"
+  },
+  {
+    "id": "AGT014",
+    "title": "MCP 规范 2025-11-25",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25",
+    "source_type": "official_docs",
+    "published": "2025-11-25",
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "指定协议版本及资源、提示与工具原语。"
+  },
+  {
+    "id": "AGT015",
+    "title": "MCP 工具规范",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "MCP 2025-11-25 版的工具定义、列举和更新通知。"
+  },
+  {
+    "id": "AGT016",
+    "title": "MCP 传输规范",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "MCP 2025-11-25 版的 stdio 和 Streamable HTTP。"
+  },
+  {
+    "id": "AGT017",
+    "title": "OpenTelemetry · GenAI Agent Spans",
+    "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-agent-spans/",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "演进中的 Agent 跨度语义约定与消息采集注意事项。"
+  },
+  {
+    "id": "AGT018",
+    "title": "OpenTelemetry · Traces",
+    "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "追踪层级、跨度和跨服务关联。"
+  },
+  {
+    "id": "AGT019",
+    "title": "LangGraph 持久化",
+    "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "检查点、运行状态与恢复。"
+  },
+  {
+    "id": "AGT020",
+    "title": "Agent Skills 规范",
+    "url": "https://agentskills.io/specification",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "目录结构、元数据发现、分阶段加载。"
+  },
+  {
+    "id": "AGT021",
+    "title": "OpenAI Structured Outputs",
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "source_type": "official_docs",
+    "published": null,
+    "topics": [
+      "agent"
+    ],
+    "accessed": "2026-12-04",
+    "verification": "opened",
+    "note": "结构化输出的 schema、错误及拒绝处理。"
+  }
+]

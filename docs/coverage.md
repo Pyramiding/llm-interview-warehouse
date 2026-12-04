@@ -10,7 +10,7 @@
 | [偏好对齐与强化学习](topics/04-alignment-and-rl.md) | 18 | 41 | RLHF、PPO、DPO、GRPO、RLVR与奖励审计 |
 | [架构、MoE与长上下文](topics/05-architectures-moe-long-context.md) | 18 | 24 | GQA/MLA、专家路由、位置外推与混合架构 |
 | [RAG与检索](topics/06-rag-and-retrieval.md) | 18 | 68 | 切分、混合召回、重排、多跳与端到端评测 |
-| [Agent与工具调用](topics/07-agents-and-tool-use.md) | 18 | 90 | 规划、记忆、工具协议、状态、权限与评测 |
+| [Agent与工具调用](topics/07-agents-and-tool-use.md) | 90 | 90 | 规划、记忆、工具协议、状态、权限与评测 |
 | [推理优化与在线服务](topics/08-inference-and-serving.md) | 18 | 57 | KV、分页、调度、投机解码、SLO与压测 |
 | [分布式训练与AI Infra](topics/09-distributed-training.md) | 18 | 35 | DP/TP/PP、ZeRO、通信、重计算与排障 |
 | [量化、压缩与蒸馏](topics/10-compression-and-distillation.md) | 18 | 17 | PTQ/QAT、激活异常、低比特、蒸馏与端侧 |

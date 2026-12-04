@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [来源说明](methodology.md)
 
-共475个去重链接，包括196篇面经、96份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
+共496个去重链接，包括196篇面经、96份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
 
 ## 公开面经
 
@@ -321,6 +321,27 @@
 | AB-11 | [Wide & Deep Learning for Recommender Systems](https://arxiv.org/abs/1606.07792) | 2016-06-24 | 已读正文 | 已核查作者摘要或官方页面；用于机制入口，业务作答与设计为原创。经典来源早于2023年，保留首次公开日期；动态官方页日期未知。 |
 | AB-12 | [Turning Whisper into Real-Time Transcription System](https://arxiv.org/abs/2307.14743) | 2023-07-27 | 已读正文 | 已核查作者摘要：Whisper原版非实时设计，Whisper-Streaming使用local agreement；本文不照搬实验延迟。 |
 | AB-13 | [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents](https://arxiv.org/abs/2403.02691) | 2024-03-05 | 已读正文 | 已核查作者摘要：外部内容间接提示注入评测；系统隔离与权限方案为原创工程设计，不宣称由该基准保证防护。 |
+| AGT001 | [A2A 协议规范](https://a2a-protocol.org/latest/specification/) | 未确认/持续更新 | 已读正文 | 任务状态、产物、续接与取消。文档持续更新。 |
+| AGT002 | [AWS Builders' Library · Timeouts, retries, and backoff with jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) | 未确认/持续更新 | 已读正文 | 多层重试、超时、有限退避和随机抖动。 |
+| AGT003 | [OpenAI Evaluation Best Practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) | 未确认/持续更新 | 已读正文 | 任务评测、裁判校准和持续回归。 |
+| AGT004 | [OpenAI Prompt Caching](https://developers.openai.com/api/docs/guides/prompt-caching) | 未确认/持续更新 | 已读正文 | 前缀匹配、缓存用量和读取方式。 |
+| AGT005 | [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | 未确认/持续更新 | 已读正文 | 上下文预算、按需载入、压缩及长期运行。 |
+| AGT006 | [OpenAI Function Calling](https://developers.openai.com/api/docs/guides/function-calling) | 未确认/持续更新 | 已读正文 | 函数调用、并行调用和流式参数事件。 |
+| AGT007 | [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | 2025-11-26 | 已读正文 | 跨上下文的可核对进展记录及验收。 |
+| AGT008 | [RFC 9110 · HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html) | 未确认/持续更新 | 已读正文 | HTTP 方法语义、幂等性和 If-Match 前置条件。 |
+| AGT009 | [AWS Builders' Library · Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) | 未确认/持续更新 | 已读正文 | 幂等调用标识、重试及异常交互。 |
+| AGT010 | [LangGraph Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) | 未确认/持续更新 | 已读正文 | 暂停、恢复及涉及副作用的执行边界。 |
+| AGT011 | [Anthropic · Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) | 未确认/持续更新 | 已读正文 | 文档上下文、BM25、语义检索和重排的实验及限制。 |
+| AGT012 | [MCP 授权规范](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) | 未确认/持续更新 | 已读正文 | MCP 2025-11-25 版的资源服务端和令牌校验。 |
+| AGT013 | [MCP 生命周期](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle) | 未确认/持续更新 | 已读正文 | MCP 2025-11-25 版的初始化与能力协商。 |
+| AGT014 | [MCP 规范 2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25) | 2025-11-25 | 已读正文 | 指定协议版本及资源、提示与工具原语。 |
+| AGT015 | [MCP 工具规范](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) | 未确认/持续更新 | 已读正文 | MCP 2025-11-25 版的工具定义、列举和更新通知。 |
+| AGT016 | [MCP 传输规范](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports) | 未确认/持续更新 | 已读正文 | MCP 2025-11-25 版的 stdio 和 Streamable HTTP。 |
+| AGT017 | [OpenTelemetry · GenAI Agent Spans](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-agent-spans/) | 未确认/持续更新 | 已读正文 | 演进中的 Agent 跨度语义约定与消息采集注意事项。 |
+| AGT018 | [OpenTelemetry · Traces](https://opentelemetry.io/docs/concepts/signals/traces/) | 未确认/持续更新 | 已读正文 | 追踪层级、跨度和跨服务关联。 |
+| AGT019 | [LangGraph 持久化](https://docs.langchain.com/oss/python/langgraph/persistence) | 未确认/持续更新 | 已读正文 | 检查点、运行状态与恢复。 |
+| AGT020 | [Agent Skills 规范](https://agentskills.io/specification) | 未确认/持续更新 | 已读正文 | 目录结构、元数据发现、分阶段加载。 |
+| AGT021 | [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | 未确认/持续更新 | 已读正文 | 结构化输出的 schema、错误及拒绝处理。 |
 | APP-A-CLV | [Counting Your Customers the Easy Way: An Alternative to the Pareto/NBD Model](https://www.brucehardie.com/papers/018/) | 未确认/持续更新 | 已读正文 | 核对作者/出版机构公开摘要与相关机制；CLV刊于2005年春季，未推测具体发布日期。业务方案和公式示意为编者延伸。 |
 | APP-A-DELAY | [A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback](https://arxiv.org/abs/2002.02068) | 2020-02-06 | 已读正文 | 已取得论文/出版机构公开摘要，核对标题、日期及相关机制；未声称阅读全文。 |
 | APP-A-DIN | [Deep Interest Network for Click-Through Rate Prediction](https://arxiv.org/abs/1706.06978) | 2017-06-21 | 已读正文 | 已取得作者论文摘要/机构正文，核对标题、首发日期及相关机制；未把摘要访问描述为阅读全文。传统基础与原创应用设计明确区分。 |

@@ -4,13 +4,13 @@
   "reading_resources": 96,
   "specialties": 29,
   "topics": 23,
-  "topic_questions": 414,
+  "topic_questions": 486,
   "practice_questions": 26,
-  "total_questions": 440,
-  "normalized_source_urls": 475,
-  "research_source_urls": 183,
+  "total_questions": 512,
+  "normalized_source_urls": 496,
+  "research_source_urls": 204,
   "verification": {
-    "opened": 401,
+    "opened": 422,
     "search_excerpt": 67,
     "metadata_only": 7
   },
