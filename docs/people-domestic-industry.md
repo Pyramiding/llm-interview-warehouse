@@ -2,7 +2,7 @@
 
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-industry#library) · [人物总目录](people.md) · [全部公司和实验室](people-by-team.md)
 
-收录 1463 位研究者，涵盖 58 个公司或团队。按论文署名或公开项目记录列出各人在对应团队的方向，含历史贡献。
+收录 1465 位研究者，涵盖 58 个公司或团队。按论文署名或公开项目记录列出各人在对应团队的方向，含历史贡献。
 
 [搜索与信息检索](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=information-retrieval&people_focus=domestic-industry#library) · [计算广告](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computational-advertising&people_focus=domestic-industry#library) · [推荐系统](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=recommender-systems&people_focus=domestic-industry#library) · [自然语言处理（NLP）](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=natural-language-processing&people_focus=domestic-industry#library) · [计算机视觉](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=computer-vision&people_focus=domestic-industry#library) · [语音与音频](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=speech-and-audio&people_focus=domestic-industry#library) · [图学习与数据挖掘](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=graph-learning-and-mining&people_focus=domestic-industry#library)
 
@@ -444,6 +444,8 @@
 
 [在网页查本公司 125 位传统方向论文作者](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-industry#library)
 
+- **[项亮 Liang Xiang](people.md#ppl6163)**（推荐系统）。北京大学公开活动报道将其介绍为豆包大模型 Foundation 团队负责人。 [公开人物资料](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+- **[杨震原](people.md#ppl6169)**（推荐系统、搜索与信息检索、计算广告）。火山引擎发布会演讲公开记录其搜广推技术经历。 [公开人物资料](https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en) · [砍柴网 · 2021 年火山引擎公开发布会](https://m.ikanchai.com/pcarticle/426917)
 
 <a id="industry-jd-company"></a>
 

@@ -877,6 +877,11 @@
         "title": "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving",
         "url": "https://arxiv.org/abs/2507.23726",
         "note": "署名作者。团队使用形式验证和长程推理来解决自动定理证明任务。"
+      },
+      {
+        "title": "Exploring the Limits of Language Modeling",
+        "url": "https://research.google/pubs/exploring-the-limits-of-language-modeling/",
+        "note": "署名作者。论文研究词级语言模型的规模与训练效果。"
       }
     ],
     "career": [
@@ -1286,6 +1291,141 @@
         "period": "2026 年 7 月",
         "description": "据《每日经济新闻》报道，加入百度并出任基础模型研发部负责人。",
         "url": "https://www.nbd.com.cn/articles/2026-07-01/4444314.html"
+      }
+    ]
+  },
+  "PPL6163": {
+    "research": "公开经历横跨视频推荐与基础模型系统软件。",
+    "works": [
+      {
+        "title": "《推荐系统实践》书目",
+        "url": "https://book.douban.com/subject/10769749/",
+        "note": "编著，介绍推荐评估和协同过滤等方法。"
+      },
+      {
+        "title": "北大 · 豆包大模型系统软件联合实验室",
+        "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm",
+        "note": "受邀参加大模型系统软件公开研讨会。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2012 年",
+        "description": "人民邮电出版社出版其编著的《推荐系统实践》。",
+        "url": "https://book.douban.com/subject/10769749/"
+      },
+      {
+        "period": "2024 年",
+        "description": "参加北大与字节的联合实验室启动活动。",
+        "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm"
+      }
+    ]
+  },
+  "PPL6171": {
+    "research": "公开分享涉及工程架构、开源及 AI 编程的验证方法。",
+    "works": [
+      {
+        "title": "火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲",
+        "url": "https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml",
+        "note": "火山引擎 FORCE 公开演讲。"
+      },
+      {
+        "title": "字节跳动开源 OpenDay 2023 · 洪定坤",
+        "url": "https://www.bagevent.com/event/OpenDay2023",
+        "note": "开源活动公开讲者材料。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2023 年",
+        "description": "参加字节 OpenDay。",
+        "url": "https://www.bagevent.com/event/OpenDay2023"
+      },
+      {
+        "period": "2026 年 6 月",
+        "description": "在火山引擎 FORCE 分享 AI 编程实践。",
+        "url": "https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml"
+      }
+    ]
+  },
+  "PPL202": {
+    "research": "研究多模态预训练和通用语言模型。",
+    "works": [
+      {
+        "title": "M6 多模态预训练",
+        "url": "https://arxiv.org/abs/2103.00823",
+        "note": "署名作者，将视觉和文本纳入统一训练。"
+      },
+      {
+        "title": "Qwen2 技术报告",
+        "url": "https://arxiv.org/abs/2407.10671",
+        "note": "署名作者，报告介绍多语种模型及整体评测。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2021 年",
+        "description": "署名 M6。",
+        "url": "https://arxiv.org/abs/2103.00823"
+      },
+      {
+        "period": "2024 年",
+        "description": "署名 Qwen2 技术报告。",
+        "url": "https://arxiv.org/abs/2407.10671"
+      }
+    ]
+  },
+  "PPL204": {
+    "research": "研究工具学习、GUI 智能体，以及怎样用可回查的数据和环境评估多步操作。",
+    "works": [
+      {
+        "title": "ToolLLM",
+        "url": "https://arxiv.org/abs/2307.16789",
+        "note": "共同第一作者，研究真实 API 的工具调用。"
+      },
+      {
+        "title": "UI-TARS",
+        "url": "https://arxiv.org/abs/2501.12326",
+        "note": "署名作者，论文讨论用原生智能体操作用户界面。"
+      }
+    ],
+    "career": [
+      {
+        "period": "2024 年",
+        "description": "清华大学计算机系博士毕业，个人主页记载随后加入 Seed。",
+        "url": "https://yujia-qin.github.io/"
+      },
+      {
+        "period": "2025 年",
+        "description": "署名 UI-TARS。",
+        "url": "https://arxiv.org/abs/2501.12326"
+      }
+    ]
+  },
+  "PPL1040": {
+    "research": "研究语音生成、实时语音双工和多模态交互。",
+    "works": [
+      {
+        "title": "Tacotron 2",
+        "url": "https://arxiv.org/abs/1712.05884",
+        "note": "署名作者。将梅尔谱预测与 WaveNet 声码器用于语音合成。"
+      },
+      {
+        "title": "Seed-TTS",
+        "url": "https://arxiv.org/abs/2406.02430",
+        "note": "署名作者。介绍大规模语音生成模型。"
+      }
+    ],
+    "career": [
+      {
+        "period": "Google 研究时期",
+        "description": "参与 Tacotron 的研究。",
+        "url": "https://yxwang.io/"
+      },
+      {
+        "period": "2026 年",
+        "description": "公开主页列出 SeedRealtime 与 Seeduplex。",
+        "url": "https://yxwang.io/"
       }
     ]
   }

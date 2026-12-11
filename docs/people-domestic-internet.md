@@ -134,7 +134,7 @@ MTGR 论文首页列其为美团作者。美团官方团队文章记录该框架
 
 <a id="internet-bytedance-company"></a>
 
-## 字节跳动 / ByteDance（4 位）
+## 字节跳动 / ByteDance（25 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company&people_focus=domestic-internet#library)
 
@@ -174,6 +174,246 @@ MTGR 论文首页列其为美团作者。美团官方团队文章记录该框架
 
 [Seed1.5-VL Technical Report](https://arxiv.org/abs/2505.07062) · [ByteDance Seed 官方论文页](https://seed.bytedance.com/en/public_papers/seed1-5-vl-technical-report) · [YOLO-World 开放词汇实时检测论文](https://arxiv.org/abs/2401.17270)
 
+<a id="ppl6160"></a>
+
+### 梁汝波 Rubo Liang
+
+字节跳动联合创始人。字节官网记录他与张一鸣于 2012 年创办公司，并于 2021 年接任首席执行官。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6160#library)
+
+字节跳动官网人物页介绍其为董事会主席兼首席执行官。 [公司经历出处](https://www.bytedance.com/corporate-governance/rubo-liang)
+
+[机构人物页](https://www.bytedance.com/corporate-governance/rubo-liang) · [字节跳动 · 发展历程](https://www.bytedance.com/about?locale=zh)
+
+[字节跳动 · Rubo Liang](https://www.bytedance.com/corporate-governance/rubo-liang) · [字节跳动 · 发展历程](https://www.bytedance.com/about?locale=zh)
+
+<a id="ppl6161"></a>
+
+### 张利东 Lidong Zhang
+
+字节跳动企业治理页列为字节跳动中国董事长。官网个人简介介绍了他的中国业务和商业化经历。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6161#library)
+
+字节跳动企业治理页公开介绍其字节跳动中国经历。 [公司经历出处](https://www.bytedance.com/corporate-governance/lidong-zhang)
+
+[机构人物页](https://www.bytedance.com/corporate-governance/lidong-zhang) · [字节跳动企业治理](https://www.bytedance.com/corporate-governance?locale=en)
+
+[字节跳动 · Lidong Zhang](https://www.bytedance.com/corporate-governance/lidong-zhang) · [字节跳动企业治理](https://www.bytedance.com/corporate-governance?locale=en)
+
+<a id="ppl6162"></a>
+
+### 周受资 Shou Chew
+
+字节跳动人物页介绍其为 TikTok 首席执行官。公开个人材料包括 TikTok 任命公告和 TED 讲者简介。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6162#library)
+
+字节跳动公开治理资料列为 TikTok 首席执行官。 [公司经历出处](https://www.bytedance.com/corporate-governance/shou-chew)
+
+[机构人物页](https://www.bytedance.com/corporate-governance/shou-chew) · [TED · Shou Chew](https://www.ted.com/speakers/shou_chew)
+
+[字节跳动 · Shou Chew](https://www.bytedance.com/corporate-governance/shou-chew) · [TikTok · CEO 任命公告](https://newsroom.tiktok.com/tiktok-names-ceo-and-coo?lang=en) · [TED · Shou Chew](https://www.ted.com/speakers/shou_chew)
+
+<a id="ppl6163"></a>
+
+### 项亮 Liang Xiang
+
+《推荐系统实践》作者。北京大学 2024 年大模型系统软件学术研讨会的公开报道记载他参加了校企联合实验室启动活动。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6163#library)
+
+北京大学公开活动报道将其介绍为豆包大模型 Foundation 团队负责人。 [公司经历出处](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm)
+
+[公开人物资料](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+
+[北大 · 豆包大模型系统软件联合实验室](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+
+<a id="ppl6164"></a>
+
+### 朱文佳 Wenjia Zhu
+
+在 2026 年字节跳动奖学金公开活动发言，分享了关于语言模型训练工程、强化学习和模型架构的思考。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6164#library)
+
+字节奖学金颁奖典礼公开演讲见科创板日报。 [公司经历出处](https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698)
+
+[公开人物资料](https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698) · [每日经济新闻 · 朱文佳公开分享](https://www.nbd.com.cn/articles/2026-12-05/4669604.html)
+
+[科创板日报 · 字节奖学金颁奖典礼公开演讲](https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698) · [每日经济新闻 · 朱文佳公开分享](https://www.nbd.com.cn/articles/2026-12-05/4669604.html)
+
+<a id="ppl6165"></a>
+
+### 支颖
+
+在 2022 年抖音创作者大会公开讨论图文等新内容形态，以及平台如何服务内容创作者。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6165#library)
+
+2022 年抖音创作者大会公开介绍其为抖音副总裁。 [公司经历出处](https://www.douyin.com/video/7145342029390744869)
+
+[公开人物资料](https://www.douyin.com/video/7145342029390744869) · [凤凰网 · 2022 年抖音创作者大会](https://i.ifeng.com/c/8JT9qfBFJ6b)
+
+[抖音 · 支颖在 2022 年创作者大会的公开发言](https://www.douyin.com/video/7145342029390744869) · [凤凰网 · 2022 年抖音创作者大会](https://i.ifeng.com/c/8JT9qfBFJ6b)
+
+<a id="ppl6166"></a>
+
+### 韩尚佑
+
+在 2023 年抖音创作者大会发言，公开讨论短视频内容供给、优质创作和平台生态。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6166#library)
+
+2023 年公开大会报道记录其以抖音总裁身份发言。 [公司经历出处](https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm)
+
+[公开人物资料](https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm) · [鞭牛士 · 2023 年抖音创作者大会](https://www.bianews.com/news/details?id=165057)
+
+[上海证券报 · 2023 年抖音创作者大会](https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm) · [鞭牛士 · 2023 年抖音创作者大会](https://www.bianews.com/news/details?id=165057)
+
+<a id="ppl6167"></a>
+
+### 张楠 Kelly Zhang
+
+Fortune 2023 年人物档案介绍了张楠早期参与抖音产品建设的经历。2024 年的公开报道记录她在视频编辑和 AI 创作工具方面的工作。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6167#library)
+
+Fortune 公开人物档案记载其曾参与字节和抖音的产品建设。 [公司经历出处](https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/)
+
+[公开人物资料](https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/) · [中国经营报 · 2024 年剪映与即梦报道](https://finance.sina.com.cn/roll/2024-05-21/doc-inavycyr5653325.shtml)
+
+[Fortune · Kelly Zhang 人物档案（2023）](https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/) · [中国经营报 · 2024 年剪映与即梦报道](https://finance.sina.com.cn/roll/2024-05-21/doc-inavycyr5653325.shtml)
+
+<a id="ppl6168"></a>
+
+### 张超
+
+在 2022 年今日头条生机大会公开发言，介绍平台围绕图文投稿、内容分发和创作者支持的产品实践。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6168#library)
+
+今日头条 2022 年公开活动介绍其为当时的负责人。 [公司经历出处](https://www.toutiao.com/article/7181785175343350304/)
+
+[公开人物资料](https://www.toutiao.com/article/7181785175343350304/) · [新京报 · 2022 年今日头条生机大会](https://m.bjnews.com.cn/detail/1672147076169355.html)
+
+[今日头条 · 2022 年生机大会张超发言](https://www.toutiao.com/article/7181785175343350304/) · [新京报 · 2022 年今日头条生机大会](https://m.bjnews.com.cn/detail/1672147076169355.html)
+
+<a id="ppl6169"></a>
+
+### 杨震原
+
+在 2021 年火山引擎品牌发布会公开介绍做推荐、搜索、广告系统及数据基础设施的经历，并讨论了个性化推荐的产品应用。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6169#library)
+
+火山引擎发布会演讲公开记录其搜广推技术经历。 [公司经历出处](https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en)
+
+[公开人物资料](https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en) · [砍柴网 · 2021 年火山引擎公开发布会](https://m.ikanchai.com/pcarticle/426917)
+
+[火山引擎 · 杨震原公开演讲](https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en) · [砍柴网 · 2021 年火山引擎公开发布会](https://m.ikanchai.com/pcarticle/426917)
+
+<a id="ppl6170"></a>
+
+### 梁宇明
+
+InfoQ 2019 年 ArchSummit 公开讲者简介介绍了他在 Hulu 的工程经历和在字节做基础架构的工作。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6170#library)
+
+InfoQ 2019 年公开讲者简介介绍其为字节跳动基础架构负责人。 [公司经历出处](https://archsummit.infoq.cn/2019/beijing/speaker/3463)
+
+[机构人物页](https://archsummit.infoq.cn/2019/beijing/speaker/3463) · [虎嗅 · 梁宇明与字节基础架构](https://www.huxiu.com/article/327954.html)
+
+[InfoQ · ArchSummit 2019 梁宇明讲者简介](https://archsummit.infoq.cn/2019/beijing/speaker/3463) · [虎嗅 · 梁宇明与字节基础架构](https://www.huxiu.com/article/327954.html)
+
+<a id="ppl6171"></a>
+
+### 洪定坤
+
+在 2023 年字节开源 OpenDay 参加公开交流。2026 年火山引擎 FORCE 演讲讨论怎样把 AI 编程纳入可验证的软件交付流程。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6171#library)
+
+字节 OpenDay 官方讲者页记录其产品研发与工程架构经历。 [公司经历出处](https://www.bagevent.com/event/OpenDay2023)
+
+[机构人物页](https://www.bagevent.com/event/OpenDay2023) · [火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+
+[字节跳动开源 OpenDay 2023 · 洪定坤](https://www.bagevent.com/event/OpenDay2023) · [火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+
+<a id="ppl6172"></a>
+
+### 谭待 Tan Dai
+
+QCon 讲者简介和火山引擎发布会公开记录其云服务工作。新京报公开访谈讨论了模型服务及企业应用。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6172#library)
+
+QCon 2022 年公开讲者档案介绍其火山引擎经历。 [公司经历出处](https://qcon.infoq.cn/2022/shanghai/speaker/7439)
+
+[机构人物页](https://qcon.infoq.cn/2022/shanghai/speaker/7439) · [新京报 · 谭待谈云服务与豆包](https://m.bjnews.com.cn/detail/1734936694129853.html)
+
+[InfoQ · QCon 谭待讲者简介](https://qcon.infoq.cn/2022/shanghai/speaker/7439) · [火山引擎 · 谭待公开发布会演讲](https://docs.volcengine.com/docs/Technicalanalysis/TanDaiOpenByteDancetechnologytoolsbuildenterprisegrowthengine?lang=en) · [新京报 · 谭待谈云服务与豆包](https://m.bjnews.com.cn/detail/1734936694129853.html)
+
+<a id="ppl6175"></a>
+
+### Chenggang Li
+
+署名 Seed-Prover。论文探索结合 Lean 形式化验证的自动定理证明。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6175#library)
+
+Seed 官方原始作者名单列有 Chenggang Li。 [公司经历出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
+
+[学术作者页](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving) · [Seed-Prover 论文](https://arxiv.org/abs/2507.23726)
+
+[Seed · Seed-Prover 原始作者名单](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving) · [Seed-Prover 论文](https://arxiv.org/abs/2507.23726)
+
+<a id="ppl6176"></a>
+
+### Wanquan Feng
+
+个人主页公开其在字节 Seed 的视频生成和世界模型工作。代表论文 HyperLoRA 研究如何从少量参考图像生成个性化人像。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6176#library)
+
+个人主页列有 ByteDance Seed 的研究经历。 [公司经历出处](https://wanquanf.github.io/)
+
+[个人主页](https://wanquanf.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=na2akZYAAAAJ) · [HyperLoRA](https://arxiv.org/abs/2503.16944)
+
+[Wanquan Feng 个人主页](https://wanquanf.github.io/) · [HyperLoRA](https://arxiv.org/abs/2503.16944)
+
+<a id="ppl6177"></a>
+
+### Xin Yan
+
+个人主页列有 Seedream 图像生成项目。署名的 Presto 论文研究利用分段跨注意力和多样化数据进行长视频生成。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6177#library)
+
+个人主页列有在字节 Seed 参加 Seedream 项目的经历。 [公司经历出处](https://cakeyan.github.io/)
+
+[个人主页](https://cakeyan.github.io/) · [Presto · 视频扩散论文](https://arxiv.org/abs/2412.01316)
+
+[Xin Yan 个人主页](https://cakeyan.github.io/) · [Presto · 视频扩散论文](https://arxiv.org/abs/2412.01316)
+
+<a id="ppl6178"></a>
+
+### 郑光聪 Guangcong Zheng
+
+从事视频生成和高效注意力研究。Compact Attention 论文利用时空稀疏结构降低视频生成的注意力开销。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6178#library)
+
+个人主页列有 Seed 视觉模型研究经历。 [公司经历出处](https://zgctroy.github.io/guangcongzheng.github.io/)
+
+[个人主页](https://zgctroy.github.io/guangcongzheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=i1PqK7kAAAAJ) · [Compact Attention](https://arxiv.org/abs/2508.12969)
+
+[郑光聪个人主页](https://zgctroy.github.io/guangcongzheng.github.io/) · [Compact Attention](https://arxiv.org/abs/2508.12969)
+
+<a id="ppl6179"></a>
+
+### Xin Dong（Seed）
+
+个人主页记录其在 Seed 从事语言模型训练研究。署名 Hymba，探索在同一层融合不同类型的序列建模单元。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6179#library)
+
+个人主页列有 ByteDance Seed 的语言模型研究。 [公司经历出处](https://simonxin.com/)
+
+[个人主页](https://simonxin.com/) · [Hymba · 混合注意力头模型](https://arxiv.org/abs/2411.13676)
+
+[Xin Dong 个人主页](https://simonxin.com/) · [Hymba · 混合注意力头模型](https://arxiv.org/abs/2411.13676)
+
+<a id="ppl6180"></a>
+
+### Xin Chen（视频生成）
+
+个人主页介绍其在字节从事视频生成，并列出 Seedance 2.0 等公开项目以及多模态研究贡献。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6180#library)
+
+个人主页列出参与字节 Seedance 视频生成项目的经历。 [公司经历出处](https://chenxin.tech/)
+
+[个人主页](https://chenxin.tech/) · [Seedance 2.0 项目页](https://seed.bytedance.com/zh/seedance2_0)
+
+[Xin Chen 个人主页](https://chenxin.tech/) · [Seedance 2.0 项目页](https://seed.bytedance.com/zh/seedance2_0)
+
+<a id="ppl6181"></a>
+
+### Philip Anastassiou
+
+从事语音生成和语音交互研究。署名字节 Seed 团队的 Seed-TTS 技术报告，个人主页列有公开论文。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL6181#library)
+
+论文署名记录其参与 ByteDance Seed 的语音生成工作。 [公司经历出处](https://philipanastassiou.com/)
+
+[个人主页](https://philipanastassiou.com/) · [Seed-TTS](https://arxiv.org/abs/2406.02430)
+
+[Philip Anastassiou 个人主页](https://philipanastassiou.com/) · [Seed-TTS](https://arxiv.org/abs/2406.02430)
+
 <a id="ppl920"></a>
 
 ### 王长虎 Changhu Wang
@@ -185,6 +425,18 @@ MTGR 论文首页列其为美团作者。美团官方团队文章记录该框架
 [职业主页](https://changhu.wang/) · [学术作者页](https://openalex.org/A5055085354) · [TransTrack: Multiple Object Tracking with Transformer](https://arxiv.org/abs/2012.15460)
 
 [TransTrack: Multiple Object Tracking with Transformer](https://arxiv.org/abs/2012.15460) · [本人学术主页与字节跳动任职履历](https://changhu.wang/) · [TransTrack 作者与跟踪方法原文](https://arxiv.org/html/2012.15460)
+
+<a id="ppl1040"></a>
+
+### Yuxuan Wang
+
+研究语音合成和实时多模态交互。个人主页列出 Tacotron、SeedRealtime 和 Seeduplex 等公开工作。 [网页版档案](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet&record=PPL1040#library)
+
+个人主页列有字节 Seed 语音研究经历。 [公司经历出处](https://yxwang.io/)
+
+[个人主页](https://yxwang.io/) · [学术作者页](https://openalex.org/A5101664515) · [Google Scholar](https://scholar.google.com/citations?user=3RaOfJkAAAAJ) · [PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition](https://doi.org/10.1109/taslp.2020.3030497)
+
+[Yuxuan Wang 个人主页](https://yxwang.io/) · [Tacotron 2](https://arxiv.org/abs/1712.05884) · [Seed-TTS](https://arxiv.org/abs/2406.02430)
 
 <a id="internet-tencent-company"></a>
 

@@ -65,6 +65,7 @@ HOMEPAGE_LABELS = {
     'developer': '个人开发主页',
     'professional': '职业主页',
     'bibliography': '学术作者页',
+    'public_bio': '公开人物资料',
 }
 OPENALEX_AUTHOR = r'https://openalex\.org/A\d+'
 DBLP_AUTHOR = r'https://dblp\.org/pid/[A-Za-z0-9._/-]+'
@@ -115,7 +116,10 @@ def load_publication_people(areas, teams, directory, group):
                 profile['author_url'] = author_url
             if row.get('scholar'):
                 profile['scholar_url'] = f'https://scholar.google.com/citations?user={row["scholar"]}'
-            for field in ('related_areas', 'aliases', 'internet_profile'):
+            secondary = row.get('additional_affiliations', {})
+            assert team not in secondary, f'Cannot replace publication affiliation: {row["id"]}'
+            profile['affiliations'].update(secondary)
+            for field in ('related_areas', 'aliases', 'internet_profile', 'summary', 'keywords'):
                 if field in row:
                     profile[field] = row[field]
             profiles.append(profile)
@@ -416,9 +420,11 @@ def build_team_index(teams, people):
                 path, _, _ = PUBLICATION_INDEXES[group]
                 lines.extend([f'[查本机构 {publication_count} 位论文作者]({path}#publications-{key})', ''])
             for person, affiliation in rows:
-                if person.get('internet_profile', {}).get('team') == key:
+                profile = person.get('internet_profile')
+                if profile and (profile['team'] == key or person.get('publication_profile')):
                     link = f'people-domestic-internet.md#{person["id"].lower()}'
-                    lines.append(f'- **[{person["title"]}]({link})** · 公开履历与代表作')
+                    credit = '公开履历与代表作' if profile['team'] == key else affiliation['credit']
+                    lines.append(f'- **[{person["title"]}]({link})** · {credit}')
                     continue
                 if person.get('publication_profile'):
                     continue
@@ -507,6 +513,7 @@ def build_people_index():
         f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
         f'[国内领军人物详档](people-domestic-leaders.md) · [网页版查详情]({people_url(focus=DOMESTIC_LEADERS_FOCUS)})', '',
         f'[国内互联网人物](people-domestic-internet.md) · [网页版按公司和研究方向筛选]({people_url(focus=DOMESTIC_INTERNET_FOCUS)})', '',
+        f'[字节跳动与 Seed 人物](people-bytedance-seed.md) · [在网页版查 Seed]({people_url(team="seed")})', '',
         f'共收录 {len(people)} 位，其中大模型专题 {llm_count} 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。', '',
         ' · '.join(f'[{label}名录]({path})' for path, label, _ in PUBLICATION_INDEXES.values()), '',
         '[大模型人物](#llm) · [计算机、人工智能与机器学习](#foundations)', '',

@@ -71,6 +71,10 @@
     "graph-learning-and-mining": {
       "section": "foundations",
       "label": "图学习与数据挖掘"
+    },
+    "ai-product-leadership": {
+      "label": "科技产品与技术管理",
+      "section": "foundations"
     }
   },
   "teams": {
@@ -3678,7 +3682,7 @@
           "url": "https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/"
         }
       },
-      "scholar_url": "https://scholar.google.com/citations?user=bMWMlk4AAAAJ",
+      "scholar_url": "https://scholar.google.com/citations?user=NA00bOoAAAAJ",
       "leadership": {
         "credit": "2025 年公开报道记载加入字节负责基础研究，后署名 Seed-Prover。",
         "url": "https://www.scmp.com/tech/big-tech/article/3299146/veteran-google-ai-researcher-joins-tiktok-owner-bytedance-lead-foundational-research"
@@ -5591,7 +5595,8 @@
         "year": 1990,
         "url": "https://www.jiemian.com/article/15162915.html"
       },
-      "new_generation": true
+      "new_generation": true,
+      "scholar_url": "https://scholar.google.com/citations?user=QeSoG3sAAAAJ"
     },
     {
       "id": "PPL203",
@@ -5643,15 +5648,21 @@
       "keywords": [
         "ToolLLM",
         "工具调用",
-        "智能体"
+        "智能体",
+        "UI-TARS",
+        "GUI 智能体"
       ],
-      "summary": "《ToolLLM》第一作者。研究怎样构建工具使用训练数据、检索 API 并在多步任务中组织工具调用。",
+      "summary": "研究大模型工具调用和 GUI 智能体。ToolLLM 与 UI-TARS 分别研究调用真实 API 和操作用户界面。",
       "evidence_label": "ToolLLM",
       "evidence_url": "https://arxiv.org/abs/2307.16789",
       "affiliations": {
         "seed": {
-          "credit": "公开报道记录其在字节参与办公智能体后训练。",
-          "url": "https://www.woshipm.com/ai/6476682.html"
+          "credit": "个人主页列有字节 Seed 经历。",
+          "url": "https://yujia-qin.github.io/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列有字节 Seed 经历。",
+          "url": "https://yujia-qin.github.io/"
         }
       },
       "new_generation": true,
@@ -12481,6 +12492,861 @@
           {
             "title": "腾讯云开发者社区刊载其机器人技术分享",
             "url": "https://developer.cloud.tencent.com.cn/article/1360401"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6160",
+      "title": "梁汝波 Rubo Liang",
+      "area": "ai-product-leadership",
+      "homepage_kind": "institution",
+      "url": "https://www.bytedance.com/corporate-governance/rubo-liang",
+      "keywords": [
+        "字节跳动",
+        "创业",
+        "企业治理"
+      ],
+      "summary": "字节跳动联合创始人。字节官网记录他与张一鸣于 2012 年创办公司，并于 2021 年接任首席执行官。",
+      "evidence_label": "字节跳动 · 发展历程",
+      "evidence_url": "https://www.bytedance.com/about?locale=zh",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "字节跳动官网人物页介绍其为董事会主席兼首席执行官。",
+          "url": "https://www.bytedance.com/corporate-governance/rubo-liang"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "字节跳动联合创始人。字节官网记录他与张一鸣于 2012 年创办公司，并于 2021 年接任首席执行官。",
+        "credit": "字节跳动官网人物页介绍其为董事会主席兼首席执行官。",
+        "url": "https://www.bytedance.com/corporate-governance/rubo-liang",
+        "sources": [
+          {
+            "title": "字节跳动 · Rubo Liang",
+            "url": "https://www.bytedance.com/corporate-governance/rubo-liang"
+          },
+          {
+            "title": "字节跳动 · 发展历程",
+            "url": "https://www.bytedance.com/about?locale=zh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6161",
+      "title": "张利东 Lidong Zhang",
+      "area": "ai-product-leadership",
+      "homepage_kind": "institution",
+      "url": "https://www.bytedance.com/corporate-governance/lidong-zhang",
+      "keywords": [
+        "字节跳动中国",
+        "商业化",
+        "企业治理"
+      ],
+      "summary": "字节跳动企业治理页列为字节跳动中国董事长。官网个人简介介绍了他的中国业务和商业化经历。",
+      "evidence_label": "字节跳动企业治理",
+      "evidence_url": "https://www.bytedance.com/corporate-governance?locale=en",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "字节跳动企业治理页公开介绍其字节跳动中国经历。",
+          "url": "https://www.bytedance.com/corporate-governance/lidong-zhang"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "字节跳动企业治理页列为字节跳动中国董事长。官网个人简介介绍了他的中国业务和商业化经历。",
+        "credit": "字节跳动企业治理页公开介绍其字节跳动中国经历。",
+        "url": "https://www.bytedance.com/corporate-governance/lidong-zhang",
+        "sources": [
+          {
+            "title": "字节跳动 · Lidong Zhang",
+            "url": "https://www.bytedance.com/corporate-governance/lidong-zhang"
+          },
+          {
+            "title": "字节跳动企业治理",
+            "url": "https://www.bytedance.com/corporate-governance?locale=en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6162",
+      "title": "周受资 Shou Chew",
+      "area": "ai-product-leadership",
+      "homepage_kind": "institution",
+      "url": "https://www.bytedance.com/corporate-governance/shou-chew",
+      "keywords": [
+        "TikTok",
+        "内容平台",
+        "企业治理"
+      ],
+      "summary": "字节跳动人物页介绍其为 TikTok 首席执行官。公开个人材料包括 TikTok 任命公告和 TED 讲者简介。",
+      "evidence_label": "TED · Shou Chew",
+      "evidence_url": "https://www.ted.com/speakers/shou_chew",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "字节跳动公开治理资料列为 TikTok 首席执行官。",
+          "url": "https://www.bytedance.com/corporate-governance/shou-chew"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "字节跳动人物页介绍其为 TikTok 首席执行官。公开个人材料包括 TikTok 任命公告和 TED 讲者简介。",
+        "credit": "字节跳动公开治理资料列为 TikTok 首席执行官。",
+        "url": "https://www.bytedance.com/corporate-governance/shou-chew",
+        "sources": [
+          {
+            "title": "字节跳动 · Shou Chew",
+            "url": "https://www.bytedance.com/corporate-governance/shou-chew"
+          },
+          {
+            "title": "TikTok · CEO 任命公告",
+            "url": "https://newsroom.tiktok.com/tiktok-names-ceo-and-coo?lang=en"
+          },
+          {
+            "title": "TED · Shou Chew",
+            "url": "https://www.ted.com/speakers/shou_chew"
+          }
+        ]
+      },
+      "aliases": [
+        "Shou Zi Chew",
+        "Shouzi Chew",
+        "周受資"
+      ]
+    },
+    {
+      "id": "PPL6163",
+      "title": "项亮 Liang Xiang",
+      "area": "inference-systems",
+      "homepage_kind": "public_bio",
+      "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm",
+      "keywords": [
+        "推荐系统",
+        "系统软件",
+        "大模型基础设施"
+      ],
+      "summary": "《推荐系统实践》作者。北京大学 2024 年大模型系统软件学术研讨会的公开报道记载他参加了校企联合实验室启动活动。",
+      "evidence_label": "《推荐系统实践》书目",
+      "evidence_url": "https://book.douban.com/subject/10769749/",
+      "affiliations": {
+        "seed": {
+          "credit": "参加豆包大模型系统软件联合实验室公开活动。",
+          "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm"
+        },
+        "bytedance-company": {
+          "credit": "北京大学公开活动报道将其介绍为豆包大模型 Foundation 团队负责人。",
+          "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm",
+          "industry_areas": [
+            "recommender-systems"
+          ]
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "《推荐系统实践》作者。北京大学 2024 年大模型系统软件学术研讨会的公开报道记载他参加了校企联合实验室启动活动。",
+        "credit": "北京大学公开活动报道将其介绍为豆包大模型 Foundation 团队负责人。",
+        "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm",
+        "sources": [
+          {
+            "title": "北大 · 豆包大模型系统软件联合实验室",
+            "url": "https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm"
+          },
+          {
+            "title": "《推荐系统实践》书目",
+            "url": "https://book.douban.com/subject/10769749/"
+          }
+        ]
+      },
+      "related_areas": [
+        "recommender-systems"
+      ],
+      "aliases": [
+        "Xiang Liang"
+      ]
+    },
+    {
+      "id": "PPL6164",
+      "title": "朱文佳 Wenjia Zhu",
+      "area": "training-alignment",
+      "homepage_kind": "public_bio",
+      "url": "https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698",
+      "keywords": [
+        "语言模型",
+        "训练系统",
+        "强化学习"
+      ],
+      "summary": "在 2026 年字节跳动奖学金公开活动发言，分享了关于语言模型训练工程、强化学习和模型架构的思考。",
+      "evidence_label": "每日经济新闻 · 朱文佳公开分享",
+      "evidence_url": "https://www.nbd.com.cn/articles/2026-12-05/4669604.html",
+      "affiliations": {
+        "seed": {
+          "credit": "公开分享涉及 Seed 的模型训练研究。",
+          "url": "https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698"
+        },
+        "bytedance-company": {
+          "credit": "字节奖学金颁奖典礼公开演讲见科创板日报。",
+          "url": "https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2026 年字节跳动奖学金公开活动发言，分享了关于语言模型训练工程、强化学习和模型架构的思考。",
+        "credit": "字节奖学金颁奖典礼公开演讲见科创板日报。",
+        "url": "https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698",
+        "sources": [
+          {
+            "title": "科创板日报 · 字节奖学金颁奖典礼公开演讲",
+            "url": "https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698"
+          },
+          {
+            "title": "每日经济新闻 · 朱文佳公开分享",
+            "url": "https://www.nbd.com.cn/articles/2026-12-05/4669604.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6165",
+      "title": "支颖",
+      "area": "ai-product-leadership",
+      "homepage_kind": "public_bio",
+      "url": "https://www.douyin.com/video/7145342029390744869",
+      "keywords": [
+        "抖音",
+        "图文内容",
+        "创作者生态"
+      ],
+      "summary": "在 2022 年抖音创作者大会公开讨论图文等新内容形态，以及平台如何服务内容创作者。",
+      "evidence_label": "凤凰网 · 2022 年抖音创作者大会",
+      "evidence_url": "https://i.ifeng.com/c/8JT9qfBFJ6b",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "2022 年抖音创作者大会公开介绍其为抖音副总裁。",
+          "url": "https://www.douyin.com/video/7145342029390744869"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2022 年抖音创作者大会公开讨论图文等新内容形态，以及平台如何服务内容创作者。",
+        "credit": "2022 年抖音创作者大会公开介绍其为抖音副总裁。",
+        "url": "https://www.douyin.com/video/7145342029390744869",
+        "sources": [
+          {
+            "title": "抖音 · 支颖在 2022 年创作者大会的公开发言",
+            "url": "https://www.douyin.com/video/7145342029390744869"
+          },
+          {
+            "title": "凤凰网 · 2022 年抖音创作者大会",
+            "url": "https://i.ifeng.com/c/8JT9qfBFJ6b"
+          }
+        ]
+      },
+      "aliases": [
+        "Zhi Ying"
+      ]
+    },
+    {
+      "id": "PPL6166",
+      "title": "韩尚佑",
+      "area": "ai-product-leadership",
+      "homepage_kind": "public_bio",
+      "url": "https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm",
+      "keywords": [
+        "抖音",
+        "短视频",
+        "创作者"
+      ],
+      "summary": "在 2023 年抖音创作者大会发言，公开讨论短视频内容供给、优质创作和平台生态。",
+      "evidence_label": "鞭牛士 · 2023 年抖音创作者大会",
+      "evidence_url": "https://www.bianews.com/news/details?id=165057",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "2023 年公开大会报道记录其以抖音总裁身份发言。",
+          "url": "https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2023 年抖音创作者大会发言，公开讨论短视频内容供给、优质创作和平台生态。",
+        "credit": "2023 年公开大会报道记录其以抖音总裁身份发言。",
+        "url": "https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm",
+        "sources": [
+          {
+            "title": "上海证券报 · 2023 年抖音创作者大会",
+            "url": "https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm"
+          },
+          {
+            "title": "鞭牛士 · 2023 年抖音创作者大会",
+            "url": "https://www.bianews.com/news/details?id=165057"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6167",
+      "title": "张楠 Kelly Zhang",
+      "area": "ai-product-leadership",
+      "homepage_kind": "public_bio",
+      "url": "https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/",
+      "keywords": [
+        "抖音",
+        "剪映",
+        "AI 创作工具"
+      ],
+      "summary": "Fortune 2023 年人物档案介绍了张楠早期参与抖音产品建设的经历。2024 年的公开报道记录她在视频编辑和 AI 创作工具方面的工作。",
+      "evidence_label": "中国经营报 · 2024 年剪映与即梦报道",
+      "evidence_url": "https://finance.sina.com.cn/roll/2024-05-21/doc-inavycyr5653325.shtml",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "Fortune 公开人物档案记载其曾参与字节和抖音的产品建设。",
+          "url": "https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "Fortune 2023 年人物档案介绍了张楠早期参与抖音产品建设的经历。2024 年的公开报道记录她在视频编辑和 AI 创作工具方面的工作。",
+        "credit": "Fortune 公开人物档案记载其曾参与字节和抖音的产品建设。",
+        "url": "https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/",
+        "sources": [
+          {
+            "title": "Fortune · Kelly Zhang 人物档案（2023）",
+            "url": "https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/"
+          },
+          {
+            "title": "中国经营报 · 2024 年剪映与即梦报道",
+            "url": "https://finance.sina.com.cn/roll/2024-05-21/doc-inavycyr5653325.shtml"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6168",
+      "title": "张超",
+      "area": "ai-product-leadership",
+      "homepage_kind": "public_bio",
+      "url": "https://www.toutiao.com/article/7181785175343350304/",
+      "keywords": [
+        "今日头条",
+        "创作者生态",
+        "内容分发"
+      ],
+      "summary": "在 2022 年今日头条生机大会公开发言，介绍平台围绕图文投稿、内容分发和创作者支持的产品实践。",
+      "evidence_label": "新京报 · 2022 年今日头条生机大会",
+      "evidence_url": "https://m.bjnews.com.cn/detail/1672147076169355.html",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "今日头条 2022 年公开活动介绍其为当时的负责人。",
+          "url": "https://www.toutiao.com/article/7181785175343350304/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2022 年今日头条生机大会公开发言，介绍平台围绕图文投稿、内容分发和创作者支持的产品实践。",
+        "credit": "今日头条 2022 年公开活动介绍其为当时的负责人。",
+        "url": "https://www.toutiao.com/article/7181785175343350304/",
+        "sources": [
+          {
+            "title": "今日头条 · 2022 年生机大会张超发言",
+            "url": "https://www.toutiao.com/article/7181785175343350304/"
+          },
+          {
+            "title": "新京报 · 2022 年今日头条生机大会",
+            "url": "https://m.bjnews.com.cn/detail/1672147076169355.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6169",
+      "title": "杨震原",
+      "area": "recommender-systems",
+      "homepage_kind": "public_bio",
+      "url": "https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en",
+      "keywords": [
+        "推荐",
+        "搜索",
+        "广告系统",
+        "数据基础设施"
+      ],
+      "summary": "在 2021 年火山引擎品牌发布会公开介绍做推荐、搜索、广告系统及数据基础设施的经历，并讨论了个性化推荐的产品应用。",
+      "evidence_label": "砍柴网 · 2021 年火山引擎公开发布会",
+      "evidence_url": "https://m.ikanchai.com/pcarticle/426917",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "火山引擎发布会演讲公开记录其搜广推技术经历。",
+          "url": "https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en",
+          "industry_areas": [
+            "recommender-systems",
+            "information-retrieval",
+            "computational-advertising"
+          ]
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2021 年火山引擎品牌发布会公开介绍做推荐、搜索、广告系统及数据基础设施的经历，并讨论了个性化推荐的产品应用。",
+        "credit": "火山引擎发布会演讲公开记录其搜广推技术经历。",
+        "url": "https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en",
+        "sources": [
+          {
+            "title": "火山引擎 · 杨震原公开演讲",
+            "url": "https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en"
+          },
+          {
+            "title": "砍柴网 · 2021 年火山引擎公开发布会",
+            "url": "https://m.ikanchai.com/pcarticle/426917"
+          }
+        ]
+      },
+      "related_areas": [
+        "information-retrieval",
+        "computational-advertising"
+      ]
+    },
+    {
+      "id": "PPL6170",
+      "title": "梁宇明",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://archsummit.infoq.cn/2019/beijing/speaker/3463",
+      "keywords": [
+        "基础架构",
+        "研发工程",
+        "Hulu"
+      ],
+      "summary": "InfoQ 2019 年 ArchSummit 公开讲者简介介绍了他在 Hulu 的工程经历和在字节做基础架构的工作。",
+      "evidence_label": "虎嗅 · 梁宇明与字节基础架构",
+      "evidence_url": "https://www.huxiu.com/article/327954.html",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "InfoQ 2019 年公开讲者简介介绍其为字节跳动基础架构负责人。",
+          "url": "https://archsummit.infoq.cn/2019/beijing/speaker/3463"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "InfoQ 2019 年 ArchSummit 公开讲者简介介绍了他在 Hulu 的工程经历和在字节做基础架构的工作。",
+        "credit": "InfoQ 2019 年公开讲者简介介绍其为字节跳动基础架构负责人。",
+        "url": "https://archsummit.infoq.cn/2019/beijing/speaker/3463",
+        "sources": [
+          {
+            "title": "InfoQ · ArchSummit 2019 梁宇明讲者简介",
+            "url": "https://archsummit.infoq.cn/2019/beijing/speaker/3463"
+          },
+          {
+            "title": "虎嗅 · 梁宇明与字节基础架构",
+            "url": "https://www.huxiu.com/article/327954.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6171",
+      "title": "洪定坤",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://www.bagevent.com/event/OpenDay2023",
+      "keywords": [
+        "研发工程",
+        "AI Coding",
+        "开源"
+      ],
+      "summary": "在 2023 年字节开源 OpenDay 参加公开交流。2026 年火山引擎 FORCE 演讲讨论怎样把 AI 编程纳入可验证的软件交付流程。",
+      "evidence_label": "火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲",
+      "evidence_url": "https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "字节 OpenDay 官方讲者页记录其产品研发与工程架构经历。",
+          "url": "https://www.bagevent.com/event/OpenDay2023"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "在 2023 年字节开源 OpenDay 参加公开交流。2026 年火山引擎 FORCE 演讲讨论怎样把 AI 编程纳入可验证的软件交付流程。",
+        "credit": "字节 OpenDay 官方讲者页记录其产品研发与工程架构经历。",
+        "url": "https://www.bagevent.com/event/OpenDay2023",
+        "sources": [
+          {
+            "title": "字节跳动开源 OpenDay 2023 · 洪定坤",
+            "url": "https://www.bagevent.com/event/OpenDay2023"
+          },
+          {
+            "title": "火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲",
+            "url": "https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6172",
+      "title": "谭待 Tan Dai",
+      "area": "ai-product-leadership",
+      "homepage_kind": "institution",
+      "url": "https://qcon.infoq.cn/2022/shanghai/speaker/7439",
+      "keywords": [
+        "火山引擎",
+        "云服务",
+        "MaaS"
+      ],
+      "summary": "QCon 讲者简介和火山引擎发布会公开记录其云服务工作。新京报公开访谈讨论了模型服务及企业应用。",
+      "evidence_label": "新京报 · 谭待谈云服务与豆包",
+      "evidence_url": "https://m.bjnews.com.cn/detail/1734936694129853.html",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "QCon 2022 年公开讲者档案介绍其火山引擎经历。",
+          "url": "https://qcon.infoq.cn/2022/shanghai/speaker/7439"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "QCon 讲者简介和火山引擎发布会公开记录其云服务工作。新京报公开访谈讨论了模型服务及企业应用。",
+        "credit": "QCon 2022 年公开讲者档案介绍其火山引擎经历。",
+        "url": "https://qcon.infoq.cn/2022/shanghai/speaker/7439",
+        "sources": [
+          {
+            "title": "InfoQ · QCon 谭待讲者简介",
+            "url": "https://qcon.infoq.cn/2022/shanghai/speaker/7439"
+          },
+          {
+            "title": "火山引擎 · 谭待公开发布会演讲",
+            "url": "https://docs.volcengine.com/docs/Technicalanalysis/TanDaiOpenByteDancetechnologytoolsbuildenterprisegrowthengine?lang=en"
+          },
+          {
+            "title": "新京报 · 谭待谈云服务与豆包",
+            "url": "https://m.bjnews.com.cn/detail/1734936694129853.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6173",
+      "title": "曹建栋",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm",
+      "keywords": [
+        "抖音",
+        "研发工程",
+        "程序设计"
+      ],
+      "summary": "清华大学公开活动报道记录他以抖音研发负责人身份在程序设计训练活动致辞。",
+      "evidence_label": "清华大学 · 程序设计训练营公开报道",
+      "evidence_url": "https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "清华大学程序设计训练活动的公开报道列有其发言。",
+          "url": "https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm"
+        }
+      }
+    },
+    {
+      "id": "PPL6174",
+      "title": "李瀚",
+      "area": "systems-and-programming",
+      "homepage_kind": "institution",
+      "url": "https://bytecamp.toutiao.com/",
+      "keywords": [
+        "抖音",
+        "研发工程",
+        "ByteCamp"
+      ],
+      "summary": "ByteCamp 2022 官方讲者名单将其介绍为字节跳动的抖音研发负责人。",
+      "evidence_label": "字节跳动 · ByteCamp 2022 讲者名单",
+      "evidence_url": "https://bytecamp.toutiao.com/",
+      "affiliations": {
+        "bytedance-company": {
+          "credit": "见字节公开发布的 ByteCamp 2022 讲者名单。",
+          "url": "https://bytecamp.toutiao.com/"
+        }
+      }
+    },
+    {
+      "id": "PPL6175",
+      "title": "Chenggang Li",
+      "area": "training-alignment",
+      "homepage_kind": "bibliography",
+      "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving",
+      "keywords": [
+        "Lean",
+        "形式化证明",
+        "Seed-Prover"
+      ],
+      "summary": "署名 Seed-Prover。论文探索结合 Lean 形式化验证的自动定理证明。",
+      "evidence_label": "Seed-Prover 论文",
+      "evidence_url": "https://arxiv.org/abs/2507.23726",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 Seed-Prover。",
+          "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+        },
+        "bytedance-company": {
+          "credit": "Seed 官方原始作者名单列有 Chenggang Li。",
+          "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "署名 Seed-Prover。论文探索结合 Lean 形式化验证的自动定理证明。",
+        "credit": "Seed 官方原始作者名单列有 Chenggang Li。",
+        "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving",
+        "sources": [
+          {
+            "title": "Seed · Seed-Prover 原始作者名单",
+            "url": "https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving"
+          },
+          {
+            "title": "Seed-Prover 论文",
+            "url": "https://arxiv.org/abs/2507.23726"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6176",
+      "title": "Wanquan Feng",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://wanquanf.github.io/",
+      "keywords": [
+        "视频生成",
+        "世界模型",
+        "视频训练数据"
+      ],
+      "summary": "个人主页公开其在字节 Seed 的视频生成和世界模型工作。代表论文 HyperLoRA 研究如何从少量参考图像生成个性化人像。",
+      "evidence_label": "HyperLoRA",
+      "evidence_url": "https://arxiv.org/abs/2503.16944",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页介绍 Seed 视频生成研究。",
+          "url": "https://wanquanf.github.io/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列有 ByteDance Seed 的研究经历。",
+          "url": "https://wanquanf.github.io/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "个人主页公开其在字节 Seed 的视频生成和世界模型工作。代表论文 HyperLoRA 研究如何从少量参考图像生成个性化人像。",
+        "credit": "个人主页列有 ByteDance Seed 的研究经历。",
+        "url": "https://wanquanf.github.io/",
+        "sources": [
+          {
+            "title": "Wanquan Feng 个人主页",
+            "url": "https://wanquanf.github.io/"
+          },
+          {
+            "title": "HyperLoRA",
+            "url": "https://arxiv.org/abs/2503.16944"
+          }
+        ]
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=na2akZYAAAAJ"
+    },
+    {
+      "id": "PPL6177",
+      "title": "Xin Yan",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://cakeyan.github.io/",
+      "keywords": [
+        "Seedream",
+        "视频扩散",
+        "长视频生成"
+      ],
+      "summary": "个人主页列有 Seedream 图像生成项目。署名的 Presto 论文研究利用分段跨注意力和多样化数据进行长视频生成。",
+      "evidence_label": "Presto · 视频扩散论文",
+      "evidence_url": "https://arxiv.org/abs/2412.01316",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页列有 Seedream 项目。",
+          "url": "https://cakeyan.github.io/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列有在字节 Seed 参加 Seedream 项目的经历。",
+          "url": "https://cakeyan.github.io/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "个人主页列有 Seedream 图像生成项目。署名的 Presto 论文研究利用分段跨注意力和多样化数据进行长视频生成。",
+        "credit": "个人主页列有在字节 Seed 参加 Seedream 项目的经历。",
+        "url": "https://cakeyan.github.io/",
+        "sources": [
+          {
+            "title": "Xin Yan 个人主页",
+            "url": "https://cakeyan.github.io/"
+          },
+          {
+            "title": "Presto · 视频扩散论文",
+            "url": "https://arxiv.org/abs/2412.01316"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6178",
+      "title": "郑光聪 Guangcong Zheng",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://zgctroy.github.io/guangcongzheng.github.io/",
+      "keywords": [
+        "视频生成",
+        "稀疏注意力",
+        "扩散模型"
+      ],
+      "summary": "从事视频生成和高效注意力研究。Compact Attention 论文利用时空稀疏结构降低视频生成的注意力开销。",
+      "evidence_label": "Compact Attention",
+      "evidence_url": "https://arxiv.org/abs/2508.12969",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页记录 Seed 视觉模型研究。",
+          "url": "https://zgctroy.github.io/guangcongzheng.github.io/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列有 Seed 视觉模型研究经历。",
+          "url": "https://zgctroy.github.io/guangcongzheng.github.io/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "从事视频生成和高效注意力研究。Compact Attention 论文利用时空稀疏结构降低视频生成的注意力开销。",
+        "credit": "个人主页列有 Seed 视觉模型研究经历。",
+        "url": "https://zgctroy.github.io/guangcongzheng.github.io/",
+        "sources": [
+          {
+            "title": "郑光聪个人主页",
+            "url": "https://zgctroy.github.io/guangcongzheng.github.io/"
+          },
+          {
+            "title": "Compact Attention",
+            "url": "https://arxiv.org/abs/2508.12969"
+          }
+        ]
+      },
+      "scholar_url": "https://scholar.google.com/citations?user=i1PqK7kAAAAJ"
+    },
+    {
+      "id": "PPL6179",
+      "title": "Xin Dong（Seed）",
+      "area": "model-architecture",
+      "homepage_kind": "personal",
+      "url": "https://simonxin.com/",
+      "keywords": [
+        "语言模型",
+        "预训练",
+        "Hymba"
+      ],
+      "summary": "个人主页记录其在 Seed 从事语言模型训练研究。署名 Hymba，探索在同一层融合不同类型的序列建模单元。",
+      "evidence_label": "Hymba · 混合注意力头模型",
+      "evidence_url": "https://arxiv.org/abs/2411.13676",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页介绍 Seed 语言模型训练工作。",
+          "url": "https://simonxin.com/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列有 ByteDance Seed 的语言模型研究。",
+          "url": "https://simonxin.com/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "个人主页记录其在 Seed 从事语言模型训练研究。署名 Hymba，探索在同一层融合不同类型的序列建模单元。",
+        "credit": "个人主页列有 ByteDance Seed 的语言模型研究。",
+        "url": "https://simonxin.com/",
+        "sources": [
+          {
+            "title": "Xin Dong 个人主页",
+            "url": "https://simonxin.com/"
+          },
+          {
+            "title": "Hymba · 混合注意力头模型",
+            "url": "https://arxiv.org/abs/2411.13676"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6180",
+      "title": "Xin Chen（视频生成）",
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://chenxin.tech/",
+      "keywords": [
+        "Seedance",
+        "视频生成",
+        "多模态"
+      ],
+      "summary": "个人主页介绍其在字节从事视频生成，并列出 Seedance 2.0 等公开项目以及多模态研究贡献。",
+      "evidence_label": "Seedance 2.0 项目页",
+      "evidence_url": "https://seed.bytedance.com/zh/seedance2_0",
+      "affiliations": {
+        "seed": {
+          "credit": "个人主页公开列出 Seedance 工作。",
+          "url": "https://chenxin.tech/"
+        },
+        "bytedance-company": {
+          "credit": "个人主页列出参与字节 Seedance 视频生成项目的经历。",
+          "url": "https://chenxin.tech/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "个人主页介绍其在字节从事视频生成，并列出 Seedance 2.0 等公开项目以及多模态研究贡献。",
+        "credit": "个人主页列出参与字节 Seedance 视频生成项目的经历。",
+        "url": "https://chenxin.tech/",
+        "sources": [
+          {
+            "title": "Xin Chen 个人主页",
+            "url": "https://chenxin.tech/"
+          },
+          {
+            "title": "Seedance 2.0 项目页",
+            "url": "https://seed.bytedance.com/zh/seedance2_0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PPL6181",
+      "title": "Philip Anastassiou",
+      "area": "speech-and-audio",
+      "homepage_kind": "personal",
+      "url": "https://philipanastassiou.com/",
+      "keywords": [
+        "语音合成",
+        "语音生成",
+        "Seed-TTS"
+      ],
+      "summary": "从事语音生成和语音交互研究。署名字节 Seed 团队的 Seed-TTS 技术报告，个人主页列有公开论文。",
+      "evidence_label": "Seed-TTS",
+      "evidence_url": "https://arxiv.org/abs/2406.02430",
+      "affiliations": {
+        "seed": {
+          "credit": "署名 Seed-TTS。",
+          "url": "https://arxiv.org/abs/2406.02430"
+        },
+        "bytedance-company": {
+          "credit": "论文署名记录其参与 ByteDance Seed 的语音生成工作。",
+          "url": "https://philipanastassiou.com/"
+        }
+      },
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "从事语音生成和语音交互研究。署名字节 Seed 团队的 Seed-TTS 技术报告，个人主页列有公开论文。",
+        "credit": "论文署名记录其参与 ByteDance Seed 的语音生成工作。",
+        "url": "https://philipanastassiou.com/",
+        "sources": [
+          {
+            "title": "Philip Anastassiou 个人主页",
+            "url": "https://philipanastassiou.com/"
+          },
+          {
+            "title": "Seed-TTS",
+            "url": "https://arxiv.org/abs/2406.02430"
           }
         ]
       }

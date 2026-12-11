@@ -918,7 +918,48 @@
       "name": "Yuxuan Wang",
       "author": "A5101664515",
       "work": "W3094550259",
-      "id": "PPL1040"
+      "id": "PPL1040",
+      "homepage": "https://yxwang.io/",
+      "scholar": "3RaOfJkAAAAJ",
+      "related_areas": [
+        "speech-and-audio",
+        "multimodal-models"
+      ],
+      "aliases": [
+        "Wang Yuxuan"
+      ],
+      "internet_profile": {
+        "team": "bytedance-company",
+        "summary": "研究语音合成和实时多模态交互。个人主页列出 Tacotron、SeedRealtime 和 Seeduplex 等公开工作。",
+        "credit": "个人主页列有字节 Seed 语音研究经历。",
+        "url": "https://yxwang.io/",
+        "sources": [
+          {
+            "title": "Yuxuan Wang 个人主页",
+            "url": "https://yxwang.io/"
+          },
+          {
+            "title": "Tacotron 2",
+            "url": "https://arxiv.org/abs/1712.05884"
+          },
+          {
+            "title": "Seed-TTS",
+            "url": "https://arxiv.org/abs/2406.02430"
+          }
+        ]
+      },
+      "additional_affiliations": {
+        "seed": {
+          "credit": "个人主页列有 Seed 的语音合成与实时交互工作。",
+          "url": "https://yxwang.io/"
+        }
+      },
+      "summary": "研究语音合成和实时多模态交互。个人主页列出 Tacotron、SeedRealtime 和 Seeduplex 等公开工作。",
+      "keywords": [
+        "Tacotron",
+        "Seed-TTS",
+        "SeedRealtime"
+      ]
     },
     {
       "name": "Yuzhuo Liu",

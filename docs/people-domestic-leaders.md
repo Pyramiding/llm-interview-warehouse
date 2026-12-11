@@ -2,9 +2,9 @@
 
 [网页版查人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders#library) · [人物总目录](people.md) · [领军人物与新一代](people-highlights.md)
 
-收录 35 位，附研究方向、代表作和有公开出处的履历。
+收录 40 位，附研究方向、代表作和有公开出处的履历。
 
-[姚顺雨 Shunyu Yao](#ppl032) · [唐杰 Jie Tang](#ppl050) · [杨植麟 Zhilin Yang](#ppl053) · [林俊旸 Junyang Lin](#ppl054) · [周靖人 Jingren Zhou](#ppl055) · [郭达雅 Daya Guo](#ppl056) · [梁文锋 Liang Wenfeng](#ppl057) · [周志华 Zhi-Hua Zhou](#ppl094) · [白帅 Shuai Bai](#ppl117) · [吴永辉 Yonghui Wu](#ppl124) · [冯佳时 Jiashi Feng](#ppl125) · [闫俊杰 Junjie Yan](#ppl148) · [徐灿 Can Xu](#ppl155) · [吴华 Hua Wu](#ppl160) · [王海峰 Haifeng Wang](#ppl161) · [罗福莉 Fuli Luo](#ppl191) · [叶杰平 Jieping Ye](#ppl207) · [孙剑 Jian Sun](#ppl208) · [李航 Hang Li](#ppl258) · [朱杰明 Jieming Zhu](#ppl269) · [郭嘉丰 Jiafeng Guo](#ppl316) · [Guorui Zhou](#ppl320) · [田奇 Qi Tian](#ppl374) · [王井东 Jingdong Wang](#ppl375) · [王晓刚 Xiaogang Wang](#ppl387) · [代季峰 Jifeng Dai](#ppl388) · [林达华 Dahua Lin](#ppl392) · [杨强 Qiang Yang](#ppl407) · [刘挺 Ting Liu](#ppl422) · [程明明 Ming-Ming Cheng](#ppl424) · [钱彦旻 Yanmin Qian](#ppl426) · [谢磊 Lei Xie](#ppl427) · [黄萱菁 Xuanjing Huang](#ppl428) · [汤晓鸥 Xiaoou Tang](#ppl6143) · [孙天祥 Tianxiang Sun](#ppl4306)
+[姚顺雨 Shunyu Yao](#ppl032) · [唐杰 Jie Tang](#ppl050) · [杨植麟 Zhilin Yang](#ppl053) · [林俊旸 Junyang Lin](#ppl054) · [周靖人 Jingren Zhou](#ppl055) · [郭达雅 Daya Guo](#ppl056) · [梁文锋 Liang Wenfeng](#ppl057) · [周志华 Zhi-Hua Zhou](#ppl094) · [白帅 Shuai Bai](#ppl117) · [吴永辉 Yonghui Wu](#ppl124) · [冯佳时 Jiashi Feng](#ppl125) · [闫俊杰 Junjie Yan](#ppl148) · [徐灿 Can Xu](#ppl155) · [吴华 Hua Wu](#ppl160) · [王海峰 Haifeng Wang](#ppl161) · [罗福莉 Fuli Luo](#ppl191) · [周畅 Chang Zhou](#ppl202) · [秦禹嘉 Yujia Qin](#ppl204) · [叶杰平 Jieping Ye](#ppl207) · [孙剑 Jian Sun](#ppl208) · [李航 Hang Li](#ppl258) · [朱杰明 Jieming Zhu](#ppl269) · [郭嘉丰 Jiafeng Guo](#ppl316) · [Guorui Zhou](#ppl320) · [田奇 Qi Tian](#ppl374) · [王井东 Jingdong Wang](#ppl375) · [王晓刚 Xiaogang Wang](#ppl387) · [代季峰 Jifeng Dai](#ppl388) · [林达华 Dahua Lin](#ppl392) · [杨强 Qiang Yang](#ppl407) · [刘挺 Ting Liu](#ppl422) · [程明明 Ming-Ming Cheng](#ppl424) · [钱彦旻 Yanmin Qian](#ppl426) · [谢磊 Lei Xie](#ppl427) · [黄萱菁 Xuanjing Huang](#ppl428) · [汤晓鸥 Xiaoou Tang](#ppl6143) · [孙天祥 Tianxiang Sun](#ppl4306) · [项亮 Liang Xiang](#ppl6163) · [洪定坤](#ppl6171) · [Yuxuan Wang](#ppl1040)
 
 <a id="ppl032"></a>
 
@@ -209,7 +209,7 @@ RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io
 
 ## 吴永辉 Yonghui Wu
 
-架构与预训练 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL124#library) · [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=bMWMlk4AAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144)
+架构与预训练 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL124#library) · [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=NA00bOoAAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144)
 
 ### 研究方向
 
@@ -220,6 +220,7 @@ RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io
 - 第一作者。报告说明基于子词、注意力和深层序列模型的生产级神经机器翻译系统。 [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
 - 署名作者。使用目标语言标记，在同一模型中支持多语种方向和零样本翻译。 [Google's Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation](https://research.google/pubs/googles-multilingual-neural-machine-translation-system-enabling-zero-shot-translation/)
 - 署名作者。团队使用形式验证和长程推理来解决自动定理证明任务。 [Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving](https://arxiv.org/abs/2507.23726)
+- 署名作者。论文研究词级语言模型的规模与训练效果。 [Exploring the Limits of Language Modeling](https://research.google/pubs/exploring-the-limits-of-language-modeling/)
 
 ### 履历亮点
 
@@ -364,6 +365,46 @@ RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io
 - **2021** · 以阿里巴巴达摩院作者身份参与发表跨语言预训练工作 VECO。 [出处](https://arxiv.org/abs/2010.16046)
 - **2024** · 署名 DeepSeek-V2 与 DeepSeek-V3 技术报告，参与大规模语言模型研究。 [出处](https://arxiv.org/abs/2412.19437)
 - **2025-12** · 在小米生态大会以 MiMo 大模型负责人身份公开介绍 MiMo-V2-Flash。 [出处](https://www.thepaper.cn/newsDetail_forward_32194390)
+
+<a id="ppl202"></a>
+
+## 周畅 Chang Zhou
+
+多模态与具身模型 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL202#library) · [学术作者页](https://aclanthology.org/people/chang-zhou/) · [Google Scholar](https://scholar.google.com/citations?user=QeSoG3sAAAAJ) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
+
+### 研究方向
+
+研究多模态预训练和通用语言模型。
+
+### 主要代表作
+
+- 署名作者，将视觉和文本纳入统一训练。 [M6 多模态预训练](https://arxiv.org/abs/2103.00823)
+- 署名作者，报告介绍多语种模型及整体评测。 [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
+
+### 履历亮点
+
+- **2021 年** · 署名 M6。 [出处](https://arxiv.org/abs/2103.00823)
+- **2024 年** · 署名 Qwen2 技术报告。 [出处](https://arxiv.org/abs/2407.10671)
+
+<a id="ppl204"></a>
+
+## 秦禹嘉 Yujia Qin
+
+RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL204#library) · [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789)
+
+### 研究方向
+
+研究工具学习、GUI 智能体，以及怎样用可回查的数据和环境评估多步操作。
+
+### 主要代表作
+
+- 共同第一作者，研究真实 API 的工具调用。 [ToolLLM](https://arxiv.org/abs/2307.16789)
+- 署名作者，论文讨论用原生智能体操作用户界面。 [UI-TARS](https://arxiv.org/abs/2501.12326)
+
+### 履历亮点
+
+- **2024 年** · 清华大学计算机系博士毕业，个人主页记载随后加入 Seed。 [出处](https://yujia-qin.github.io/)
+- **2025 年** · 署名 UI-TARS。 [出处](https://arxiv.org/abs/2501.12326)
 
 <a id="ppl207"></a>
 
@@ -774,3 +815,63 @@ RAG、智能体与评测 · [网页版人物详情](https://pyramiding.github.io
 - **2022 年** · 以第一作者在 ICML 发表面向语言模型即服务的 Black-Box Tuning。 [出处](https://proceedings.mlr.press/v162/sun22e.html)
 - **2023 年** · 复旦大学的公开采访回顾其主导研发 MOSS，并记录 2 月开放测试。 [出处](https://news.fudan.edu.cn/2024/0221/c2860a139278/page.htm)
 - **2026 年 7 月** · 据《每日经济新闻》报道，加入百度并出任基础模型研发部负责人。 [出处](https://www.nbd.com.cn/articles/2026-07-01/4444314.html)
+
+<a id="ppl6163"></a>
+
+## 项亮 Liang Xiang
+
+推理系统与模型工程 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL6163#library) · [公开人物资料](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+
+### 研究方向
+
+公开经历横跨视频推荐与基础模型系统软件。
+
+### 主要代表作
+
+- 编著，介绍推荐评估和协同过滤等方法。 [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+- 受邀参加大模型系统软件公开研讨会。 [北大 · 豆包大模型系统软件联合实验室](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm)
+
+### 履历亮点
+
+- **2012 年** · 人民邮电出版社出版其编著的《推荐系统实践》。 [出处](https://book.douban.com/subject/10769749/)
+- **2024 年** · 参加北大与字节的联合实验室启动活动。 [出处](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm)
+
+<a id="ppl6171"></a>
+
+## 洪定坤
+
+系统、编程语言与体系结构 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL6171#library) · [机构人物页](https://www.bagevent.com/event/OpenDay2023) · [火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+
+### 研究方向
+
+公开分享涉及工程架构、开源及 AI 编程的验证方法。
+
+### 主要代表作
+
+- 火山引擎 FORCE 公开演讲。 [火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+- 开源活动公开讲者材料。 [字节跳动开源 OpenDay 2023 · 洪定坤](https://www.bagevent.com/event/OpenDay2023)
+
+### 履历亮点
+
+- **2023 年** · 参加字节 OpenDay。 [出处](https://www.bagevent.com/event/OpenDay2023)
+- **2026 年 6 月** · 在火山引擎 FORCE 分享 AI 编程实践。 [出处](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+
+<a id="ppl1040"></a>
+
+## Yuxuan Wang
+
+机器学习、深度学习与强化学习 · [网页版人物详情](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-leaders&record=PPL1040#library) · [个人主页](https://yxwang.io/) · [学术作者页](https://openalex.org/A5101664515) · [Google Scholar](https://scholar.google.com/citations?user=3RaOfJkAAAAJ) · [PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition](https://doi.org/10.1109/taslp.2020.3030497)
+
+### 研究方向
+
+研究语音生成、实时语音双工和多模态交互。
+
+### 主要代表作
+
+- 署名作者。将梅尔谱预测与 WaveNet 声码器用于语音合成。 [Tacotron 2](https://arxiv.org/abs/1712.05884)
+- 署名作者。介绍大规模语音生成模型。 [Seed-TTS](https://arxiv.org/abs/2406.02430)
+
+### 履历亮点
+
+- **Google 研究时期** · 参与 Tacotron 的研究。 [出处](https://yxwang.io/)
+- **2026 年** · 公开主页列出 SeedRealtime 与 Seeduplex。 [出处](https://yxwang.io/)

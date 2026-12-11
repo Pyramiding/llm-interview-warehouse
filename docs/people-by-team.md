@@ -51,18 +51,18 @@
 - **[Jialong Tang](people.md#ppl122)** · 署名 Qwen3，个人主页列有 Qwen3.5-Omni 和 Qwen3.5-LiveTranslate 项目经历。 [个人主页](https://tangjialong.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=J57FNKcAAAAJ) · [Qwen3 技术报告](https://arxiv.org/abs/2505.09388)
 - **[An Yang](people.md#ppl123)** · 署名 Qwen、Qwen2、Qwen2.5 和 Qwen3 技术报告。 [学术作者页](https://aclanthology.org/people/an-yang/) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
 - **[Binyuan Hui](people.md#ppl154)** · 个人主页介绍在 Qwen 的代码模型研发，署名 Qwen2.5-Coder。 [个人主页](https://huybery.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=RBb3ItMAAAAJ) · [Qwen2.5-Coder 技术报告](https://arxiv.org/abs/2409.12186)
-- **[周畅 Chang Zhou](people.md#ppl202)** · 曾参与阿里 M6 与通义千问模型研发，署名 M6 论文。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
+- **[周畅 Chang Zhou](people.md#ppl202)** · 曾参与阿里 M6 与通义千问模型研发，署名 M6 论文。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [Google Scholar](https://scholar.google.com/citations?user=QeSoG3sAAAAJ) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
 - **[郁博文 Bowen Yu](people.md#ppl241)** · 个人主页记录在阿里通义千问的研发工作。 [个人主页](https://yubowen-ph.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=oHoEp34AAAAJ) · [Qwen2.5 技术报告](https://arxiv.org/abs/2412.15115)
 
 <a id="team-seed"></a>
 
-### 字节跳动 Seed（19 位）
+### 字节跳动 Seed（29 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library) · [团队官网或项目](https://seed.bytedance.com/)
 
 - **[郭达雅 Daya Guo](people.md#ppl056)** · 《财经》2026 年报道核对其加入字节 Seed，从事智能体研究。 [个人主页](https://guoday.github.io/index.html) · [Google Scholar](https://scholar.google.com/citations?user=gCG4cPYAAAAJ) · [DeepSeek-R1 论文](https://www.nature.com/articles/s41586-025-09422-z) · [团队或任职出处](https://yuanchuang.caijing.com.cn/2026/0508/5158438.shtml)
 - **[Huajian Xin](people.md#ppl114)** · 参与 Seed-Prover，研究大模型与 Lean 结合的定理证明。 [个人主页](https://xinhuajian.wordpress.com/) · [Google Scholar](https://scholar.google.com/citations?user=E5M9x8wAAAAJ) · [DeepSeek-Prover-V2](https://arxiv.org/abs/2504.21801) · [团队或任职出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
-- **[吴永辉 Yonghui Wu](people.md#ppl124)** · 2025 年公开报道记载其加入字节负责基础研究，后署名 Seed-Prover。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=bMWMlk4AAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144) · [团队或任职出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
+- **[吴永辉 Yonghui Wu](people.md#ppl124)** · 2025 年公开报道记载其加入字节负责基础研究，后署名 Seed-Prover。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=NA00bOoAAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144) · [团队或任职出处](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving)
 - **[冯佳时 Jiashi Feng](people.md#ppl125)** · 2025 年公开讲座列为字节视觉研究负责人，署名 Seed1.5-VL。 [个人主页](https://www.jiashifeng.com/) · [Google Scholar](https://scholar.google.com/citations?user=Q8iay0gAAAAJ) · [Seed1.5-VL 技术报告](https://arxiv.org/abs/2505.07062) · [团队或任职出处](https://www.polyu.edu.hk/comp/news-and-events/event/2025/02/dsai-250214/)
 - **[Mingxuan Wang](people.md#ppl126)** · 公开主页记载其字节 AI Lab 研究管理经历，署名 Seed1.5-Thinking 和 Seed1.5-VL。 [个人主页](https://mingxuan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=hOQ6G6EAAAAJ) · [Seed1.5-Thinking](https://arxiv.org/abs/2504.13914)
 - **[Xiangpeng Wei](people.md#ppl127)** · 署名 Seed1.5-Thinking，个人主页列有 Seed 算法工程经历。 [个人主页](https://pemywei.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=KnLk78UAAAAJ) · [Seed1.5-Thinking](https://arxiv.org/abs/2504.13914)
@@ -73,12 +73,22 @@
 - **[Aili Chen](people.md#ppl152)** · 署名 Seed 的 Enigmata 项目，研究具有可验证奖励的逻辑推理。 [个人主页](https://sheep333c.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=FAJzMAQAAAAJ) · [MiniMax-M1 技术报告](https://arxiv.org/abs/2506.13585) · [团队或任职出处](https://seed-enigmata.github.io/)
 - **[Yuanxin Liu](people.md#ppl159)** · 个人主页列出 2024 年 7 月至 2025 年 3 月在字节 Seed 的研究实习。 [个人主页](https://llyx97.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pLOm4rYAAAAJ) · [Kimi K2.5 技术报告](https://arxiv.org/abs/2602.02276)
 - **[曾妍 Yan Zeng](people.md#ppl201)** · 署名 PixelDance；2026 年报道记载其负责 Seedance 2.0 预训练管线。 [个人开发主页](https://github.com/zengyan-97) · [Make Pixels Dance](https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Make_Pixels_Dance_High-Dynamic_Video_Generation_CVPR_2024_paper.html) · [团队或任职出处](https://www.thepaper.cn/newsDetail_forward_34539428)
-- **[周畅 Chang Zhou](people.md#ppl202)** · 曾负责 Seed 的视觉生成方向，公开报道列有 Seedream 和 Seedance。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823) · [团队或任职出处](https://www.36kr.com/p/4053264494171008)
-- **[秦禹嘉 Yujia Qin](people.md#ppl204)** · 公开报道记录其在字节参与办公智能体后训练。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789) · [团队或任职出处](https://www.woshipm.com/ai/6476682.html)
+- **[周畅 Chang Zhou](people.md#ppl202)** · 曾负责 Seed 的视觉生成方向，公开报道列有 Seedream 和 Seedance。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [Google Scholar](https://scholar.google.com/citations?user=QeSoG3sAAAAJ) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823) · [团队或任职出处](https://www.36kr.com/p/4053264494171008)
+- **[秦禹嘉 Yujia Qin](people.md#ppl204)** · 个人主页列有字节 Seed 经历。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789)
 - **[蒋路 Lu Jiang](people.md#ppl223)** · 个人主页列有字节 Seed 视频生成研究，并署名 Seedance 1.0。 [个人主页](https://www.lujiang.info/) · [Google Scholar](https://scholar.google.com/citations?user=jIKjjSYAAAAJ) · [Seedance 1.0 技术报告](https://arxiv.org/abs/2506.09113)
 - **[Yizhong Wang](people.md#ppl246)** · 个人主页公开其在字节 Seed 的后训练与智能体研究。 [个人主页](https://yizhongw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=y5zpqdAAAAAJ) · [Tülu 3](https://arxiv.org/abs/2411.15124)
 - **[鲍宇 Yu Bao](people.md#ppl400)** · 个人主页列出字节 Seed 研究员身份和曾在字节 AI Lab 从事非自回归翻译的经历。 [个人主页](https://baoy-nlp.github.io/) · [Non-Autoregressive Translation by Learning Target Categorical Codes](https://aclanthology.org/2021.naacl-main.458/)
 - **[Shanbo Cheng](people.md#ppl401)** · 个人主页列出字节 Seed 和 VolcTrans 团队经历。 [个人主页](https://sites.google.com/view/chengshanbo/home) · [AR: Auto-Repair the Synthetic Data for Neural Machine Translation](https://arxiv.org/abs/2004.02196)
+- **[项亮 Liang Xiang](people.md#ppl6163)** · 参加豆包大模型系统软件联合实验室公开活动。 [公开人物资料](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
+- **[朱文佳 Wenjia Zhu](people.md#ppl6164)** · 公开分享涉及 Seed 的模型训练研究。 [公开人物资料](https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698) · [每日经济新闻 · 朱文佳公开分享](https://www.nbd.com.cn/articles/2026-12-05/4669604.html)
+- **[Chenggang Li](people.md#ppl6175)** · 署名 Seed-Prover。 [学术作者页](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving) · [Seed-Prover 论文](https://arxiv.org/abs/2507.23726)
+- **[Wanquan Feng](people.md#ppl6176)** · 个人主页介绍 Seed 视频生成研究。 [个人主页](https://wanquanf.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=na2akZYAAAAJ) · [HyperLoRA](https://arxiv.org/abs/2503.16944)
+- **[Xin Yan](people.md#ppl6177)** · 个人主页列有 Seedream 项目。 [个人主页](https://cakeyan.github.io/) · [Presto · 视频扩散论文](https://arxiv.org/abs/2412.01316)
+- **[郑光聪 Guangcong Zheng](people.md#ppl6178)** · 个人主页记录 Seed 视觉模型研究。 [个人主页](https://zgctroy.github.io/guangcongzheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=i1PqK7kAAAAJ) · [Compact Attention](https://arxiv.org/abs/2508.12969)
+- **[Xin Dong（Seed）](people.md#ppl6179)** · 个人主页介绍 Seed 语言模型训练工作。 [个人主页](https://simonxin.com/) · [Hymba · 混合注意力头模型](https://arxiv.org/abs/2411.13676)
+- **[Xin Chen（视频生成）](people.md#ppl6180)** · 个人主页公开列出 Seedance 工作。 [个人主页](https://chenxin.tech/) · [Seedance 2.0 项目页](https://seed.bytedance.com/zh/seedance2_0)
+- **[Philip Anastassiou](people.md#ppl6181)** · 署名 Seed-TTS。 [个人主页](https://philipanastassiou.com/) · [Seed-TTS](https://arxiv.org/abs/2406.02430)
+- **[Yuxuan Wang](people-domestic-internet.md#ppl1040)** · 个人主页列有 Seed 的语音合成与实时交互工作。
 
 <a id="team-hunyuan"></a>
 
@@ -724,16 +734,40 @@
 
 <a id="team-bytedance-company"></a>
 
-### 字节跳动 / ByteDance（220 位）
+### 字节跳动 / ByteDance（243 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=bytedance-company#library) · [团队官网或项目](https://www.bytedance.com/)
 
 [查本机构 217 位论文作者](people-publications.md#publications-bytedance-company)
 
+- **[秦禹嘉 Yujia Qin](people.md#ppl204)** · 个人主页列有字节 Seed 经历。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789)
 - **[吴世康 Shikang Wu](people-domestic-internet.md#ppl350)** · 公开履历与代表作
 - **[牟善磊 Shanlei Mu](people-domestic-internet.md#ppl351)** · 公开履历与代表作
 - **[Tianheng Cheng](people-domestic-internet.md#ppl6158)** · 公开履历与代表作
+- **[梁汝波 Rubo Liang](people-domestic-internet.md#ppl6160)** · 公开履历与代表作
+- **[张利东 Lidong Zhang](people-domestic-internet.md#ppl6161)** · 公开履历与代表作
+- **[周受资 Shou Chew](people-domestic-internet.md#ppl6162)** · 公开履历与代表作
+- **[项亮 Liang Xiang](people-domestic-internet.md#ppl6163)** · 公开履历与代表作
+- **[朱文佳 Wenjia Zhu](people-domestic-internet.md#ppl6164)** · 公开履历与代表作
+- **[支颖](people-domestic-internet.md#ppl6165)** · 公开履历与代表作
+- **[韩尚佑](people-domestic-internet.md#ppl6166)** · 公开履历与代表作
+- **[张楠 Kelly Zhang](people-domestic-internet.md#ppl6167)** · 公开履历与代表作
+- **[张超](people-domestic-internet.md#ppl6168)** · 公开履历与代表作
+- **[杨震原](people-domestic-internet.md#ppl6169)** · 公开履历与代表作
+- **[梁宇明](people-domestic-internet.md#ppl6170)** · 公开履历与代表作
+- **[洪定坤](people-domestic-internet.md#ppl6171)** · 公开履历与代表作
+- **[谭待 Tan Dai](people-domestic-internet.md#ppl6172)** · 公开履历与代表作
+- **[曹建栋](people.md#ppl6173)** · 清华大学程序设计训练活动的公开报道列有其发言。 [机构人物页](https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm) · [清华大学 · 程序设计训练营公开报道](https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm)
+- **[李瀚](people.md#ppl6174)** · 见字节公开发布的 ByteCamp 2022 讲者名单。 [机构人物页](https://bytecamp.toutiao.com/) · [字节跳动 · ByteCamp 2022 讲者名单](https://bytecamp.toutiao.com/)
+- **[Chenggang Li](people-domestic-internet.md#ppl6175)** · 公开履历与代表作
+- **[Wanquan Feng](people-domestic-internet.md#ppl6176)** · 公开履历与代表作
+- **[Xin Yan](people-domestic-internet.md#ppl6177)** · 公开履历与代表作
+- **[郑光聪 Guangcong Zheng](people-domestic-internet.md#ppl6178)** · 公开履历与代表作
+- **[Xin Dong（Seed）](people-domestic-internet.md#ppl6179)** · 公开履历与代表作
+- **[Xin Chen（视频生成）](people-domestic-internet.md#ppl6180)** · 公开履历与代表作
+- **[Philip Anastassiou](people-domestic-internet.md#ppl6181)** · 公开履历与代表作
 - **[王长虎 Changhu Wang](people-domestic-internet.md#ppl920)** · 公开履历与代表作
+- **[Yuxuan Wang](people-domestic-internet.md#ppl1040)** · 公开履历与代表作
 
 <a id="team-jd-company"></a>
 
@@ -757,6 +791,7 @@
 
 - **[Jiangxia Cao](people-domestic-internet.md#ppl1337)** · 公开履历与代表作
 - **[江鹏 Peng Jiang](people-domestic-internet.md#ppl1343)** · 公开履历与代表作
+- **[王仲远 Zhongyuan Wang](people-domestic-internet.md#ppl1369)** · 2021 年论文署名机构为 快手 / Kuaishou。
 - **[Yanan Niu](people-domestic-internet.md#ppl4774)** · 公开履历与代表作
 
 <a id="team-meituan-company"></a>
@@ -1680,7 +1715,7 @@
 - **[杰弗里·辛顿 Geoffrey Hinton](people.md#ppl087)** · 在 Google 期间署名知识蒸馏等研究。 [个人主页](https://www.cs.toronto.edu/~hinton/) · [Learning Representations by Back-Propagating Errors](https://doi.org/10.1038/323533a0) · [团队或任职出处](https://arxiv.org/abs/1503.02531)
 - **[David Silver](people.md#ppl098)** · 署名 DeepMind 的 AlphaGo 与 AlphaZero 研究。 [个人主页](https://www.davidsilver.uk/) · [AlphaGo 论文](https://doi.org/10.1038/nature16961)
 - **[戴密斯·哈萨比斯 Demis Hassabis](people.md#ppl099)** · DeepMind 联合创始人，署名 AlphaFold 的结构预测研究。 [机构人物页](https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/) · [AlphaFold 结构预测论文](https://doi.org/10.1038/s41586-021-03819-2) · [团队或任职出处](https://deepmind.google/about/)
-- **[吴永辉 Yonghui Wu](people.md#ppl124)** · 署名 Google 神经机器翻译系统 GNMT。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=bMWMlk4AAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144) · [团队或任职出处](https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/)
+- **[吴永辉 Yonghui Wu](people.md#ppl124)** · 署名 Google 神经机器翻译系统 GNMT。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=NA00bOoAAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144) · [团队或任职出处](https://research.google/pubs/googles-neural-machine-translation-system-bridging-the-gap-between-human-and-machine-translation/)
 - **[Denny Zhou](people.md#ppl190)** · 参与 Google Research 的大模型推理研究，署名 Least-to-Most。 [个人主页](https://dennyzhou.github.io/) · [Least-to-Most Prompting](https://arxiv.org/abs/2205.10625) · [团队或任职出处](https://research.google/pubs/least-to-most-prompting-enables-complex-reasoning-in-large-language-models/)
 - **[Yuxin Wu](people.md#ppl192)** · 个人主页记录曾在 Google Brain 开展基础模型研究。 [个人主页](https://ppwwyyxx.com/) · [Google Scholar](https://scholar.google.com/citations?user=mJQI-gUAAAAJ) · [Group Normalization](https://arxiv.org/abs/1803.08494)
 - **[Yi Tay](people.md#ppl196)** · 曾在 Google Brain 署名 Flan，并公开在 Google DeepMind 的 Gemini 研发经历。 [个人主页](https://www.yitay.net/about) · [Google Scholar](https://scholar.google.com/citations?user=VBclY_cAAAAJ) · [Reka Core、Flash 与 Edge](https://arxiv.org/abs/2404.12387)

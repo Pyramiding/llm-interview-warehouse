@@ -68,6 +68,8 @@
 
 ## 人物目录
 
+[字节跳动与 Seed 人物](docs/people-bytedance-seed.md) · [网页版查 Seed](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library)
+
 人物条目附研究方向、公开主页或机构档案，以及代表作或获奖介绍。部分条目附已核对的 Google Scholar 作者页。 [GitHub 人物索引](docs/people.md) · [大模型人物专题](docs/people.md#llm) · [网页只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [按公司或实验室查人物](docs/people-by-team.md)
 
 | 名录 | GitHub 索引 | 网页筛选 |
@@ -95,6 +97,7 @@
 
 ## 最近更新
 
+- **2026-12-11** 人物目录新增 22 位字节相关人物，补充 4 位已有档案的论文与学术入口。 [字节跳动与 Seed 人物](docs/people-bytedance-seed.md)
 - **2026-12-11** 新增 23 篇面经、17 条官网岗位、5 份备考资料和 8 条话题。 [更新详情](docs/incremental-2026-12-11.md)
 - **2026-12-04** 新增 [Agent 开发专项](docs/topics/07-agents-and-tool-use.md#agent-development) 72 道模拟题，覆盖工具调用、MCP/A2A、上下文、评测和运行时等 12 个方向。 [网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=questions&topic=07#library)
 - **2026-12-01** 增加[岗位备战路线](docs/preparation/role-preparation.md)、[复现记录](docs/technology/reproduction.md)、[模拟面试](docs/career/mock-interviews.md)、[技术实测](docs/career/benchmarks.md)、[27 届校招](docs/career/campus-2027.md)、[项目作品集](docs/career/portfolio.md)和[算法竞赛清单](docs/career/competitions.md)。整理了首页入口和手机端导航。

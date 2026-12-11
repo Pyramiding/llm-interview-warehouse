@@ -8,7 +8,9 @@
 
 [国内互联网人物](people-domestic-internet.md) · [网页版按公司和研究方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-internet#library)
 
-共收录 6159 位，其中大模型专题 1766 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
+[字节跳动与 Seed 人物](people-bytedance-seed.md) · [在网页版查 Seed](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library)
+
+共收录 6181 位，其中大模型专题 1774 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
 
 [国内企业论文作者名录](people-publications.md) · [国内学术论文作者名录](people-academia.md) · [海外企业论文作者名录](people-overseas-industry.md) · [海外学术论文作者名录](people-overseas-academia.md)
 
@@ -55,7 +57,7 @@
 - <a id="ppl019"></a>**William Fedus**。Switch Transformer 第一作者。该工作以单专家路由简化稀疏 MoE 的通信和实现，研究如何把模型扩展到万亿参数规模。 [学术作者页](https://dblp.uni-trier.de/pid/207/8423.html) · [Switch Transformer 论文](https://www.jmlr.org/papers/v23/21-0998.html)
 - <a id="ppl118"></a>**刘大一恒 Dayiheng Liu**。研究多语种语言模型及大规模预训练，署名 PolyLM、Qwen2 与 Qwen3。2026 年阿里公开报道列为 Qwen 大语言模型项目负责人。 [个人主页](https://liudayiheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=pPLQrX4AAAAJ) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
 - <a id="ppl123"></a>**An Yang**。参与 Qwen 基座与指令模型的研究。Qwen2 和 Qwen3 报告比较不同尺寸、架构及后训练设置下的模型表现。 [学术作者页](https://aclanthology.org/people/an-yang/) · [Qwen2 技术报告](https://arxiv.org/abs/2407.10671)
-- <a id="ppl124"></a>**吴永辉 Yonghui Wu**。研究神经机器翻译与基础模型。Google 神经机器翻译系统论文介绍了使用子词建模、注意力和深层编码器解码器的部署方案。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=bMWMlk4AAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144)
+- <a id="ppl124"></a>**吴永辉 Yonghui Wu**。研究神经机器翻译与基础模型。Google 神经机器翻译系统论文介绍了使用子词建模、注意力和深层编码器解码器的部署方案。 [学术作者页](https://openalex.org/authors/A5010253402) · [Google Scholar](https://scholar.google.com/citations?user=NA00bOoAAAAJ) · [Google's Neural Machine Translation System](https://arxiv.org/abs/1609.08144)
 - <a id="ppl136"></a>**张宇 Yu Zhang**。参与 Kimi Linear。该架构让部分注意力层以门控状态更新处理长序列，并保留全注意力层，用于权衡长上下文能力和推理成本。 [个人主页](https://yzhang.site/) · [Google Scholar](https://scholar.google.com/citations?user=y3JK-1oAAAAJ) · [Kimi Linear](https://arxiv.org/abs/2510.26692)
 - <a id="ppl138"></a>**Longguang Zhong**。参与 Kimi 的基座模型研究。Kimi K2 报告讨论 MoE、Muon 优化器和智能体后训练，Kimi Linear 另从注意力结构降低长上下文开销。 [个人主页](https://mrggls.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=7oUXmjYAAAAJ) · [Kimi K2 技术报告](https://arxiv.org/abs/2507.20534)
 - <a id="ppl142"></a>**Aohan Zeng**。参与 ChatGLM 与 GLM-4.5、GLM-5 的模型研究。GLM-5 报告讨论稀疏注意力、训练效率以及对代码和智能体任务的评估。 [个人开发主页](https://github.com/Sengxian) · [Google Scholar](https://scholar.google.com/citations?user=STftvjoAAAAJ) · [GLM-5 技术报告](https://arxiv.org/abs/2602.15763)
@@ -86,6 +88,7 @@
 - <a id="ppl241"></a>**郁博文 Bowen Yu**。个人主页列有通义千问团队的研究经历。参与 Qwen2.5 研发，报告介绍不同规模的基础模型、指令训练和应用评测。 [个人主页](https://yubowen-ph.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=oHoEp34AAAAJ) · [Qwen2.5 技术报告](https://arxiv.org/abs/2412.15115)
 - <a id="ppl242"></a>**东昱晓 Yuxiao Dong**。署名 GLM 原始论文，研究怎样用自回归填空将语言理解和生成请求纳入同一种预训练目标。也从事图表示学习。 [个人主页](https://ericdongyx.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dZJy8_8AAAAJ) · [GLM: General Language Model Pretraining](https://aclanthology.org/2022.acl-long.26/)
 - <a id="ppl244"></a>**Loubna Ben Allal**。《SmolLM2》第一作者。研究如何为小参数语言模型选择高质量的预训练数据和训练配方，也参与开放代码模型开发。 [个人主页](https://loubnabnl.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=reU1i-sAAAAJ) · [SmolLM2](https://arxiv.org/abs/2502.02737)
+- <a id="ppl6179"></a>**Xin Dong（Seed）**。个人主页记录其在 Seed 从事语言模型训练研究。署名 Hymba，探索在同一层融合不同类型的序列建模单元。 [个人主页](https://simonxin.com/) · [Hymba · 混合注意力头模型](https://arxiv.org/abs/2411.13676)
 
 **跨领域人物**
 
@@ -142,6 +145,8 @@
 - <a id="ppl247"></a>**Chunting Zhou**。《LIMA》第一作者。研究在预训练后使用少量高质量指令样本，模型能否获得有用的对话行为。 [学术作者页](https://aclanthology.org/people/chunting-zhou/) · [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206)
 - <a id="ppl248"></a>**Yixin Nie**。参与 Llama 系列研究，并通过对抗式采集研究自然语言推断模型在难例上的泛化。 [个人主页](https://easonnie.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=g5QpITUAAAAJ) · [Adversarial NLI](https://arxiv.org/abs/1910.14599)
 - <a id="ppl4306"></a>**孙天祥 Tianxiang Sun**。研究大语言模型后训练、强化学习与高效适配。曾于复旦大学主导开源对话模型 MOSS 的研发。 [个人主页](https://txsun1997.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=puHFkM0AAAAJ) · [Black-Box Tuning for Language-Model-as-a-Service](https://proceedings.mlr.press/v162/sun22e.html)
+- <a id="ppl6164"></a>**朱文佳 Wenjia Zhu**。在 2026 年字节跳动奖学金公开活动发言，分享了关于语言模型训练工程、强化学习和模型架构的思考。 [公开人物资料](https://api3.cls.cn/share/article/2553933?app=&os=web&sv=698) · [每日经济新闻 · 朱文佳公开分享](https://www.nbd.com.cn/articles/2026-12-05/4669604.html)
+- <a id="ppl6175"></a>**Chenggang Li**。署名 Seed-Prover。论文探索结合 Lean 形式化验证的自动定理证明。 [学术作者页](https://seed.bytedance.com/en/public_papers/seed-prover-deep-and-broad-reasoning-for-automated-theorem-proving) · [Seed-Prover 论文](https://arxiv.org/abs/2507.23726)
 
 <a id="retrieval-agents-evaluation"></a>
 
@@ -173,7 +178,7 @@
 - <a id="ppl168"></a>**Shitao Xiao**。《C-Pack》第一作者。论文给出中文通用向量训练资源、评估基准及 Embedding 模型，支撑语义检索与 RAG。 [个人开发主页](https://github.com/staoxiao) · [C-Pack / BGE](https://arxiv.org/abs/2309.07597)
 - <a id="ppl174"></a>**Sébastien Bubeck**。参与 Microsoft Research 对早期 GPT-4 的能力评估，系统考察数学、代码等任务的表现及失误。也从事优化与机器学习理论研究。 [机构人物页](https://simons.berkeley.edu/people/sebastien-bubeck) · [Google Scholar](https://scholar.google.com/citations?user=V2Y1L4sAAAAJ) · [Sparks of Artificial General Intelligence](https://arxiv.org/abs/2303.12712)
 - <a id="ppl178"></a>**Aravind Srinivas**。Perplexity 联合创始人。在伯克利读博期间研究视觉强化学习，CURL 用对比学习改善从像素中学习策略的样本效率。 [机构人物页](https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/) · [CURL](https://arxiv.org/abs/2004.04136)
-- <a id="ppl204"></a>**秦禹嘉 Yujia Qin**。《ToolLLM》第一作者。研究怎样构建工具使用训练数据、检索 API 并在多步任务中组织工具调用。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789)
+- <a id="ppl204"></a>**秦禹嘉 Yujia Qin**。研究大模型工具调用和 GUI 智能体。ToolLLM 与 UI-TARS 分别研究调用真实 API 和操作用户界面。 [个人主页](https://yujia-qin.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=njm-G8wAAAAJ) · [ToolLLM](https://arxiv.org/abs/2307.16789)
 - <a id="ppl205"></a>**Karl Luo**。带领小红书机器学习基础设施团队，服务搜索、广告和推荐。署名 OneModel，研究在一个排序模型里服务多个平台场景。 [个人主页](https://whitelok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=tKJPx-oAAAAJ) · [OneModel 排序模型论文](https://arxiv.org/abs/2608.18606)
 - <a id="ppl210"></a>**Jure Leskovec**。参与 PinSage，为 Pinterest 的十亿级推荐图采样邻居并训练图卷积网络。研究还涉及图表示、社交网络和生物网络。 [个人主页](https://cs.stanford.edu/people/jure/) · [PinSage 论文](https://arxiv.org/abs/1806.01973)
 - <a id="ppl212"></a>**Mihajlo Grbovic**。参与 Airbnb 搜索排序和相似房源推荐。KDD 论文讨论用会话和预订记录学习房源向量，并利用近期行为做个性化。 [职业主页](https://www.linkedin.com/in/mihajlo-grbovic-a531b230) · [Real-time Personalization using Embeddings for Search Ranking at Airbnb](https://www.kdd.org/kdd2018/accepted-papers/view/real-time-personalization-using-embeddings-for-search-ranking-at-airbnb)
@@ -231,6 +236,7 @@
 - <a id="ppl237"></a>**贾扬清 Yangqing Jia**。《Caffe》第一作者。Caffe 将深度网络组件与训练实现模块化。后共同创立 Lepton AI，推动 GPU 资源调度和模型推理服务。 [个人开发主页](https://github.com/jiayq) · [Caffe 论文](https://arxiv.org/abs/1408.5093)
 - <a id="ppl252"></a>**蔡天乐 Tianle Cai**。《Medusa》共同第一作者。通过多个解码头提出后续 Token，再批量验证候选序列，以减少自回归推理的串行开销。 [个人主页](https://ctlllll.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CvwLRSMAAAAJ) · [Medusa](https://arxiv.org/abs/2401.10774)
 - <a id="ppl253"></a>**Yutao Sun**。《RetNet》第一作者，研究把训练时的并行计算与推理时的递归状态结合，用不同实现形式减少解码开销。 [个人主页](https://sunyt32.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=apGDooYAAAAJ) · [Retentive Network](https://arxiv.org/abs/2307.08621)
+- <a id="ppl6163"></a>**项亮 Liang Xiang**。《推荐系统实践》作者。北京大学 2024 年大模型系统软件学术研讨会的公开报道记载他参加了校企联合实验室启动活动。 [公开人物资料](https://news.pku.edu.cn/xwzh/90b51e7c9c6140f9b7bf2213eacae334.htm) · [《推荐系统实践》书目](https://book.douban.com/subject/10769749/)
 
 **跨领域人物**
 
@@ -287,7 +293,7 @@
 - <a id="ppl195"></a>**刘聪 Cong Liu**。从事语音识别与交互研究。参与端到端语音识别论文，研究在转录中引入停顿、重音等韵律特征。 [机构人物页](https://www.ccf.org.cn/c/2019-01-21/660119.shtml) · [基于韵律特征辅助的端到端语音识别方法](https://www.joca.cn/CN/abstract/abstract25434.shtml)
 - <a id="ppl199"></a>**Richard Zhang**。在 Adobe Research 从事生成模型和视觉研究。LPIPS 论文借助深度网络特征衡量图像感知相似性，常用于比较生成和图像复原结果。 [个人主页](https://richzhang.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=LW8ze_UAAAAJ) · [LPIPS 论文](https://arxiv.org/abs/1801.03924)
 - <a id="ppl201"></a>**曾妍 Yan Zeng**。《Make Pixels Dance》第一作者。研究图文预训练与视频生成，用文本和首尾图像引导动态视频。2026 年公开报道记录其在 Seedance 2.0 预训练中的分工。 [个人开发主页](https://github.com/zengyan-97) · [Make Pixels Dance](https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Make_Pixels_Dance_High-Dynamic_Video_Generation_CVPR_2024_paper.html)
-- <a id="ppl202"></a>**周畅 Chang Zhou**。从阿里 M6 多模态模型到通义千问，再参与字节 Seed 的生成式视觉研发。M6 论文讨论用文本和图像共同预训练，实现理解与生成任务。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
+- <a id="ppl202"></a>**周畅 Chang Zhou**。从阿里 M6 多模态模型到通义千问，再参与字节 Seed 的生成式视觉研发。M6 论文讨论用文本和图像共同预训练，实现理解与生成任务。 [学术作者页](https://aclanthology.org/people/chang-zhou/) · [Google Scholar](https://scholar.google.com/citations?user=QeSoG3sAAAAJ) · [M6 多模态预训练论文](https://arxiv.org/abs/2103.00823)
 - <a id="ppl209"></a>**梅涛 Tao Mei**。创立智象未来并研究多模态生成。HiDream-I1 项目公开文本到图像模型，讨论高分辨率图像生成。 [个人主页](https://taomei.me/) · [Google Scholar](https://scholar.google.com/citations?user=7Yq4wf4AAAAJ) · [HiDream-I1 项目](https://github.com/HiDream-ai/HiDream-I1)
 - <a id="ppl214"></a>**Sergey Tulyakov**。署名 SnapFusion，为手机端文生图设计高效扩散网络，并用蒸馏缩短采样过程。个人主页列有视频生成和生成式视觉研究。 [个人主页](https://stulyakov.com/) · [Google Scholar](https://scholar.google.com/citations?user=mgzXR0sAAAAJ) · [SnapFusion](https://arxiv.org/abs/2306.00980)
 - <a id="ppl223"></a>**蒋路 Lu Jiang**。研究生成式视频模型和多模态表征。署名 VideoPoet 与 Seedance 1.0，前者使用自回归语言模型处理多种视频生成和编辑任务。 [个人主页](https://www.lujiang.info/) · [Google Scholar](https://scholar.google.com/citations?user=jIKjjSYAAAAJ) · [Seedance 1.0 技术报告](https://arxiv.org/abs/2506.09113)
@@ -301,6 +307,14 @@
 - <a id="ppl6144"></a>**贾磊**。百度应用模型研发部的公开项目涉及业务模型调优、长文本推理和表情驱动的视频生成。2026 年百度世界大会上，贾磊发布了文心闪电深度思考和文心一镜微表情两款应用模型。 [职业主页](https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202611/t20261113_263210.html) · [文心闪电深度思考与文心一镜 · 千帆模型说明](https://cloud.baidu.com/article/9990664)
 - <a id="ppl6147"></a>**冷大炜 Dawei Leng**。研究图文跨模态学习、开放词表视觉识别和多模态模型。FG-CLIP 面向细粒度的图文对齐和检索。 [职业主页](https://ml-summit.org/speaker/991?uid=c1047) · [FG-CLIP: Fine-Grained Visual and Textual Alignment](https://proceedings.mlr.press/v267/xie25k.html)
 - <a id="ppl6158"></a>**Tianheng Cheng**。研究多模态基础模型和开放词汇感知。署名 Seed1.5-VL 技术报告，早期参与提出 YOLO-World，用图文表征支持文本指定目标类别。 [个人开发主页](https://github.com/wondervictor) · [Google Scholar](https://scholar.google.com/citations?user=PH8rJHYAAAAJ) · [Seed1.5-VL Technical Report](https://arxiv.org/abs/2505.07062)
+- <a id="ppl6176"></a>**Wanquan Feng**。个人主页公开其在字节 Seed 的视频生成和世界模型工作。代表论文 HyperLoRA 研究如何从少量参考图像生成个性化人像。 [个人主页](https://wanquanf.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=na2akZYAAAAJ) · [HyperLoRA](https://arxiv.org/abs/2503.16944)
+- <a id="ppl6177"></a>**Xin Yan**。个人主页列有 Seedream 图像生成项目。署名的 Presto 论文研究利用分段跨注意力和多样化数据进行长视频生成。 [个人主页](https://cakeyan.github.io/) · [Presto · 视频扩散论文](https://arxiv.org/abs/2412.01316)
+- <a id="ppl6178"></a>**郑光聪 Guangcong Zheng**。从事视频生成和高效注意力研究。Compact Attention 论文利用时空稀疏结构降低视频生成的注意力开销。 [个人主页](https://zgctroy.github.io/guangcongzheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=i1PqK7kAAAAJ) · [Compact Attention](https://arxiv.org/abs/2508.12969)
+- <a id="ppl6180"></a>**Xin Chen（视频生成）**。个人主页介绍其在字节从事视频生成，并列出 Seedance 2.0 等公开项目以及多模态研究贡献。 [个人主页](https://chenxin.tech/) · [Seedance 2.0 项目页](https://seed.bytedance.com/zh/seedance2_0)
+
+**跨领域人物**
+
+- [Yuxuan Wang](people-domestic-internet.md#ppl1040)
 
 <a id="chinese-models"></a>
 
@@ -328,7 +342,7 @@
 
 ## 计算机、人工智能与机器学习
 
-[计算理论与算法](#theory-and-algorithms) · [系统、编程语言与体系结构](#systems-and-programming) · [人工智能、知识表示与因果](#ai-foundations) · [机器学习、深度学习与强化学习](#classic-machine-learning) · [语言、视觉与机器人](#language-vision-robotics) · [搜索与信息检索](#information-retrieval) · [计算广告](#computational-advertising) · [推荐系统](#recommender-systems) · [自然语言处理（NLP）](#natural-language-processing) · [计算机视觉](#computer-vision) · [语音与音频](#speech-and-audio) · [图学习与数据挖掘](#graph-learning-and-mining)
+[计算理论与算法](#theory-and-algorithms) · [系统、编程语言与体系结构](#systems-and-programming) · [人工智能、知识表示与因果](#ai-foundations) · [机器学习、深度学习与强化学习](#classic-machine-learning) · [语言、视觉与机器人](#language-vision-robotics) · [搜索与信息检索](#information-retrieval) · [计算广告](#computational-advertising) · [推荐系统](#recommender-systems) · [自然语言处理（NLP）](#natural-language-processing) · [计算机视觉](#computer-vision) · [语音与音频](#speech-and-audio) · [图学习与数据挖掘](#graph-learning-and-mining) · [科技产品与技术管理](#ai-product-leadership)
 
 <a id="theory-and-algorithms"></a>
 
@@ -364,6 +378,10 @@
 - <a id="ppl076"></a>**林纳斯·托瓦兹 Linus Torvalds**。发起 Linux 内核项目，后来为内核协作开发 Git。Git 的分布式版本管理适合跨团队维护大型代码库。 [个人开发主页](https://github.com/torvalds) · [Linux 内核源码](https://github.com/torvalds/linux)
 - <a id="ppl077"></a>**Jeff Dean**。参与开发 MapReduce。系统将大规模数据处理拆成 map 与 reduce，并由运行时负责数据分发、任务调度和故障恢复。 [机构人物页](https://cse.umn.edu/college/feature-stories/jeff-dean-googles-unsung-hero) · [MapReduce 论文](https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/)
 - <a id="ppl078"></a>**王选 Wang Xuan**。主持研制汉字激光照排系统，研究如何压缩存储高分辨率汉字字形并快速还原，推进了中文出版的数字化。 [历史档案](https://news.pku.edu.cn/info/7921/3164251.htm) · [北大照排成果档案](https://www.wict.pku.edu.cn/kxyj/kycg/1201844icst1222286.htm)
+- <a id="ppl6170"></a>**梁宇明**。InfoQ 2019 年 ArchSummit 公开讲者简介介绍了他在 Hulu 的工程经历和在字节做基础架构的工作。 [机构人物页](https://archsummit.infoq.cn/2019/beijing/speaker/3463) · [虎嗅 · 梁宇明与字节基础架构](https://www.huxiu.com/article/327954.html)
+- <a id="ppl6171"></a>**洪定坤**。在 2023 年字节开源 OpenDay 参加公开交流。2026 年火山引擎 FORCE 演讲讨论怎样把 AI 编程纳入可验证的软件交付流程。 [机构人物页](https://www.bagevent.com/event/OpenDay2023) · [火山引擎 FORCE 2026 · 洪定坤 AI Coding 演讲](https://xinsanban.10jqka.com.cn/20260624/c677691295.shtml)
+- <a id="ppl6173"></a>**曹建栋**。清华大学公开活动报道记录他以抖音研发负责人身份在程序设计训练活动致辞。 [机构人物页](https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm) · [清华大学 · 程序设计训练营公开报道](https://thuri.tsinghua.edu.cn/xwdt/2224f70a864e4188bb7d07ebfcc59c8e.htm)
+- <a id="ppl6174"></a>**李瀚**。ByteCamp 2022 官方讲者名单将其介绍为字节跳动的抖音研发负责人。 [机构人物页](https://bytecamp.toutiao.com/) · [字节跳动 · ByteCamp 2022 讲者名单](https://bytecamp.toutiao.com/)
 
 <a id="ai-foundations"></a>
 
@@ -510,6 +528,7 @@
 - [赵鑫 Wayne Xin Zhao](#ppl410)
 - [于旭 Jeffrey Xu Yu](#ppl435)
 - [陈雷 Lei Chen](#ppl436)
+- [杨震原](#ppl6169)
 - [Shuaiqiang Wang](people-domestic-internet.md#ppl685)
 - [刘亦丁 Yiding Liu](people-domestic-internet.md#ppl729)
 - [Yanan Niu](people-domestic-internet.md#ppl4774)
@@ -554,6 +573,7 @@
 - [Yinqi Zhang](#ppl358)
 - [Yao Hu](#ppl359)
 - [Ruiming Tang](#ppl364)
+- [杨震原](#ppl6169)
 
 <a id="recommender-systems"></a>
 
@@ -607,6 +627,7 @@
 - <a id="ppl420"></a>**王灿 Can Wang**。参与研究怎么将用户之间的协同行为编码进图表示，并将信号引入语言模型进行下一项推荐。 [机构人物页](https://person.zju.edu.cn/en/wangcan) · [Google Scholar](https://scholar.google.com/citations?user=C63q3HoAAAAJ) · [Making Collaborative Signals Count: Graph-Aware Large Language Models for Sequential Recommendation](https://arxiv.org/abs/2608.12184)
 - <a id="ppl6150"></a>**王树森 Shusen Wang**。研究机器学习、强化学习和推荐系统。2022 年在中国人民大学报告小红书搜索引擎中的机器学习经验，报告讨论检索与排序等环节。 [个人主页](https://wangshusen.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=HAf4pEoAAAAJ) · [小红书搜索引擎（中国人民大学高瓴人工智能学院学术讲座）](https://ai.ruc.edu.cn/xsjz/20220426003.html)
 - <a id="ppl6155"></a>**Shijia Wang**。研究在线音乐推荐和基于大模型的选曲。作为 Melo 第一作者，介绍如何结合音乐检索、工具编排和故障重试，把抽象的听歌偏好转成可执行的歌单建议。 [职业主页](https://orcid.org/0000-0001-9170-1889) · [Melo: A Production LLM-Powered Music Recommendation Agent](https://arxiv.org/abs/2607.23718)
+- <a id="ppl6169"></a>**杨震原**。在 2021 年火山引擎品牌发布会公开介绍做推荐、搜索、广告系统及数据基础设施的经历，并讨论了个性化推荐的产品应用。 [公开人物资料](https://docs.volcengine.com/docs/technical-analysis/byte-dance-yang-zhen-yuan-byte-dances-growth-has-no-secrets?lang=en) · [砍柴网 · 2021 年火山引擎公开发布会](https://m.ikanchai.com/pcarticle/426917)
 
 **跨领域人物**
 
@@ -647,6 +668,7 @@
 - [张铭 Ming Zhang](#ppl415)
 - [刘淇 Qi Liu](#ppl417)
 - [文继荣 Ji-Rong Wen](#ppl419)
+- [项亮 Liang Xiang](#ppl6163)
 - [Jiangxia Cao](people-domestic-internet.md#ppl1337)
 
 <a id="natural-language-processing"></a>
@@ -856,6 +878,7 @@
 - <a id="ppl427"></a>**谢磊 Lei Xie**。从事语音识别与合成。参与 WeNet，工具支持流式和非流式识别，可结合代码阅读训练、解码和部署如何衔接。 [个人主页](https://lxie.npu-aslp.org/) · [Google Scholar](https://scholar.google.com/citations?user=Qddov9wAAAAJ) · [WeNet](https://www.isca-archive.org/interspeech_2021/yao21_interspeech.html)
 - <a id="ppl433"></a>**俞凯 Kai Yu**。主持上海交大 X-LANCE 实验室，研究语音交互和任务型对话。OPAL 把领域本体纳入预训练，支持对话状态跟踪与回复生成。 [个人主页](https://x-lance.sjtu.edu.cn/~kaiyu/) · [Google Scholar](https://scholar.google.com/citations?user=APssqUMAAAAJ) · [OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue](https://aclanthology.org/2023.tacl-1.5/)
 - <a id="ppl6154"></a>**Jingchen Shu**。参与哔哩哔哩 IndexTTS 系列。IndexTTS2 在自回归合成中控制音频时长，并把情绪表达与说话人表征分别建模。 [职业主页](https://cn.linkedin.com/in/jingchen-shu-aa1785107) · [IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech](https://arxiv.org/abs/2506.21619)
+- <a id="ppl6181"></a>**Philip Anastassiou**。从事语音生成和语音交互研究。署名字节 Seed 团队的 Seed-TTS 技术报告，个人主页列有公开论文。 [个人主页](https://philipanastassiou.com/) · [Seed-TTS](https://arxiv.org/abs/2406.02430)
 
 **跨领域人物**
 
@@ -864,6 +887,7 @@
 - [刘聪 Cong Liu](#ppl195)
 - [Siyi Zhou](#ppl224)
 - [Renjie Zheng](#ppl404)
+- [Yuxuan Wang](people-domestic-internet.md#ppl1040)
 - [Jian Luan](people-domestic-internet.md#ppl1519)
 - [马艳军 Yanjun Ma](people-domestic-internet.md#ppl4493)
 
@@ -918,3 +942,18 @@
 - [张钧波 Junbo Zhang](people-domestic-internet.md#ppl1234)
 - [郑宇 Yu Zheng](people-domestic-internet.md#ppl1258)
 - [孙明明 Mingming Sun](people-domestic-internet.md#ppl4462)
+
+<a id="ai-product-leadership"></a>
+
+### 科技产品与技术管理
+
+[在网页筛选此方向](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=ai-product-leadership#library)
+
+- <a id="ppl6160"></a>**梁汝波 Rubo Liang**。字节跳动联合创始人。字节官网记录他与张一鸣于 2012 年创办公司，并于 2021 年接任首席执行官。 [机构人物页](https://www.bytedance.com/corporate-governance/rubo-liang) · [字节跳动 · 发展历程](https://www.bytedance.com/about?locale=zh)
+- <a id="ppl6161"></a>**张利东 Lidong Zhang**。字节跳动企业治理页列为字节跳动中国董事长。官网个人简介介绍了他的中国业务和商业化经历。 [机构人物页](https://www.bytedance.com/corporate-governance/lidong-zhang) · [字节跳动企业治理](https://www.bytedance.com/corporate-governance?locale=en)
+- <a id="ppl6162"></a>**周受资 Shou Chew**。字节跳动人物页介绍其为 TikTok 首席执行官。公开个人材料包括 TikTok 任命公告和 TED 讲者简介。 [机构人物页](https://www.bytedance.com/corporate-governance/shou-chew) · [TED · Shou Chew](https://www.ted.com/speakers/shou_chew)
+- <a id="ppl6165"></a>**支颖**。在 2022 年抖音创作者大会公开讨论图文等新内容形态，以及平台如何服务内容创作者。 [公开人物资料](https://www.douyin.com/video/7145342029390744869) · [凤凰网 · 2022 年抖音创作者大会](https://i.ifeng.com/c/8JT9qfBFJ6b)
+- <a id="ppl6166"></a>**韩尚佑**。在 2023 年抖音创作者大会发言，公开讨论短视频内容供给、优质创作和平台生态。 [公开人物资料](https://company.cnstock.com/company/scp_gsxw/202309/5121678.htm) · [鞭牛士 · 2023 年抖音创作者大会](https://www.bianews.com/news/details?id=165057)
+- <a id="ppl6167"></a>**张楠 Kelly Zhang**。Fortune 2023 年人物档案介绍了张楠早期参与抖音产品建设的经历。2024 年的公开报道记录她在视频编辑和 AI 创作工具方面的工作。 [公开人物资料](https://fortune.com/ranking/most-powerful-women/2023/kelly-zhang/) · [中国经营报 · 2024 年剪映与即梦报道](https://finance.sina.com.cn/roll/2024-05-21/doc-inavycyr5653325.shtml)
+- <a id="ppl6168"></a>**张超**。在 2022 年今日头条生机大会公开发言，介绍平台围绕图文投稿、内容分发和创作者支持的产品实践。 [公开人物资料](https://www.toutiao.com/article/7181785175343350304/) · [新京报 · 2022 年今日头条生机大会](https://m.bjnews.com.cn/detail/1672147076169355.html)
+- <a id="ppl6172"></a>**谭待 Tan Dai**。QCon 讲者简介和火山引擎发布会公开记录其云服务工作。新京报公开访谈讨论了模型服务及企业应用。 [机构人物页](https://qcon.infoq.cn/2022/shanghai/speaker/7439) · [新京报 · 谭待谈云服务与豆包](https://m.bjnews.com.cn/detail/1734936694129853.html)
