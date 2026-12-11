@@ -56,7 +56,7 @@
 
 <a id="platform-nowcoder"></a>
 
-## 牛客（149条记录）
+## 牛客（172条记录）
 
 - [INT001 · 理想+ 大模型面经](README.md#int001) — 2023；已读正文
 - [INT002 · 2023秋招nlp算法面经](README.md#int002) — 2023；已读正文
@@ -207,6 +207,29 @@
 - [INT521 · 科大讯飞秋招二面](README.md#int521) — 2026；已读正文
 - [INT554 · 字节跳动 AI Agent 开发工程师三面](README.md#int554) — 2026；已读正文
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555) — 2026；已读正文
+- [INT556 · 腾讯算法面经 · 自进化 Harness 与 Agentic RL](README.md#int556) — 2026；仅搜索摘要
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557) — 2026；已读正文
+- [INT558 · AI 应用开发一面 · ReAct 及长上下文](README.md#int558) — 2026；仅搜索摘要
+- [INT559 · 小红书跨境电商 AI 全栈面试 · AI 协作与幂等](README.md#int559) — 2026；仅搜索摘要
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560) — 2026；已读正文
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561) — 2026；已读正文
+- [INT562 · B 站数据平台一面 · Agent 任务与事件并发](README.md#int562) — 2026；已读正文
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563) — 2026；仅搜索摘要
+- [INT564 · 广州小公司 AI 开发实习 · 多格式文档检索](README.md#int564) — 2026；仅搜索摘要
+- [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565) — 2026；已读正文
+- [INT566 · 阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](README.md#int566) — 2026；已读正文
+- [INT567 · 字节 AI 应用开发一面 · AI Coding 与高并发设计](README.md#int567) — 2026；已读正文
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568) — 2026；已读正文
+- [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569) — 2026；仅搜索摘要
+- [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570) — 2026；已读正文
+- [INT571 · 快手 AI 应用开发一二三面 · Harness 与 AI Coding](README.md#int571) — 2026；仅搜索摘要
+- [INT572 · 阿里 AI 应用开发一面 · AI 参与的方案如何验收](README.md#int572) — 2026；已读正文
+- [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573) — 2026；已读正文
+- [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574) — 2026；已读正文
+- [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575) — 2026；已读正文
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576) — 2026；仅搜索摘要
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577) — 2026；已读正文
+- [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578) — 2026；仅搜索摘要
 
 ## 知乎（20条记录）
 
@@ -298,6 +321,7 @@
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](https://mj.mianlingai.com/interview/unknown-company-ai-agent-application-2923282/) — 题目解析；已读正文
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](https://mj.mianlingai.com/interview/xinyada-java-first-round-2819837/) — 题目解析；已读正文
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](https://mj.mianlingai.com/interview/tencent-hunyuan-ai-infra-second-round-2926933/) — 题目解析；已读正文
+- [RES615 · 大模型面试复习手册](https://yxwang1215.top/interview/) — 备考资料；已读正文
 
 ### 微信公众号
 
@@ -336,6 +360,10 @@
 - [RES506 · 拼多多 AI Agent 岗一、二面](https://www.nowcoder.com/discuss/947443546225700864) — 备考资料；已读正文
 - [RES507 · 小红书PE AI与全栈 一面秒挂？](https://www.nowcoder.com/feed/main/detail/eb319df6903245df94f787a97205c73c) — 汇编；已读正文
 - [RES609 · 快手AI Infra题单解析（含明显歧义）](https://www.nowcoder.com/discuss/904326953174323200) — 题目解析；已读正文
+- [RES611 · DeepSeek Agent Harness 二面题目解析](https://www.nowcoder.com/discuss/960160839963545600) — 转载；已读正文
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](https://www.nowcoder.com/discuss/959797580785815552) — 转载；已读正文
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](https://www.nowcoder.com/discuss/959434942390243328) — 转载；已读正文
+- [RES614 · 华为大模型算法一面题目解析](https://www.nowcoder.com/discuss/958350510338183168) — 转载；已读正文
 
 ### 知乎
 

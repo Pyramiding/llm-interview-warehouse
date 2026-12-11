@@ -597,7 +597,7 @@ LLM Infra 与推理 · 社招 · Cupertino, California, USA · 有投递入口
 
 [在原平台查看](https://www.amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB941)
 
-招聘官网 · 已读公开 JD · 核验于 2026-11-17。官网 JD 含申请入口。
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。官网详情可读并保留 Apply now 入口。保留原始职位发布日期。
 
 团队 / 业务为 studentprograms。
 

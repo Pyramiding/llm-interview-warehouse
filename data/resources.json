@@ -2084,5 +2084,147 @@
     "accessed": "2026-11-05",
     "author": null,
     "role": "专题备考/汇编阅读"
+  },
+  {
+    "id": "RES611",
+    "title": "DeepSeek Agent Harness 二面题目解析",
+    "url": "https://www.nowcoder.com/discuss/960160839963545600",
+    "year": 2026,
+    "published": "2026-12-09",
+    "event_date": "2026-11-22",
+    "companies": [
+      "DeepSeek"
+    ],
+    "role": "大模型算法备考解析",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "栏目整理了 Harness 执行流程、工具参数与权限校验、沙箱边界、观测回填等场景。",
+    "reading_tip": "把工具调用拆成可检查的输入、执行和结果三段，并解释过程日志如何支持复盘。",
+    "source_type": "repost_reference",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。",
+    "published_at": "2026-12-09T12:56:23+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "platform": "牛客"
+  },
+  {
+    "id": "RES612",
+    "title": "MiniMax 大模型与 Agent 面试题目解析",
+    "url": "https://www.nowcoder.com/discuss/959797580785815552",
+    "year": 2026,
+    "published": "2026-12-08",
+    "event_date": "2026-11-11",
+    "companies": [
+      "MiniMax"
+    ],
+    "role": "大模型与 Agent 算法备考解析",
+    "topics": [
+      "01",
+      "05",
+      "07",
+      "08"
+    ],
+    "domains": [],
+    "summary": "公开整理稿把 Agent 项目考点与注意力、Softmax、位置建模及推理机制串在一起。",
+    "reading_tip": "先把注意力缩放和数值稳定性讲清，再用一个真实长上下文样例解释推理代价。",
+    "source_type": "repost_reference",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。",
+    "published_at": "2026-12-08T12:52:55+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "platform": "牛客"
+  },
+  {
+    "id": "RES613",
+    "title": "米哈游大模型算法题目解析 · Agent 轨迹与 RoPE",
+    "url": "https://www.nowcoder.com/discuss/959434942390243328",
+    "year": 2026,
+    "published": "2026-12-07",
+    "event_date": "2026-11-08",
+    "companies": [
+      "米哈游"
+    ],
+    "role": "大模型算法备考解析",
+    "topics": [
+      "01",
+      "05",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "面试题整理涉及工具调用轨迹、奖励与验收、训练细节和 RoPE 外推。",
+    "reading_tip": "用一条简化的工具轨迹展开动作、环境观测和判断，并明确哪些信息参与评测。",
+    "source_type": "repost_reference",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。",
+    "published_at": "2026-12-07T12:51:56+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "platform": "牛客"
+  },
+  {
+    "id": "RES614",
+    "title": "华为大模型算法一面题目解析",
+    "url": "https://www.nowcoder.com/discuss/958350510338183168",
+    "year": 2026,
+    "published": "2026-12-04",
+    "event_date": "2026-10-25",
+    "companies": [
+      "华为"
+    ],
+    "role": "大模型算法备考解析",
+    "topics": [
+      "01",
+      "02",
+      "03",
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "案例整理包含训练损失难以收敛时的排查步骤、训练与微调的技术判断，以及工程验证。",
+    "reading_tip": "准备一段训练曲线，按数据、优化器、精度和分布式实施顺序设计最小对照。",
+    "source_type": "repost_reference",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。",
+    "published_at": "2026-12-04T13:02:47+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "platform": "牛客"
+  },
+  {
+    "id": "RES615",
+    "title": "大模型面试复习手册",
+    "url": "https://yxwang1215.top/interview/",
+    "year": 2026,
+    "published": null,
+    "event_date": null,
+    "companies": [
+      "未明确"
+    ],
+    "role": "章节化复习资料",
+    "topics": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "07",
+      "08",
+      "09",
+      "12",
+      "14"
+    ],
+    "domains": [],
+    "summary": "公开手册按基础、预训练、后训练、训练 Infra、推理、多模态、Agent 和手写题组织。",
+    "reading_tip": "先根据目标岗位选择两个专题，每道题回看对应技术原文并做口头复盘。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "页面标注更新于 2026-12-06。材料按复习手册收录。"
   }
 ]

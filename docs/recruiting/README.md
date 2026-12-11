@@ -2,16 +2,16 @@
 
 [打开招聘网页](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [裁员动态](../layoffs.md) · [返回面经仓库](../../README.md)
 
-2026-11-20 更新，共收录 1342 条岗位。记录附招聘原页、职责和要求摘要、核验日期与投递状态。
+2026-12-11 更新，共收录 1359 条岗位。记录附招聘原页、职责和要求摘要、核验日期与投递状态。
 “有投递入口”表示核验时确认了申请入口。发布日期和官网更新日按原站标记记录。已结束的批次保留供对照。
 
 ## 官网岗位
 
 | 招聘类型 | 官网岗位 | 有投递入口 | 网页入口 |
 |---|---:|---:|---|
-| 校招 | 361 | 80 | [查看校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E6%A0%A1%E6%8B%9B#library) |
-| 社招 | 770 | 514 | [查看社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E7%A4%BE%E6%8B%9B#library) |
-| 实习 | 145 | 65 | [查看实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E5%AE%9E%E4%B9%A0#library) |
+| 校招 | 363 | 82 | [查看校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E6%A0%A1%E6%8B%9B#library) |
+| 社招 | 778 | 519 | [查看社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E7%A4%BE%E6%8B%9B#library) |
+| 实习 | 152 | 72 | [查看实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91&job_type=%E5%AE%9E%E4%B9%A0#library) |
 
 <a id="major-employers"></a>
 
@@ -19,10 +19,10 @@
 
 | 公司 | 校招 | 社招 | 实习 | GitHub JD | 招聘入口 |
 |---|---:|---:|---:|---|---|
-| 字节跳动 | [112 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [106 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [4 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/bytedance.md) | [企业校招](https://jobs.bytedance.com/campus/position?type=2) · [企业社招](https://jobs.bytedance.com/experienced/position) |
-| 阿里巴巴集团 | [76 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [82 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/alibaba.md) | [企业校招](https://campus-talent.alibaba.com/campus/position) · [企业社招](https://talent-holding.alibaba.com/off-campus/position-list) |
-| 腾讯 | [14 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [191 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/tencent.md) | [企业校招](https://join.qq.com/post.html) · [企业社招](https://careers.tencent.com/jobopportunity.html) |
-| 京东集团 | [12 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [48 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/jd.md) | [企业校招](https://campus.jd.com/#/jobs) · [企业社招](https://zhaopin.jd.com/web/job/job_info_list/3) |
+| 字节跳动 | [112 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [107 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [8 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/bytedance.md) | [企业校招](https://jobs.bytedance.com/campus/position?type=2) · [企业社招](https://jobs.bytedance.com/experienced/position) |
+| 阿里巴巴集团 | [76 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [82 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/alibaba.md) | [企业校招](https://campus-talent.alibaba.com/campus/position) · [企业社招](https://talent-holding.alibaba.com/off-campus/position-list) |
+| 腾讯 | [14 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [192 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/tencent.md) | [企业校招](https://join.qq.com/post.html) · [企业社招](https://careers.tencent.com/jobopportunity.html) |
+| 京东集团 | [12 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [49 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/jd.md) | [企业校招](https://campus.jd.com/#/jobs) · [企业社招](https://zhaopin.jd.com/web/job/job_info_list/3) |
 
 <a id="domestic-employers"></a>
 
@@ -31,14 +31,14 @@
 | 公司 | 校招 | 社招 | 实习 | GitHub JD | 招聘入口 |
 |---|---:|---:|---:|---|---|
 | 美团 | [32 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%BE%8E%E5%9B%A2&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [27 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%BE%8E%E5%9B%A2&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [20 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%BE%8E%E5%9B%A2&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/meituan.md) | [企业校招](https://zhaopin.meituan.com/longcatprogram) · [企业社招](https://zhaopin.meituan.com/web/position?highlightType=social) |
-| 百度 | [17 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [12 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [6 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/baidu.md) | [企业校招](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) · [企业社招](https://talent.baidu.com/jobs/list?recruitType=SOCIAL) |
+| 百度 | [17 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [13 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [6 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/baidu.md) | [企业校招](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) · [企业社招](https://talent.baidu.com/jobs/list?recruitType=SOCIAL) |
 | 华为 | — | [8 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%8D%8E%E4%B8%BA&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [4 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%8D%8E%E4%B8%BA&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/huawei.md) | [企业校招](https://career.huawei.com/cn/campus-recruitment-job-list) · [企业社招](https://career.huawei.com/reccampportal/portal5/social-recruitment-ai.html) |
-| 快手 | [16 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [4 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [14 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/kuaishou.md) | [企业校招](https://campus.kuaishou.cn/) · [企业社招](https://zhaopin.kuaishou.cn/recruit/e/#/official/index/) |
+| 快手 | [16 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [7 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [14 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/kuaishou.md) | [企业校招](https://campus.kuaishou.cn/) · [企业社招](https://zhaopin.kuaishou.cn/recruit/e/#/official/index/) |
 | 小米 | [4 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%B1%B3&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [查看 JD](companies/xiaomi.md) | [企业校招](https://hr.xiaomi.com/website/campus.html) · [企业社招](https://career.mi.com/jobs) |
 | 拼多多 | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%8B%BC%E5%A4%9A%E5%A4%9A&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | — | [查看 JD](companies/pdd.md) | [企业校招](https://careers.pddglobalhr.com/campus/grad) · [企业社招](https://careers.pddglobalhr.com/jobs) |
 | 滴滴 | — | [40 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%BB%B4%E6%BB%B4&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/didi.md) | [企业校招](https://talent.didiglobal.com/campus/) · [企业社招](https://talent.didiglobal.com/social/) |
-| 小红书 | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/xiaohongshu.md) | [企业校招](https://job.xiaohongshu.com/campus/position) · [企业社招](https://job.xiaohongshu.com/social/position) |
-| 蚂蚁集团 | — | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/ant-group.md) | [企业校招](https://talent.antgroup.com/campus) · [企业社招](https://talent.antgroup.com/off-campus) |
+| 小红书 | [3 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/xiaohongshu.md) | [企业校招](https://job.xiaohongshu.com/campus/position) · [企业社招](https://job.xiaohongshu.com/social/position) |
+| 蚂蚁集团 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | [2 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/ant-group.md) | [企业校招](https://talent.antgroup.com/campus) · [企业社招](https://talent.antgroup.com/off-campus) |
 | 携程集团 | — | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E6%90%BA%E7%A8%8B&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | [查看 JD](companies/trip-com.md) | [企业官网](https://job.ctrip.com/) |
 | 蔚来 | [1 条](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%94%9A%E6%9D%A5&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) | — | — | [查看 JD](companies/nio.md) | [校招入口](https://nio.jobs.feishu.cn/campus) |
 
@@ -159,7 +159,7 @@
 
 ## 按方向
 
-- **预训练与数据**（68）
+- **预训练与数据**（70）
   - [华为 · 算法工程师（大模型预训练与后训练，2027 届）](companies/huawei.md#job025)
   - [百度 · 大模型算法工程师（2027 AIDU）](companies/baidu.md#job029)
   - [百度 · 大模型算法工程师（文心基座研发）](companies/baidu.md#job030)
@@ -228,7 +228,9 @@
   - [建信金科 · 人工智能大模型开发工程师（广州事业群）](companies/ccb-fintech.md#job1289)
   - [MiniMax · 大模型数据算法-金融方向](companies/minimax.md#job1334)
   - [MiniMax · 大模型算法工程师-Midtrain Agentic数据方向-2027届](companies/minimax.md#job1339)
-- **后训练与强化学习**（119）
+  - [字节跳动 · 多模态大模型数据工程实习生 - Data-抖音/直播/电商/剪映](companies/bytedance.md#job1351)
+  - [百度 · 大模型数据策略研发工程师（J105694）](companies/baidu.md#job1354)
+- **后训练与强化学习**（121）
   - [上海人工智能实验室 · 大模型强化学习青年研究员](#job001)
   - [上海人工智能实验室 · 大模型及智能体后训练工程师 / 青年研究员](#job002)
   - [阿里巴巴集团 · 算法工程师（大模型后训练）](companies/alibaba.md#job024)
@@ -348,7 +350,9 @@
   - [中国移动 · 算法开发岗（智能体与强化学习）-金种子（北京）](companies/china-mobile.md#job1283)
   - [百度 · 大模型&Agentic RL实习生（J107371）](companies/baidu.md#job1310)
   - [MiniMax · 大模型算法实习生-金融方向](companies/minimax.md#job1332)
-- **LLM Infra 与推理**（216）
+  - [快手 · 大模型后训练研发工程师](companies/kuaishou.md#job1344)
+  - [腾讯 · 微信-WeLM 基座大模型后训练研究员(上海)](companies/tencent.md#job1346)
+- **LLM Infra 与推理**（222）
   - [快手 · 大模型推理 / 训练引擎研发工程师](companies/kuaishou.md#job005)
   - [滴普科技 · 大模型开发工程师（Infra 方向）](#job006)
   - [百度 · 大模型 Infra 工程师（2027 AIDU）](companies/baidu.md#job032)
@@ -565,7 +569,13 @@
   - [MiniMax · Ai infra 实习生-2028 届](companies/minimax.md#job1338)
   - [智元机器人 · 优才-训练与推理优化工程师-灵犀业务部](companies/agibot.md#job1340)
   - [MiniMax · 大模型高性能网关工程师-2027届](companies/minimax.md#job1341)
-- **Agent 与 RAG**（326）
+  - [字节跳动 · AI数据策略工程实习生（大模型推理部署优化方向） - 模型数据工程](companies/bytedance.md#job1345)
+  - [阿里巴巴集团 · 研究型实习生-大模型训练系统与模型效果自进化（RSI）](companies/alibaba.md#job1348)
+  - [快手 · 大模型推理工程师（算子开发方向）](companies/kuaishou.md#job1349)
+  - [字节跳动 · 高性能计算研发实习生（视频生成/图片生成） - Seed 大模型人才实习](companies/bytedance.md#job1353)
+  - [字节跳动 · LLM 大模型量化压缩算法工程师 - Seed Model](companies/bytedance.md#job1355)
+  - [快手 · 大模型评测工程师](companies/kuaishou.md#job1356)
+- **Agent 与 RAG**（331）
   - [美团 · 大模型算法工程师（长程 Agent / 多模态 / RL）](companies/meituan.md#job004)
   - [公司未披露 · 大模型算法工程师（视频剪辑 Agent）](#job021)
   - [百度 · 多模态算法工程师（教育智能体）](companies/baidu.md#job036)
@@ -892,7 +902,12 @@
   - [阿里巴巴 · 阿里云智能-大模型前沿部署工程师（工业场景）-政企事业部（杭州/广州）](companies/alibaba.md#job1318)
   - [字节跳动 · Agent算法专家 - 抖音](companies/bytedance.md#job1324)
   - [携程集团 · AI Agent 研发(MJ037774)](companies/trip-com.md#job1333)
-- **搜索与检索**（79）
+  - [阿里巴巴集团 · 研究型实习生-大模型多智能体系统研究](companies/alibaba.md#job1347)
+  - [蚂蚁集团 · 【蚂蚁星】AI算法工程师-大模型评测-27届](companies/ant-group.md#job1350)
+  - [字节跳动 · 大模型评测算法实习生 - 模型数据工程](companies/bytedance.md#job1352)
+  - [小红书 · 【2027校招】AI Agent算法工程师](companies/xiaohongshu.md#job1357)
+  - [小红书 · AI Agent开发工程师（Agent方向）](companies/xiaohongshu.md#job1358)
+- **搜索与检索**（80）
   - [贝壳找房 · 大模型算法工程师（2027 届秋招）](#job010)
   - [小红书 · 社区搜索算法工程师（2027 校招）](companies/xiaohongshu.md#job016)
   - [百度 · 搜索算法工程师（地图 AI 搜索）](companies/baidu.md#job034)
@@ -972,6 +987,7 @@
   - [月之暗面（Kimi） · AI Search Builder](companies/moonshot.md#job1099)
   - [Amazon（亚马逊） · Applied Scientist (2026-27 Campus, International Technology Team), Shanghai](companies/amazon.md#job1249)
   - [Amazon（亚马逊） · Applied Scientist (2026-27 Campus, International Technology Team), Beijing](companies/amazon.md#job1251)
+  - [京东集团 · 算法开发（国际搜推技术部）](companies/jd.md#job1359)
 - **广告算法**（48）
   - [快手 · 广告大模型算法工程师（快 Star）](companies/kuaishou.md#job007)
   - [小米集团 · 广告算法工程师](companies/xiaomi.md#job011)
@@ -1286,7 +1302,7 @@
   - [字节跳动 · 语音大模型数据实习生（对话评测方向） - AI数据与安全](companies/bytedance.md#job1313)
   - [阿里巴巴 · 业务技术-语音算法专家-直播](companies/alibaba.md#job1329)
   - [蔚来 · 校招-Agent开发工程师-NOMI](companies/nio.md#job1342)
-- **客服与对话系统**（14）
+- **客服与对话系统**（15）
   - [金山云 · 大模型算法工程师（实习）](#job009)
   - [字节跳动 · 大模型算法工程师（业务后训练）](companies/bytedance.md#job019)
   - [美团 · 大模型业务运营岗](companies/meituan.md#job688)
@@ -1301,6 +1317,7 @@
   - [Amazon（亚马逊） · Software Development Engineer, Amazon Customer Service](companies/amazon.md#job927)
   - [OpenAI · Partner Applied AI Engineer - LATAM](companies/openai.md#job1032)
   - [中国联通 · 软件研发岗（人工智能）](companies/china-unicom.md#job1287)
+  - [得物 · 大模型应用算法实习生](#job1343)
 - **多模态与生成**（198）
   - [上海人工智能实验室 · 科学多模态大模型青年研究员 / 算法工程师](#job003)
   - [字节跳动 · 国际电商多模态大模型算法实习（知识图谱）](companies/bytedance.md#job013)
@@ -1824,7 +1841,7 @@
   - <a id="job1225"></a>[JOB1225](companies/china-telecom.md#job1225)
   - <a id="job1226"></a>[JOB1226](companies/china-telecom.md#job1226)
   - <a id="job1227"></a>[JOB1227](companies/china-telecom.md#job1227)
-- **京东集团**（60） [查看公司 JD](companies/jd.md)
+- **京东集团**（61） [查看公司 JD](companies/jd.md)
   - <a id="job617"></a>[JOB617](companies/jd.md#job617)
   - <a id="job618"></a>[JOB618](companies/jd.md#job618)
   - <a id="job619"></a>[JOB619](companies/jd.md#job619)
@@ -1885,6 +1902,7 @@
   - <a id="job674"></a>[JOB674](companies/jd.md#job674)
   - <a id="job675"></a>[JOB675](companies/jd.md#job675)
   - <a id="job676"></a>[JOB676](companies/jd.md#job676)
+  - <a id="job1359"></a>[JOB1359](companies/jd.md#job1359)
 - **众安保险**
   - [AI 算法工程师（保险大模型，2027 届）](#job026)
 - **公司未披露**
@@ -1944,7 +1962,7 @@
   - <a id="job1215"></a>[JOB1215](companies/sensetime.md#job1215)
   - <a id="job1216"></a>[JOB1216](companies/sensetime.md#job1216)
   - <a id="job1217"></a>[JOB1217](companies/sensetime.md#job1217)
-- **字节跳动**（227） [查看公司 JD](companies/bytedance.md)
+- **字节跳动**（232） [查看公司 JD](companies/bytedance.md)
   - <a id="job012"></a>[JOB012](companies/bytedance.md#job012)
   - <a id="job013"></a>[JOB013](companies/bytedance.md#job013)
   - <a id="job019"></a>[JOB019](companies/bytedance.md#job019)
@@ -2172,6 +2190,11 @@
   - <a id="job1325"></a>[JOB1325](companies/bytedance.md#job1325)
   - <a id="job1327"></a>[JOB1327](companies/bytedance.md#job1327)
   - <a id="job1328"></a>[JOB1328](companies/bytedance.md#job1328)
+  - <a id="job1345"></a>[JOB1345](companies/bytedance.md#job1345)
+  - <a id="job1351"></a>[JOB1351](companies/bytedance.md#job1351)
+  - <a id="job1352"></a>[JOB1352](companies/bytedance.md#job1352)
+  - <a id="job1353"></a>[JOB1353](companies/bytedance.md#job1353)
+  - <a id="job1355"></a>[JOB1355](companies/bytedance.md#job1355)
 - **小米**（6） [查看公司 JD](companies/xiaomi.md)
   - <a id="job839"></a>[JOB839](companies/xiaomi.md#job839)
   - <a id="job840"></a>[JOB840](companies/xiaomi.md#job840)
@@ -2181,7 +2204,7 @@
   - <a id="job1305"></a>[JOB1305](companies/xiaomi.md#job1305)
 - **小米集团**（1） [查看公司 JD](companies/xiaomi.md)
   - <a id="job011"></a>[JOB011](companies/xiaomi.md#job011)
-- **小红书**（7） [查看公司 JD](companies/xiaohongshu.md)
+- **小红书**（9） [查看公司 JD](companies/xiaohongshu.md)
   - <a id="job014"></a>[JOB014](companies/xiaohongshu.md#job014)
   - <a id="job015"></a>[JOB015](companies/xiaohongshu.md#job015)
   - <a id="job016"></a>[JOB016](companies/xiaohongshu.md#job016)
@@ -2189,6 +2212,8 @@
   - <a id="job844"></a>[JOB844](companies/xiaohongshu.md#job844)
   - <a id="job845"></a>[JOB845](companies/xiaohongshu.md#job845)
   - <a id="job846"></a>[JOB846](companies/xiaohongshu.md#job846)
+  - <a id="job1357"></a>[JOB1357](companies/xiaohongshu.md#job1357)
+  - <a id="job1358"></a>[JOB1358](companies/xiaohongshu.md#job1358)
 - **工银科技**（1） [查看公司 JD](companies/icbc-technology.md)
   - <a id="job1288"></a>[JOB1288](companies/icbc-technology.md#job1288)
 - **建信金科**（7） [查看公司 JD](companies/ccb-fintech.md)
@@ -2199,7 +2224,9 @@
   - <a id="job1293"></a>[JOB1293](companies/ccb-fintech.md#job1293)
   - <a id="job1294"></a>[JOB1294](companies/ccb-fintech.md#job1294)
   - <a id="job1295"></a>[JOB1295](companies/ccb-fintech.md#job1295)
-- **快手**（36） [查看公司 JD](companies/kuaishou.md)
+- **得物**
+  - [大模型应用算法实习生](#job1343)
+- **快手**（39） [查看公司 JD](companies/kuaishou.md)
   - <a id="job005"></a>[JOB005](companies/kuaishou.md#job005)
   - <a id="job007"></a>[JOB007](companies/kuaishou.md#job007)
   - <a id="job769"></a>[JOB769](companies/kuaishou.md#job769)
@@ -2236,6 +2263,9 @@
   - <a id="job1311"></a>[JOB1311](companies/kuaishou.md#job1311)
   - <a id="job1312"></a>[JOB1312](companies/kuaishou.md#job1312)
   - <a id="job1331"></a>[JOB1331](companies/kuaishou.md#job1331)
+  - <a id="job1344"></a>[JOB1344](companies/kuaishou.md#job1344)
+  - <a id="job1349"></a>[JOB1349](companies/kuaishou.md#job1349)
+  - <a id="job1356"></a>[JOB1356](companies/kuaishou.md#job1356)
 - **思必驰**
   - [大模型算法工程师（2027 届）](#job008)
 - **招商银行**（1） [查看公司 JD](companies/cmb.md)
@@ -2388,7 +2418,7 @@
   - <a id="job838"></a>[JOB838](companies/didi.md#job838)
 - **百川智能**（1） [查看公司 JD](companies/baichuan.md)
   - <a id="job1194"></a>[JOB1194](companies/baichuan.md#job1194)
-- **百度**（35） [查看公司 JD](companies/baidu.md)
+- **百度**（36） [查看公司 JD](companies/baidu.md)
   - <a id="job029"></a>[JOB029](companies/baidu.md#job029)
   - <a id="job030"></a>[JOB030](companies/baidu.md#job030)
   - <a id="job031"></a>[JOB031](companies/baidu.md#job031)
@@ -2424,6 +2454,7 @@
   - <a id="job1308"></a>[JOB1308](companies/baidu.md#job1308)
   - <a id="job1309"></a>[JOB1309](companies/baidu.md#job1309)
   - <a id="job1310"></a>[JOB1310](companies/baidu.md#job1310)
+  - <a id="job1354"></a>[JOB1354](companies/baidu.md#job1354)
 - **美团**（80） [查看公司 JD](companies/meituan.md)
   - <a id="job004"></a>[JOB004](companies/meituan.md#job004)
   - <a id="job060"></a>[JOB060](companies/meituan.md#job060)
@@ -2505,7 +2536,7 @@
   - <a id="job744"></a>[JOB744](companies/meituan.md#job744)
   - <a id="job745"></a>[JOB745](companies/meituan.md#job745)
   - <a id="job746"></a>[JOB746](companies/meituan.md#job746)
-- **腾讯**（205） [查看公司 JD](companies/tencent.md)
+- **腾讯**（206） [查看公司 JD](companies/tencent.md)
   - <a id="job038"></a>[JOB038](companies/tencent.md#job038)
   - <a id="job039"></a>[JOB039](companies/tencent.md#job039)
   - <a id="job040"></a>[JOB040](companies/tencent.md#job040)
@@ -2711,13 +2742,15 @@
   - <a id="job615"></a>[JOB615](companies/tencent.md#job615)
   - <a id="job616"></a>[JOB616](companies/tencent.md#job616)
   - <a id="job1326"></a>[JOB1326](companies/tencent.md#job1326)
+  - <a id="job1346"></a>[JOB1346](companies/tencent.md#job1346)
 - **蔚来**（1） [查看公司 JD](companies/nio.md)
   - <a id="job1342"></a>[JOB1342](companies/nio.md#job1342)
-- **蚂蚁集团**（4） [查看公司 JD](companies/ant-group.md)
+- **蚂蚁集团**（5） [查看公司 JD](companies/ant-group.md)
   - <a id="job018"></a>[JOB018](companies/ant-group.md#job018)
   - <a id="job022"></a>[JOB022](companies/ant-group.md#job022)
   - <a id="job1302"></a>[JOB1302](companies/ant-group.md#job1302)
   - <a id="job1330"></a>[JOB1330](companies/ant-group.md#job1330)
+  - <a id="job1350"></a>[JOB1350](companies/ant-group.md#job1350)
 - **贝壳找房**
   - [大模型算法工程师（2027 届秋招）](#job010)
 - **金山云**
@@ -2760,7 +2793,7 @@
   - <a id="job1317"></a>[JOB1317](companies/alibaba.md#job1317)
   - <a id="job1318"></a>[JOB1318](companies/alibaba.md#job1318)
   - <a id="job1329"></a>[JOB1329](companies/alibaba.md#job1329)
-- **阿里巴巴集团**（148） [查看公司 JD](companies/alibaba.md)
+- **阿里巴巴集团**（150） [查看公司 JD](companies/alibaba.md)
   - <a id="job024"></a>[JOB024](companies/alibaba.md#job024)
   - <a id="job071"></a>[JOB071](companies/alibaba.md#job071)
   - <a id="job072"></a>[JOB072](companies/alibaba.md#job072)
@@ -2909,6 +2942,8 @@
   - <a id="job425"></a>[JOB425](companies/alibaba.md#job425)
   - <a id="job426"></a>[JOB426](companies/alibaba.md#job426)
   - <a id="job427"></a>[JOB427](companies/alibaba.md#job427)
+  - <a id="job1347"></a>[JOB1347](companies/alibaba.md#job1347)
+  - <a id="job1348"></a>[JOB1348](companies/alibaba.md#job1348)
 - **面壁智能（ModelBest）**（5） [查看公司 JD](companies/modelbest.md)
   - <a id="job1189"></a>[JOB1189](companies/modelbest.md#job1189)
   - <a id="job1190"></a>[JOB1190](companies/modelbest.md#job1190)
@@ -2926,7 +2961,7 @@
 | [小红书](https://job.xiaohongshu.com/campus/position) | 4 | 已收录小红书招聘官网的 JD。社区笔记可在小红书 App 搜索「大模型 招聘」并用官网复核。 |
 | [牛客](https://www.nowcoder.com/jobs) | 16 | 从校招、社招与实习频道查具体职位，留意详情页的申请或结束标记。 |
 | [领英](https://www.linkedin.com/jobs/) | 2 | 可按城市检索英文职位名，如 LLM、Recommendation Model、AI Infra。部分投递需要登录。 |
-| [招聘官网](https://seed.bytedance.com/zh/career) | 1289 | 可结合招聘类型查看官网校招与社招。每条岗位链接直达具体职位，核验范围见详情。这里链接到字节 Seed 招聘官网。 |
+| [招聘官网](https://seed.bytedance.com/zh/career) | 1306 | 可结合招聘类型查看官网校招与社招。每条岗位链接直达具体职位，核验范围见详情。这里链接到字节 Seed 招聘官网。 |
 | [高校就业网](https://career.sustech.edu.cn/) | 10 | 查看学校就业网发布的企业校招信息、岗位说明与投递时间。 |
 | [行业媒体](https://www.mpaypass.com.cn/) | 10 | 行业媒体或银行招聘资讯网站刊载的岗位说明，投递状态可在企业官网核对。 |
 | [国聘](https://www.iguopin.com/) | 4 | 查阅用人单位在国聘发布的具体职位。 |
@@ -3235,3 +3270,25 @@ Agent 与 RAG · 未说明 · 北京、深圳 · 投递待确认
 - 有大型开源项目经验。
 
 涉及技术关键词为 多模态评测、医学大模型、视觉推理、PyTorch。
+
+<a id="job1343"></a>
+
+### JOB1343 · 得物 · 大模型应用算法实习生
+
+客服与对话系统 · 实习 · 上海 · 有投递入口
+
+[在原平台查看](https://campus.dewu.com/578078/position/7717975021424494899/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1343)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 应用算法。
+
+**主要职责**
+
+- 搭建面向电商咨询的 Agent 客服，改进领域术语理解、多轮一致性和幻觉控制。
+
+**任职要求**
+
+- 有机器学习与 NLP 基础，了解 Transformer，能用深度学习框架独立完成训练和评估。
+
+涉及技术关键词为 智能客服、Agentic RL、NLP、多轮对话、幻觉评测。

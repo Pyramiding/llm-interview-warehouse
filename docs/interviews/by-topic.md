@@ -62,6 +62,11 @@
 - [INT322 · 字节推荐大模型算法岗一二面面经](README.md#int322)（2026；推荐大模型算法一二面）
 - [INT402 · 字节大模型算法三面：一道题现场推公式，推到第三层我听见他叹气](README.md#int402)（2026；大模型算法三面（公开部分））
 - [INT541 · MiniMax 大模型应用一面](README.md#int541)（2026；大模型应用 / Agent 一面）
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560)（2026；大模型算法实习技术面、二面）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
+- [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565)（2026；直播推荐算法实习一面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570)（2026；AI 全栈日常实习一、二面）
 
 ### 参考资料
 
@@ -84,6 +89,10 @@
 - [RES227 · 字节面试（ai 算法岗）](resources.md#res227) — 已读正文
 - [RES303 · 分享｜eBay-AI算法工程师&字节数据科学面经（同源镜像）](resources.md#res303)（转载） — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 02 · 预训练与数据工程
 
@@ -119,12 +128,17 @@
 - [INT538 · 阶跃星辰 AI 评测算法一面](README.md#int538)（2026；AI 评测算法一面）
 - [INT535 · 光轮 Data Infra 二面](README.md#int535)（2026；Data Infra 二面）
 - [INT528 · 百度大模型算法工程师二面](README.md#int528)（2026；大模型算法工程师二面）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
+- [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 
 ### 参考资料
 
 - [RB018 · 阿里云多模态大模型岗三面面经](resources.md#rb018) — 仅搜索摘要
 - [RES212 · 拼多多 TEMU 大模型算法岗面试转述（编目标题）](resources.md#res212) — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 03 · SFT与参数高效微调
 
@@ -181,6 +195,10 @@
 - [INT551 · 拼多多人才计划一面](README.md#int551)（2026；人才计划大模型技术一面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
 - [INT528 · 百度大模型算法工程师二面](README.md#int528)（2026；大模型算法工程师二面）
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560)（2026；大模型算法实习技术面、二面）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 
 ### 参考资料
 
@@ -209,6 +227,8 @@
 - [RES226 · 理想大模型算法工程师面试，被嗯在地上摩擦](resources.md#res226) — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
 - [RES505 · 美团 Agent 开发一面](resources.md#res505)（备考资料） — 已读正文
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 04 · 偏好对齐与强化学习
 
@@ -255,6 +275,11 @@
 - [INT538 · 阶跃星辰 AI 评测算法一面](README.md#int538)（2026；AI 评测算法一面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
 - [INT528 · 百度大模型算法工程师二面](README.md#int528)（2026；大模型算法工程师二面）
+- [INT556 · 腾讯算法面经 · 自进化 Harness 与 Agentic RL](README.md#int556)（2026；算法一、二面）
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560)（2026；大模型算法实习技术面、二面）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 
 ### 参考资料
 
@@ -278,6 +303,7 @@
 - [RES226 · 理想大模型算法工程师面试，被嗯在地上摩擦](resources.md#res226) — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
 - [RES505 · 美团 Agent 开发一面](resources.md#res505)（备考资料） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 05 · 架构、MoE与长上下文
 
@@ -321,6 +347,8 @@
 - [RES223 · 快手大模型算法面经爆料](resources.md#res223) — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610) — 已读正文
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
 
 ## 06 · RAG与检索
 
@@ -394,6 +422,15 @@
 - [INT523 · 快手大模型算法实习面经](README.md#int523)（2026；大模型算法实习）
 - [INT522 · 科大讯飞秋招一面](README.md#int522)（2026；秋招一面（Agent 应用相关））
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555)（2026；秋招二面（Agent 应用相关））
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557)（2026；28 届 AI 应用开发一面）
+- [INT558 · AI 应用开发一面 · ReAct 及长上下文](README.md#int558)（2026；AI 应用开发一面）
+- [INT559 · 小红书跨境电商 AI 全栈面试 · AI 协作与幂等](README.md#int559)（2026；跨境电商 AI 全栈面试）
+- [INT564 · 广州小公司 AI 开发实习 · 多格式文档检索](README.md#int564)（2026；AI 开发实习技术面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570)（2026；AI 全栈日常实习一、二面）
+- [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
+- [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
 
 ### 参考资料
 
@@ -526,6 +563,22 @@
 - [INT521 · 科大讯飞秋招二面](README.md#int521)（2026；秋招二面（Agent 应用相关））
 - [INT554 · 字节跳动 AI Agent 开发工程师三面](README.md#int554)（2026；AI Agent 开发工程师三面）
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555)（2026；秋招二面（Agent 应用相关））
+- [INT556 · 腾讯算法面经 · 自进化 Harness 与 Agentic RL](README.md#int556)（2026；算法一、二面）
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557)（2026；28 届 AI 应用开发一面）
+- [INT558 · AI 应用开发一面 · ReAct 及长上下文](README.md#int558)（2026；AI 应用开发一面）
+- [INT559 · 小红书跨境电商 AI 全栈面试 · AI 协作与幂等](README.md#int559)（2026；跨境电商 AI 全栈面试）
+- [INT562 · B 站数据平台一面 · Agent 任务与事件并发](README.md#int562)（2026；数据平台一面）
+- [INT564 · 广州小公司 AI 开发实习 · 多格式文档检索](README.md#int564)（2026；AI 开发实习技术面）
+- [INT566 · 阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](README.md#int566)（2026；AI 应用开发一面）
+- [INT567 · 字节 AI 应用开发一面 · AI Coding 与高并发设计](README.md#int567)（2026；AI 应用开发一面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570)（2026；AI 全栈日常实习一、二面）
+- [INT571 · 快手 AI 应用开发一二三面 · Harness 与 AI Coding](README.md#int571)（2026；AI 应用开发一、二、三面）
+- [INT572 · 阿里 AI 应用开发一面 · AI 参与的方案如何验收](README.md#int572)（2026；AI 应用开发一面）
+- [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
+- [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574)（2026；千问办公客户端日常实习一面）
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
+- [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
 
 ### 参考资料
 
@@ -566,6 +619,10 @@
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料） — 已读正文
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
+- [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 08 · 推理优化与在线服务
 
@@ -628,6 +685,11 @@
 - [INT525 · MiniMax AI Infra 平台研发二面](README.md#int525)（2026；AI Infra 平台研发二面）
 - [INT523 · 快手大模型算法实习面经](README.md#int523)（2026；大模型算法实习）
 - [INT521 · 科大讯飞秋招二面](README.md#int521)（2026；秋招二面（Agent 应用相关））
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557)（2026；28 届 AI 应用开发一面）
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560)（2026；大模型算法实习技术面、二面）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
 
 ### 参考资料
 
@@ -666,6 +728,9 @@
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
 - [RES609 · 快手AI Infra题单解析（含明显歧义）](resources.md#res609) — 已读正文
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610) — 已读正文
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 09 · 分布式训练与AI Infra
 
@@ -726,6 +791,8 @@
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料） — 已读正文
 - [RES609 · 快手AI Infra题单解析（含明显歧义）](resources.md#res609) — 已读正文
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610) — 已读正文
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 10 · 量化、压缩与蒸馏
 
@@ -748,6 +815,8 @@
 - [INT510 · 中兴 实习 agent开发 一面凉经](README.md#int510)（2026；Agent开发实习一面）
 - [INT511 · 暑期第二周面试情况](README.md#int511)（2026；暑期多公司实习复盘）
 - [INT546 · 字节后台开发秋招一面](README.md#int546)（2026；后台开发秋招一面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 
 ### 参考资料
 
@@ -804,6 +873,9 @@
 - [INT540 · 米哈游 NPC Agent 一面](README.md#int540)（2026；游戏 NPC Agent 一面）
 - [INT539 · 阿里云 MaaS AI 评测工程师二面](README.md#int539)（2026；MaaS AI 评测工程师二面）
 - [INT523 · 快手大模型算法实习面经](README.md#int523)（2026；大模型算法实习）
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+- [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
+- [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
 
 ### 参考资料
 
@@ -824,6 +896,7 @@
 - [RES301 · 面经｜社招释然科技｜一面已凉](resources.md#res301)（备考资料） — 已读正文
 - [RES303 · 分享｜eBay-AI算法工程师&字节数据科学面经（同源镜像）](resources.md#res303)（转载） — 已读正文
 - [RES402 · 【三年面试五年模拟】2026-09-22_百度 AI智能体算法 一面、二面、三面面经（含完整答案）](resources.md#res402) — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 13 · 评测与安全
 
@@ -922,6 +995,18 @@
 - [INT521 · 科大讯飞秋招二面](README.md#int521)（2026；秋招二面（Agent 应用相关））
 - [INT554 · 字节跳动 AI Agent 开发工程师三面](README.md#int554)（2026；AI Agent 开发工程师三面）
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555)（2026；秋招二面（Agent 应用相关））
+- [INT556 · 腾讯算法面经 · 自进化 Harness 与 Agentic RL](README.md#int556)（2026；算法一、二面）
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557)（2026；28 届 AI 应用开发一面）
+- [INT558 · AI 应用开发一面 · ReAct 及长上下文](README.md#int558)（2026；AI 应用开发一面）
+- [INT562 · B 站数据平台一面 · Agent 任务与事件并发](README.md#int562)（2026；数据平台一面）
+- [INT566 · 阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](README.md#int566)（2026；AI 应用开发一面）
+- [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
+- [INT571 · 快手 AI 应用开发一二三面 · Harness 与 AI Coding](README.md#int571)（2026；AI 应用开发一、二、三面）
+- [INT572 · 阿里 AI 应用开发一面 · AI 参与的方案如何验收](README.md#int572)（2026；AI 应用开发一面）
+- [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
+- [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
 
 ### 参考资料
 
@@ -952,6 +1037,8 @@
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料） — 已读正文
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](resources.md#res608) — 已读正文
+- [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
 
 ## 14 · 代码模型与具身智能
 
@@ -983,6 +1070,17 @@
 - [INT531 · 快手电商一面](README.md#int531)（2026；快手电商实习一面（代码审查项目））
 - [INT527 · 绿盟科技 AI 研发工程师一、二面](README.md#int527)（2026；AI 研发工程师校招一、二面）
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555)（2026；秋招二面（Agent 应用相关））
+- [INT559 · 小红书跨境电商 AI 全栈面试 · AI 协作与幂等](README.md#int559)（2026；跨境电商 AI 全栈面试）
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+- [INT562 · B 站数据平台一面 · Agent 任务与事件并发](README.md#int562)（2026；数据平台一面）
+- [INT564 · 广州小公司 AI 开发实习 · 多格式文档检索](README.md#int564)（2026；AI 开发实习技术面）
+- [INT566 · 阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](README.md#int566)（2026；AI 应用开发一面）
+- [INT567 · 字节 AI 应用开发一面 · AI Coding 与高并发设计](README.md#int567)（2026；AI 应用开发一面）
+- [INT571 · 快手 AI 应用开发一二三面 · Harness 与 AI Coding](README.md#int571)（2026；AI 应用开发一、二、三面）
+- [INT572 · 阿里 AI 应用开发一面 · AI 参与的方案如何验收](README.md#int572)（2026；AI 应用开发一面）
+- [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
+- [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574)（2026；千问办公客户端日常实习一面）
+- [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
 
 ### 参考资料
 
@@ -993,6 +1091,8 @@
 - [RES401 · 快手客户端 - 中台infra - 面经](resources.md#res401)（备考资料） — 已读正文
 - [RES404 · 阿里 AI应用开发 二面](resources.md#res404) — 已读正文
 - [RES507 · 小红书PE AI与全栈 一面秒挂？](resources.md#res507) — 已读正文
+- [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 
 ## 15 · 领域模型与研究设计
 
@@ -1028,6 +1128,7 @@
 - [INT515 · 第四范式一面](README.md#int515)（2025；一面：合同审查RAG与国产卡适配）
 - [INT552 · 美团到店推荐算法三轮复盘](README.md#int552)（2026；推荐算法一至三面）
 - [INT524 · 泰康资产总部软件开发秋招面经](README.md#int524)（2026；总部软件开发秋招技术面）
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
 
 ### 参考资料
 
@@ -1112,6 +1213,7 @@
 - [INT404 · 快手OneRec算法岗一二面面经](README.md#int404)（2026；OneRec算法一二面）
 - [INT552 · 美团到店推荐算法三轮复盘](README.md#int552)（2026；推荐算法一至三面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
+- [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565)（2026；直播推荐算法实习一面）
 
 ### 参考资料
 
@@ -1160,6 +1262,7 @@
 - [INT223 · BAT集齐？暑期实习面经分享](README.md#int223)（2025；后端/AI应用与大模型工程暑期实习（多公司））
 - [INT517 · 腾讯 260824 一面面经](README.md#int517)（2026；安全技术/风控算法方向Agent一面）
 - [INT547 · 京东零售商品审核 Agent 一、二面](README.md#int547)（2026；商品审核 Agent 应用一、二面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 
 ### 参考资料
 

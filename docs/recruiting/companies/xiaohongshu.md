@@ -2,9 +2,9 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%B0%8F%E7%BA%A2%E4%B9%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://job.xiaohongshu.com/campus/position) · [企业社招](https://job.xiaohongshu.com/social/position)
 
-共 7 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 9 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
-## 校招（6）
+## 校招（7）
 
 <a id="job014"></a>
 
@@ -131,7 +131,29 @@ Agent 与 RAG · 校招 · 地点待确认 · 投递待确认
 
 涉及技术关键词为 序列建模、用户建模、推荐系统、召回、Agent。
 
-## 社招（1）
+<a id="job1357"></a>
+
+### JOB1357 · 小红书 · 【2027校招】AI Agent算法工程师
+
+Agent 与 RAG · 校招 · 北京、上海 · 有投递入口
+
+[在原平台查看](https://job.xiaohongshu.com/campus/position/21007) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1357)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 点点。
+
+**主要职责**
+
+- 围绕点点做 Agent 后训练与上下文优化，探索记忆、个性化、AI 搜索与蒸馏。
+
+**任职要求**
+
+- 本科及以上，具有机器学习、NLP 和大模型后训练基础，熟悉 Harness 或有 Agentic Search 项目经历。
+
+涉及技术关键词为 Agentic RL、上下文工程、Agentic Search、记忆、蒸馏。
+
+## 社招（2）
 
 <a id="job846"></a>
 
@@ -152,3 +174,23 @@ Agent 与 RAG · 校招 · 地点待确认 · 投递待确认
 - 计算机相关专业本科及以上,熟悉大模型、NLP、数据挖掘或知识工程,搜广推和内容理解经验优先。
 
 涉及技术关键词为 查询理解、搜索排序、搜索相关性、召回、数据挖掘、内容理解、NLP。
+
+<a id="job1358"></a>
+
+### JOB1358 · 小红书 · AI Agent开发工程师（Agent方向）
+
+Agent 与 RAG · 社招 · 北京、上海 · 有投递入口
+
+[在原平台查看](https://job.xiaohongshu.com/social/position/22974) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1358)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+**主要职责**
+
+- 覆盖搜索、问答和推荐的 Agent 执行、工具编排、上下文管理、RAG 与线上评测。
+
+**任职要求**
+
+- 本科及以上，约 3 年后端或 AI 应用经验，了解 Agent 核心组件与分布式可靠性设计。
+
+涉及技术关键词为 RAG、Tool Calling、上下文工程、Agent Eval、稳定性。

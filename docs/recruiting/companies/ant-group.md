@@ -1,8 +1,34 @@
 # 蚂蚁集团 · 大模型与算法岗
 
-[返回招聘索引](../README.md) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://talent.antgroup.com/campus) · [企业社招](https://talent.antgroup.com/off-campus)
+[返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://talent.antgroup.com/campus) · [企业社招](https://talent.antgroup.com/off-campus)
 
-共 4 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 5 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+
+## 校招（1）
+
+<a id="job1350"></a>
+
+### JOB1350 · 蚂蚁集团 · 【蚂蚁星】AI算法工程师-大模型评测-27届
+
+Agent 与 RAG · 校招 · 杭州 · 有投递入口
+
+[在原平台查看](https://talent.antgroup.com/campus-position?positionId=261210013305555) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1350)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。蚂蚁集团官网职位详情与「加入意向」按钮均可见，登录后以意向单流程为准。
+
+团队 / 业务为 蚂蚁星 Plan A。
+
+原页日期 2026-12-10
+
+**主要职责**
+
+- 研究复杂推理、工具调用与多轮任务的评测，验证模型裁判、任务标定和缺陷归因方法。
+
+**任职要求**
+
+- 官网毕业时间为 2026-11-01 至 2027-10-31，要求统计、机器学习、实验设计及大模型或 Agent 研究背景。
+
+涉及技术关键词为 Agent 评测、模型裁判、Verifier、奖励归因、金融安全。
 
 ## 社招（4）
 

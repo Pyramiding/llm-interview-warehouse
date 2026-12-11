@@ -36,7 +36,7 @@
 | 公司未明确 | [INT201 · 面经｜面了20家，30多场，为您带来NLP独家面经](README.md#int201) | — |
 | 多公司复盘（未逐公司映射） | [INT041 · 2025届搜广推算法方向求职历程（SSP、头部计划）](README.md#int041)<br>[INT309 · 10月面试退展](README.md#int309) | [RES211 · 搜推、NLP 与大模型岗位面试题整理：含飞猪/Shopee/得物（编目标题）](resources.md#res211) |
 | 字节 | [INT101 · 字节-tac-面经-算法-大模型-搜推（持续记录）](README.md#int101)<br>[INT103 · 字节广告算法中台秋招面经](README.md#int103)<br>[INT310 · 字节搜广推算法秋招一面](README.md#int310)<br>[INT322 · 字节推荐大模型算法岗一二面面经](README.md#int322)<br>[INT537 · 字节搜索大模型一面](README.md#int537) | [RES227 · 字节面试（ai 算法岗）](resources.md#res227) |
-| 快手 | [INT105 · 快手 推荐大模型 三面 面经](README.md#int105)<br>[INT304 · 27届秋招 快手广告算法一二面面经](README.md#int304)<br>[INT404 · 快手OneRec算法岗一二面面经](README.md#int404) | — |
+| 快手 | [INT105 · 快手 推荐大模型 三面 面经](README.md#int105)<br>[INT304 · 27届秋招 快手广告算法一二面面经](README.md#int304)<br>[INT404 · 快手OneRec算法岗一二面面经](README.md#int404)<br>[INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565) | — |
 | 拼多多 | [INT109 · 拼多多多模态大模型算法工程师面试（编目标题）](README.md#int109) | — |
 | 美团 | [INT037 · 美团2025届秋招搜索推荐算法工程师](README.md#int037)<br>[INT211 · 美团大模型算法工程师一面面经（攒rp）](README.md#int211)<br>[INT552 · 美团到店推荐算法三轮复盘](README.md#int552) | [RES222 · 爆料美团大模型算法面经](resources.md#res222)（转载） |
 | 腾讯 | [INT208 · 腾讯 -暑期实习-PCG技术线-推荐算法](README.md#int208)<br>[INT209 · 28届双非本末9硕 腾讯wxg推荐算法凉经](README.md#int209) | — |
@@ -66,7 +66,7 @@
 | Google | — | [RES305 · Google MLE \| L6 \| Interview Experience and Resources for preparation](resources.md#res305)（备考资料） |
 | 京东 | [INT547 · 京东零售商品审核 Agent 一、二面](README.md#int547) | — |
 | 多公司复盘（未逐公司映射） | [INT048 · 国内20家公司大模型岗位面试经验汇总](README.md#int048)<br>[INT223 · BAT集齐？暑期实习面经分享](README.md#int223) | — |
-| 字节 | [INT046 · 字节大模型面试经历分享](README.md#int046)<br>[INT214 · 字节跳动风控算法一面](README.md#int214)<br>[INT215 · 字节风控算法面经](README.md#int215) | [RES217 · 字节 AI Agent 开发 一面（抖音电商 · 一面掉池子里面了）](resources.md#res217) |
+| 字节 | [INT046 · 字节大模型面试经历分享](README.md#int046)<br>[INT214 · 字节跳动风控算法一面](README.md#int214)<br>[INT215 · 字节风控算法面经](README.md#int215)<br>[INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576) | [RES217 · 字节 AI Agent 开发 一面（抖音电商 · 一面掉池子里面了）](resources.md#res217) |
 | 腾讯 | [INT517 · 腾讯 260824 一面面经](README.md#int517) | — |
 
 ## 语音

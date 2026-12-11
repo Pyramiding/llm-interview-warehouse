@@ -2,7 +2,7 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E4%BA%AC%E4%B8%9C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://campus.jd.com/#/jobs) · [企业社招](https://zhaopin.jd.com/web/job/job_info_list/3)
 
-共 60 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 61 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（12）
 
@@ -294,7 +294,7 @@ LLM Infra 与推理 · 校招 · 北京、上海 · 有投递入口
 
 涉及技术关键词为 深度学习、C++、机器学习。
 
-## 社招（48）
+## 社招（49）
 
 <a id="job629"></a>
 
@@ -1465,3 +1465,27 @@ Agent 与 RAG · 社招 · 北京 · 有投递入口
 - 任职要求涉及算子开发、vLLM、TensorRT、ASR、Triton、推理优化。
 
 涉及技术关键词为 ASR、算子开发、内存优化、推理优化、量化、vLLM、TensorRT。
+
+<a id="job1359"></a>
+
+### JOB1359 · 京东集团 · 算法开发（国际搜推技术部）
+
+搜索与检索 · 社招 · 北京 · 有投递入口
+
+[在原平台查看](https://zhaopin.jd.com/web/job-info-detail?requementId=228619) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1359)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 国际搜推技术部。
+
+原页日期 2026-12-10
+
+**主要职责**
+
+- 建设多语种检索，使用大模型优化搜索与推荐的相关性、召回和排序。
+
+**任职要求**
+
+- 有搜索推荐全链路与跨语种检索经验，能够从诊断、设计、评估推进到上线。
+
+涉及技术关键词为 多语种检索、大模型、召回、排序、NLP。

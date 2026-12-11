@@ -2,7 +2,7 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%BF%AB%E6%89%8B&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://campus.kuaishou.cn/) · [企业社招](https://zhaopin.kuaishou.cn/recruit/e/#/official/index/)
 
-共 36 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 39 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（18）
 
@@ -395,7 +395,7 @@ LLM Infra 与推理 · 校招 · 北京 · 投递待确认
 
 涉及技术关键词为 强化学习、多模态、预训练、后训练、用户增长、内容理解、召回、用户建模、排序建模。
 
-## 社招（4）
+## 社招（7）
 
 <a id="job1304"></a>
 
@@ -492,6 +492,70 @@ LLM Infra 与推理 · 社招 · 北京 · 有投递入口
 - 具备算法和机器学习基础，熟悉 Python 或 C++ 及 Transformer，Agent/RAG 项目经验优先。
 
 涉及技术关键词为 生成式推荐、短视频、用户序列、工具调用。
+
+<a id="job1344"></a>
+
+### JOB1344 · 快手 · 大模型后训练研发工程师
+
+后训练与强化学习 · 社招 · 北京 · 投递待确认
+
+[在原平台查看](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33740) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1344)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。
+
+**主要职责**
+
+- 负责后训练数据、监督微调、偏好对齐和评测，跟踪长上下文、工具调用和对话能力。
+
+**任职要求**
+
+- 本科及以上，熟悉后训练工具链和数据质量控制，有分布式微调、对齐与排障经验。
+
+涉及技术关键词为 SFT、DPO、RLHF、LoRA、评测。
+
+<a id="job1349"></a>
+
+### JOB1349 · 快手 · 大模型推理工程师（算子开发方向）
+
+LLM Infra 与推理 · 社招 · 北京、深圳 · 投递待确认
+
+[在原平台查看](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33735) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1349)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。
+
+官网更新 2026-12-11
+
+**主要职责**
+
+- 开发 Attention、MoE 和矩阵乘法等 kernel，测量推理瓶颈并推动低精度、算子融合及通信计算重叠。
+
+**任职要求**
+
+- 职位页标注 3–5 年经验，要求 CUDA 优化和 Nsight 性能分析能力，熟悉推理框架及 C++/Python。
+
+涉及技术关键词为 CUDA、Triton、CUTLASS、MoE、性能剖析。
+
+<a id="job1356"></a>
+
+### JOB1356 · 快手 · 大模型评测工程师
+
+LLM Infra 与推理 · 社招 · 北京 · 投递待确认
+
+[在原平台查看](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1356)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。
+
+官网更新 2026-12-10
+
+**主要职责**
+
+- 对模型版本与服务进行对照评测，校准评分，定位能力退化、时延和吞吐异常。
+
+**任职要求**
+
+- 本科及以上并有 1–3 年相关经验，熟悉 Python、Transformer 推理与实验诊断。
+
+涉及技术关键词为 推理评测、LLM-as-a-Judge、性能回归、接口兼容、量化。
 
 ## 实习（14）
 

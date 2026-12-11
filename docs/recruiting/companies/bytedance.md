@@ -2,7 +2,7 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E5%AD%97%E8%8A%82&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://jobs.bytedance.com/campus/position?type=2) · [企业社招](https://jobs.bytedance.com/experienced/position)
 
-共 227 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 232 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（112）
 
@@ -2251,7 +2251,7 @@ Agent 与 RAG · 校招 · 北京 · 投递待确认
 
 涉及技术关键词为 生成式推荐、召回、排序建模、推荐排序、内容理解、推荐系统、强化学习。
 
-## 社招（110）
+## 社招（111）
 
 <a id="job012"></a>
 
@@ -4376,7 +4376,29 @@ Agent 与 RAG · 社招 · 杭州、北京、深圳、上海 · 有投递入口
 
 涉及技术关键词为 3D、生成、三维重建、纹理、材质。
 
-## 实习（5）
+<a id="job1355"></a>
+
+### JOB1355 · 字节跳动 · LLM 大模型量化压缩算法工程师 - Seed Model
+
+LLM Infra 与推理 · 社招 · 杭州、北京、上海 · 有投递入口
+
+[在原平台查看](https://jobs.bytedance.com/experienced/position/7716786194126833925/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1355)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 Seed Model。
+
+**主要职责**
+
+- 研发云端与端侧 LLM/VLM 的低位宽量化、投机解码、MoE 和 KV Cache 压缩。
+
+**任职要求**
+
+- 相关专业硕士及以上，掌握 Python 及深度学习框架，CUDA/Triton 或低时延推理经验可加分。
+
+涉及技术关键词为 量化、稀疏、投机解码、KV Cache、端侧推理。
+
+## 实习（9）
 
 <a id="job013"></a>
 
@@ -4502,3 +4524,91 @@ LLM Infra 与推理 · 实习 · 深圳、北京、上海、杭州 · 有投递�
 - 本科及以上在读，熟悉服务端技术与至少一门编程语言，有 AI 工程化经验。
 
 涉及技术关键词为 vLLM、SGLang、ComfyUI、模型接入。
+
+<a id="job1345"></a>
+
+### JOB1345 · 字节跳动 · AI数据策略工程实习生（大模型推理部署优化方向） - 模型数据工程
+
+LLM Infra 与推理 · 实习 · 北京、上海 · 有投递入口
+
+[在原平台查看](https://jobs.bytedance.com/campus/position/7717906760897874181/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1345)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 模型数据工程。
+
+**主要职责**
+
+- 优化面向训练数据加工的批量推理，建设基准和性能分析，比较吞吐、质量与单次成本。
+
+**任职要求**
+
+- 相关专业本科及以上在读，掌握 C++ 或 Python，并能用性能工具定位计算、访存和调度瓶颈。
+
+涉及技术关键词为 离线推理、Profiling、调度、Prefix Caching、低精度量化。
+
+<a id="job1351"></a>
+
+### JOB1351 · 字节跳动 · 多模态大模型数据工程实习生 - Data-抖音/直播/电商/剪映
+
+预训练与数据 · 实习 · 深圳、北京、上海 · 有投递入口
+
+[在原平台查看](https://jobs.bytedance.com/campus/position/7717513390860732725/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1351)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 Data。
+
+**主要职责**
+
+- 参与 VLM 和视觉扩散模型的数据加工，维护回流、清洗、血缘与处理流水线。
+
+**任职要求**
+
+- 本科及以上在读，熟悉至少一门编程语言、基础图像或视频处理，并有大数据处理工具经验。
+
+涉及技术关键词为 多模态数据、视觉扩散、数据血缘、Spark、Ray。
+
+<a id="job1352"></a>
+
+### JOB1352 · 字节跳动 · 大模型评测算法实习生 - 模型数据工程
+
+Agent 与 RAG · 实习 · 北京 · 有投递入口
+
+[在原平台查看](https://jobs.bytedance.com/campus/position/7717246421699250437/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1352)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 模型数据工程。
+
+**主要职责**
+
+- 搭建通用、Coding、Agent 与多模态评测数据，校准规则、执行测试与模型裁判，归因版本变化。
+
+**任职要求**
+
+- 硕士及以上在读，熟悉 Python 和深度学习框架，能做数据处理、对照实验和评测结果分析。
+
+涉及技术关键词为 Agent 评测、Coding、多模态、自动判分、失败归因。
+
+<a id="job1353"></a>
+
+### JOB1353 · 字节跳动 · 高性能计算研发实习生（视频生成/图片生成） - Seed 大模型人才实习
+
+LLM Infra 与推理 · 实习 · 北京、上海 · 有投递入口
+
+[在原平台查看](https://jobs.bytedance.com/campus/position/7717149556550437125/detail) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1353)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 Seed。
+
+**主要职责**
+
+- 加速图像和视频生成模型的训练及推理，评估硬件，探索异构平台的低比特、MoE 和缓存压缩。
+
+**任职要求**
+
+- 官网面向 2028 届及以后本科及以上在读者，要求异构计算或 AI 系统优化经验，了解计算密集型算子。
+
+涉及技术关键词为 Seedance、Seedream、CUDA、算子优化、KV Cache。

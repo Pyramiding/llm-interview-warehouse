@@ -1,8 +1,8 @@
 # 阿里巴巴集团 · 大模型与算法岗
 
-[返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://campus-talent.alibaba.com/campus/position) · [企业社招](https://talent-holding.alibaba.com/off-campus/position-list)
+[返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E9%98%BF%E9%87%8C&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://campus-talent.alibaba.com/campus/position) · [企业社招](https://talent-holding.alibaba.com/off-campus/position-list)
 
-共 159 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 161 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（77）
 
@@ -3717,3 +3717,49 @@ Agent 与 RAG · 社招 · 杭州、广州 · 有投递入口
 - 硕士或博士，熟悉语音识别、合成或对话系统，熟练使用 Python 与 C++。
 
 涉及技术关键词为 TTS、全双工、VAD、语音大模型。
+
+## 实习（2）
+
+<a id="job1347"></a>
+
+### JOB1347 · 阿里巴巴集团 · 研究型实习生-大模型多智能体系统研究
+
+Agent 与 RAG · 实习 · 杭州 · 有投递入口
+
+[在原平台查看](https://campus-talent.alibaba.com/campus/position/199911060001) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1347)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 研究型实习生。
+
+**主要职责**
+
+- 研究协作、状态交接和失败恢复，固定模型及预算对照单、多 Agent 的成功率和成本。
+
+**任职要求**
+
+- 相关专业硕士或博士在读，可连续全职实习至少 6 个月，能搭建原型并设计可复现的对照。
+
+涉及技术关键词为 多 Agent、任务交接、故障恢复、预算、对照实验。
+
+<a id="job1348"></a>
+
+### JOB1348 · 阿里巴巴集团 · 研究型实习生-大模型训练系统与模型效果自进化（RSI）
+
+LLM Infra 与推理 · 实习 · 杭州 · 有投递入口
+
+[在原平台查看](https://campus-talent.alibaba.com/campus/position/199911020002) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1348)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 研究型实习生。
+
+**主要职责**
+
+- 面向多模态训练搭建实验溯源、跨会话恢复和可复用的实验经验，探索训练系统如何改进实验决策。
+
+**任职要求**
+
+- 相关专业硕士或博士在读，可连续全职实习至少 6 个月，后训练、AutoML 或训推系统研发经历可加分。
+
+涉及技术关键词为 Research Harness、实验溯源、状态恢复、MLLM、AutoML。

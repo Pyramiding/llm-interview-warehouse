@@ -36082,10 +36082,10 @@
       "requirements": [
         "要求涉及召回、模型评测、计算机视觉、机器学习、Python、Java、C++。"
       ],
-      "accessed": "2026-11-17",
+      "accessed": "2026-12-11",
       "verification": "opened",
       "job_status": "apply_link",
-      "status_note": "官网 JD 含申请入口。",
+      "status_note": "官网详情可读并保留 Apply now 入口。保留原始职位发布日期。",
       "team": "studentprograms",
       "preferred": [
         "加分项涉及 RAG、召回、模型评测、在线实验、因果推断。"
@@ -51690,6 +51690,638 @@
       "status_note": "已读官网职位详情。招聘渠道状态显示岗位在线，官网保留投递入口。",
       "team": "2027届校园招聘-正式批",
       "published": "2026-08-12"
+    },
+    {
+      "id": "JOB1343",
+      "company": "得物",
+      "company_key": "得物",
+      "title": "大模型应用算法实习生",
+      "url": "https://campus.dewu.com/578078/position/7717975021424494899/detail",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "上海"
+      ],
+      "direction": "support",
+      "topics": [
+        "04",
+        "07",
+        "13",
+        "23"
+      ],
+      "skills": [
+        "智能客服",
+        "Agentic RL",
+        "NLP",
+        "多轮对话",
+        "幻觉评测"
+      ],
+      "responsibilities": [
+        "搭建面向电商咨询的 Agent 客服，改进领域术语理解、多轮一致性和幻觉控制。"
+      ],
+      "requirements": [
+        "有机器学习与 NLP 基础，了解 Transformer，能用深度学习框架独立完成训练和评估。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "应用算法"
+    },
+    {
+      "id": "JOB1344",
+      "company": "快手",
+      "company_key": "快手",
+      "title": "大模型后训练研发工程师",
+      "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33740",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京"
+      ],
+      "direction": "posttraining",
+      "topics": [
+        "02",
+        "03",
+        "04",
+        "13"
+      ],
+      "skills": [
+        "SFT",
+        "DPO",
+        "RLHF",
+        "LoRA",
+        "评测"
+      ],
+      "responsibilities": [
+        "负责后训练数据、监督微调、偏好对齐和评测，跟踪长上下文、工具调用和对话能力。"
+      ],
+      "requirements": [
+        "本科及以上，熟悉后训练工具链和数据质量控制，有分布式微调、对齐与排障经验。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "needs_check",
+      "status_note": "已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。"
+    },
+    {
+      "id": "JOB1345",
+      "company": "字节跳动",
+      "company_key": "字节",
+      "title": "AI数据策略工程实习生（大模型推理部署优化方向） - 模型数据工程",
+      "url": "https://jobs.bytedance.com/campus/position/7717906760897874181/detail",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "direction": "infra",
+      "topics": [
+        "02",
+        "08",
+        "10"
+      ],
+      "skills": [
+        "离线推理",
+        "Profiling",
+        "调度",
+        "Prefix Caching",
+        "低精度量化"
+      ],
+      "responsibilities": [
+        "优化面向训练数据加工的批量推理，建设基准和性能分析，比较吞吐、质量与单次成本。"
+      ],
+      "requirements": [
+        "相关专业本科及以上在读，掌握 C++ 或 Python，并能用性能工具定位计算、访存和调度瓶颈。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "模型数据工程"
+    },
+    {
+      "id": "JOB1346",
+      "company": "腾讯",
+      "company_key": "腾讯",
+      "title": "微信-WeLM 基座大模型后训练研究员(上海)",
+      "url": "https://careers.tencent.com/zh-cn/jobdesc.html?postId=2122156553934123008",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京"
+      ],
+      "direction": "posttraining",
+      "topics": [
+        "03",
+        "04",
+        "07",
+        "13"
+      ],
+      "skills": [
+        "SFT",
+        "Agentic RL",
+        "OPD",
+        "训练环境",
+        "持续学习"
+      ],
+      "responsibilities": [
+        "提升 WeLM 的推理与代码能力，研究长程 Agent 的后训练、环境扩展与奖励设计。"
+      ],
+      "requirements": [
+        "有大模型后训练或强化学习研究经验，具备数学、工程和严谨实验基础，熟悉 Python 与训练框架。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "官网有申请岗位入口。职位标题带「上海」，地点字段显示北京，投递前请向招聘方核对。",
+      "team": "微信",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "JOB1347",
+      "company": "阿里巴巴集团",
+      "company_key": "阿里",
+      "title": "研究型实习生-大模型多智能体系统研究",
+      "url": "https://campus-talent.alibaba.com/campus/position/199911060001",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "杭州"
+      ],
+      "direction": "agent",
+      "topics": [
+        "07",
+        "13",
+        "15"
+      ],
+      "skills": [
+        "多 Agent",
+        "任务交接",
+        "故障恢复",
+        "预算",
+        "对照实验"
+      ],
+      "responsibilities": [
+        "研究协作、状态交接和失败恢复，固定模型及预算对照单、多 Agent 的成功率和成本。"
+      ],
+      "requirements": [
+        "相关专业硕士或博士在读，可连续全职实习至少 6 个月，能搭建原型并设计可复现的对照。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "研究型实习生"
+    },
+    {
+      "id": "JOB1348",
+      "company": "阿里巴巴集团",
+      "company_key": "阿里",
+      "title": "研究型实习生-大模型训练系统与模型效果自进化（RSI）",
+      "url": "https://campus-talent.alibaba.com/campus/position/199911020002",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "杭州"
+      ],
+      "direction": "infra",
+      "topics": [
+        "07",
+        "09",
+        "12",
+        "13"
+      ],
+      "skills": [
+        "Research Harness",
+        "实验溯源",
+        "状态恢复",
+        "MLLM",
+        "AutoML"
+      ],
+      "responsibilities": [
+        "面向多模态训练搭建实验溯源、跨会话恢复和可复用的实验经验，探索训练系统如何改进实验决策。"
+      ],
+      "requirements": [
+        "相关专业硕士或博士在读，可连续全职实习至少 6 个月，后训练、AutoML 或训推系统研发经历可加分。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "研究型实习生"
+    },
+    {
+      "id": "JOB1349",
+      "company": "快手",
+      "company_key": "快手",
+      "title": "大模型推理工程师（算子开发方向）",
+      "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33735",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京",
+        "深圳"
+      ],
+      "direction": "infra",
+      "topics": [
+        "08",
+        "09",
+        "10"
+      ],
+      "skills": [
+        "CUDA",
+        "Triton",
+        "CUTLASS",
+        "MoE",
+        "性能剖析"
+      ],
+      "responsibilities": [
+        "开发 Attention、MoE 和矩阵乘法等 kernel，测量推理瓶颈并推动低精度、算子融合及通信计算重叠。"
+      ],
+      "requirements": [
+        "职位页标注 3–5 年经验，要求 CUDA 优化和 Nsight 性能分析能力，熟悉推理框架及 C++/Python。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "needs_check",
+      "status_note": "已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "JOB1350",
+      "company": "蚂蚁集团",
+      "company_key": "蚂蚁集团",
+      "title": "【蚂蚁星】AI算法工程师-大模型评测-27届",
+      "url": "https://talent.antgroup.com/campus-position?positionId=261210013305555",
+      "platform": "招聘官网",
+      "job_type": "校招",
+      "cities": [
+        "杭州"
+      ],
+      "direction": "agent",
+      "topics": [
+        "04",
+        "07",
+        "13",
+        "21"
+      ],
+      "skills": [
+        "Agent 评测",
+        "模型裁判",
+        "Verifier",
+        "奖励归因",
+        "金融安全"
+      ],
+      "responsibilities": [
+        "研究复杂推理、工具调用与多轮任务的评测，验证模型裁判、任务标定和缺陷归因方法。"
+      ],
+      "requirements": [
+        "官网毕业时间为 2026-11-01 至 2027-10-31，要求统计、机器学习、实验设计及大模型或 Agent 研究背景。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "蚂蚁集团官网职位详情与「加入意向」按钮均可见，登录后以意向单流程为准。",
+      "team": "蚂蚁星 Plan A",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "JOB1351",
+      "company": "字节跳动",
+      "company_key": "字节",
+      "title": "多模态大模型数据工程实习生 - Data-抖音/直播/电商/剪映",
+      "url": "https://jobs.bytedance.com/campus/position/7717513390860732725/detail",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "深圳",
+        "北京",
+        "上海"
+      ],
+      "direction": "pretraining",
+      "topics": [
+        "02",
+        "12",
+        "18"
+      ],
+      "skills": [
+        "多模态数据",
+        "视觉扩散",
+        "数据血缘",
+        "Spark",
+        "Ray"
+      ],
+      "responsibilities": [
+        "参与 VLM 和视觉扩散模型的数据加工，维护回流、清洗、血缘与处理流水线。"
+      ],
+      "requirements": [
+        "本科及以上在读，熟悉至少一门编程语言、基础图像或视频处理，并有大数据处理工具经验。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "Data"
+    },
+    {
+      "id": "JOB1352",
+      "company": "字节跳动",
+      "company_key": "字节",
+      "title": "大模型评测算法实习生 - 模型数据工程",
+      "url": "https://jobs.bytedance.com/campus/position/7717246421699250437/detail",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "北京"
+      ],
+      "direction": "agent",
+      "topics": [
+        "07",
+        "12",
+        "13",
+        "14"
+      ],
+      "skills": [
+        "Agent 评测",
+        "Coding",
+        "多模态",
+        "自动判分",
+        "失败归因"
+      ],
+      "responsibilities": [
+        "搭建通用、Coding、Agent 与多模态评测数据，校准规则、执行测试与模型裁判，归因版本变化。"
+      ],
+      "requirements": [
+        "硕士及以上在读，熟悉 Python 和深度学习框架，能做数据处理、对照实验和评测结果分析。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "模型数据工程"
+    },
+    {
+      "id": "JOB1353",
+      "company": "字节跳动",
+      "company_key": "字节",
+      "title": "高性能计算研发实习生（视频生成/图片生成） - Seed 大模型人才实习",
+      "url": "https://jobs.bytedance.com/campus/position/7717149556550437125/detail",
+      "platform": "招聘官网",
+      "job_type": "实习",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "direction": "infra",
+      "topics": [
+        "08",
+        "09",
+        "10",
+        "12"
+      ],
+      "skills": [
+        "Seedance",
+        "Seedream",
+        "CUDA",
+        "算子优化",
+        "KV Cache"
+      ],
+      "responsibilities": [
+        "加速图像和视频生成模型的训练及推理，评估硬件，探索异构平台的低比特、MoE 和缓存压缩。"
+      ],
+      "requirements": [
+        "官网面向 2028 届及以后本科及以上在读者，要求异构计算或 AI 系统优化经验，了解计算密集型算子。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "Seed"
+    },
+    {
+      "id": "JOB1354",
+      "company": "百度",
+      "company_key": "百度",
+      "title": "大模型数据策略研发工程师（J105694）",
+      "url": "https://talent.baidu.com/jobs/detail/SOCIAL/237b35c5-88f4-4c89-82e5-fee3660c8acf",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京"
+      ],
+      "direction": "pretraining",
+      "topics": [
+        "02",
+        "04",
+        "07"
+      ],
+      "skills": [
+        "数据策略",
+        "Agentic RL",
+        "数据工程",
+        "RLHF"
+      ],
+      "responsibilities": [
+        "研发大模型数据策略，围绕 Agentic RL 改进数据生产、质量控制和效果验证。"
+      ],
+      "requirements": [
+        "有 NLP 和机器学习基础，熟悉大模型数据工程、预训练或后训练与强化学习。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "应用模型研发部",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "JOB1355",
+      "company": "字节跳动",
+      "company_key": "字节",
+      "title": "LLM 大模型量化压缩算法工程师 - Seed Model",
+      "url": "https://jobs.bytedance.com/experienced/position/7716786194126833925/detail",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "杭州",
+        "北京",
+        "上海"
+      ],
+      "direction": "infra",
+      "topics": [
+        "08",
+        "10",
+        "12"
+      ],
+      "skills": [
+        "量化",
+        "稀疏",
+        "投机解码",
+        "KV Cache",
+        "端侧推理"
+      ],
+      "responsibilities": [
+        "研发云端与端侧 LLM/VLM 的低位宽量化、投机解码、MoE 和 KV Cache 压缩。"
+      ],
+      "requirements": [
+        "相关专业硕士及以上，掌握 Python 及深度学习框架，CUDA/Triton 或低时延推理经验可加分。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "Seed Model"
+    },
+    {
+      "id": "JOB1356",
+      "company": "快手",
+      "company_key": "快手",
+      "title": "大模型评测工程师",
+      "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京"
+      ],
+      "direction": "infra",
+      "topics": [
+        "08",
+        "10",
+        "13"
+      ],
+      "skills": [
+        "推理评测",
+        "LLM-as-a-Judge",
+        "性能回归",
+        "接口兼容",
+        "量化"
+      ],
+      "responsibilities": [
+        "对模型版本与服务进行对照评测，校准评分，定位能力退化、时延和吞吐异常。"
+      ],
+      "requirements": [
+        "本科及以上并有 1–3 年相关经验，熟悉 Python、Transformer 推理与实验诊断。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "needs_check",
+      "status_note": "已读官网 JD，核验时「投递简历」按钮为禁用，投递状态待确认。",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "JOB1357",
+      "company": "小红书",
+      "company_key": "小红书",
+      "title": "【2027校招】AI Agent算法工程师",
+      "url": "https://job.xiaohongshu.com/campus/position/21007",
+      "platform": "招聘官网",
+      "job_type": "校招",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "direction": "agent",
+      "topics": [
+        "04",
+        "06",
+        "07",
+        "16"
+      ],
+      "skills": [
+        "Agentic RL",
+        "上下文工程",
+        "Agentic Search",
+        "记忆",
+        "蒸馏"
+      ],
+      "responsibilities": [
+        "围绕点点做 Agent 后训练与上下文优化，探索记忆、个性化、AI 搜索与蒸馏。"
+      ],
+      "requirements": [
+        "本科及以上，具有机器学习、NLP 和大模型后训练基础，熟悉 Harness 或有 Agentic Search 项目经历。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "点点"
+    },
+    {
+      "id": "JOB1358",
+      "company": "小红书",
+      "company_key": "小红书",
+      "title": "AI Agent开发工程师（Agent方向）",
+      "url": "https://job.xiaohongshu.com/social/position/22974",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "direction": "agent",
+      "topics": [
+        "06",
+        "07",
+        "13",
+        "16",
+        "18"
+      ],
+      "skills": [
+        "RAG",
+        "Tool Calling",
+        "上下文工程",
+        "Agent Eval",
+        "稳定性"
+      ],
+      "responsibilities": [
+        "覆盖搜索、问答和推荐的 Agent 执行、工具编排、上下文管理、RAG 与线上评测。"
+      ],
+      "requirements": [
+        "本科及以上，约 3 年后端或 AI 应用经验，了解 Agent 核心组件与分布式可靠性设计。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。"
+    },
+    {
+      "id": "JOB1359",
+      "company": "京东集团",
+      "company_key": "京东",
+      "title": "算法开发（国际搜推技术部）",
+      "url": "https://zhaopin.jd.com/web/job-info-detail?requementId=228619",
+      "platform": "招聘官网",
+      "job_type": "社招",
+      "cities": [
+        "北京"
+      ],
+      "direction": "search",
+      "topics": [
+        "06",
+        "16",
+        "18"
+      ],
+      "skills": [
+        "多语种检索",
+        "大模型",
+        "召回",
+        "排序",
+        "NLP"
+      ],
+      "responsibilities": [
+        "建设多语种检索，使用大模型优化搜索与推荐的相关性、召回和排序。"
+      ],
+      "requirements": [
+        "有搜索推荐全链路与跨语种检索经验，能够从诊断、设计、评估推进到上线。"
+      ],
+      "accessed": "2026-12-11",
+      "verification": "opened",
+      "job_status": "apply_link",
+      "status_note": "查阅到官方职位详情、职责和要求，页面有投递入口。",
+      "team": "国际搜推技术部",
+      "published": "2026-12-10"
     }
   ]
 }

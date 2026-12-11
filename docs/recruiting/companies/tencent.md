@@ -2,7 +2,7 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E8%85%BE%E8%AE%AF&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://join.qq.com/post.html) · [企业社招](https://careers.tencent.com/jobopportunity.html)
 
-共 205 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 206 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（14）
 
@@ -325,7 +325,7 @@ LLM Infra 与推理 · 校招 · 深圳、北京、上海 · 有投递入口
 
 涉及技术关键词为 强化学习、多智能体、Agent、RLHF、世界模型、深度学习、运筹优化。
 
-## 社招（191）
+## 社招（192）
 
 <a id="job038"></a>
 
@@ -4745,3 +4745,27 @@ Agent 与 RAG · 社招 · 深圳 · 有投递入口
 - 硕士及以上，掌握 Python、C++ 与 PyTorch，熟悉主流 VLM，有分布式训练经验者优先。
 
 涉及技术关键词为 VLM、多模态搜索、SFT、游戏。
+
+<a id="job1346"></a>
+
+### JOB1346 · 腾讯 · 微信-WeLM 基座大模型后训练研究员(上海)
+
+后训练与强化学习 · 社招 · 北京 · 有投递入口
+
+[在原平台查看](https://careers.tencent.com/zh-cn/jobdesc.html?postId=2122156553934123008) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1346)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。官网有申请岗位入口。职位标题带「上海」，地点字段显示北京，投递前请向招聘方核对。
+
+团队 / 业务为 微信。
+
+官网更新 2026-12-11
+
+**主要职责**
+
+- 提升 WeLM 的推理与代码能力，研究长程 Agent 的后训练、环境扩展与奖励设计。
+
+**任职要求**
+
+- 有大模型后训练或强化学习研究经验，具备数学、工程和严谨实验基础，熟悉 Python 与训练框架。
+
+涉及技术关键词为 SFT、Agentic RL、OPD、训练环境、持续学习。

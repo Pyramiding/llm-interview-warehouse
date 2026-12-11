@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [来源说明](methodology.md)
 
-共496个去重链接，包括196篇面经、96份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
+共524个去重链接，包括219篇面经、101份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
 
 ## 公开面经
 
@@ -204,6 +204,29 @@
 | INT521 | [科大讯飞秋招二面](https://www.nowcoder.com/feed/main/detail/f42d0f8b3a264cb98bd07e55dc1a9e78) | 2026-11-19 | 已读正文 | 面试月日沿用原帖。 |
 | INT554 | [字节跳动 AI Agent 开发工程师三面](https://www.nowcoder.com/discuss/953075892136259584) | 2026-11-19 | 已读正文 | 作者只记录了部分面试，原帖还附有作答思路。 |
 | INT555 | [科大讯飞 Agent 秋招二面复盘](https://www.nowcoder.com/feed/main/detail/0d53d7c1b74744ce9446d91a1fe6ddcf) | 2026-11-20 | 已读正文 | 面试月日沿用原帖。 |
+| INT556 | [腾讯算法面经 · 自进化 Harness 与 Agentic RL](https://www.nowcoder.com/feed/main/detail/85e0b157870e4b5bb3fafd5efc422ea6) | 2026-12-11 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 技术摘要对应可见的一面部分。 |
+| INT557 | [快手 AI 应用开发一面 · 知识库选型与链路排查](https://www.nowcoder.com/feed/main/detail/ede501abc16f445faf1ae77e8cbb9965) | 2026-12-11 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT558 | [AI 应用开发一面 · ReAct 及长上下文](https://www.nowcoder.com/feed/main/detail/8e1b513f99054bebbdcfdb4cefd5991c) | 2026-12-10 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 原作者未写明公司。 |
+| INT559 | [小红书跨境电商 AI 全栈面试 · AI 协作与幂等](https://www.nowcoder.com/feed/main/detail/0aa496b4322f4cde8eba5a986f9b97c9) | 2026-12-10 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 |
+| INT560 | [小红书大模型实习算法面试 · 后训练与显存估算](https://www.nowcoder.com/feed/main/detail/24bd2f9f05194481aec58ac5f0e2e637) | 2026-12-09 | 已读正文 | 合并同一作者的两条复盘。另一个链接是 12 月 10 日发布的二面记录。 |
+| INT561 | [有鹿机器人、白犀牛、云深处等感知与具身实习复盘](https://www.nowcoder.com/feed/main/detail/ab672b4aa7404849902b1ad7afa5ba1f) | 2026-12-08 | 已读正文 | 已查看牛客原帖公开正文。 公司字段列出这篇原文中有具体追问可读的几家公司。 |
+| INT562 | [B 站数据平台一面 · Agent 任务与事件并发](https://www.nowcoder.com/feed/main/detail/74770f9698074de8a4e806910d9ddcc0) | 2026-12-08 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT563 | [蔚来大模型二面 · 训练、对齐与推理](https://www.nowcoder.com/feed/main/detail/e08d9b1e29184f309b90bca25192cfa0) | 2026-12-08 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 |
+| INT564 | [广州小公司 AI 开发实习 · 多格式文档检索](https://www.nowcoder.com/feed/main/detail/75553ff2dea9406ab30a5bfc863da213) | 2026-12-07 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 原作者未写明公司。 |
+| INT565 | [快手直播推荐算法实习一面 · 序列建模与融分](https://www.nowcoder.com/feed/main/detail/6c4d7f109682426cb0372c6de154bf0c) | 2026-12-06 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT566 | [阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](https://www.nowcoder.com/discuss/958746626829434880) | 2026-12-05 | 已读正文 | 原帖公开部分可见，后续内容需订阅或购买。 |
+| INT567 | [字节 AI 应用开发一面 · AI Coding 与高并发设计](https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba) | 2026-12-02 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT568 | [腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](https://www.nowcoder.com/feed/main/detail/ec4efb3494bc4178bad2475b9533d665) | 2026-11-29 | 已读正文 | 已查看牛客原帖公开正文。 已将同题重复发布合为一条。 |
+| INT569 | [科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](https://www.nowcoder.com/feed/main/detail/4c650f42f05e468ab7215c460148d1ed) | 2026-11-27 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 |
+| INT570 | [小红书 AI 全栈实习一二面 · 大模型与知识库追问](https://www.nowcoder.com/feed/main/detail/20083992a8f1493b9d7c11c876e6679d) | 2026-11-26 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT571 | [快手 AI 应用开发一二三面 · Harness 与 AI Coding](https://www.nowcoder.com/discuss/955480505846091776) | 2026-11-26 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 |
+| INT572 | [阿里 AI 应用开发一面 · AI 参与的方案如何验收](https://www.nowcoder.com/feed/main/detail/a756b852227f493caa6cda561f325650) | 2026-11-24 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT573 | [多益 AI 应用开发一面 · 多 Agent 编排与工具选择](https://www.nowcoder.com/discuss/954797826817458176) | 2026-11-24 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT574 | [千问办公客户端实习一面 · WebView 与 AI 协作开发](https://www.nowcoder.com/feed/main/detail/4b5bff5fad0d4168b4432b083e9d37cd) | 2026-11-24 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT575 | [华宇信息 AI 应用开发一面 · 图像识别与交付验证](https://www.nowcoder.com/discuss/954409502395138048) | 2026-11-23 | 已读正文 | 已查看牛客原帖公开正文。 |
+| INT576 | [TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](https://www.nowcoder.com/feed/main/detail/cbc0da573aff420488d19240a1202431) | 2026-11-22 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 已将同题重复发布合为一条。 |
+| INT577 | [字节大模型算法三面 · Harness、幂等与评测](https://www.nowcoder.com/feed/main/detail/5b615567138b4c6495fb7b5c8060249b) | 2026-11-21 | 已读正文 | 已查看牛客原帖公开正文。 已将同题重复发布合为一条。 |
+| INT578 | [实在智能 Agent 开发一面 · 检索与轨迹归因](https://www.nowcoder.com/feed/main/detail/e998622b234540228866a0432ec1bee0) | 2026-11-29 | 仅搜索摘要 | 依据牛客相关推荐卡片的可见内容，面试时间取标题所载月日。 |
 
 ## 补充阅读/汇编
 
@@ -305,6 +328,11 @@
 | RES608 | [信雅达Java一面二次解析：NL2SQL项目](https://mj.mianlingai.com/interview/xinyada-java-first-round-2819837/) | 未确认/持续更新 | 已读正文 | 已读汇编，未找到牛客原帖。2026-03为汇编标注月份，首发和面试日期未知；公司名沿用汇编。 |
 | RES609 | [快手AI Infra题单解析（含明显歧义）](https://www.nowcoder.com/discuss/904326953174323200) | 2026-07-08 | 已读正文 | 正文缺少个人面试叙述。“常见量化策略”回答的是金融策略，与模型量化不符，这段不宜作答案参考。 |
 | RES610 | [腾讯混元Infra二面二次解析：GPU、KV与算子](https://mj.mianlingai.com/interview/tencent-hunyuan-ai-infra-second-round-2926933/) | 未确认/持续更新 | 已读正文 | 已读汇编；找到的牛客原帖在查阅时只显示页面框架，未取得正文。2026-10为报道月份，原帖日期未知；性能和架构说法仍需对照官方资料。 |
+| RES611 | [DeepSeek Agent Harness 二面题目解析](https://www.nowcoder.com/discuss/960160839963545600) | 2026-12-09 | 已读正文 | 牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。 |
+| RES612 | [MiniMax 大模型与 Agent 面试题目解析](https://www.nowcoder.com/discuss/959797580785815552) | 2026-12-08 | 已读正文 | 牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。 |
+| RES613 | [米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](https://www.nowcoder.com/discuss/959434942390243328) | 2026-12-07 | 已读正文 | 牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。 |
+| RES614 | [华为大模型算法一面题目解析](https://www.nowcoder.com/discuss/958350510338183168) | 2026-12-04 | 已读正文 | 牛客公开栏目整理稿。面试日期取标题月日，首发日期取页面时间。 |
+| RES615 | [大模型面试复习手册](https://yxwang1215.top/interview/) | 未确认/持续更新 | 已读正文 | 页面标注更新于 2026-12-06。材料按复习手册收录。 |
 
 ## 论文、官方仓库与文档
 

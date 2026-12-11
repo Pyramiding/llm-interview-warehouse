@@ -2,7 +2,7 @@
 
 [返回招聘索引](../README.md) · [网页校招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E6%A0%A1%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页社招](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E7%A4%BE%E6%8B%9B&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [网页实习](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&company=%E7%99%BE%E5%BA%A6&job_type=%E5%AE%9E%E4%B9%A0&platform=%E6%8B%9B%E8%81%98%E5%AE%98%E7%BD%91#library) · [企业校招](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) · [企业社招](https://talent.baidu.com/jobs/list?recruitType=SOCIAL)
 
-共 35 条岗位与 JD。投递前可在条目的招聘原页确认状态。
+共 36 条岗位与 JD。投递前可在条目的招聘原页确认状态。
 
 ## 校招（17）
 
@@ -415,7 +415,7 @@ Agent 与 RAG · 校招 · 北京 · 有投递入口
 
 涉及技术关键词为 Agent、推理能力、多智能体、RAG、Agent 评测、模型评测、长期记忆、世界模型、多模态。
 
-## 社招（12）
+## 社招（13）
 
 <a id="job034"></a>
 
@@ -708,6 +708,30 @@ LLM Infra 与推理 · 社招 · 北京、上海、深圳 · 有投递入口
 - 要求涉及强化学习、推荐系统、查询理解、多模态、C++、机器学习、深度学习。
 
 涉及技术关键词为 多模态、强化学习、推荐系统、查询理解、深度学习、C++、机器学习、NLP。
+
+<a id="job1354"></a>
+
+### JOB1354 · 百度 · 大模型数据策略研发工程师（J105694）
+
+预训练与数据 · 社招 · 北京 · 有投递入口
+
+[在原平台查看](https://talent.baidu.com/jobs/detail/SOCIAL/237b35c5-88f4-4c89-82e5-fee3660c8acf) · [网页 JD](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1354)
+
+招聘官网 · 已读公开 JD · 核验于 2026-12-11。查阅到官方职位详情、职责和要求，页面有投递入口。
+
+团队 / 业务为 应用模型研发部。
+
+原页日期 2026-12-09
+
+**主要职责**
+
+- 研发大模型数据策略，围绕 Agentic RL 改进数据生产、质量控制和效果验证。
+
+**任职要求**
+
+- 有 NLP 和机器学习基础，熟悉大模型数据工程、预训练或后训练与强化学习。
+
+涉及技术关键词为 数据策略、Agentic RL、数据工程、RLHF。
 
 ## 实习（6）
 

@@ -6,7 +6,7 @@
 
 ## 公司快速导航
 
-[Amazon](#company-001) · [Avaamo](#company-002) · [BOSS直聘](#company-003) · [Google](#company-004) · [Groww](#company-005) · [IDEA研究院](#company-006) · [Kotak Mahindra Bank](#company-007) · [Meta](#company-008) · [MiniMax](#company-009) · [Mozilla.ai](#company-010) · [NVIDIA](#company-011) · [OPPO](#company-012) · [OpenAI](#company-013) · [Rippling](#company-014) · [Shopee](#company-015) · [Soul](#company-016) · [Stripe](#company-017) · [eBay](#company-018) · [xAI](#company-019) · [三星西安研究所](#company-020) · [上海人工智能实验室](#company-021) · [中兴](#company-022) · [云从科技](#company-023) · [京东](#company-024) · [作业帮](#company-025) · [信雅达](#company-026) · [光轮智能](#company-027) · [公司未明确](#company-028) · [北京星龙数智科技](#company-029) · [华为](#company-030) · [去哪儿](#company-031) · [同程旅行](#company-032) · [后摩智能](#company-033) · [哈啰](#company-034) · [哔哩哔哩](#company-035) · [商汤科技](#company-036) · [地平线](#company-037) · [好未来](#company-038) · [字节](#company-039) · [寒武纪](#company-040) · [小红书](#company-041) · [得物](#company-042) · [微软](#company-043) · [快手](#company-044) · [拼多多](#company-045) · [携程](#company-046) · [摩尔线程](#company-047) · [数字政通](#company-048) · [斑马智行](#company-049) · [昆仑万维](#company-050) · [智元机器人](#company-051) · [智源研究院](#company-052) · [智谱](#company-053) · [月之暗面](#company-054) · [有赞](#company-055) · [未逐公司归属的复盘](#company-056) · [标贝科技](#company-057) · [水滴](#company-058) · [泰康资产](#company-059) · [海康威视](#company-060) · [滴滴](#company-061) · [潞晨科技](#company-062) · [理想](#company-063) · [百川智能](#company-064) · [百度](#company-065) · [百度昆仑芯](#company-066) · [盛大集团](#company-067) · [科大讯飞](#company-068) · [第四范式](#company-069) · [米哈游](#company-070) · [绿盟科技](#company-071) · [网易](#company-072) · [网易有道](#company-073) · [美团](#company-074) · [腾讯](#company-075) · [腾讯音乐娱乐集团](#company-076) · [蔚来](#company-077) · [蚂蚁集团](#company-078) · [衔远科技](#company-079) · [视源股份](#company-080) · [贝壳找房](#company-081) · [边塞科技](#company-082) · [释然科技](#company-083) · [金山](#company-084) · [金山办公](#company-085) · [长鑫存储](#company-086) · [阶跃星辰](#company-087) · [阿里](#company-088) · [阿里夸克](#company-089) · [零一万物](#company-090) · [面壁智能](#company-091)
+[Amazon](#company-001) · [Avaamo](#company-002) · [BOSS直聘](#company-003) · [DeepSeek](#company-004) · [Google](#company-005) · [Groww](#company-006) · [IDEA研究院](#company-007) · [Kotak Mahindra Bank](#company-008) · [Meta](#company-009) · [MiniMax](#company-010) · [Mozilla.ai](#company-011) · [NVIDIA](#company-012) · [OPPO](#company-013) · [OpenAI](#company-014) · [Rippling](#company-015) · [Shopee](#company-016) · [Soul](#company-017) · [Stripe](#company-018) · [eBay](#company-019) · [xAI](#company-020) · [三星西安研究所](#company-021) · [上海人工智能实验室](#company-022) · [中兴](#company-023) · [云从科技](#company-024) · [云深处](#company-025) · [京东](#company-026) · [作业帮](#company-027) · [信雅达](#company-028) · [光轮智能](#company-029) · [公司未明确](#company-030) · [北京星龙数智科技](#company-031) · [华为](#company-032) · [华宇信息](#company-033) · [去哪儿](#company-034) · [同程旅行](#company-035) · [后摩智能](#company-036) · [哈啰](#company-037) · [哔哩哔哩](#company-038) · [商汤科技](#company-039) · [地平线](#company-040) · [多益网络](#company-041) · [好未来](#company-042) · [字节](#company-043) · [实在智能](#company-044) · [寒武纪](#company-045) · [小红书](#company-046) · [得物](#company-047) · [微软](#company-048) · [快手](#company-049) · [拼多多](#company-050) · [携程](#company-051) · [摩尔线程](#company-052) · [数字政通](#company-053) · [斑马智行](#company-054) · [昆仑万维](#company-055) · [智元机器人](#company-056) · [智源研究院](#company-057) · [智谱](#company-058) · [月之暗面](#company-059) · [有赞](#company-060) · [有鹿机器人](#company-061) · [未逐公司归属的复盘](#company-062) · [标贝科技](#company-063) · [水滴](#company-064) · [泰康资产](#company-065) · [海康威视](#company-066) · [滴滴](#company-067) · [潞晨科技](#company-068) · [理想](#company-069) · [白犀牛](#company-070) · [百川智能](#company-071) · [百度](#company-072) · [百度昆仑芯](#company-073) · [盛大集团](#company-074) · [科大讯飞](#company-075) · [第四范式](#company-076) · [米哈游](#company-077) · [绿盟科技](#company-078) · [网易](#company-079) · [网易有道](#company-080) · [美团](#company-081) · [腾讯](#company-082) · [腾讯音乐娱乐集团](#company-083) · [蔚来](#company-084) · [蚂蚁集团](#company-085) · [衔远科技](#company-086) · [视源股份](#company-087) · [贝壳找房](#company-088) · [边塞科技](#company-089) · [道通科技](#company-090) · [释然科技](#company-091) · [金山](#company-092) · [金山办公](#company-093) · [长鑫存储](#company-094) · [阶跃星辰](#company-095) · [阿里](#company-096) · [阿里夸克](#company-097) · [零一万物](#company-098) · [面壁智能](#company-099)
 
 阿里云、达摩院等名称在导航里合并到集团，条目保留原帖写法。公司不明和多公司未分段的文章单列。
 
@@ -38,6 +38,18 @@
 
 <a id="company-004"></a>
 
+## DeepSeek
+
+### 面经（0篇）
+
+暂未收录面经。
+
+### 参考资料
+
+- [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
+
+<a id="company-005"></a>
+
 ## Google
 
 ### 面经（2篇）
@@ -49,7 +61,7 @@
 
 - [RES305 · Google MLE \| L6 \| Interview Experience and Resources for preparation](resources.md#res305)（备考资料） — 已读正文
 
-<a id="company-005"></a>
+<a id="company-006"></a>
 
 ## Groww
 
@@ -57,7 +69,7 @@
 
 - [INT230 · Groww SDE intern Interview Experience (AI/LLM) role | 6 month](README.md#int230)（2025；SDE Intern（AI/LLM，六个月））
 
-<a id="company-006"></a>
+<a id="company-007"></a>
 
 ## IDEA研究院
 
@@ -65,7 +77,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-007"></a>
+<a id="company-008"></a>
 
 ## Kotak Mahindra Bank
 
@@ -73,7 +85,7 @@
 
 - [INT229 · Kotak Mahindra Bank Data Scientist Interview Experience](README.md#int229)（年份未确认；Data Science / SDE1（作者表述））
 
-<a id="company-008"></a>
+<a id="company-009"></a>
 
 ## Meta
 
@@ -85,7 +97,7 @@
 
 - [RES306 · Meta \| SWE-ML \| E5 \| London \| Offer](resources.md#res306)（备考资料） — 已读正文
 
-<a id="company-009"></a>
+<a id="company-010"></a>
 
 ## MiniMax
 
@@ -98,7 +110,11 @@
 - [INT526 · MiniMax AI Infra 平台研发一面](README.md#int526)（2026；AI Infra 平台研发一面）
 - [INT525 · MiniMax AI Infra 平台研发二面](README.md#int525)（2026；AI Infra 平台研发二面）
 
-<a id="company-010"></a>
+### 参考资料
+
+- [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
+
+<a id="company-011"></a>
 
 ## Mozilla.ai
 
@@ -106,7 +122,7 @@
 
 - [IB005 · 小众过经：LLM初创Mozilla.ai Research Scientist](README.md#ib005)（2023；Research Scientist）
 
-<a id="company-011"></a>
+<a id="company-012"></a>
 
 ## NVIDIA
 
@@ -115,7 +131,7 @@
 - [INT032 · 分享俩挂得很彻底的挂经，xAI & 英伟达](README.md#int032)（2023；模型算法/Research Scientist）
 - [INT034 · 英伟达, 深度学习框架岗工程师面经](README.md#int034)（2023；深度学习框架工程师）
 
-<a id="company-012"></a>
+<a id="company-013"></a>
 
 ## OPPO
 
@@ -123,7 +139,7 @@
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
 
-<a id="company-013"></a>
+<a id="company-014"></a>
 
 ## OpenAI
 
@@ -131,7 +147,7 @@
 
 - [INT033 · OpenAI，面试总结（非面经），挂了。](README.md#int033)（2023；未明确（面试体验复盘））
 
-<a id="company-014"></a>
+<a id="company-015"></a>
 
 ## Rippling
 
@@ -143,7 +159,7 @@
 
 - [RES307 · Rippling SDE 2 L6 2026](resources.md#res307)（备考资料） — 已读正文
 
-<a id="company-015"></a>
+<a id="company-016"></a>
 
 ## Shopee
 
@@ -156,7 +172,7 @@
 
 - [RES211 · 搜推、NLP 与大模型岗位面试题整理：含飞猪/Shopee/得物（编目标题）](resources.md#res211) — 仅搜索摘要
 
-<a id="company-016"></a>
+<a id="company-017"></a>
 
 ## Soul
 
@@ -164,7 +180,7 @@
 
 - [INT516 · Ai Agent实习面经-Soul](README.md#int516)（2026；AI Agent前端实习面经）
 
-<a id="company-017"></a>
+<a id="company-018"></a>
 
 ## Stripe
 
@@ -172,7 +188,7 @@
 
 - [IB007 · 条纹MLE七轮面试完整过经](README.md#ib007)（2024；Machine Learning Engineer）
 
-<a id="company-018"></a>
+<a id="company-019"></a>
 
 ## eBay
 
@@ -184,7 +200,7 @@
 
 - [RES303 · 分享｜eBay-AI算法工程师&字节数据科学面经（同源镜像）](resources.md#res303)（转载） — 已读正文
 
-<a id="company-019"></a>
+<a id="company-020"></a>
 
 ## xAI
 
@@ -192,7 +208,7 @@
 
 - [INT032 · 分享俩挂得很彻底的挂经，xAI & 英伟达](README.md#int032)（2023；模型算法/Research Scientist）
 
-<a id="company-020"></a>
+<a id="company-021"></a>
 
 ## 三星西安研究所
 
@@ -200,7 +216,7 @@
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
 
-<a id="company-021"></a>
+<a id="company-022"></a>
 
 ## 上海人工智能实验室
 
@@ -208,7 +224,7 @@
 
 - [INT007 · 上海人工智能实验室大模型算法实习面经](README.md#int007)（2024；大模型算法实习/预训练）
 
-<a id="company-022"></a>
+<a id="company-023"></a>
 
 ## 中兴
 
@@ -217,7 +233,7 @@
 - [INT108 · 机械转算法经历记录：含 2023—2024 大模型面试（编目标题）](README.md#int108)（2023；NLP/大模型算法与 Agent 应用）
 - [INT510 · 中兴 实习 agent开发 一面凉经](README.md#int510)（2026；Agent开发实习一面）
 
-<a id="company-023"></a>
+<a id="company-024"></a>
 
 ## 云从科技
 
@@ -225,7 +241,15 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-024"></a>
+<a id="company-025"></a>
+
+## 云深处
+
+### 面经（1篇）
+
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+
+<a id="company-026"></a>
 
 ## 京东
 
@@ -235,7 +259,7 @@
 - [INT204 · 京东零售大模型搜索算法实习一面](README.md#int204)（年份未确认；京东零售/大模型搜索算法实习）
 - [INT547 · 京东零售商品审核 Agent 一、二面](README.md#int547)（2026；商品审核 Agent 应用一、二面）
 
-<a id="company-025"></a>
+<a id="company-027"></a>
 
 ## 作业帮
 
@@ -243,7 +267,7 @@
 
 - [INT036 · 2025届NLP算法岗实习面经](README.md#int036)（2024；NLP/搜索/大模型实习）
 
-<a id="company-026"></a>
+<a id="company-028"></a>
 
 ## 信雅达
 
@@ -255,7 +279,7 @@
 
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](resources.md#res608) — 已读正文
 
-<a id="company-027"></a>
+<a id="company-029"></a>
 
 ## 光轮智能
 
@@ -263,7 +287,7 @@
 
 - [INT535 · 光轮 Data Infra 二面](README.md#int535)（2026；Data Infra 二面）
 
-<a id="company-028"></a>
+<a id="company-030"></a>
 
 ## 公司未明确
 
@@ -321,7 +345,7 @@
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
 
-<a id="company-029"></a>
+<a id="company-031"></a>
 
 ## 北京星龙数智科技
 
@@ -329,7 +353,7 @@
 
 - [INT027 · 面经复盘（2026.5.7）](README.md#int027)（2026；后端/大模型应用实习）
 
-<a id="company-030"></a>
+<a id="company-032"></a>
 
 ## 华为
 
@@ -337,7 +361,19 @@
 
 - [INT036 · 2025届NLP算法岗实习面经](README.md#int036)（2024；NLP/搜索/大模型实习）
 
-<a id="company-031"></a>
+### 参考资料
+
+- [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
+
+<a id="company-033"></a>
+
+## 华宇信息
+
+### 面经（1篇）
+
+- [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
+
+<a id="company-034"></a>
 
 ## 去哪儿
 
@@ -345,7 +381,7 @@
 
 - [INT036 · 2025届NLP算法岗实习面经](README.md#int036)（2024；NLP/搜索/大模型实习）
 
-<a id="company-032"></a>
+<a id="company-035"></a>
 
 ## 同程旅行
 
@@ -353,7 +389,7 @@
 
 - [INT544 · 同程全栈一面](README.md#int544)（2026；全栈开发一面）
 
-<a id="company-033"></a>
+<a id="company-036"></a>
 
 ## 后摩智能
 
@@ -361,7 +397,7 @@
 
 - [INT309 · 10月面试退展](README.md#int309)（2026；量化/推理/编译器/搜广推Infra多公司复盘）
 
-<a id="company-034"></a>
+<a id="company-037"></a>
 
 ## 哈啰
 
@@ -373,15 +409,16 @@
 
 - [RES105 · 大模型面试汇总：哈啰大模型算法](resources.md#res105) — 仅搜索摘要
 
-<a id="company-035"></a>
+<a id="company-038"></a>
 
 ## 哔哩哔哩
 
-### 面经（1篇）
+### 面经（2篇）
 
 - [INT030 · 后端/全栈面经一次性放出](README.md#int030)（2026；后端/Agent/AI Coding）
+- [INT562 · B 站数据平台一面 · Agent 任务与事件并发](README.md#int562)（2026；数据平台一面）
 
-<a id="company-036"></a>
+<a id="company-039"></a>
 
 ## 商汤科技
 
@@ -389,7 +426,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-037"></a>
+<a id="company-040"></a>
 
 ## 地平线
 
@@ -397,7 +434,15 @@
 
 - [INT309 · 10月面试退展](README.md#int309)（2026；量化/推理/编译器/搜广推Infra多公司复盘）
 
-<a id="company-038"></a>
+<a id="company-041"></a>
+
+## 多益网络
+
+### 面经（1篇）
+
+- [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
+
+<a id="company-042"></a>
 
 ## 好未来
 
@@ -405,11 +450,11 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-039"></a>
+<a id="company-043"></a>
 
 ## 字节
 
-### 面经（44篇）
+### 面经（47篇）
 
 - [INT010 · 字节 大模型算法 一二三面 面经](README.md#int010)（2024；大模型算法）
 - [INT017 · 字节 腾讯 小红书 一面面经 + 字节二面 + 字节hr面](README.md#int017)（2025；算法/多模态实习）
@@ -455,6 +500,9 @@
 - [INT546 · 字节后台开发秋招一面](README.md#int546)（2026；后台开发秋招一面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
 - [INT554 · 字节跳动 AI Agent 开发工程师三面](README.md#int554)（2026；AI Agent 开发工程师三面）
+- [INT567 · 字节 AI 应用开发一面 · AI Coding 与高并发设计](README.md#int567)（2026；AI 应用开发一面）
+- [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
 
 ### 参考资料
 
@@ -473,7 +521,15 @@
 - [RES501 · 字节 Agent 开发二面](resources.md#res501)（备考资料） — 已读正文
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
 
-<a id="company-040"></a>
+<a id="company-044"></a>
+
+## 实在智能
+
+### 面经（1篇）
+
+- [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
+
+<a id="company-045"></a>
 
 ## 寒武纪
 
@@ -481,11 +537,11 @@
 
 - [INT219 · 2025春招实习面经汇总（已接阿里offer）](README.md#int219)（2025；AI Infra/C++/大模型训练与推理系统实习（多岗位复盘））
 
-<a id="company-041"></a>
+<a id="company-046"></a>
 
 ## 小红书
 
-### 面经（8篇）
+### 面经（11篇）
 
 - [INT017 · 字节 腾讯 小红书 一面面经 + 字节二面 + 字节hr面](README.md#int017)（2025；算法/多模态实习）
 - [INT041 · 2025届搜广推算法方向求职历程（SSP、头部计划）](README.md#int041)（2024；搜广推算法校招/实习）
@@ -495,13 +551,16 @@
 - [INT414 · 小红书端侧推理一面：手机只有 6G 内存，你的模型凭什么上去](README.md#int414)（2026；端侧推理一面）
 - [INT508 · 小红书暑期实习 AI全栈开发 二面](README.md#int508)（2026；AI全栈暑期实习二面：NL2SQL）
 - [INT529 · 小红书 Agent 日常实习面经](README.md#int529)（2026；Agent 日常实习面试）
+- [INT559 · 小红书跨境电商 AI 全栈面试 · AI 协作与幂等](README.md#int559)（2026；跨境电商 AI 全栈面试）
+- [INT560 · 小红书大模型实习算法面试 · 后训练与显存估算](README.md#int560)（2026；大模型算法实习技术面、二面）
+- [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570)（2026；AI 全栈日常实习一、二面）
 
 ### 参考资料
 
 - [RB015 · 26秋招大模型技术岗位面试题+面经（九）：小红书](resources.md#rb015) — 仅搜索摘要
 - [RES507 · 小红书PE AI与全栈 一面秒挂？](resources.md#res507) — 已读正文
 
-<a id="company-042"></a>
+<a id="company-047"></a>
 
 ## 得物
 
@@ -516,7 +575,7 @@
 - [RES211 · 搜推、NLP 与大模型岗位面试题整理：含飞猪/Shopee/得物（编目标题）](resources.md#res211) — 仅搜索摘要
 - [RES225 · 得物-算法工程师面经（本人大模型方向）](resources.md#res225) — 已读正文
 
-<a id="company-043"></a>
+<a id="company-048"></a>
 
 ## 微软
 
@@ -528,11 +587,11 @@
 
 - [RES304 · Microsoft L65 Interview Experience](resources.md#res304) — 已读正文
 
-<a id="company-044"></a>
+<a id="company-049"></a>
 
 ## 快手
 
-### 面经（13篇）
+### 面经（16篇）
 
 - [INT018 · 整理下近期的大模型日常实习面经](README.md#int018)（2025；大模型/多模态日常实习）
 - [INT028 · 27实习快手NLP算法面经分享](README.md#int028)（2026；NLP算法实习）
@@ -547,6 +606,9 @@
 - [INT548 · 快手 AI Platform 面经](README.md#int548)（2026；AI Platform 秋招技术面）
 - [INT531 · 快手电商一面](README.md#int531)（2026；快手电商实习一面（代码审查项目））
 - [INT523 · 快手大模型算法实习面经](README.md#int523)（2026；大模型算法实习）
+- [INT557 · 快手 AI 应用开发一面 · 知识库选型与链路排查](README.md#int557)（2026；28 届 AI 应用开发一面）
+- [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565)（2026；直播推荐算法实习一面）
+- [INT571 · 快手 AI 应用开发一二三面 · Harness 与 AI Coding](README.md#int571)（2026；AI 应用开发一、二、三面）
 
 ### 参考资料
 
@@ -555,7 +617,7 @@
 - [RES401 · 快手客户端 - 中台infra - 面经](resources.md#res401)（备考资料） — 已读正文
 - [RES609 · 快手AI Infra题单解析（含明显歧义）](resources.md#res609) — 已读正文
 
-<a id="company-045"></a>
+<a id="company-050"></a>
 
 ## 拼多多
 
@@ -573,7 +635,7 @@
 - [RES212 · 拼多多 TEMU 大模型算法岗面试转述（编目标题）](resources.md#res212) — 已读正文
 - [RES506 · 拼多多 AI Agent 岗一、二面](resources.md#res506)（备考资料） — 已读正文
 
-<a id="company-046"></a>
+<a id="company-051"></a>
 
 ## 携程
 
@@ -581,7 +643,7 @@
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
 
-<a id="company-047"></a>
+<a id="company-052"></a>
 
 ## 摩尔线程
 
@@ -589,7 +651,7 @@
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
 
-<a id="company-048"></a>
+<a id="company-053"></a>
 
 ## 数字政通
 
@@ -597,7 +659,7 @@
 
 - [INT530 · 数字政通 Agent 研发二面](README.md#int530)（2026；Agent 研发二面）
 
-<a id="company-049"></a>
+<a id="company-054"></a>
 
 ## 斑马智行
 
@@ -605,7 +667,7 @@
 
 - [INT009 · 阿里斑马智行 - NLP算法工程师面经](README.md#int009)（2024；NLP算法）
 
-<a id="company-050"></a>
+<a id="company-055"></a>
 
 ## 昆仑万维
 
@@ -613,7 +675,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-051"></a>
+<a id="company-056"></a>
 
 ## 智元机器人
 
@@ -621,7 +683,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-052"></a>
+<a id="company-057"></a>
 
 ## 智源研究院
 
@@ -629,7 +691,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-053"></a>
+<a id="company-058"></a>
 
 ## 智谱
 
@@ -641,7 +703,7 @@
 
 - [RES112 · 智普AIGC产品实习生上岸面经（已拿offer）](resources.md#res112) — 仅搜索摘要
 
-<a id="company-054"></a>
+<a id="company-059"></a>
 
 ## 月之暗面
 
@@ -650,7 +712,7 @@
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 - [IB001 · 八年前端分享最近两周面试情况](README.md#ib001)（2025；大模型应用后端/AI全栈）
 
-<a id="company-055"></a>
+<a id="company-060"></a>
 
 ## 有赞
 
@@ -658,11 +720,19 @@
 
 - [INT224 · 有赞面经](README.md#int224)（年份未确认；技术面，具体职位名未写（Java后端与RAG项目））
 
-<a id="company-056"></a>
+<a id="company-061"></a>
+
+## 有鹿机器人
+
+### 面经（1篇）
+
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+
+<a id="company-062"></a>
 
 ## 未逐公司归属的复盘
 
-### 面经（7篇）
+### 面经（9篇）
 
 - [INT002 · 2023秋招nlp算法面经](README.md#int002)（2023；NLP算法）
 - [INT008 · 大模型基础架构岗面经（二）](README.md#int008)（2024；大模型基础架构）
@@ -671,8 +741,14 @@
 - [INT021 · 大模型应用开发面经（5年经验）](README.md#int021)（2025；大模型应用开发/社招）
 - [INT029 · 秋招实录｜连面3场AI-Agent后端岗](README.md#int029)（2026；AI Agent后端/校招）
 - [INT030 · 后端/全栈面经一次性放出](README.md#int030)（2026；后端/Agent/AI Coding）
+- [INT558 · AI 应用开发一面 · ReAct 及长上下文](README.md#int558)（2026；AI 应用开发一面）
+- [INT564 · 广州小公司 AI 开发实习 · 多格式文档检索](README.md#int564)（2026；AI 开发实习技术面）
 
-<a id="company-057"></a>
+### 参考资料
+
+- [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+
+<a id="company-063"></a>
 
 ## 标贝科技
 
@@ -680,7 +756,7 @@
 
 - [INT111 · 算法岗-日常实习-面经](README.md#int111)（2025；语音/时序算法实习为主，兼有大模型与其他算法岗位）
 
-<a id="company-058"></a>
+<a id="company-064"></a>
 
 ## 水滴
 
@@ -688,7 +764,7 @@
 
 - [INT301 · 水滴秋招AI全栈（北京）凉经](README.md#int301)（2026；AI全栈秋招（北京，一二面））
 
-<a id="company-059"></a>
+<a id="company-065"></a>
 
 ## 泰康资产
 
@@ -696,7 +772,7 @@
 
 - [INT524 · 泰康资产总部软件开发秋招面经](README.md#int524)（2026；总部软件开发秋招技术面）
 
-<a id="company-060"></a>
+<a id="company-066"></a>
 
 ## 海康威视
 
@@ -704,7 +780,7 @@
 
 - [INT545 · 海康威视总部 Agent 开发实习一面](README.md#int545)（2026；Agent 开发日常实习一面）
 
-<a id="company-061"></a>
+<a id="company-067"></a>
 
 ## 滴滴
 
@@ -717,7 +793,7 @@
 - [INT533 · 滴滴 AI 应用与 Java 后端秋招一面](README.md#int533)（2026；AI 应用 / Java 后端秋招一面）
 - [INT532 · 滴滴 AI 应用与 Java 后端秋招二面](README.md#int532)（2026；AI 应用 / Java 后端秋招二面）
 
-<a id="company-062"></a>
+<a id="company-068"></a>
 
 ## 潞晨科技
 
@@ -725,7 +801,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-063"></a>
+<a id="company-069"></a>
 
 ## 理想
 
@@ -737,7 +813,15 @@
 
 - [RES226 · 理想大模型算法工程师面试，被嗯在地上摩擦](resources.md#res226) — 已读正文
 
-<a id="company-064"></a>
+<a id="company-070"></a>
+
+## 白犀牛
+
+### 面经（1篇）
+
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+
+<a id="company-071"></a>
 
 ## 百川智能
 
@@ -746,7 +830,7 @@
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 - [INT507 · 百川智能医疗大模型后训练面经](README.md#int507)（2026；医疗大模型后训练一面）
 
-<a id="company-065"></a>
+<a id="company-072"></a>
 
 ## 百度
 
@@ -774,7 +858,7 @@
 - [RES103 · 百度大模型面经流程内容爆料](resources.md#res103) — 已读正文
 - [RES402 · 【三年面试五年模拟】2026-09-22_百度 AI智能体算法 一面、二面、三面面经（含完整答案）](resources.md#res402) — 已读正文
 
-<a id="company-066"></a>
+<a id="company-073"></a>
 
 ## 百度昆仑芯
 
@@ -782,7 +866,7 @@
 
 - [INT005 · 百度昆仑芯-深度学习框架高性能研发实习生面经](README.md#int005)（2023；框架/高性能研发实习）
 
-<a id="company-067"></a>
+<a id="company-074"></a>
 
 ## 盛大集团
 
@@ -790,11 +874,11 @@
 
 - [IB002 · 盛大集团面经：Agent/全栈三轮复盘](README.md#ib002)（2026；Agent/全栈）
 
-<a id="company-068"></a>
+<a id="company-075"></a>
 
 ## 科大讯飞
 
-### 面经（7篇）
+### 面经（8篇）
 
 - [INT306 · 10.26 科大讯飞 推理工程部 AI Infra 一面](README.md#int306)（2026；星火推理工程部AI Infra一面）
 - [INT411 · 科大讯飞后端 timeline&面经](README.md#int411)（2026；后端秋招一二面及HR面复盘）
@@ -803,8 +887,9 @@
 - [INT522 · 科大讯飞秋招一面](README.md#int522)（2026；秋招一面（Agent 应用相关））
 - [INT521 · 科大讯飞秋招二面](README.md#int521)（2026；秋招二面（Agent 应用相关））
 - [INT555 · 科大讯飞 Agent 秋招二面复盘](README.md#int555)（2026；秋招二面（Agent 应用相关））
+- [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
 
-<a id="company-069"></a>
+<a id="company-076"></a>
 
 ## 第四范式
 
@@ -812,7 +897,7 @@
 
 - [INT515 · 第四范式一面](README.md#int515)（2025；一面：合同审查RAG与国产卡适配）
 
-<a id="company-070"></a>
+<a id="company-077"></a>
 
 ## 米哈游
 
@@ -821,7 +906,11 @@
 - [INT042 · 本科生24暑期实习NLP（Infra & LLM）算法工程师面经](README.md#int042)（2024；NLP/AI Infra训练实习）
 - [INT540 · 米哈游 NPC Agent 一面](README.md#int540)（2026；游戏 NPC Agent 一面）
 
-<a id="company-071"></a>
+### 参考资料
+
+- [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
+
+<a id="company-078"></a>
 
 ## 绿盟科技
 
@@ -829,7 +918,7 @@
 
 - [INT527 · 绿盟科技 AI 研发工程师一、二面](README.md#int527)（2026；AI 研发工程师校招一、二面）
 
-<a id="company-072"></a>
+<a id="company-079"></a>
 
 ## 网易
 
@@ -840,7 +929,7 @@
 - [INT305 · 网易云音乐 全栈开发 一面](README.md#int305)（2026；全栈开发一面）
 - [INT308 · 网易云音乐全栈二面](README.md#int308)（2026；全栈秋招二面）
 
-<a id="company-073"></a>
+<a id="company-080"></a>
 
 ## 网易有道
 
@@ -848,7 +937,7 @@
 
 - [INT015 · 网易有道 多模态实习（20250120）](README.md#int015)（2025；OCR/多模态实习）
 
-<a id="company-074"></a>
+<a id="company-081"></a>
 
 ## 美团
 
@@ -879,11 +968,11 @@
 - [RES222 · 爆料美团大模型算法面经](resources.md#res222)（转载） — 已读正文
 - [RES505 · 美团 Agent 开发一面](resources.md#res505)（备考资料） — 已读正文
 
-<a id="company-075"></a>
+<a id="company-082"></a>
 
 ## 腾讯
 
-### 面经（13篇）
+### 面经（15篇）
 
 - [INT017 · 字节 腾讯 小红书 一面面经 + 字节二面 + 字节hr面](README.md#int017)（2025；算法/多模态实习）
 - [INT036 · 2025届NLP算法岗实习面经](README.md#int036)（2024；NLP/搜索/大模型实习）
@@ -898,6 +987,8 @@
 - [INT321 · 腾讯WXG-日常一面面经](README.md#int321)（2026；WXG后端日常实习一面）
 - [INT517 · 腾讯 260824 一面面经](README.md#int517)（2026；安全技术/风控算法方向Agent一面）
 - [INT553 · 腾讯 Agent 开发一面](README.md#int553)（2026；Agent 开发一面）
+- [INT556 · 腾讯算法面经 · 自进化 Harness 与 Agentic RL](README.md#int556)（2026；算法一、二面）
+- [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 
 ### 参考资料
 
@@ -906,7 +997,7 @@
 - [RES406 · 腾讯 Agent 开发一面｜我的备考题单](resources.md#res406)（备考资料） — 已读正文
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610) — 已读正文
 
-<a id="company-076"></a>
+<a id="company-083"></a>
 
 ## 腾讯音乐娱乐集团
 
@@ -914,15 +1005,16 @@
 
 - [INT212 · 大模型暑期实习面经｜腾讯音乐娱乐集团 技术研究—自然语言处理](README.md#int212)（2025；QQ 音乐/技术研究/NLP 暑期实习）
 
-<a id="company-077"></a>
+<a id="company-084"></a>
 
 ## 蔚来
 
-### 面经（1篇）
+### 面经（2篇）
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
+- [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
 
-<a id="company-078"></a>
+<a id="company-085"></a>
 
 ## 蚂蚁集团
 
@@ -940,7 +1032,7 @@
 - [RES201 · 支付宝营销产品AI+营销产品面经 二面](resources.md#res201) — 仅搜索摘要
 - [RES216 · 蚂蚁集团 AI Agent 开发：复活赛深挖 CR Agent，问得比任何一家都深](resources.md#res216) — 已读正文
 
-<a id="company-079"></a>
+<a id="company-086"></a>
 
 ## 衔远科技
 
@@ -948,7 +1040,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-080"></a>
+<a id="company-087"></a>
 
 ## 视源股份
 
@@ -957,7 +1049,7 @@
 - [INT302 · 10.24 CVTE 视源股份应用开发工程师 一面](README.md#int302)（2026；CVTE应用开发工程师秋招一面）
 - [INT303 · CVTE 秋招 应用开发工程师 一面](README.md#int303)（2026；CVTE应用开发工程师秋招一面）
 
-<a id="company-081"></a>
+<a id="company-088"></a>
 
 ## 贝壳找房
 
@@ -965,7 +1057,7 @@
 
 - [INT111 · 算法岗-日常实习-面经](README.md#int111)（2025；语音/时序算法实习为主，兼有大模型与其他算法岗位）
 
-<a id="company-082"></a>
+<a id="company-089"></a>
 
 ## 边塞科技
 
@@ -973,7 +1065,15 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-083"></a>
+<a id="company-090"></a>
+
+## 道通科技
+
+### 面经（1篇）
+
+- [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
+
+<a id="company-091"></a>
 
 ## 释然科技
 
@@ -985,7 +1085,7 @@
 
 - [RES301 · 面经｜社招释然科技｜一面已凉](resources.md#res301)（备考资料） — 已读正文
 
-<a id="company-084"></a>
+<a id="company-092"></a>
 
 ## 金山
 
@@ -993,7 +1093,7 @@
 
 - [INT006 · NLP & 大模型春招记录](README.md#int006)（2024；NLP/多模态/机器学习）
 
-<a id="company-085"></a>
+<a id="company-093"></a>
 
 ## 金山办公
 
@@ -1001,7 +1101,7 @@
 
 - [INT003 · 金山nlp算法](README.md#int003)（2023；NLP算法）
 
-<a id="company-086"></a>
+<a id="company-094"></a>
 
 ## 长鑫存储
 
@@ -1009,7 +1109,7 @@
 
 - [INT307 · 长鑫存储AI Agent开发工程师一面，面完了！！！](README.md#int307)（2026；AI Agent开发工程师一面）
 
-<a id="company-087"></a>
+<a id="company-095"></a>
 
 ## 阶跃星辰
 
@@ -1017,11 +1117,11 @@
 
 - [INT538 · 阶跃星辰 AI 评测算法一面](README.md#int538)（2026；AI 评测算法一面）
 
-<a id="company-088"></a>
+<a id="company-096"></a>
 
 ## 阿里
 
-### 面经（23篇）
+### 面经（26篇）
 
 - [INT013 · 达摩院 暑期实习 决策智能实验室 大模型算法](README.md#int013)（2024；决策智能/大模型算法）
 - [INT016 · 阿里云 AI平台研发 一面](README.md#int016)（2025；AI平台研发）
@@ -1046,6 +1146,9 @@
 - [INT550 · 淘天 AI Agent 与大模型应用研发二面](README.md#int550)（2026；AI Agent / 大模型应用研发秋招二面）
 - [INT542 · 阿里云后端与 Agent 开发秋招二面](README.md#int542)（2026；后端 / Agent 开发秋招二面）
 - [INT539 · 阿里云 MaaS AI 评测工程师二面](README.md#int539)（2026；MaaS AI 评测工程师二面）
+- [INT566 · 阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收](README.md#int566)（2026；AI 应用开发一面）
+- [INT572 · 阿里 AI 应用开发一面 · AI 参与的方案如何验收](README.md#int572)（2026；AI 应用开发一面）
+- [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574)（2026；千问办公客户端日常实习一面）
 
 ### 参考资料
 
@@ -1060,7 +1163,7 @@
 - [RES404 · 阿里 AI应用开发 二面](resources.md#res404) — 已读正文
 - [RES504 · 阿里国际 AI 应用研发一面](resources.md#res504)（备考资料） — 已读正文
 
-<a id="company-089"></a>
+<a id="company-097"></a>
 
 ## 阿里夸克
 
@@ -1068,7 +1171,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-090"></a>
+<a id="company-098"></a>
 
 ## 零一万物
 
@@ -1076,7 +1179,7 @@
 
 - [INT031 · 国内大模型公司，粗略面经+感受+一些包裹](README.md#int031)（2023；基座预训练算法/框架社招）
 
-<a id="company-091"></a>
+<a id="company-099"></a>
 
 ## 面壁智能
 

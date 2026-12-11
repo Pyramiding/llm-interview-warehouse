@@ -201,7 +201,7 @@ Seed 专项页公开了应届和实习两类条件。实习面向 2027 年 9 月
 
 ## 符合条件的站内岗位档案
 
-以下 27 条记录来自站内该口径的公开档案，状态随旧核验日期一同显示。
+以下 28 条记录来自站内该口径的公开档案，状态随旧核验日期一同显示。
 
 | 公司 | 岗位档案 | 方向 | 城市 | 档案核验日 | 档案状态 | 招聘官网 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -232,3 +232,4 @@ Seed 专项页公开了应届和实习两类条件。实习面向 2027 年 9 月
 | MiniMax | [GPU 集群服务器工程师-2027届](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1315) | LLM Infra 与推理 | 北京、上海 | 2026-11-20 | 有投递入口 | [官网来源](https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7709452370371365183/detail) |
 | MiniMax | [大模型算法工程师-Midtrain Agentic数据方向-2027届](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1339) | 预训练与数据 | 北京、上海 | 2026-11-20 | 有投递入口 | [官网来源](https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7704222782054271283/detail) |
 | MiniMax | [大模型高性能网关工程师-2027届](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1341) | LLM Infra 与推理 | 北京、上海 | 2026-11-20 | 有投递入口 | [官网来源](https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7676403629650381107/detail) |
+| 蚂蚁集团 | [【蚂蚁星】AI算法工程师-大模型评测-27届](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs&record=JOB1350) | Agent 与 RAG | 杭州 | 2026-12-11 | 有投递入口 | [官网来源](https://talent.antgroup.com/campus-position?positionId=261210013305555) |

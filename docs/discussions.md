@@ -6,9 +6,9 @@
 大厂动态收录日报、人事报道和社区观点。有对应的公司回应、公告或报道时，附在条目下方。
 日期为原帖发布时间。部分页面需登录或在 App 里继续阅读，已知限制见各条备注。
 
-共 148 条，按话题分组，组内按发帖日期倒序。
+共 156 条，按话题分组，组内按发帖日期倒序。
 
-[大厂动态（56）](#discussions-bigtech) · [模型与评测（12）](#discussions-models) · [Agent 与编程（14）](#discussions-agents) · [算力与推理（11）](#discussions-infra) · [产品与业务（19）](#discussions-applications) · [求职与职场（29）](#discussions-careers) · [算法与研究（7）](#discussions-research)
+[大厂动态（56）](#discussions-bigtech) · [模型与评测（13）](#discussions-models) · [Agent 与编程（15）](#discussions-agents) · [算力与推理（14）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（8）](#discussions-research)
 
 在网页按来源浏览 [脉脉（28）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（20）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library)
 
@@ -790,6 +790,20 @@ IT之家 · 公司回应 · 2026-10-28 · 已读原帖
 
 ## 模型与评测
 
+<a id="disc149"></a>
+
+### Qwen 4 开放权重，端侧推理怎样测？
+
+Hugging Face · 模型发布 · 2026-12-04 · 已读原帖
+
+发布说明介绍 Qwen4-35B-A3B 的多模态 MoE 结构与长上下文，并列出了不同硬件、运行时和量化格式的试用路径。
+
+**讨论焦点** 在同一设备上对照量化前后首 Token 时延、显存与任务正确率，单独报告长文档的有效证据召回。
+
+文档中的上下文容量、权重格式与端侧表现对应具体运行时和设置。
+
+查阅于 2026-12-11 · [看原帖](https://huggingface.co/blog/qwen4)
+
 <a id="disc141"></a>
 
 ### 百度放出 ERNIE 5.5 Flash Preview 权重，社区怎么验榜单？
@@ -955,6 +969,20 @@ Kimi 发布模型之后，这条帖里的讨论集中在实际编程速度、额
 <a id="discussions-agents"></a>
 
 ## Agent 与编程
+
+<a id="disc154"></a>
+
+### LangSmith 托管 Agent，长任务有哪些状态要持久化？
+
+公司官网 · 开发平台发布 · 2026-12-09 · 已读原帖
+
+LangChain 发布面向持续运行任务的托管 Agent，提供 Studio 原型、代码扩展与多种部署选项。
+
+**讨论焦点** 比较自建和托管方案时，逐项核对状态恢复、动作权限、发布回滚、数据驻留和观测口径。
+
+部署选项、能力范围与交付条件见官方公告。
+
+查阅于 2026-12-11 · [看原帖](https://www.langchain.com/blog/langsmith-managed-agents)
 
 <a id="disc148"></a>
 
@@ -1150,6 +1178,48 @@ Droidance 的开发者展示了在安卓端运行开源 GUI Agent，让它读屏
 
 ## 算力与推理
 
+<a id="disc156"></a>
+
+### ZAYA1.5-8B-Diffusion，怎样在一次前向里起草和验证？
+
+公司官网 · 模型发布 · 2026-12-10 · 已读原帖
+
+Zyphra 发布自投机扩散模型，将候选 Token 的起草与因果验证放入同一次前向。vLLM 的集成文章配有推理配置和测量结果。
+
+**讨论焦点** 区分一次前向起草数、实际接受率、请求吞吐和服务吞吐，再看工作负载怎样影响收益。
+
+速度对比的硬件、基线和负载见发布方及 vLLM 原文。
+
+查阅于 2026-12-11 · [看原帖](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) · [vLLM 集成说明](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion)
+
+<a id="disc151"></a>
+
+### vLLM 0.35.0 发布，镜像与运行时依赖有变化
+
+GitHub · 版本发布 · 2026-12-08 · 已读原帖
+
+新版发布镜像默认使用 Python 3.14，默认 CUDA 构建切到 13.2 系列，发布说明还列出各构建与模型兼容变更。
+
+**讨论焦点** 比较版本前先写清驱动、算子和 Python 扩展的依赖，再用同一模型与负载做启动和推理回归。
+
+PyPI 记录此版本于 12 月 8 日发布。默认镜像配置与可选构建分别以原说明为准。
+
+查阅于 2026-12-11 · [看原帖](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) · [PyPI 发布记录](https://pypi.org/project/vllm/0.35.0/)
+
+<a id="disc150"></a>
+
+### MiniMax 开源 MFlashKV，SSD 上的 KV 怎样跟上稀疏注意力？
+
+GitHub · 开源发布 · 2026-12-07 · 已读原帖
+
+MFlashKV 为长上下文稀疏注意力设计了 SSD 侧 KV 扩展。论文从模型与存储协同角度处理块选择、预取和读盘时延。
+
+**讨论焦点** 在固定工作负载下分别测 HBM 命中、读盘时延和尾部 TPOT，再核对缓存命中变化如何影响吞吐。
+
+日期沿用 MiniMax 的公开发布活动。性能和成本受模型、缓存比例、拓扑及硬件条件影响。
+
+查阅于 2026-12-11 · [看原帖](https://github.com/MiniMax-AI/MFlashKV) · [MFlashKV 论文](https://arxiv.org/abs/2612.09588)
+
 <a id="disc139"></a>
 
 ### OceanBase 发 OceanLake，Agent 检索和离线加工怎么共用一份数据？
@@ -1297,6 +1367,20 @@ V2EX · 部署讨论 · 2026-11-06 · 已读原帖
 <a id="discussions-applications"></a>
 
 ## 产品与业务
+
+<a id="disc153"></a>
+
+### Gemini 企业智能体扩展，如何管跨应用的数据访问？
+
+公司官网 · 产品更新 · 2026-12-09 · 已读原帖
+
+Google 介绍面向企业的 Gemini Agent，覆盖跨日常工具和企业数据工作、自定义智能体与统一治理。
+
+**讨论焦点** 把业务工具的访问权限、证据来源和实际执行结果分开记录，观察跨系统任务的进入和退出条件。
+
+可用地区、客户配置及连接器范围见产品发布原文。
+
+查阅于 2026-12-11 · [看原帖](https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month) · [产品扩展公告](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
 
 <a id="disc144"></a>
 
@@ -1563,6 +1647,20 @@ LINUX DO · 开源项目复盘 · 2026-11-06 · 已读原帖
 <a id="discussions-careers"></a>
 
 ## 求职与职场
+
+<a id="disc155"></a>
+
+### 牛客讨论 · Agent 开发和 AI Infra 岗怎样选？
+
+牛客网 · 求职讨论 · 2026-12-09 · 已读原帖
+
+主帖讨论 Agent 应用和 Infra 岗的需求变化，次日的回应补充了算子、集群、端侧与训练推理相关岗位的学习成本和入门门槛。
+
+**讨论焦点** 把两位作者的判断与公开 JD 对照，按站点样本、准备时间和可复现项目评估岗位匹配度。
+
+两帖均为个人观点。涉及岗位数量和比例的预测需另找公开样本检验。
+
+查阅于 2026-12-11 · [看原帖](https://www.nowcoder.com/feed/main/detail/322fc4951fe84039a05066680bf7f567) · [12 月 10 日回应](https://www.nowcoder.com/discuss/960566145566732288)
 
 <a id="disc145"></a>
 
@@ -1971,6 +2069,20 @@ Hacker News · 职业分工争论 · 2026-11-21 · 已读原帖
 <a id="discussions-research"></a>
 
 ## 算法与研究
+
+<a id="disc152"></a>
+
+### OpenRouter 年度报告怎样定义 Agentic API Key？
+
+公司官网 · 平台报告 · 2026-12-08 · 已读原帖
+
+OpenRouter 按平台流量中的 API Key 行为区分 Agentic 使用，报告称 11 月这类 Key 贡献了平台 79% 的 Token。原文给出了分类口径。
+
+**讨论焦点** 读使用量时分开看 Key、请求、Token 与花费，再检查分类误差和平台用户构成。
+
+日期取发布方公告的 UTC 日期。统计口径覆盖 OpenRouter 平台，其它平台或全市场需独立样本。
+
+查阅于 2026-12-11 · [看原帖](https://openrouter.ai/state-of-ai/2026)
 
 <a id="disc098"></a>
 

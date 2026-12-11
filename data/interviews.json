@@ -6173,5 +6173,780 @@
     ],
     "content_fingerprint": "3fdca0c37709d77e28060e448d811c3f70f8513e26ae2214f6be6678558929a5",
     "platform": "牛客"
+  },
+  {
+    "id": "INT556",
+    "title": "腾讯算法面经 · 自进化 Harness 与 Agentic RL",
+    "url": "https://www.nowcoder.com/feed/main/detail/85e0b157870e4b5bb3fafd5efc422ea6",
+    "year": 2026,
+    "published": "2026-12-11",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "算法一、二面",
+    "topics": [
+      "04",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "一面公开摘录围绕自进化 Harness、变更边界、提案验收与回滚，并追问 Agentic RL 的逐步信用分配及 GIGPO。",
+    "reading_tip": "用一次版本化的改动说明基线、验收指标和回滚点，再准备如何控制评测领域的样本比例。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 技术摘要对应可见的一面部分。",
+    "question_prompts": [
+      "给 Agent 开放哪些可修改对象，效果不达标时怎样恢复？",
+      "同一状态的候选动作如何比较，怎样把奖励归因到动作？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-11T13:05:17+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "78c996792eec65738757b8be1c3d9b7aa3f7116441e91b6ca084b91296c7a1bf"
+  },
+  {
+    "id": "INT557",
+    "title": "快手 AI 应用开发一面 · 知识库选型与链路排查",
+    "url": "https://www.nowcoder.com/feed/main/detail/ede501abc16f445faf1ae77e8cbb9965",
+    "year": 2026,
+    "published": "2026-12-11",
+    "event_date": null,
+    "companies": [
+      "快手"
+    ],
+    "role": "28 届 AI 应用开发一面",
+    "topics": [
+      "06",
+      "07",
+      "08",
+      "13"
+    ],
+    "domains": [],
+    "summary": "从性能根因、Redis 热点和故障恢复问到本地推理、Embedding 选型和 Agent Trace。",
+    "reading_tip": "画出模型、检索、工具和最终响应的跨度；按链路区分各段耗时，并保留每步 Token 与错误码。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "本地运行框架与推理引擎的性能应在哪些一致条件下比较？",
+      "给定一次会话 ID，如何定位具体慢在哪一步？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-11T08:50:19+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-11T10:12:26+08:00",
+    "content_fingerprint": "66c403fd278e7aa75f41b0d6bca16acba167ddaaa30bb3c31ca5a2198efd118c"
+  },
+  {
+    "id": "INT558",
+    "title": "AI 应用开发一面 · ReAct 及长上下文",
+    "url": "https://www.nowcoder.com/feed/main/detail/8e1b513f99054bebbdcfdb4cefd5991c",
+    "year": 2026,
+    "published": "2026-12-10",
+    "event_date": null,
+    "companies": [
+      "未明确"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "作者复盘口述中的工具选择、失败兜底和记忆裁剪追问，另涉及如何保障长流程各环节按预期推进。",
+    "reading_tip": "选一个出现错误观测或上下文被裁剪的实例，解释哪一步负责识别、恢复和验收。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 原作者未写明公司。",
+    "question_prompts": [
+      "ReAct 循环应如何传递工具选择和真实观测？",
+      "如何选择压缩内容并证明关键信息没有丢失？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-10T17:06:25+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "573a00b6a09e3adb59d4468d1133e5cc5537eb897e6c5192cc6cdd9db5419ec0"
+  },
+  {
+    "id": "INT559",
+    "title": "小红书跨境电商 AI 全栈面试 · AI 协作与幂等",
+    "url": "https://www.nowcoder.com/feed/main/detail/0aa496b4322f4cde8eba5a986f9b97c9",
+    "year": 2026,
+    "published": "2026-12-10",
+    "event_date": null,
+    "companies": [
+      "小红书"
+    ],
+    "role": "跨境电商 AI 全栈面试",
+    "topics": [
+      "06",
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "可见摘录涉及候选人怎样决定何时引入记忆、RAG 与 MCP，也有幂等、RPC 及分布式事务场景。",
+    "reading_tip": "把一个方案拆为自己确定的需求与边界、模型提出的建议、以及最终验证的依据。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。",
+    "question_prompts": [
+      "会话记忆、知识检索与工具能力分别由什么需求触发？",
+      "对外部操作的重复请求，如何确定幂等范围？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-10T11:22:16+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "821da864bec1a8cc28cc78ac406edaabcc8088a8a581ffbb9932e4e265577a74"
+  },
+  {
+    "id": "INT560",
+    "title": "小红书大模型实习算法面试 · 后训练与显存估算",
+    "url": "https://www.nowcoder.com/feed/main/detail/24bd2f9f05194481aec58ac5f0e2e637",
+    "year": 2026,
+    "published": "2026-12-09",
+    "event_date": null,
+    "companies": [
+      "小红书"
+    ],
+    "role": "大模型算法实习技术面、二面",
+    "topics": [
+      "01",
+      "03",
+      "04",
+      "08"
+    ],
+    "domains": [],
+    "summary": "同一作者的两条复盘均从论文讲解切入，涉及 GSPO、GRPO、DAPO、OPD 的选择，以及全参微调与 LoRA、推理和训练用显存。",
+    "reading_tip": "按模型权重、梯度、优化器状态、激活和 KV Cache 分项估算，再说明所用精度和并行方式。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "合并同一作者的两条复盘。另一个链接是 12 月 10 日发布的二面记录。",
+    "question_prompts": [
+      "比较按 Token 与按序列度量的重要性采样方案时，应该对齐哪些变量？",
+      "同一模型的全参训练和推理分别有哪些主要显存项目？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-09T07:23:17+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-09T07:23:17+08:00",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/05036471c1ce4b5895909493fc0e859b"
+    ],
+    "content_fingerprint": "a360fa1e3d6b64f0f8de71cf1286778d738161120855ff9f370ecb24c9537b3e"
+  },
+  {
+    "id": "INT561",
+    "title": "有鹿机器人、白犀牛、云深处等感知与具身实习复盘",
+    "url": "https://www.nowcoder.com/feed/main/detail/ab672b4aa7404849902b1ad7afa5ba1f",
+    "year": 2026,
+    "published": "2026-12-08",
+    "event_date": null,
+    "companies": [
+      "有鹿机器人",
+      "白犀牛",
+      "云深处",
+      "道通科技"
+    ],
+    "role": "感知、自动驾驶和具身导航实习",
+    "topics": [
+      "12",
+      "14",
+      "15"
+    ],
+    "domains": [],
+    "summary": "作者按时间记录多家公司，技术话题包括 BEV 与 OCC、NMS、端侧共享内存和检测中的样本选择。",
+    "reading_tip": "用一段多传感器或端侧部署项目说明输入坐标系、模型和延迟预算，再准备独立可复现的 NMS 实现。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。 公司字段列出这篇原文中有具体追问可读的几家公司。",
+    "question_prompts": [
+      "怎样用一个小样例核对 NMS 在并列分数和边界 IoU 下的行为？",
+      "GPU 与 CPU 共享内存的设备上，如何估算感知模型的内存预算？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-08T23:34:50+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-08T23:34:50+08:00",
+    "content_fingerprint": "ffbaf8ac179c805593643b71250b9150015264645ea31021cd2a08fcfe5e837b"
+  },
+  {
+    "id": "INT562",
+    "title": "B 站数据平台一面 · Agent 任务与事件并发",
+    "url": "https://www.nowcoder.com/feed/main/detail/74770f9698074de8a4e806910d9ddcc0",
+    "year": 2026,
+    "published": "2026-12-08",
+    "event_date": "2026-12-08",
+    "companies": [
+      "哔哩哔哩"
+    ],
+    "role": "数据平台一面",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "作者的 Agent 项目被追问事件来源、并发评论是否生成重复任务，以及需求变化时如何校验在途产物。",
+    "reading_tip": "准备两次短时间到达的相同或冲突事件，分别画出合并、作废和提交前检查的状态转换。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "同一事项的多条补充事件怎样聚合，何时形成新任务？",
+      "执行到一半需求变化，提交前应核对哪些版本？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-08T21:23:09+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-08T22:54:47+08:00",
+    "content_fingerprint": "90f010322f7ef2666e31abbe285083c5beb0a8ec1c5868faa8461b90d07dbb59"
+  },
+  {
+    "id": "INT563",
+    "title": "蔚来大模型二面 · 训练、对齐与推理",
+    "url": "https://www.nowcoder.com/feed/main/detail/e08d9b1e29184f309b90bca25192cfa0",
+    "year": 2026,
+    "published": "2026-12-08",
+    "event_date": null,
+    "companies": [
+      "蔚来"
+    ],
+    "role": "大模型二面",
+    "topics": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "08"
+    ],
+    "domains": [],
+    "summary": "可见片段包含从零设计模型、分阶段训练目标、激活函数取舍、GRPO/GSPO 经验和 vLLM 部署。",
+    "reading_tip": "用同一个算例串起预训练、SFT、强化学习和部署，说明每阶段记录的损失、样本及验收指标。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。",
+    "question_prompts": [
+      "预训练、SFT 和 RL 的训练目标分别怎样构造？",
+      "如何为同一个模型测量训练与推理阶段的取舍？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-08T12:38:37+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "68681da8f0b8ead0e5e69c5ef752a1f2fe2b711eec7147ab4a89ffac48ccc4ac"
+  },
+  {
+    "id": "INT564",
+    "title": "广州小公司 AI 开发实习 · 多格式文档检索",
+    "url": "https://www.nowcoder.com/feed/main/detail/75553ff2dea9406ab30a5bfc863da213",
+    "year": 2026,
+    "published": "2026-12-07",
+    "event_date": null,
+    "companies": [
+      "未明确"
+    ],
+    "role": "AI 开发实习技术面",
+    "topics": [
+      "06",
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "作者记录多文档多格式知识库切分、关键词提取、LangChain/LangGraph 的使用位置及项目部署追问。",
+    "reading_tip": "用一页 PDF 表格和一份 HTML 文档走一遍解析、切分、检索与引用回链。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 原作者未写明公司。",
+    "question_prompts": [
+      "多种格式的资料如何切分并保留章节与位置？",
+      "LangGraph 负责的状态或分支在哪里，如何用一次真实输入验证？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-07T14:29:11+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "c11c8808a2432f459e5a80a8061a8914d07f7ff8b33dfc1b1bf8024378f3fd5d"
+  },
+  {
+    "id": "INT565",
+    "title": "快手直播推荐算法实习一面 · 序列建模与融分",
+    "url": "https://www.nowcoder.com/feed/main/detail/6c4d7f109682426cb0372c6de154bf0c",
+    "year": 2026,
+    "published": "2026-12-06",
+    "event_date": null,
+    "companies": [
+      "快手"
+    ],
+    "role": "直播推荐算法实习一面",
+    "topics": [
+      "01",
+      "18"
+    ],
+    "domains": [
+      "推荐"
+    ],
+    "summary": "项目中追问了用户与群体序列、候选数确定、融合打分与请求级选择，现场还写了区间反转链表。",
+    "reading_tip": "准备从召回到排序的样本结构、目标与离线指标，并用具体请求说明候选级与请求级决策的差异。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "用户序列和群体序列怎样共同进入模型？",
+      "候选级概率怎样转成最终选择，融分受哪些约束？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-06T23:08:26+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-07T22:18:40+08:00",
+    "content_fingerprint": "aa14ee46d57eae027a084b6fe79ab5f7b1cc4ab24e25f26e50b98ad92b7f6417"
+  },
+  {
+    "id": "INT566",
+    "title": "阿里 AI 应用开发一面 · Coding Agent 与 Skill 验收",
+    "url": "https://www.nowcoder.com/discuss/958746626829434880",
+    "year": 2026,
+    "published": "2026-12-05",
+    "event_date": null,
+    "companies": [
+      "阿里"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "公开部分考查 Coding Agent 长任务的上下文管理、Skill 调优与验收、MCP 的分工和 AI Code Review。",
+    "reading_tip": "用一轮任务回归区分 Skill 的触发准确性、操作正确性与最终任务成功率。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "原帖公开部分可见，后续内容需订阅或购买。",
+    "question_prompts": [
+      "任务跨窗口恢复时，除了对话摘要还要保存哪些状态？",
+      "怎样做对照，区分 Skill 改进和模型波动？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-05T15:16:48+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-05T15:19:41+08:00",
+    "content_fingerprint": "1144496340c6ba55365fa284e6e425bfae67b54b864979c3fd7b9933854e1226"
+  },
+  {
+    "id": "INT567",
+    "title": "字节 AI 应用开发一面 · AI Coding 与高并发设计",
+    "url": "https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba",
+    "year": 2026,
+    "published": "2026-12-02",
+    "event_date": "2026-12-02",
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "一面从 Agent 项目、Skill 与生成代码验收到 Java 线程池、热点活动并发控制与 LRU 变体。",
+    "reading_tip": "准备一条从需求、测试到评审的代码交付链，再演示库存或奖池耗尽时的排队与一致性处理。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "怎样证明 AI 交付的改动覆盖需求和回归边界？",
+      "当有限资源耗尽时，如何处理已排队的请求？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-02T17:25:09+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-12-02T17:25:09+08:00",
+    "content_fingerprint": "b18aa758927a43accf1b93fcbee3f6a23cf30f941fc2f764719e96270584c900"
+  },
+  {
+    "id": "INT568",
+    "title": "腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏",
+    "url": "https://www.nowcoder.com/feed/main/detail/ec4efb3494bc4178bad2475b9533d665",
+    "year": 2026,
+    "published": "2026-11-29",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "大模型算法一、二面",
+    "topics": [
+      "01",
+      "03",
+      "04",
+      "06",
+      "07",
+      "08",
+      "10"
+    ],
+    "domains": [],
+    "summary": "一面比较 Agent 范式、上下文压缩、缓存、重排和 LoRA。二面讨论 SFT 到 RL 的切换、师生上下文不一致以及奖励区分度。",
+    "reading_tip": "解释完整上下文教师轨迹如何转成学生可学的数据，并给出按任务和阶段的消融。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。 已将同题重复发布合为一条。",
+    "question_prompts": [
+      "上下文裁剪后，如何区分缓存行为变化与检索覆盖变化？",
+      "奖励分数扎堆时，怎样检验是数据、奖励设计还是训练策略导致？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-29T11:47:16+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-29T11:47:16+08:00",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/c46b16d3177a446fa0b04e19dfc2eb6c"
+    ],
+    "content_fingerprint": "7cbecccaefbd888985de629e4c442ed2c3ba37d9ee4c3561015e22e2f1ab72ff"
+  },
+  {
+    "id": "INT569",
+    "title": "科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断",
+    "url": "https://www.nowcoder.com/feed/main/detail/4c650f42f05e468ab7215c460148d1ed",
+    "year": 2026,
+    "published": "2026-11-27",
+    "event_date": null,
+    "companies": [
+      "科大讯飞"
+    ],
+    "role": "预训练数据研究一面",
+    "topics": [
+      "02",
+      "12",
+      "13"
+    ],
+    "domains": [],
+    "summary": "公开摘录中，作者列出按学科获取数据、多模态数据构建、语义去重及回答错误类型的评测追问。",
+    "reading_tip": "以两个目标不同的学科定义采样和留出规则，再画出精确去重、语义去重、切分和误去重抽检。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。",
+    "question_prompts": [
+      "通识覆盖和推理过程各需要什么类型的数据？",
+      "语义去重如何保住有用的难例和少数表达？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-27T16:45:07+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "1c42ea2b16fefefcb9a68fc0671d3be7df9025786870069498daa11e158e412b"
+  },
+  {
+    "id": "INT570",
+    "title": "小红书 AI 全栈实习一二面 · 大模型与知识库追问",
+    "url": "https://www.nowcoder.com/feed/main/detail/20083992a8f1493b9d7c11c876e6679d",
+    "year": 2026,
+    "published": "2026-11-26",
+    "event_date": null,
+    "companies": [
+      "小红书"
+    ],
+    "role": "AI 全栈日常实习一、二面",
+    "topics": [
+      "01",
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "一面包含 Java 并发与手写，二面从候选人项目追问模型调用、模型结构、LangChain 和知识库。",
+    "reading_tip": "最好能用一个输入和一条调用日志解释自己负责的模块、它依赖的模型环节和失败边界。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "项目调用的大模型与知识检索如何串起来？",
+      "哪些参数由应用配置，哪些属于模型训练或部署？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-26T16:56:31+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-26T16:56:31+08:00",
+    "content_fingerprint": "9deac943479dc9f1ee64b958282af928b7f832a0809eb0bc31c3b495c461b59c"
+  },
+  {
+    "id": "INT571",
+    "title": "快手 AI 应用开发一二三面 · Harness 与 AI Coding",
+    "url": "https://www.nowcoder.com/discuss/955480505846091776",
+    "year": 2026,
+    "published": "2026-11-26",
+    "event_date": null,
+    "companies": [
+      "快手"
+    ],
+    "role": "AI 应用开发一、二、三面",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "公开摘录显示多轮兼查服务端基础和 AI Coding，涉及 Agent Harness、按多数据源查询分析并生成报告，以及方案审查。",
+    "reading_tip": "准备一个能回读查询证据的合成 Data Agent，用错误数据和部分失败样本测验收。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。",
+    "question_prompts": [
+      "多数据源分析 Agent 怎样保存来源与查询状态？",
+      "模型给出架构后，从哪几处检查可实现性和正确性？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-26T14:58:25+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "content_fingerprint": "51f94c07e011c9182adcf82d1198bf61d3926aee496c7e203a85f5dfa64b5673"
+  },
+  {
+    "id": "INT572",
+    "title": "阿里 AI 应用开发一面 · AI 参与的方案如何验收",
+    "url": "https://www.nowcoder.com/feed/main/detail/a756b852227f493caa6cda561f325650",
+    "year": 2026,
+    "published": "2026-11-24",
+    "event_date": null,
+    "companies": [
+      "阿里"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "项目深挖追问候选人的技术决策、怎样核对 AI 输出，以及滑动窗口、Redis 与 Lua 在并发下的边界。",
+    "reading_tip": "用一次 AI 建议被拒绝的例子讲明需求、负载、原子性和上线前的验收条件。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "需求频控与保护系统的限流需要怎样分开建模？",
+      "怎样验证 AI 写的滑动窗口逻辑在并发下仍满足约束？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-24T23:20:23+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-24T23:20:23+08:00",
+    "content_fingerprint": "2c930f831691c1068cf4199057b6d7265d578b1ea416f1784c429617c4271cf9"
+  },
+  {
+    "id": "INT573",
+    "title": "多益 AI 应用开发一面 · 多 Agent 编排与工具选择",
+    "url": "https://www.nowcoder.com/discuss/954797826817458176",
+    "year": 2026,
+    "published": "2026-11-24",
+    "event_date": null,
+    "companies": [
+      "多益网络"
+    ],
+    "role": "AI 应用开发工程师一面",
+    "topics": [
+      "06",
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "40 分钟复盘包含多 Agent 的分工理由、子任务错误恢复、上下文隔离、知识召回以及 CLI 与 MCP 选型。",
+    "reading_tip": "用失败路径解释子任务何时重试、回到上一步或标记不可继续，并明确数据边界。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "子 Agent 去哪里取得必要上下文，怎样避免相互污染？",
+      "本地 CLI 和 MCP 入口如何按复用、权限和调用成本取舍？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-24T17:45:41+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-24T18:59:04+08:00",
+    "content_fingerprint": "c266104702f36cfe04e1641a1fb9675f78179b489e60a9a8d0c65518eed143b3"
+  },
+  {
+    "id": "INT574",
+    "title": "千问办公客户端实习一面 · WebView 与 AI 协作开发",
+    "url": "https://www.nowcoder.com/feed/main/detail/4b5bff5fad0d4168b4432b083e9d37cd",
+    "year": 2026,
+    "published": "2026-11-24",
+    "event_date": null,
+    "companies": [
+      "阿里"
+    ],
+    "role": "千问办公客户端日常实习一面",
+    "topics": [
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "原帖从鸿蒙原生、跨端 WebView、JSAPI 到 AI 协作开发追问，以客户端工程和代码验证为主。",
+    "reading_tip": "拿一个真实跨端差异说明如何缩小上下文，再用失败复现、测试和人工评审核对修改。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "复杂客户端改动交给 Coding Agent 时如何验证输出？",
+      "如何排查 WebView 的机型差异与性能问题？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-24T14:37:41+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-24T14:37:41+08:00",
+    "content_fingerprint": "1e6f3c13004022caf1fa938d8f910e58177639b9a9a50996482deca63051243f"
+  },
+  {
+    "id": "INT575",
+    "title": "华宇信息 AI 应用开发一面 · 图像识别与交付验证",
+    "url": "https://www.nowcoder.com/discuss/954409502395138048",
+    "year": 2026,
+    "published": "2026-11-23",
+    "event_date": "2026-11-23",
+    "companies": [
+      "华宇信息"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "12",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "先追图像识别项目的输入、定位结果和候选人的负责边界，随后考数据库与网络基础、AI 编码质量和测试验证。",
+    "reading_tip": "用人工可核对的图像样例说明从识别结果到坐标可视化的坐标变换和验收。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。",
+    "question_prompts": [
+      "怎样验证图像模型输出的定位结果正确映射到界面？",
+      "怎样用 Skill 与测试把 AI 产出的代码纳入一致的质量检查？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-23T16:02:37+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-24T15:49:04+08:00",
+    "content_fingerprint": "49fc2f86e16de26e5355802982bdbad6a39ec208803d6183720029cbdbc166f4"
+  },
+  {
+    "id": "INT576",
+    "title": "TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照",
+    "url": "https://www.nowcoder.com/feed/main/detail/cbc0da573aff420488d19240a1202431",
+    "year": 2026,
+    "published": "2026-11-22",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "TikTok TNS 大模型算法实习一、二面",
+    "topics": [
+      "02",
+      "03",
+      "04",
+      "10",
+      "13",
+      "21"
+    ],
+    "domains": [
+      "风控"
+    ],
+    "summary": "公开摘录包含教师模型后训练、OPSD 幻觉、标注方案、坏样本修复及上线反馈迭代。",
+    "reading_tip": "把教师模型、蒸馏、标注与上线复核视为四个可独立评测环节，按错误类型分组比较。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 已将同题重复发布合为一条。",
+    "question_prompts": [
+      "怎样证明某个蒸馏错误来自教师采样而非数据标注？",
+      "教师模型对照实验如何对齐采样、训练预算和奖励口径？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-22T23:30:50+08:00",
+    "publication_basis": "牛客公开搜索结果中的首发时间",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/5cb6d44dc1f643779d651ffe614f2d16"
+    ],
+    "content_fingerprint": "66ebd9b18ba93df6196a42460a41cfbed09ebbace6dd6dbfbd545f63bd765531"
+  },
+  {
+    "id": "INT577",
+    "title": "字节大模型算法三面 · Harness、幂等与评测",
+    "url": "https://www.nowcoder.com/feed/main/detail/5b615567138b4c6495fb7b5c8060249b",
+    "year": 2026,
+    "published": "2026-11-21",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "大模型算法三面",
+    "topics": [
+      "06",
+      "07",
+      "08",
+      "13"
+    ],
+    "domains": [],
+    "summary": "同题复盘考查智能体 Harness、校验角色、多 Agent 并发领任务、缓存断点与 MRR，另有手写。",
+    "reading_tip": "用任务 ID 和状态版本解释避免重复领取的方法，再区分缓存命中率与正确性。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "opened",
+    "note": "已查看牛客原帖公开正文。 已将同题重复发布合为一条。",
+    "question_prompts": [
+      "并发领取任务时如何保证每个任务只进入一条有效执行路径？",
+      "缓存命中升高时，应如何验证正确性与排查成本？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-21T11:15:36+08:00",
+    "publication_basis": "牛客公开页首发时间",
+    "updated_at": "2026-11-21T11:15:36+08:00",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/baf7ce2ec084425aa8553965330ffb46"
+    ],
+    "content_fingerprint": "3199a020d9b4380ebcc6ff04f8dc2c890030aa304d7a9759fff90cb09ba70729"
+  },
+  {
+    "id": "INT578",
+    "title": "实在智能 Agent 开发一面 · 检索与轨迹归因",
+    "url": "https://www.nowcoder.com/feed/main/detail/e998622b234540228866a0432ec1bee0",
+    "year": 2026,
+    "published": "2026-11-29",
+    "event_date": "2026-11-09",
+    "companies": [
+      "实在智能"
+    ],
+    "role": "Agent 开发一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "牛客公开推荐卡片可见 ReAct 与 Plan-and-Execute、FAISS 选型、索引更新、混合召回和评测问题。",
+    "reading_tip": "拿一次检索错误和一次工具决策错误各走一条最短失败轨迹，说明如何区分它们。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-11",
+    "verification": "search_excerpt",
+    "note": "依据牛客相关推荐卡片的可见内容，面试时间取标题所载月日。",
+    "question_prompts": [
+      "向量召回、BM25 与重排分别应怎样验证？",
+      "如何区分 Agent 的计划问题、检索问题和工具执行问题？"
+    ],
+    "platform": "牛客"
   }
 ]
