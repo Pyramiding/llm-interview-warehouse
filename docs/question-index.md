@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [面经合集](interviews/README.md)
 
-共512道整理的复习题和练习，按专题编号查找；面经原帖中的问题另见上方链接。
+共524道整理的复习题和练习，按专题编号查找；面经原帖中的问题另见上方链接。
 
 ## Transformer、概率与训练数学
 
@@ -87,6 +87,7 @@
 - [A16 · RL 到底是在发现新能力，还是提高已有正确轨迹的采样概率？](topics/04-alignment-and-rl.md#a16)
 - [A17 · 长推理 RL 的系统瓶颈怎样分析？](topics/04-alignment-and-rl.md#a17)
 - [A18 · 设计一套对齐实验，你会同时监控哪些指标？](topics/04-alignment-and-rl.md#a18)
+- [A19 · Agent 强化学习里，一组轨迹全对或全错时如何调整任务？](topics/04-alignment-and-rl.md#a19)
 
 ## 模型架构、MoE、长上下文与状态空间模型
 
@@ -129,6 +130,7 @@
 - [R16 · 排障：embedding 升级后召回率突然下降，如何定位？](topics/06-rag-and-retrieval.md#r16)
 - [R17 · 排障：召回了正确原文，回答仍旧错，下一步做什么？](topics/06-rag-and-retrieval.md#r17)
 - [R18 · 如何做一个能写进简历的 RAG 项目复盘？](topics/06-rag-and-retrieval.md#r18)
+- [R19 · 搜索 Agent 改了检索工具和规划逻辑，怎样定位收益来自哪里？](topics/06-rag-and-retrieval.md#r19)
 
 ## 07 · Agent、工具调用与自动化
 
@@ -222,6 +224,9 @@
 - [G88 · 手写一次可控重试，如何区分最多三次尝试与总超时？](topics/07-agents-and-tool-use.md#g88)
 - [G89 · 如何复盘一次 Agent 找到了正确文档却给错了来源的问题？](topics/07-agents-and-tool-use.md#g89)
 - [G90 · 面试复盘时，怎样让“上线后成功率提高”成为可核对的结论？](topics/07-agents-and-tool-use.md#g90)
+- [G91 · 新版 Skill 提高了成功率，却多用一倍预算，怎样盲评？](topics/07-agents-and-tool-use.md#g91)
+- [G92 · 夜间让 Agent 连续修复失败用例，怎样判断该停了？](topics/07-agents-and-tool-use.md#g92)
+- [G93 · Agent 接入长期记忆后少调了工具，怎样判断它真的学到了经验？](topics/07-agents-and-tool-use.md#g93)
 
 ## 08 · 推理优化、调度与在线服务
 
@@ -243,6 +248,7 @@
 - [I16 · 排障：吞吐正常但 TTFT 或 ITL 尾延迟很差，如何排查？](topics/08-inference-and-serving.md#i16)
 - [I17 · 为什么量化模型有时更慢？](topics/08-inference-and-serving.md#i17)
 - [I18 · 如何提交可信的推理性能报告？](topics/08-inference-and-serving.md#i18)
+- [I19 · 同一批循环模型请求需要不同计算深度，按 token 调度会怎样？](topics/08-inference-and-serving.md#i19)
 
 ## 09 · 分布式训练、并行与稳定性
 
@@ -306,6 +312,7 @@
 - [T16 · Lean 等形式化验证能否保证模型给出的数学结论正确？](topics/11-reasoning-and-test-time-compute.md#t16)
 - [T17 · 可读的思维链是否是可靠解释？如何研究 faithfulness？](topics/11-reasoning-and-test-time-compute.md#t17)
 - [T18 · 读一篇 2026 推理技术报告，你会如何设计复现实验与反证？](topics/11-reasoning-and-test-time-compute.md#t18)
+- [T19 · 上一轮解错了，下一轮该独立重采样还是继续修正？](topics/11-reasoning-and-test-time-compute.md#t19)
 
 ## 12. 多模态：图文、音频、视频与生成
 
@@ -327,6 +334,7 @@
 - [V16 · DiT、latent diffusion 与自回归视觉 token，分别解决什么问题？](topics/12-multimodal.md#v16)
 - [V17 · 视频生成为什么不是把图像生成重复多次？](topics/12-multimodal.md#v17)
 - [V18 · 如何为多模态服务做预算、批处理与线上回归？](topics/12-multimodal.md#v18)
+- [V19 · 流式视频助手每次都看到了事件，为什么用户仍觉得提醒不好用？](topics/12-multimodal.md#v19)
 
 ## 13. 评测、可信性、对齐安全与风险治理
 
@@ -369,6 +377,8 @@
 - [B16 · 为什么离线动作误差很小，真实执行仍可能失败？](topics/14-code-and-embodied-models.md#b16)
 - [B17 · 如何评估“新场景泛化”，而不是复现示范？](topics/14-code-and-embodied-models.md#b17)
 - [B18 · 高层语言规划、世界模型与低层控制怎样组成可靠系统？](topics/14-code-and-embodied-models.md#b18)
+- [B19 · 编程 Agent 的用例通过率接近满分，为什么完整任务仍然交付不了？](topics/14-code-and-embodied-models.md#b19)
+- [B20 · 世界模型生成的机器人视频很逼真，能说明它学会执行动作了吗？](topics/14-code-and-embodied-models.md#b20)
 
 ## 15. 领域模型、推荐搜索、AI for Science 与研究设计
 
@@ -390,6 +400,7 @@
 - [X16 · 怎样设计消融，使提升真的能归因于你提出的模块？](topics/15-domain-models-and-research.md#x16)
 - [X17 · 复现一篇论文时，哪些证据应保存，哪些主张不能轻易接受？](topics/15-domain-models-and-research.md#x17)
 - [X18 · 如何在研究面试中讲清自己的项目，并诚实划分个人贡献？](topics/15-domain-models-and-research.md#x18)
+- [X19 · 没有标准答案的开放研究题，怎样评价 Agent 取得了进展？](topics/15-domain-models-and-research.md#x19)
 
 ## 16. 大模型 + 搜索
 
@@ -537,6 +548,7 @@
 - [SP16 · 实时服务怎样容量规划和降级？](topics/22-llm-speech.md#sp16)
 - [SP17 · 项目深挖怎样定位语音系统失败？](topics/22-llm-speech.md#sp17)
 - [SP18 · 开放设计：有工具操作的实时语音客服？](topics/22-llm-speech.md#sp18)
+- [SP19 · 全双工语音助手一边说话一边调用工具，用户突然改口怎么办？](topics/22-llm-speech.md#sp19)
 
 ## 23. 大模型与客服：知识、状态、执行和质检
 

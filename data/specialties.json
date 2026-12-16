@@ -15,7 +15,8 @@
       "RES601",
       "RES602",
       "RES604",
-      "RES605"
+      "RES605",
+      "RES622"
     ]
   },
   {
@@ -29,7 +30,8 @@
     "resource_ids": [
       "RES601",
       "RES604",
-      "RES605"
+      "RES605",
+      "RES622"
     ]
   },
   {
@@ -115,7 +117,8 @@
       "RES603",
       "RES604",
       "RES605",
-      "RES610"
+      "RES610",
+      "RES622"
     ]
   },
   {
@@ -157,7 +160,8 @@
       "RES601",
       "RES603",
       "RES604",
-      "RES609"
+      "RES609",
+      "RES617"
     ]
   },
   {
@@ -211,7 +215,11 @@
       "INT555"
     ],
     "resource_ids": [
-      "RES604"
+      "RES604",
+      "RES616",
+      "RES618",
+      "RES621",
+      "RES623"
     ]
   },
   {
@@ -231,7 +239,8 @@
     "resource_ids": [
       "RES501",
       "RES506",
-      "RES604"
+      "RES604",
+      "RES622"
     ]
   },
   {
@@ -250,7 +259,13 @@
     ],
     "resource_ids": [
       "RB001",
-      "RB008"
+      "RB008",
+      "RES616",
+      "RES617",
+      "RES618",
+      "RES619",
+      "RES620",
+      "RES623"
     ]
   },
   {
@@ -283,7 +298,13 @@
     "resource_ids": [
       "RES503",
       "RES603",
-      "RES604"
+      "RES604",
+      "RES617",
+      "RES619",
+      "RES620",
+      "RES621",
+      "RES622",
+      "RES623"
     ]
   },
   {
@@ -365,7 +386,8 @@
     ],
     "resource_ids": [
       "RES219",
-      "RES606"
+      "RES606",
+      "RES622"
     ]
   },
   {
@@ -408,7 +430,8 @@
     ],
     "resource_ids": [
       "RES506",
-      "RES607"
+      "RES607",
+      "RES621"
     ]
   },
   {
@@ -463,7 +486,9 @@
       "INT401",
       "INT516"
     ],
-    "resource_ids": []
+    "resource_ids": [
+      "RES623"
+    ]
   },
   {
     "id": "app-personalization",
@@ -493,10 +518,11 @@
     "id": "app-embodied",
     "name": "具身智能与世界模型",
     "group": "应用场景",
-    "description": "机器人、VLA和世界模型。暂时只有参考指南，面经原帖待补充。",
+    "description": "机器人、VLA 和动作条件世界模型，含生成数据验收与实时控制的参考资料。",
     "interview_ids": [],
     "resource_ids": [
-      "RB009"
+      "RB009",
+      "RES622"
     ]
   }
 ]

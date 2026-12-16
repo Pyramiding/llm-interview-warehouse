@@ -344,6 +344,14 @@
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料） — 已读正文
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
+- [RES616 · 土豆姐 Lauren Tan · The pstack guide 十章原文](resources.md#res616)（备考资料） — 已读正文
+- [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](resources.md#res617)（备考资料） — 已读正文
+- [RES618 · 土豆姐 pstack 第 07 章 · Run work while you sleep](resources.md#res618)（备考资料） — 已读正文
+- [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](resources.md#res619)（备考资料） — 已读正文
+- [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料） — 已读正文
+- [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
 
 <a id="company-031"></a>
 

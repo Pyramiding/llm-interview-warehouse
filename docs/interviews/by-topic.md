@@ -304,6 +304,7 @@
 - [RES502 · 字节大模型算法三面：问到第三个为什么，我舌头打结了](resources.md#res502) — 已读正文
 - [RES505 · 美团 Agent 开发一面](resources.md#res505)（备考资料） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 05 · 架构、MoE与长上下文
 
@@ -468,6 +469,7 @@
 - [RES507 · 小红书PE AI与全栈 一面秒挂？](resources.md#res507) — 已读正文
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](resources.md#res608) — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 07 · Agent与工具调用
 
@@ -623,6 +625,14 @@
 - [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
 - [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES616 · 土豆姐 Lauren Tan · The pstack guide 十章原文](resources.md#res616)（备考资料） — 已读正文
+- [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](resources.md#res617)（备考资料） — 已读正文
+- [RES618 · 土豆姐 pstack 第 07 章 · Run work while you sleep](resources.md#res618)（备考资料） — 已读正文
+- [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](resources.md#res619)（备考资料） — 已读正文
+- [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料） — 已读正文
+- [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
 
 ## 08 · 推理优化与在线服务
 
@@ -731,6 +741,7 @@
 - [RES612 · MiniMax 大模型与 Agent 面试题目解析](resources.md#res612)（转载） — 已读正文
 - [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 09 · 分布式训练与AI Infra
 
@@ -793,6 +804,7 @@
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610) — 已读正文
 - [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 10 · 量化、压缩与蒸馏
 
@@ -840,6 +852,7 @@
 
 - [RES221 · RL Interview Questions 2026（知乎中文版线索）](resources.md#res221) — 仅搜索摘要
 - [RES223 · 快手大模型算法面经爆料](resources.md#res223) — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 12 · 多模态理解与生成
 
@@ -897,6 +910,7 @@
 - [RES303 · 分享｜eBay-AI算法工程师&字节数据科学面经（同源镜像）](resources.md#res303)（转载） — 已读正文
 - [RES402 · 【三年面试五年模拟】2026-09-22_百度 AI智能体算法 一面、二面、三面面经（含完整答案）](resources.md#res402) — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 13 · 评测与安全
 
@@ -1039,6 +1053,14 @@
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](resources.md#res608) — 已读正文
 - [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
 - [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
+- [RES616 · 土豆姐 Lauren Tan · The pstack guide 十章原文](resources.md#res616)（备考资料） — 已读正文
+- [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](resources.md#res617)（备考资料） — 已读正文
+- [RES618 · 土豆姐 pstack 第 07 章 · Run work while you sleep](resources.md#res618)（备考资料） — 已读正文
+- [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](resources.md#res619)（备考资料） — 已读正文
+- [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料） — 已读正文
+- [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
 
 ## 14 · 代码模型与具身智能
 
@@ -1093,6 +1115,12 @@
 - [RES507 · 小红书PE AI与全栈 一面秒挂？](resources.md#res507) — 已读正文
 - [RES611 · DeepSeek Agent Harness 二面题目解析](resources.md#res611)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES616 · 土豆姐 Lauren Tan · The pstack guide 十章原文](resources.md#res616)（备考资料） — 已读正文
+- [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](resources.md#res617)（备考资料） — 已读正文
+- [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](resources.md#res619)（备考资料） — 已读正文
+- [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
 
 ## 15 · 领域模型与研究设计
 
@@ -1141,6 +1169,7 @@
 - [RES305 · Google MLE \| L6 \| Interview Experience and Resources for preparation](resources.md#res305)（备考资料） — 已读正文
 - [RES306 · Meta \| SWE-ML \| E5 \| London \| Offer](resources.md#res306)（备考资料） — 已读正文
 - [RES307 · Rippling SDE 2 L6 2026](resources.md#res307)（备考资料） — 已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 16 · 大模型与搜索
 
@@ -1286,6 +1315,7 @@
 - [RB007 · AI Engineering Interview Questions](resources.md#rb007) — 已读正文
 - [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料） — 仅搜索摘要
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 
 ## 23 · 大模型与客服
 

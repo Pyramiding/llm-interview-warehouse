@@ -263,6 +263,10 @@
 
 ## 各平台的参考资料
 
+### AI Engineer
+
+- [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine) — 备考资料；已读正文
+
 ### CSDN
 
 - [RB012 · 大模型算法方向实习面试经验复盘](https://blog.csdn.net/2401_85378759/article/details/145360438) — 汇编；已读正文
@@ -293,6 +297,16 @@
 - [RES603 · AI Infra核心题清单与练习入口](https://github.com/aznikline/interview/blob/main/questions/ai-infra/00-must-know.md) — 备考资料；已读正文
 - [RES604 · AgentGuide：AI Infra面试指南](https://github.com/adongwanai/AgentGuide/blob/main/docs/04-interview/23-frontier-interview-guides/ai-infra.md) — 备考资料；已读正文
 - [RES605 · AI-Infra Landscape与云原生学习路线](https://github.com/pacoxu/AI-Infra) — 备考资料；已读正文
+- [RES616 · 土豆姐 Lauren Tan · The pstack guide 十章原文](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md) — 备考资料；已读正文
+- [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md) — 备考资料；已读正文
+- [RES618 · 土豆姐 pstack 第 07 章 · Run work while you sleep](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) — 备考资料；已读正文
+- [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/09-make-it-yours.md) — 备考资料；已读正文
+- [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers-2026-12.md) — 备考资料；已读正文
+- [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md) — 备考资料；已读正文
+
+### Latent Space
+
+- [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) — 备考资料；已读正文
 
 ### LeetCode中文站
 
@@ -399,6 +413,6 @@
 
 ## 还没找到面经原帖的平台
 
-GitHub、小红书、微信公众号、掘金
+AI Engineer、GitHub、Latent Space、小红书、微信公众号、掘金
 
 检索过程见[平台补充记录](../platform-expansion-2026-10-23.md)、[首次检索](../research-platforms-a.md)和[其他平台](../research-platforms-b.md)。

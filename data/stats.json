@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-16",
   "interview_records": 219,
-  "reading_resources": 101,
+  "reading_resources": 109,
   "specialties": 29,
   "topics": 23,
-  "topic_questions": 486,
+  "topic_questions": 498,
   "practice_questions": 26,
-  "total_questions": 512,
-  "normalized_source_urls": 524,
-  "research_source_urls": 204,
+  "total_questions": 524,
+  "normalized_source_urls": 556,
+  "research_source_urls": 228,
   "verification": {
-    "opened": 441,
+    "opened": 473,
     "search_excerpt": 76,
     "metadata_only": 7
   },
@@ -48,7 +48,7 @@
     "营销": 2
   },
   "resources_by_platform": {
-    "GitHub": 21,
+    "GitHub": 27,
     "其他公开来源": 8,
     "牛客": 24,
     "脉脉": 9,
@@ -58,6 +58,8 @@
     "掘金": 2,
     "微信公众号": 7,
     "LeetCode中文站": 3,
-    "LeetCode国际站": 4
+    "LeetCode国际站": 4,
+    "AI Engineer": 1,
+    "Latent Space": 1
   }
 }

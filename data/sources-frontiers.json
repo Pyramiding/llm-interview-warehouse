@@ -838,5 +838,381 @@
     "accessed": "2026-10-22",
     "verification": "search_excerpt",
     "note": "官方 Nature 搜索摘要与 DOI 确认 2026 论文标题；正文 cookie 认证重定向阻断，仅作后续研究入口，不引用详细实验或成绩。"
+  },
+  {
+    "id": "FR-2612.13254",
+    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+    "url": "https://arxiv.org/abs/2612.13254",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "12 月 9 日修订。从行为规格和空目录开始，按公开接口检验每项能力。跨组件交接处即使只漏一个条件，也可能让整项任务失败。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.21036",
+    "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+    "url": "https://arxiv.org/abs/2612.21036",
+    "source_type": "paper",
+    "published": "2026-12-13",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把 OpenMP 程序改写为 CUDA 后，在隐藏输入上检查正确性。计时范围包括主机计算和数据搬运，并统计达到目标加速比的任务占比。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.10884",
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "url": "https://arxiv.org/abs/2612.10884",
+    "source_type": "paper",
+    "published": "2026-12-07",
+    "topics": [
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用跨任务迁移和同一任务反复尝试两种设置，观察记忆在规则改变、无关打断和不同随机种子下是否仍有效。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.04978",
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "url": "https://arxiv.org/abs/2612.04978",
+    "source_type": "paper",
+    "published": "2026-12-03",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "固定形式化验收条件，用求解消耗的输出 token 衡量搜索成本。任务相关示例的收益要连同读入示例的开销一起算。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.03355",
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "url": "https://arxiv.org/abs/2612.03355",
+    "source_type": "paper",
+    "published": "2026-12-02",
+    "topics": [
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "12 月 12 日修订。比较传文本和传隐藏状态或 KV 缓存。将共享输入与各自掌握独立证据两类任务分开，统一核算正确率、延迟和通信量。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15230",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "agents",
+      "search",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "固定评测端，依次检查检索工具、证据记忆、循环控制和研究规划。只在练习任务上改动执行流程，减少对评测集的适配。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.16984",
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://arxiv.org/abs/2612.16984",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "search",
+      "agents",
+      "code"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让编程智能体构建检索系统。公开验证查询供调试，私有查询检验泛化，同时测量检索效果、延迟和资源消耗。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.21970",
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "url": "https://arxiv.org/abs/2612.21970",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "post-training",
+      "agents"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "利用执行轨迹改写过难或过易的训练任务，另由看不到参考解的智能体编写验证器，检查改写后的任务能否可靠评分。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18192",
+    "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+    "url": "https://arxiv.org/abs/2612.18192",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "agents",
+      "post-training",
+      "embodied"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "12 月 14 日修订。规划器拆任务，控制器执行技能。先定位瓶颈并训练控制器，局部学习停滞时再修改规划流程和技能划分。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18226",
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "url": "https://arxiv.org/abs/2612.18226",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "agents",
+      "post-training"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让世界模型预测动作后果，智能体据此修正动作。用任务结果学习应该表达的环境信息及表达形式。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.21487",
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "url": "https://arxiv.org/abs/2612.21487",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "reasoning",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "结合独立采样与参考失败尝试的两组 logits 做对比解码，研究如何利用错误线索并保持候选多样性。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.16310",
+    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+    "url": "https://arxiv.org/abs/2612.16310",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "generation",
+      "architecture",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把自回归模型转换为分块去噪模型。高置信位置提交离散 token，仍有疑问的位置保留连续状态，下一轮继续修正。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.20313",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "url": "https://arxiv.org/abs/2612.20313",
+    "source_type": "paper",
+    "published": "2026-12-12",
+    "topics": [
+      "pretraining",
+      "architecture"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把持久训练状态放在主机内存，GPU 高带宽显存容纳当前计算集。用搬运与计算重叠减少等待，需同时测量主机带宽与重计算开销。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.20507",
+    "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+    "url": "https://arxiv.org/abs/2612.20507",
+    "source_type": "paper",
+    "published": "2026-12-13",
+    "topics": [
+      "inference",
+      "architecture"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在 token 内按循环步调度共享权重的 Transformer。深度可变时，调度器要跟踪每个请求走到哪一步及对应的 KV 状态。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.14598",
+    "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+    "url": "https://arxiv.org/abs/2612.14598",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "inference",
+      "multimodal",
+      "agents"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "研究长程图文交互中投机解码越跑越慢的问题，分别处理草稿模型缓存的位置间隙和历史图像带来的特征偏移。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.14829",
+    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+    "url": "https://arxiv.org/abs/2612.14829",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "audio",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用两个分支并行生成语音回复和工具控制信号。异步任务执行期间还要能接受追问、继续对话并跟踪任务结果。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18324",
+    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+    "url": "https://arxiv.org/abs/2612.18324",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "audio",
+      "post-training"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让语音教师模型对学生生成的波形重新编码并评分，绕开语音词表不一致的问题，再联合语义与质量约束做强化学习。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15490",
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "url": "https://arxiv.org/abs/2612.15490",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "video",
+      "multimodal",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "连续观察时提前准备候选答案，另行决定何时提醒。评测覆盖重复事件、提醒过密和目标事件始终没有发生的情况。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15631",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "generation",
+      "multimodal",
+      "audio"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用可执行代码描述文字、图形、运动和音频，再通过渲染器还原内容。可分开检查代码能否执行、语义是否正确和局部修改的影响。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.16321",
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "url": "https://arxiv.org/abs/2612.16321",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "domain",
+      "multimodal",
+      "search"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在商品图文场景里联合训练视觉搜索、购物辅助与质量检查等能力。多种模型规格对应不同的时延和并发预算。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18985",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "url": "https://arxiv.org/abs/2612.18985",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "embodied",
+      "video",
+      "data"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "生成视频保留原始动作指令和来源。利用固定、反转动作等反事实对照，检查画面是否随动作变化，任务成功须另行验证。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.17132",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "url": "https://arxiv.org/abs/2612.17132",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "embodied",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "12 月 11 日修订。先预测动作开始执行时的观测，再让视觉语言动作模型规划下一段动作。预测本身也耗时，因此会改变需要预测的时间跨度。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "ai4science",
+      "research",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把开放物理问题已有的文献结果作为参照，以程序检查、专家复核和实验轨迹审计衡量新结果，区分达到已知水平和推进边界。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18769",
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.18769",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "ai4science",
+      "research",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "分开测量独立研究、从经验改进，以及改进机制能否继续改进。评测特别关注任务泄漏、迁移和跨轮次增益。",
+    "read_scope": "abstract"
   }
 ]

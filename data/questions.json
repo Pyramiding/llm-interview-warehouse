@@ -504,6 +504,13 @@
     "kind": "topic"
   },
   {
+    "id": "A19",
+    "title": "Agent 强化学习里，一组轨迹全对或全错时如何调整任务？",
+    "path": "docs/topics/04-alignment-and-rl.md",
+    "anchor": "a19",
+    "kind": "topic"
+  },
+  {
     "id": "M01",
     "title": "Decoder-only、encoder-only 与 encoder-decoder 的核心区别是什么？",
     "path": "docs/topics/05-architectures-moe-long-context.md",
@@ -753,6 +760,13 @@
     "title": "如何做一个能写进简历的 RAG 项目复盘？",
     "path": "docs/topics/06-rag-and-retrieval.md",
     "anchor": "r18",
+    "kind": "topic"
+  },
+  {
+    "id": "R19",
+    "title": "搜索 Agent 改了检索工具和规划逻辑，怎样定位收益来自哪里？",
+    "path": "docs/topics/06-rag-and-retrieval.md",
+    "anchor": "r19",
     "kind": "topic"
   },
   {
@@ -1386,6 +1400,27 @@
     "kind": "topic"
   },
   {
+    "id": "G91",
+    "title": "新版 Skill 提高了成功率，却多用一倍预算，怎样盲评？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g91",
+    "kind": "topic"
+  },
+  {
+    "id": "G92",
+    "title": "夜间让 Agent 连续修复失败用例，怎样判断该停了？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g92",
+    "kind": "topic"
+  },
+  {
+    "id": "G93",
+    "title": "Agent 接入长期记忆后少调了工具，怎样判断它真的学到了经验？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g93",
+    "kind": "topic"
+  },
+  {
     "id": "I01",
     "title": "Prefill 与 decode 为什么瓶颈不同？",
     "path": "docs/topics/08-inference-and-serving.md",
@@ -1509,6 +1544,13 @@
     "title": "如何提交可信的推理性能报告？",
     "path": "docs/topics/08-inference-and-serving.md",
     "anchor": "i18",
+    "kind": "topic"
+  },
+  {
+    "id": "I19",
+    "title": "同一批循环模型请求需要不同计算深度，按 token 调度会怎样？",
+    "path": "docs/topics/08-inference-and-serving.md",
+    "anchor": "i19",
     "kind": "topic"
   },
   {
@@ -1890,6 +1932,13 @@
     "kind": "topic"
   },
   {
+    "id": "T19",
+    "title": "上一轮解错了，下一轮该独立重采样还是继续修正？",
+    "path": "docs/topics/11-reasoning-and-test-time-compute.md",
+    "anchor": "t19",
+    "kind": "topic"
+  },
+  {
     "id": "V01",
     "title": "一个典型视觉语言大模型如何把图片接入语言模型？",
     "path": "docs/topics/12-multimodal.md",
@@ -2013,6 +2062,13 @@
     "title": "如何为多模态服务做预算、批处理与线上回归？",
     "path": "docs/topics/12-multimodal.md",
     "anchor": "v18",
+    "kind": "topic"
+  },
+  {
+    "id": "V19",
+    "title": "流式视频助手每次都看到了事件，为什么用户仍觉得提醒不好用？",
+    "path": "docs/topics/12-multimodal.md",
+    "anchor": "v19",
     "kind": "topic"
   },
   {
@@ -2268,6 +2324,20 @@
     "kind": "topic"
   },
   {
+    "id": "B19",
+    "title": "编程 Agent 的用例通过率接近满分，为什么完整任务仍然交付不了？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b19",
+    "kind": "topic"
+  },
+  {
+    "id": "B20",
+    "title": "世界模型生成的机器人视频很逼真，能说明它学会执行动作了吗？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b20",
+    "kind": "topic"
+  },
+  {
     "id": "X01",
     "title": "一个垂直领域任务，何时选提示、RAG、SFT、继续预训练或从头训练？",
     "path": "docs/topics/15-domain-models-and-research.md",
@@ -2391,6 +2461,13 @@
     "title": "如何在研究面试中讲清自己的项目，并诚实划分个人贡献？",
     "path": "docs/topics/15-domain-models-and-research.md",
     "anchor": "x18",
+    "kind": "topic"
+  },
+  {
+    "id": "X19",
+    "title": "没有标准答案的开放研究题，怎样评价 Agent 取得了进展？",
+    "path": "docs/topics/15-domain-models-and-research.md",
+    "anchor": "x19",
     "kind": "topic"
   },
   {
@@ -3273,6 +3350,13 @@
     "title": "开放设计：有工具操作的实时语音客服？",
     "path": "docs/topics/22-llm-speech.md",
     "anchor": "sp18",
+    "kind": "topic"
+  },
+  {
+    "id": "SP19",
+    "title": "全双工语音助手一边说话一边调用工具，用户突然改口怎么办？",
+    "path": "docs/topics/22-llm-speech.md",
+    "anchor": "sp19",
     "kind": "topic"
   },
   {

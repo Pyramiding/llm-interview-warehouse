@@ -2,6 +2,8 @@
 
 [返回首页](../../README.md) · [按公司](by-company.md) · [按方向](by-topic.md) · [公司与业务](company-direction.md)
 
+[土豆姐 pstack 导读与练习](../technology/lauren-tan-pstack.md) · [12 月前沿选读](../technology/frontiers-2026-12.md)
+
 面经之外的复习资料放在这里。只看到目录、读不到正文的条目会单独注明。[面经原帖](README.md)另有列表。
 
 <a id="res001"></a>
@@ -1281,3 +1283,123 @@
 - **摘要：** 公开手册按基础、预训练、后训练、训练 Infra、推理、多模态、Agent 和手写题组织。
 
 - **内容：** 章节化复习资料。
+
+<a id="res616"></a>
+
+### RES616 · [土豆姐 Lauren Tan · The pstack guide 十章原文](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 未确认；查阅 2026-12-16。
+- **备注：** Cursor 官方插件仓库的公开指南。核对十章正文，按持续更新资料收录。
+
+- **摘要：** 从配置、理解陌生代码到复现缺陷、运行验收、独立执行和盲评技能，十章按开发任务组织。
+
+- **内容：** 编程智能体官方教程。
+
+- **其他入口：** [阅读页面](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md)。
+
+<a id="res617"></a>
+
+### RES617 · [土豆姐 pstack 第 06 章 · Verify the result and open a PR](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 未确认；查阅 2026-12-16。
+- **备注：** 官方教程的验收章节，命令以原文所述工具环境为准。
+
+- **摘要：** Lauren Tan 的 pstack 指南介绍如何从使用者入口检查行为，复核性能数字，并把重复动作做成验证工具。
+
+- **内容：** 程序验收与基准复核。
+
+<a id="res618"></a>
+
+### RES618 · [土豆姐 pstack 第 07 章 · Run work while you sleep](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全。
+- **时间：** 页面日期 未确认；查阅 2026-12-16。
+- **备注：** 官方指南中的长任务章节。
+
+- **摘要：** Lauren Tan 的指南讨论独立工作环境、可检查的完成条件、循环退出与事后复核。
+
+- **内容：** 长任务运行与停止条件。
+
+<a id="res619"></a>
+
+### RES619 · [土豆姐 pstack 第 09 章 · Make it yours](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/09-make-it-yours.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 未确认；查阅 2026-12-16。
+- **备注：** 官方指南中的定制与技能评测章节。
+
+- **摘要：** Lauren Tan 用同一任务对比 Skill 新旧版本，谈到评估提示造成的观察者效应和评分标准校准。
+
+- **内容：** Skill 迭代与盲评。
+
+<a id="res620"></a>
+
+### RES620 · [土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine)
+
+- **来源：** AI Engineer · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 未确认；查阅 2026-12-16。
+- **备注：** 公开大会页面含讲稿、幻灯片与时间点。页面未核实精确首发日。
+
+- **摘要：** 从接口、静态检查到运行时验证，讨论团队怎样减少重复纠错，以及代码库怎样影响 Agent 下一次实现。
+
+- **内容：** AI Engineer 演讲与讲稿。
+
+- **其他入口：** [阅读页面](https://www.youtube.com/watch?v=O_zcc6Xl12g)。
+
+<a id="res621"></a>
+
+### RES621 · [土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)
+
+- **来源：** Latent Space · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全。
+- **时间：** 页面日期 2026-12-03；查阅 2026-12-16。
+- **备注：** 日期按节目官网标注。节目中的团队数据属于嘉宾自述。
+
+- **摘要：** 从协作任务讲到让智能体先复述目标、对技能做盲评，以及执行环境应该提供哪些能力。
+
+- **内容：** Latent Space 访谈与文字稿。
+
+- **其他入口：** [阅读页面](https://www.youtube.com/watch?v=wyM8cSv85hk)。
+
+<a id="res622"></a>
+
+### RES622 · [12 月大模型前沿选读 · 10 个方向与 24 篇论文](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers-2026-12.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 偏好对齐与强化学习、RAG与检索、Agent与工具调用、推理优化与在线服务、分布式训练与AI Infra、推理能力与测试时计算、多模态理解与生成、评测与安全、代码模型与具身智能、领域模型与研究设计、大模型与语音。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站中文选读，逐篇链接 arXiv 摘要和提交记录。实验建议与作者报告的结果分开标明。
+
+- **摘要：** 从 Spec2Repo、SearchEvo、ArtRL、FLEx 到 LoopServe、X-Live 和 WM4VLA，按问题串起编程智能体、推理、语音、世界模型与自主科研。
+
+- **内容：** 前沿研究与面试练习。
+
+<a id="res623"></a>
+
+### RES623 · [土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，已用 Python 标准库核对示例输出。X 长文只作目录线索。
+
+- **摘要：** 从书目搜索响应乱序的案例入手，跟读 Lauren Tan 的十章教程。附演讲时间点、三组可重放输入和一套 Skill 盲评方法。
+
+- **内容：** 中文导读与可执行练习。
+
+- **其他入口：** [阅读页面](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md)。

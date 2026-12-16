@@ -15,7 +15,7 @@ from recruiting import build_recruiting_index
 from technology import build_technology_indexes
 
 ROOT = Path(__file__).resolve().parents[1]
-AS_OF = '2026-12-11'
+AS_OF = '2026-12-16'
 TOPICS = [
     ('01', 'Transformer与数学基础', '01-transformer-and-math.md', '注意力、归一化、优化、概率与参数估算'),
     ('02', '预训练与数据工程', '02-pretraining-and-data.md', 'tokenizer、配比、去重、Scaling Law与数据质量'),
@@ -100,6 +100,7 @@ COMPANY_ALIASES.update({'字节跳动/懂车帝':'字节', 'Microsoft':'微软',
 COMPANY_ALIASES.update({'网易云音乐':'网易', 'CVTE':'视源股份'})
 NON_COMPANIES = {'未明确', '未确认', '多家公司（未逐题归属）', '多家公司未逐题归属', '多家公司', '未说明', '未逐题明确', '其他企业待原文核实', '其他公司'}
 PLATFORMS = {'nowcoder.com':'牛客', 'zhihu.com':'知乎', 'mp.weixin.qq.com':'微信公众号', 'github.com':'GitHub', 'xiaohongshu.com':'小红书', 'xhslink.com':'小红书', 'xhslink.cn':'小红书', 'maimai.cn':'脉脉', 'v2ex.com':'V2EX', 'juejin.cn':'掘金', 'csdn.net':'CSDN', '1point3acres.com':'一亩三分地', 'woshipm.com':'人人都是产品经理', 'onlyar.site':'个人博客'}
+PLATFORMS.update({'ai.engineer':'AI Engineer', 'latent.space':'Latent Space'})
 PLATFORMS.update({'leetcode.cn':'LeetCode中文站', 'leetcode.com':'LeetCode国际站'})
 PLATFORM_ANCHORS = {'牛客':'platform-nowcoder', 'LeetCode中文站':'platform-leetcode-cn', 'LeetCode国际站':'platform-leetcode-global'}
 DOMAIN_RULES = [('搜索', ('搜索','query','检索排序')), ('广告', ('广告','出价','ctr','cvr')), ('推荐', ('推荐','召回排序')), ('用户增长', ('增长','uplift','ltv')), ('营销', ('营销','触达','归因')), ('风控', ('风控','欺诈','内容审核')), ('语音', ('语音','asr','tts')), ('客服', ('客服','转人工'))]
@@ -126,6 +127,8 @@ def record_link(item, resource=False):
 
 
 def access_label(item):
+    if item.get('verification') == 'opened' and item.get('read_scope') == 'abstract':
+        return '已核对论文摘要与版本'
     return {'opened': '已读正文', 'search_excerpt': '仅搜索摘要',
             'metadata_only': '仅目录信息'}.get(item.get('verification'), '待核对')
 
@@ -207,6 +210,7 @@ def build_specialty_indexes(interviews, resources):
 
 def build_resource_index(resources):
     page = ['# 题库、教程与面经汇编', '', '[返回首页](../../README.md) · [按公司](by-company.md) · [按方向](by-topic.md) · [公司与业务](company-direction.md)', '',
+            '[土豆姐 pstack 导读与练习](../technology/lauren-tan-pstack.md) · [12 月前沿选读](../technology/frontiers-2026-12.md)', '',
             '面经之外的复习资料放在这里。只看到目录、读不到正文的条目会单独注明。[面经原帖](README.md)另有列表。', '']
     for x in resources:
         page += [f'<a id="{x["id"].lower()}"></a>', '', f'### {x["id"]} · [{x["title"]}]({x["url"]})', '',
@@ -300,8 +304,9 @@ def main():
     questions = question_records()
     write(ROOT/'data/questions.json', json.dumps(questions, ensure_ascii=False, indent=2))
 
+    interview_date = max((row['accessed'] for row in interviews), default=AS_OF)
     intro = ['# 面经合集（重点2023—2026）', '', '[返回首页](../../README.md) · [按公司](by-company.md) · [按方向](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra](llm-infra.md) · [按平台](by-platform.md) · [按岗位](by-role.md) · [按年份](by-year.md) · [按业务](by-domain.md) · [来源说明](../methodology.md)', '',
-             f'更新于{AS_OF}，共{len(interviews)}篇。这里整理公开发帖的求职经历，每篇保留原链接、时间、内容摘要和备注；多公司复盘按一篇计。', '',
+             f'更新于{interview_date}，共{len(interviews)}篇。这里整理公开发帖的求职经历，每篇保留原链接、时间、内容摘要和备注；多公司复盘按一篇计。', '',
              '问题摘录做了简短改写，完整内容请看原帖。“仅搜索摘要”表示还没读到正文，付费截断和日期疑问在备注中说明。题库和教程另放在[参考资料](resources.md)。', '']
     for year in sorted({x['year'] for x in interviews}, key=lambda y: (y is None, y or 0)):
         intro += [f'## {str(year)+"年资料" if year else "年份未确认"}', '']
@@ -416,7 +421,7 @@ def main():
         count = sum(x['path']==f'docs/topics/{filename}' for x in questions)
         coverage.append(f'| [{name}](topics/{filename}) | {count} | {sum(code in x["topics"] for x in interviews)} | {desc} |')
     coverage += ['', '目前收录以国内中文面经为主。海外现场面、资深岗位、语音、编译器、世界模型和AI4Science还比较少，欢迎补充原帖。上表只统计本仓库的资料，一篇可出现在多个方向。']
-    coverage += ['', '## 更新记录', '', '[12月11日资料更新](incremental-2026-12-11.md) · [11月20日面经与岗位](incremental-2026-11-20.md) · [11月6日来源复核](source-verification-2026-11-06.md) · [11月5日应用与Infra](expansion-applications-infra-2026-11-05.md) · [11月5日增量](incremental-2026-11-05.md) · [11月2日增量](incremental-2026-11-02.md) · [10月23日平台补充](platform-expansion-2026-10-23.md) · [首次检索](research-platforms-a.md) · [其他平台](research-platforms-b.md)', '', '也可以从[平台](interviews/by-platform.md)、[细分方向](interviews/by-specialty.md)、[LLM Infra](interviews/llm-infra.md)或[公司与业务](interviews/company-direction.md)继续查找。']
+    coverage += ['', '## 更新记录', '', '[12月16日前沿选读](technology/frontiers-2026-12.md) · [土豆姐 pstack 导读](technology/lauren-tan-pstack.md) · [12月11日资料更新](incremental-2026-12-11.md) · [11月20日面经与岗位](incremental-2026-11-20.md) · [11月6日来源复核](source-verification-2026-11-06.md) · [11月5日应用与Infra](expansion-applications-infra-2026-11-05.md) · [11月5日增量](incremental-2026-11-05.md) · [11月2日增量](incremental-2026-11-02.md) · [10月23日平台补充](platform-expansion-2026-10-23.md) · [首次检索](research-platforms-a.md) · [其他平台](research-platforms-b.md)', '', '也可以从[平台](interviews/by-platform.md)、[细分方向](interviews/by-specialty.md)、[LLM Infra](interviews/llm-infra.md)或[公司与业务](interviews/company-direction.md)继续查找。']
     write(ROOT/'docs/coverage.md', '\n'.join(coverage))
     print(json.dumps(stats, ensure_ascii=False, indent=2))
 

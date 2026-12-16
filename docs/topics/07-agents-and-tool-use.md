@@ -2,9 +2,9 @@
 
 围绕Agent的规划、记忆、工具协议、执行状态和恢复机制展开。实践时记下协议与依赖版本。
 
-18道练习 · 资料查阅：2026-10-22 · [来源说明](../methodology.md)
+93 道练习 · 最近补充于 2026 年 12 月 16 日 · [来源说明](../methodology.md)
 
-[Agent 开发专项](#agent-development) · [在网页版刷题](https://pyramiding.github.io/llm-interview-warehouse/?view=questions&topic=07#library)
+[Agent 开发专项](#agent-development) · [土豆姐 pstack 导读](../technology/lauren-tan-pstack.md) · [Skill 与记忆评测](#g91) · [在网页版刷题](https://pyramiding.github.io/llm-interview-warehouse/?view=questions&topic=07#library)
 
 <a id="g01"></a>
 
@@ -936,6 +936,41 @@
 - **深入追问** 老板只看总体成功率时，你会补充哪个分层结果和哪个副作用指标？
 - **常见误区** 只给百分比。把短期样本变化直接归因于自己的改动。
 - **参考** [OpenAI Evaluation Best Practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)
+
+## 12 月前沿练习
+
+<a id="g91"></a>
+
+### G91. 新版 Skill 提高了成功率，却多用一倍预算，怎样盲评？
+
+- **难度** 进阶
+- **适用岗位** Agent 工程、评测
+- **作答要点** 先固定基础模型、工具、仓库起点和每题预算，让两个版本在独立会话里解相同的留出任务。打乱输出顺序，隐藏版本名，用事先写好的行为检查和评分表评审。逐题记录谁赢、谁输、谁超时，补一组不同预算下的成功率曲线。若优势只出现在高预算组，不能把全部增益归给指令。
+- **深入追问** 在 40 道题上两个版本都答对 30 道，怎样找出新版引入的回归？
+- **常见误区** 用改过提示的示例做最终测评，或只统计成功任务花掉的时间。
+- **参考** [土豆姐 Lauren Tan · pstack 第 09 章](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/09-make-it-yours.md) · [访谈 26:56](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)
+
+<a id="g92"></a>
+
+### G92. 夜间让 Agent 连续修复失败用例，怎样判断该停了？
+
+- **难度** 进阶
+- **适用岗位** Agent 平台、开发工具
+- **作答要点** 定义完成条件、允许操作、时间与调用预算。每轮从同一个可重放的失败集合开始，比较新增通过数、旧用例回归数和失败类型。遇到连续无进展、预算耗尽或需要扩大权限时保存最近通过的版本、失败输入和未决问题，停止尝试。验收时复查测试本身有没有被削弱。
+- **深入追问** 两轮失败数量相同，失败用例却完全不同，这算进展吗？
+- **常见误区** 只记录最后一次输出，或允许执行者通过删测试改变验收条件。
+- **参考** [土豆姐 Lauren Tan · pstack 第 07 章](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) · [AI Engineer 演讲](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine)
+
+<a id="g93"></a>
+
+### G93. Agent 接入长期记忆后少调了工具，怎样判断它真的学到了经验？
+
+- **难度** 高级
+- **适用岗位** 智能体、长期记忆
+- **作答要点** 把同题重试和新题迁移分开。比较无记忆、相关记忆、同长度无关记忆三组，加入规则切换和历史信息失效的任务。固定总预算、多次换种子，统计任务成功率、首次成功前的成本和旧规则误用率。多智能体系统还要测通信字节数，并打乱消息内容检验接收方是否使用了证据。
+- **深入追问** 读入示例多花 2000 个 token，输出节约 1500 个 token，按什么口径比较成本？
+- **常见误区** 把检索命中率、调用量下降或重复原题答对，直接当作新任务上的能力提升。
+- **参考** [DejaVuBench](https://arxiv.org/abs/2612.10884) · [Trainium 代码记忆实验](https://arxiv.org/abs/2612.04978) · [LatentCommBench](https://arxiv.org/abs/2612.03355)
 
 ## 参考资料
 
