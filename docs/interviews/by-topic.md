@@ -93,6 +93,7 @@
 - [RES613 · 米哈游大模型算法题目解析 · Agent 轨迹与 RoPE](resources.md#res613)（转载） — 已读正文
 - [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料） — 已读正文
 
 ## 02 · 预训练与数据工程
 
@@ -305,6 +306,8 @@
 - [RES505 · 美团 Agent 开发一面](resources.md#res505)（备考资料） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料） — 已读正文
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](resources.md#res628)（备考资料） — 已读正文
 
 ## 05 · 架构、MoE与长上下文
 
@@ -470,6 +473,8 @@
 - [RES607 · 智能体应用二次解析：PDF、JSON输出与NL2SQL](resources.md#res607) — 已读正文
 - [RES608 · 信雅达Java一面二次解析：NL2SQL项目](resources.md#res608) — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料） — 已读正文
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料） — 已读正文
 
 ## 07 · Agent与工具调用
 
@@ -633,6 +638,11 @@
 - [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料） — 已读正文
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料） — 已读正文
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料） — 已读正文
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料） — 已读正文
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料） — 已读正文
 
 ## 08 · 推理优化与在线服务
 
@@ -742,6 +752,8 @@
 - [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料） — 已读正文
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](resources.md#res633)（备考资料） — 已读正文
 
 ## 09 · 分布式训练与AI Infra
 
@@ -805,6 +817,8 @@
 - [RES614 · 华为大模型算法一面题目解析](resources.md#res614)（转载） — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料） — 已读正文
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料） — 已读正文
 
 ## 10 · 量化、压缩与蒸馏
 
@@ -853,6 +867,7 @@
 - [RES221 · RL Interview Questions 2026（知乎中文版线索）](resources.md#res221) — 仅搜索摘要
 - [RES223 · 快手大模型算法面经爆料](resources.md#res223) — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](resources.md#res628)（备考资料） — 已读正文
 
 ## 12 · 多模态理解与生成
 
@@ -911,6 +926,9 @@
 - [RES402 · 【三年面试五年模拟】2026-09-22_百度 AI智能体算法 一面、二面、三面面经（含完整答案）](resources.md#res402) — 已读正文
 - [RES615 · 大模型面试复习手册](resources.md#res615)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料） — 已读正文
+- [RES631 · 前沿实战 · 流式视频的短事件评测](resources.md#res631)（备考资料） — 已读正文
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](resources.md#res632)（备考资料） — 已读正文
 
 ## 13 · 评测与安全
 
@@ -1061,6 +1079,13 @@
 - [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料） — 已读正文
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料） — 已读正文
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](resources.md#res628)（备考资料） — 已读正文
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料） — 已读正文
+- [RES631 · 前沿实战 · 流式视频的短事件评测](resources.md#res631)（备考资料） — 已读正文
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](resources.md#res632)（备考资料） — 已读正文
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](resources.md#res633)（备考资料） — 已读正文
 
 ## 14 · 代码模型与具身智能
 
@@ -1121,6 +1146,8 @@
 - [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料） — 已读正文
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料） — 已读正文
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](resources.md#res632)（备考资料） — 已读正文
 
 ## 15 · 领域模型与研究设计
 
@@ -1170,6 +1197,7 @@
 - [RES306 · Meta \| SWE-ML \| E5 \| London \| Offer](resources.md#res306)（备考资料） — 已读正文
 - [RES307 · Rippling SDE 2 L6 2026](resources.md#res307)（备考资料） — 已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](resources.md#res633)（备考资料） — 已读正文
 
 ## 16 · 大模型与搜索
 
@@ -1316,6 +1344,7 @@
 - [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料） — 仅搜索摘要
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料） — 已读正文
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料） — 已读正文
 
 ## 23 · 大模型与客服
 

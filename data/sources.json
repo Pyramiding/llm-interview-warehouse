@@ -2408,6 +2408,26 @@
     ]
   },
   {
+    "id": "FR-2603.03417",
+    "title": "Parallel Test-Time Scaling with Multi-Sequence Verifiers",
+    "url": "https://arxiv.org/abs/2603.03417",
+    "source_type": "paper",
+    "published": "2026-03-03",
+    "topics": [
+      "reasoning",
+      "inference",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让验证器在整组候选的上下文中估计每个答案的正确性，并用校准后的分数研究提前停止。 2026 年 6 月 12 日修订。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2603.03417",
+    "aliases": [
+      "FR-2603.03417"
+    ]
+  },
+  {
     "id": "FR-2603.24755",
     "title": "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks",
     "url": "https://arxiv.org/abs/2603.24755",
@@ -2424,6 +2444,46 @@
     "canonical_url": "https://arxiv.org/abs/2603.24755",
     "aliases": [
       "FR-2603.24755"
+    ]
+  },
+  {
+    "id": "FR-2606.11167",
+    "title": "Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models",
+    "url": "https://arxiv.org/abs/2606.11167",
+    "source_type": "paper",
+    "published": "2026-06-09",
+    "topics": [
+      "audio",
+      "alignment",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "将停顿处理、话轮切换、简短应答和用户打断拆成四项交互行为，分别设计训练信号。 2026 年 8 月 28 日修订。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2606.11167",
+    "aliases": [
+      "FR-2606.11167"
+    ]
+  },
+  {
+    "id": "FR-2611.00507",
+    "title": "Selecting or Solving? What Best-of-N Verification Delivers in Video Reasoning",
+    "url": "https://arxiv.org/abs/2611.00507",
+    "source_type": "paper",
+    "published": "2026-10-31",
+    "topics": [
+      "reasoning",
+      "evaluation",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在视频推理中，把看过候选再选择的验证器和直接独立解题的同一模型比较，分离两种能力。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2611.00507",
+    "aliases": [
+      "FR-2611.00507"
     ]
   },
   {
@@ -2466,6 +2526,66 @@
     ]
   },
   {
+    "id": "FR-2612.05657",
+    "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+    "url": "https://arxiv.org/abs/2612.05657",
+    "source_type": "paper",
+    "published": "2026-12-03",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "固定模型，比较不同编程智能体运行框架的任务完成率与开销，并拆解各组件的影响。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.05657",
+    "aliases": [
+      "FR-2612.05657"
+    ]
+  },
+  {
+    "id": "FR-2612.09588",
+    "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+    "url": "https://arxiv.org/abs/2612.09588",
+    "source_type": "paper",
+    "published": "2026-12-06",
+    "topics": [
+      "inference",
+      "serving",
+      "systems"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让稀疏注意力提前给出所需 KV 块，在显存与固态存储之间留出搬运窗口，研究选块和读取的重叠。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.09588",
+    "aliases": [
+      "FR-2612.09588"
+    ]
+  },
+  {
+    "id": "FR-2612.09934",
+    "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+    "url": "https://arxiv.org/abs/2612.09934",
+    "source_type": "paper",
+    "published": "2026-12-06",
+    "topics": [
+      "inference",
+      "systems",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "面向视频生成中的稀疏注意力，将选中的碎片化 KV 块分组并打包，改善昇腾 NPU 上的计算利用率。 2026 年 12 月 12 日修订。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.09934",
+    "aliases": [
+      "FR-2612.09934"
+    ]
+  },
+  {
     "id": "FR-2612.10884",
     "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
     "url": "https://arxiv.org/abs/2612.10884",
@@ -2482,6 +2602,86 @@
     "canonical_url": "https://arxiv.org/abs/2612.10884",
     "aliases": [
       "FR-2612.10884"
+    ]
+  },
+  {
+    "id": "FR-2612.11567",
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "url": "https://arxiv.org/abs/2612.11567",
+    "source_type": "paper",
+    "published": "2026-12-07",
+    "topics": [
+      "research",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "将算子级数值验证与版本晋级分开，用独立校验约束基础设施优化系统的连续自我改进。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.11567",
+    "aliases": [
+      "FR-2612.11567"
+    ]
+  },
+  {
+    "id": "FR-2612.11940",
+    "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+    "url": "https://arxiv.org/abs/2612.11940",
+    "source_type": "paper",
+    "published": "2026-12-07",
+    "topics": [
+      "multimodal",
+      "video",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用不看视频的对照测量时间定位任务中的标注先验，检查仅凭问题或时间窗口能获得多少分。 2026 年 12 月 15 日修订。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.11940",
+    "aliases": [
+      "FR-2612.11940"
+    ]
+  },
+  {
+    "id": "FR-2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.12533",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "agents",
+      "post-training",
+      "reinforcement-learning"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从接口组合构造可回放任务，结合执行反馈、参考动作和组内稀缺性，细分一次工具调用的贡献。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.12533",
+    "aliases": [
+      "FR-2612.12533"
+    ]
+  },
+  {
+    "id": "FR-2612.12957",
+    "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+    "url": "https://arxiv.org/abs/2612.12957",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "research",
+      "inference",
+      "agents"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "针对指定的模型与硬件组合联合搜索量化方案和配套内核，比较质量与效率的取舍。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.12957",
+    "aliases": [
+      "FR-2612.12957"
     ]
   },
   {
@@ -2502,6 +2702,26 @@
     "canonical_url": "https://arxiv.org/abs/2612.13254",
     "aliases": [
       "FR-2612.13254"
+    ]
+  },
+  {
+    "id": "FR-2612.13684",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "audio",
+      "agents",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "由实时对话前端和异步任务后端协作，处理语音、文本交错输入，以及执行中的打断和改口。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.13684",
+    "aliases": [
+      "FR-2612.13684"
     ]
   },
   {
@@ -2545,6 +2765,26 @@
     ]
   },
   {
+    "id": "FR-2612.15199",
+    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+    "url": "https://arxiv.org/abs/2612.15199",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "embodied",
+      "multimodal",
+      "video"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从相近环境中选取视频和动作示例作为上下文，让动作条件世界模型在推理时适应新的控制设定。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.15199",
+    "aliases": [
+      "FR-2612.15199"
+    ]
+  },
+  {
     "id": "FR-2612.15230",
     "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
     "url": "https://arxiv.org/abs/2612.15230",
@@ -2562,6 +2802,26 @@
     "canonical_url": "https://arxiv.org/abs/2612.15230",
     "aliases": [
       "FR-2612.15230"
+    ]
+  },
+  {
+    "id": "FR-2612.15489",
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "url": "https://arxiv.org/abs/2612.15489",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "agents",
+      "memory",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从跨时间的图像中补充上下文，用信息量和视觉忠实度两类奖励约束记忆写入。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.15489",
+    "aliases": [
+      "FR-2612.15489"
     ]
   },
   {
@@ -2605,6 +2865,25 @@
     ]
   },
   {
+    "id": "FR-2612.15898",
+    "title": "Agentic Skill Attribution via Causal Graph Discovery",
+    "url": "https://arxiv.org/abs/2612.15898",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把任务上下文、技能片段、行为和结果放到同一张图上，分析哪些片段可能帮助或妨碍完成任务。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.15898",
+    "aliases": [
+      "FR-2612.15898"
+    ]
+  },
+  {
     "id": "FR-2612.16310",
     "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
     "url": "https://arxiv.org/abs/2612.16310",
@@ -2642,6 +2921,46 @@
     "canonical_url": "https://arxiv.org/abs/2612.16321",
     "aliases": [
       "FR-2612.16321"
+    ]
+  },
+  {
+    "id": "FR-2612.16400",
+    "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.16400",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "agents",
+      "memory",
+      "reasoning"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "依据过去的动作和观察维护任务状态，在执行前判断检索到的技能是否适用，并提取可用部分。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.16400",
+    "aliases": [
+      "FR-2612.16400"
+    ]
+  },
+  {
+    "id": "FR-2612.16826",
+    "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "url": "https://arxiv.org/abs/2612.16826",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "agents",
+      "search",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用冻结的检索环境回放多步取证任务，按答案类型和确定性规则判分，并用闭卷探针检查题目。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.16826",
+    "aliases": [
+      "FR-2612.16826"
     ]
   },
   {
@@ -2720,6 +3039,26 @@
     "canonical_url": "https://arxiv.org/abs/2612.18226",
     "aliases": [
       "FR-2612.18226"
+    ]
+  },
+  {
+    "id": "FR-2612.18291",
+    "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+    "url": "https://arxiv.org/abs/2612.18291",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "post-training",
+      "training",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "分析低精度异步强化学习中主权重与实际采样权重的差异，并研究同步时随机舍入的作用。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.18291",
+    "aliases": [
+      "FR-2612.18291"
     ]
   },
   {
@@ -2861,6 +3200,26 @@
     ]
   },
   {
+    "id": "FR-2612.21234",
+    "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+    "url": "https://arxiv.org/abs/2612.21234",
+    "source_type": "paper",
+    "published": "2026-12-13",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "比较评审模型看到想法、实施计划或代码差异时，能否在执行前预测改动的收益。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.21234",
+    "aliases": [
+      "FR-2612.21234"
+    ]
+  },
+  {
     "id": "FR-2612.21487",
     "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
     "url": "https://arxiv.org/abs/2612.21487",
@@ -2880,6 +3239,25 @@
     ]
   },
   {
+    "id": "FR-2612.21727",
+    "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+    "url": "https://arxiv.org/abs/2612.21727",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "multimodal",
+      "video"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "以低帧率分支保留语义，再由高帧率分支捕捉细微动作，研究视频模型对快速变化的感知。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.21727",
+    "aliases": [
+      "FR-2612.21727"
+    ]
+  },
+  {
     "id": "FR-2612.21970",
     "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
     "url": "https://arxiv.org/abs/2612.21970",
@@ -2896,6 +3274,26 @@
     "canonical_url": "https://arxiv.org/abs/2612.21970",
     "aliases": [
       "FR-2612.21970"
+    ]
+  },
+  {
+    "id": "FR-2612.22746",
+    "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+    "url": "https://arxiv.org/abs/2612.22746",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "embodied",
+      "multimodal",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在统一架构下比较不同视觉表征，分别检查动作恢复、世界与动作的一致性及规划效果。",
+    "read_scope": "abstract",
+    "canonical_url": "https://arxiv.org/abs/2612.22746",
+    "aliases": [
+      "FR-2612.22746"
     ]
   },
   {
@@ -13756,6 +14154,279 @@
     "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md",
     "aliases": [
       "RES623"
+    ]
+  },
+  {
+    "id": "RES624",
+    "title": "前沿实战 · 编程 Agent 的补丁预算",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Coding Agent、研发效能",
+    "topics": [
+      "14",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "让评审模型给四个改动排序，用隐藏测试核算实际节省的时间。把漏掉的好方案、执行成本和回归失败都算进去。",
+    "reading_tip": "先按预测分排一次，再按单位测试时间的预期收益排一次。比较两种排序各自漏掉了什么。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.21234",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md",
+    "aliases": [
+      "RES624"
+    ]
+  },
+  {
+    "id": "RES625",
+    "title": "前沿实战 · 长期记忆里的更正与撤回",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Agent 开发、记忆系统",
+    "topics": [
+      "07",
+      "06",
+      "12"
+    ],
+    "domains": [],
+    "summary": "用三条乱序到达的偏好记录，区分事件时间、写入时间和查询时点。演示迟到、更正、失效后应该取哪条记忆。",
+    "reading_tip": "先猜第 5、7、9 天各该返回什么，再检查历史回放有没有偷用未来消息。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.16400",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md",
+    "aliases": [
+      "RES625"
+    ]
+  },
+  {
+    "id": "RES626",
+    "title": "前沿实战 · 搜索 Agent 的自进化与归因",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "搜索算法、Agent 评测",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [
+      "搜索"
+    ],
+    "summary": "让搜索 Agent 根据失败记录改写查询和证据筛选规则。用四组配对结果拆出交互效应，再检查没参与调参的新题。",
+    "reading_tip": "用同一份网页快照和检索预算跑四组，记下救回和做坏的题号。别让出题、改策略和判分共用答案。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.15898",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md",
+    "aliases": [
+      "RES626"
+    ]
+  },
+  {
+    "id": "RES627",
+    "title": "前沿实战 · Agentic RL 的有效采样与动作奖励",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Agentic RL、后训练、RL Infra",
+    "topics": [
+      "04",
+      "07",
+      "09"
+    ],
+    "domains": [],
+    "summary": "两批轨迹都答对一半，组内有区分度的题数却完全不同。算出优势值、采样开销，再定位无用的工具调用。",
+    "reading_tip": "固定四条轨迹一组，先算全对、全错和只对一次三种情况，再把每组生成的 token 算进分母。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.12533",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md",
+    "aliases": [
+      "RES627"
+    ]
+  },
+  {
+    "id": "RES628",
+    "title": "前沿实战 · 测试时搜索与验证器选优",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "推理算法、奖励模型",
+    "topics": [
+      "11",
+      "04",
+      "13"
+    ],
+    "domains": [],
+    "summary": "分开统计候选覆盖率、多数投票、验证器选优和验证器独答，找出答案生成、排序和重算各自贡献了多少。",
+    "reading_tip": "先遮住标准答案，预测缺少正确候选时选优器能做什么。再把候选数从四个缩到两个。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2611.00507",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md",
+    "aliases": [
+      "RES628"
+    ]
+  },
+  {
+    "id": "RES629",
+    "title": "前沿实战 · LLM Infra 的 KV 分页与预取",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "LLM Infra、推理引擎、性能优化",
+    "topics": [
+      "08",
+      "01",
+      "09"
+    ],
+    "domains": [],
+    "summary": "从 GQA 的 KV 头数手算每个 token 的存储量，再计入页尾空位、完整前缀页共享和冷页读取。附预取延迟的对照。",
+    "reading_tip": "把共用前缀从 30 改到 32 个 token，观察逻辑长度变大、实际分配反而变小的条件。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.09588",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md",
+    "aliases": [
+      "RES629"
+    ]
+  },
+  {
+    "id": "RES630",
+    "title": "前沿实战 · 全双工语音的打断与恢复",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "语音交互、实时 Agent",
+    "topics": [
+      "22",
+      "07",
+      "13"
+    ],
+    "domains": [
+      "语音"
+    ],
+    "summary": "沿一条插话时间线，分别测插话检测、停止播放、旧回复泄漏和新回复首音。补充应答词误打断与异步工具结果晚到的测试。",
+    "reading_tip": "把音频帧按实际播放时刻排序，先标出用户开口后仍能听到的部分，再检查取消信号走到了哪一层。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.13684",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md",
+    "aliases": [
+      "RES630"
+    ]
+  },
+  {
+    "id": "RES631",
+    "title": "前沿实战 · 流式视频的短事件评测",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "视频理解、多模态算法",
+    "topics": [
+      "12",
+      "13"
+    ],
+    "domains": [],
+    "summary": "给短事件做一对一时间匹配，分开算重复提醒、漏检和迟报。用空画面、乱序视频和盲猜时间点检查模型是否真的看了视频。",
+    "reading_tip": "先手算每一次提醒归到哪个事件，再把容许延迟从 200 ms 放宽到 300 ms，看排名会不会变化。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.21727",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md",
+    "aliases": [
+      "RES631"
+    ]
+  },
+  {
+    "id": "RES632",
+    "title": "前沿实战 · 动作条件世界模型的反事实测试",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "具身智能、世界模型",
+    "topics": [
+      "14",
+      "12",
+      "13"
+    ],
+    "domains": [],
+    "summary": "把同一初始画面分成左移、右移和静止三个分支，比较位置误差、动作响应和边界饱和。检查模型是否真的利用了动作。",
+    "reading_tip": "先让原地不动的模型参加评测，再改变静止样本占比。单看全体平均误差很容易选错。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.15199",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md",
+    "aliases": [
+      "RES632"
+    ]
+  },
+  {
+    "id": "RES633",
+    "title": "前沿实战 · 自主科研中的筛选偏差",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "科研 Agent、算法研究、实验评测",
+    "topics": [
+      "15",
+      "13",
+      "08"
+    ],
+    "domains": [],
+    "summary": "从二十个候选的偶然胜出概率入手，拆开正确性门槛、探索集排名和独立复验。给自动改进系统设计可撤回的晋级条件。",
+    "reading_tip": "把候选数量从 1 改到 100，再分别用探索分、正确性和复验结果选一次，说明每种筛法的风险。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.11567",
+    "canonical_url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md",
+    "aliases": [
+      "RES633"
     ]
   },
   {

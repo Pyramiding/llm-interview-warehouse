@@ -9,7 +9,7 @@
 | 公司 | 面经 | 参考资料 |
 |---|---|---|
 | 京东 | [INT204 · 京东零售大模型搜索算法实习一面](README.md#int204) | — |
-| 公司未明确 | [INT201 · 面经｜面了20家，30多场，为您带来NLP独家面经](README.md#int201) | — |
+| 公司未明确 | [INT201 · 面经｜面了20家，30多场，为您带来NLP独家面经](README.md#int201) | [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料） |
 | 多公司复盘（未逐公司映射） | [INT036 · 2025届NLP算法岗实习面经](README.md#int036)<br>[RES009 · 27届秋招大模型岗面经](README.md#res009)<br>[INT309 · 10月面试退展](README.md#int309) | [RES211 · 搜推、NLP 与大模型岗位面试题整理：含飞猪/Shopee/得物（编目标题）](resources.md#res211) |
 | 字节 | [INT101 · 字节-tac-面经-算法-大模型-搜推（持续记录）](README.md#int101)<br>[INT205 · 字节搜索广告 后端开发一面](README.md#int205)<br>[INT310 · 字节搜广推算法秋招一面](README.md#int310)<br>[INT401 · 字节业务中台AI全栈凉经](README.md#int401)<br>[INT537 · 字节搜索大模型一面](README.md#int537) | [RES104 · 大模型面试汇总：字节AI搜面经](resources.md#res104) |
 | 微软 | — | [RES304 · Microsoft L65 Interview Experience](resources.md#res304) |
@@ -73,7 +73,7 @@
 
 | 公司 | 面经 | 参考资料 |
 |---|---|---|
-| 公司未明确 | — | [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料）<br>[RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） |
+| 公司未明确 | — | [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料）<br>[RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料）<br>[RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料） |
 | 多公司复盘（未逐公司映射） | [INT111 · 算法岗-日常实习-面经](README.md#int111) | — |
 | 字节 | [INT513 · 豆包手机测开面经](README.md#int513)<br>[INT518 · 字节AI Agent开发秋招一面面经](README.md#int518) | — |
 | 有赞 | [INT224 · 有赞面经](README.md#int224) | — |

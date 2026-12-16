@@ -1,16 +1,16 @@
 {
   "as_of": "2026-12-16",
   "interview_records": 219,
-  "reading_resources": 109,
+  "reading_resources": 119,
   "specialties": 29,
   "topics": 23,
-  "topic_questions": 498,
+  "topic_questions": 518,
   "practice_questions": 26,
-  "total_questions": 524,
-  "normalized_source_urls": 556,
-  "research_source_urls": 228,
+  "total_questions": 544,
+  "normalized_source_urls": 586,
+  "research_source_urls": 248,
   "verification": {
-    "opened": 473,
+    "opened": 503,
     "search_excerpt": 76,
     "metadata_only": 7
   },
@@ -48,7 +48,7 @@
     "营销": 2
   },
   "resources_by_platform": {
-    "GitHub": 27,
+    "GitHub": 37,
     "其他公开来源": 8,
     "牛客": 24,
     "脉脉": 9,

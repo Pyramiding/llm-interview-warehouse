@@ -6,35 +6,35 @@
 
 | 方向 | 面经 | 参考资料 |
 |---|---:|---:|
-| [分布式训练与显存管理](#infra-training) | 5 | 5 |
-| [RL Infra与Rollout系统](#infra-rl) | 1 | 4 |
+| [分布式训练与显存管理](#infra-training) | 5 | 6 |
+| [RL Infra与Rollout系统](#infra-rl) | 1 | 5 |
 | [CUDA、Triton与算子优化](#infra-kernel) | 8 | 6 |
 | [图执行与AI编译](#infra-compiler) | 1 | 2 |
 | [NCCL、互联与多卡通信](#infra-communication) | 4 | 4 |
-| [LLM推理引擎与Serving](#infra-serving) | 14 | 8 |
+| [LLM推理引擎与Serving](#infra-serving) | 14 | 10 |
 | [GPU调度与云原生平台](#infra-platform) | 3 | 5 |
-| [性能分析与Benchmark](#infra-profiling) | 8 | 7 |
-| [异构硬件、国产卡与端侧](#infra-hardware) | 6 | 4 |
-| [Agent Runtime与Harness](#eng-runtime) | 23 | 5 |
-| [上下文工程与长期记忆](#eng-memory) | 7 | 4 |
-| [Coding Agent与代码生成](#eng-code-agent) | 7 | 8 |
-| [评测工程与可观测性](#eng-evaluation) | 20 | 9 |
-| [合成数据与数据闭环](#eng-data) | 3 | 1 |
+| [性能分析与Benchmark](#infra-profiling) | 8 | 9 |
+| [异构硬件、国产卡与端侧](#infra-hardware) | 6 | 5 |
+| [Agent Runtime与Harness](#eng-runtime) | 23 | 8 |
+| [上下文工程与长期记忆](#eng-memory) | 7 | 5 |
+| [Coding Agent与代码生成](#eng-code-agent) | 7 | 9 |
+| [评测工程与可观测性](#eng-evaluation) | 20 | 17 |
+| [合成数据与数据闭环](#eng-data) | 3 | 2 |
 | [模型与Agent运行安全](#eng-safety) | 10 | 2 |
 | [用户增长与营销](#app-growth-marketing) | 3 | 0 |
 | [客服、外呼与业务执行](#app-service) | 4 | 3 |
-| [实时语音与会议转写](#app-speech) | 5 | 3 |
+| [实时语音与会议转写](#app-speech) | 5 | 4 |
 | [电商与商家Agent](#app-commerce) | 3 | 0 |
 | [智能问数、NL2SQL与BI](#app-bi) | 5 | 2 |
 | [办公助手与文档智能](#app-office) | 2 | 3 |
-| [内容生成、视频与数字人](#app-creative) | 2 | 0 |
+| [内容生成、视频与数字人](#app-creative) | 2 | 1 |
 | [医疗模型与医疗Agent](#app-medical) | 2 | 0 |
 | [教育与教学Agent](#app-education) | 2 | 0 |
 | [法律、合同与文档审查](#app-legal) | 1 | 0 |
 | [AI前端、全栈与交互](#app-frontend) | 2 | 1 |
-| [个性化助手与用户画像](#app-personalization) | 2 | 0 |
+| [个性化助手与用户画像](#app-personalization) | 2 | 1 |
 | [风控、审核与反欺诈](#app-risk) | 4 | 0 |
-| [具身智能与世界模型](#app-embodied) | 0 | 2 |
+| [具身智能与世界模型](#app-embodied) | 0 | 3 |
 
 ## LLM Infra
 
@@ -59,6 +59,7 @@
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料）（已读正文）
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料）（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料）（已读正文）
 <a id="infra-rl"></a>
 
 ### RL Infra与Rollout系统
@@ -75,6 +76,7 @@
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料）（已读正文）
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料）（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料）（已读正文）
 <a id="infra-kernel"></a>
 
 ### CUDA、Triton与算子优化
@@ -166,6 +168,8 @@ vLLM/SGLang、KV管理、批处理、PD分离、投机解码、吞吐和延迟�
 - [RES605 · AI-Infra Landscape与云原生学习路线](resources.md#res605)（备考资料）（已读正文）
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610)（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](resources.md#res628)（备考资料）（已读正文）
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料）（已读正文）
 <a id="infra-platform"></a>
 
 ### GPU调度与云原生平台
@@ -211,6 +215,8 @@ Roofline、时间线、Nsight、显存分析，以及固定负载下的优化对
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料）（已读正文）
 - [RES609 · 快手AI Infra题单解析（含明显歧义）](resources.md#res609)（已读正文）
 - [RES617 · 土豆姐 pstack 第 06 章 · Verify the result and open a PR](resources.md#res617)（备考资料）（已读正文）
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料）（已读正文）
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](resources.md#res633)（备考资料）（已读正文）
 <a id="infra-hardware"></a>
 
 ### 异构硬件、国产卡与端侧
@@ -232,6 +238,7 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 - [RES602 · AI Infra工程师求职路线图](resources.md#res602)（备考资料）（已读正文）
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料）（已读正文）
 - [RES610 · 腾讯混元Infra二面二次解析：GPU、KV与算子](resources.md#res610)（已读正文）
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](resources.md#res629)（备考资料）（已读正文）
 
 ## Agent与模型工程
 
@@ -274,6 +281,9 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 - [RES618 · 土豆姐 pstack 第 07 章 · Run work while you sleep](resources.md#res618)（备考资料）（已读正文）
 - [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料）（已读正文）
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料）（已读正文）
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料）（已读正文）
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料）（已读正文）
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料）（已读正文）
 <a id="eng-memory"></a>
 
 ### 上下文工程与长期记忆
@@ -296,6 +306,7 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 - [RES506 · 拼多多 AI Agent 岗一、二面](resources.md#res506)（备考资料）（已读正文）
 - [RES604 · AgentGuide：AI Infra面试指南](resources.md#res604)（备考资料）（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料）（已读正文）
 <a id="eng-code-agent"></a>
 
 ### Coding Agent与代码生成
@@ -322,6 +333,7 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 - [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](resources.md#res619)（备考资料）（已读正文）
 - [RES620 · 土豆姐 Lauren Tan · All Code Is Slop (Except Mine)](resources.md#res620)（备考资料）（已读正文）
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料）（已读正文）
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料）（已读正文）
 <a id="eng-evaluation"></a>
 
 ### 评测工程与可观测性
@@ -362,6 +374,14 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 - [RES621 · 土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](resources.md#res621)（备考资料）（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](resources.md#res623)（备考资料）（已读正文）
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](resources.md#res624)（备考资料）（已读正文）
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料）（已读正文）
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料）（已读正文）
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](resources.md#res627)（备考资料）（已读正文）
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](resources.md#res628)（备考资料）（已读正文）
+- [RES631 · 前沿实战 · 流式视频的短事件评测](resources.md#res631)（备考资料）（已读正文）
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](resources.md#res632)（备考资料）（已读正文）
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](resources.md#res633)（备考资料）（已读正文）
 <a id="eng-data"></a>
 
 ### 合成数据与数据闭环
@@ -377,6 +397,7 @@ CUDA/HIP生态迁移、模型与算子适配、量化、设备内存和能耗。
 **参考资料：**
 
 - [RES503 · 1小时秒杀agent八股  ——RAG与知识库](resources.md#res503)（已读正文）
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料）（已读正文）
 <a id="eng-safety"></a>
 
 ### 模型与Agent运行安全
@@ -451,6 +472,7 @@ ASR、TTS、语音质量、弱网、转写隐私、流式打断和恢复。
 - [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料）（仅搜索摘要）
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料）（仅搜索摘要）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料）（已读正文）
 <a id="app-commerce"></a>
 
 ### 电商与商家Agent
@@ -506,6 +528,10 @@ ASR、TTS、语音质量、弱网、转写隐私、流式打断和恢复。
 
 - [INT412 · 字节跳动 后端 Agent 二面 面经](README.md#int412)（已读正文）
 - [INT505 · AI Infra面经 攒人品版](README.md#int505)（已读正文）
+
+**参考资料：**
+
+- [RES631 · 前沿实战 · 流式视频的短事件评测](resources.md#res631)（备考资料）（已读正文）
 <a id="app-medical"></a>
 
 ### 医疗模型与医疗Agent
@@ -559,6 +585,10 @@ Agent状态展示、递归组件、流式交互、端侧WebLLM和国际化。
 
 - [INT207 · 字节懂车帝大模型日常实习面经（已oc版](README.md#int207)（已读正文）
 - [INT317 · 百度后端（agent）](README.md#int317)（已读正文）
+
+**参考资料：**
+
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](resources.md#res625)（备考资料）（已读正文）
 <a id="app-risk"></a>
 
 ### 风控、审核与反欺诈
@@ -585,3 +615,4 @@ Agent状态展示、递归组件、流式交互、端侧WebLLM和国际化。
 
 - [RB009 · AIMLInterviews](resources.md#rb009)（已读正文）
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](resources.md#res622)（备考资料）（已读正文）
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](resources.md#res632)（备考资料）（已读正文）

@@ -1403,3 +1403,167 @@
 - **内容：** 中文导读与可执行练习。
 
 - **其他入口：** [阅读页面](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md)。
+
+<a id="res624"></a>
+
+### RES624 · [前沿实战 · 编程 Agent 的补丁预算](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 让评审模型给四个改动排序，用隐藏测试核算实际节省的时间。把漏掉的好方案、执行成本和回归失败都算进去。
+
+- **内容：** Coding Agent、研发效能。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.21234)。
+
+<a id="res625"></a>
+
+### RES625 · [前沿实战 · 长期记忆里的更正与撤回](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** RAG与检索、Agent与工具调用、多模态理解与生成。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 用三条乱序到达的偏好记录，区分事件时间、写入时间和查询时点。演示迟到、更正、失效后应该取哪条记忆。
+
+- **内容：** Agent 开发、记忆系统。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.16400)。
+
+<a id="res626"></a>
+
+### RES626 · [前沿实战 · 搜索 Agent 的自进化与归因](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** RAG与检索、Agent与工具调用、评测与安全。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **业务：** 搜索。
+
+- **摘要：** 让搜索 Agent 根据失败记录改写查询和证据筛选规则。用四组配对结果拆出交互效应，再检查没参与调参的新题。
+
+- **内容：** 搜索算法、Agent 评测。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.15898)。
+
+<a id="res627"></a>
+
+### RES627 · [前沿实战 · Agentic RL 的有效采样与动作奖励](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 偏好对齐与强化学习、Agent与工具调用、分布式训练与AI Infra。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 两批轨迹都答对一半，组内有区分度的题数却完全不同。算出优势值、采样开销，再定位无用的工具调用。
+
+- **内容：** Agentic RL、后训练、RL Infra。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.12533)。
+
+<a id="res628"></a>
+
+### RES628 · [前沿实战 · 测试时搜索与验证器选优](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 偏好对齐与强化学习、推理能力与测试时计算、评测与安全。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 分开统计候选覆盖率、多数投票、验证器选优和验证器独答，找出答案生成、排序和重算各自贡献了多少。
+
+- **内容：** 推理算法、奖励模型。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2611.00507)。
+
+<a id="res629"></a>
+
+### RES629 · [前沿实战 · LLM Infra 的 KV 分页与预取](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Transformer与数学基础、推理优化与在线服务、分布式训练与AI Infra。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 从 GQA 的 KV 头数手算每个 token 的存储量，再计入页尾空位、完整前缀页共享和冷页读取。附预取延迟的对照。
+
+- **内容：** LLM Infra、推理引擎、性能优化。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.09588)。
+
+<a id="res630"></a>
+
+### RES630 · [前沿实战 · 全双工语音的打断与恢复](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** Agent与工具调用、评测与安全、大模型与语音。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **业务：** 语音。
+
+- **摘要：** 沿一条插话时间线，分别测插话检测、停止播放、旧回复泄漏和新回复首音。补充应答词误打断与异步工具结果晚到的测试。
+
+- **内容：** 语音交互、实时 Agent。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.13684)。
+
+<a id="res631"></a>
+
+### RES631 · [前沿实战 · 流式视频的短事件评测](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 多模态理解与生成、评测与安全。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 给短事件做一对一时间匹配，分开算重复提醒、漏检和迟报。用空画面、乱序视频和盲猜时间点检查模型是否真的看了视频。
+
+- **内容：** 视频理解、多模态算法。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.21727)。
+
+<a id="res632"></a>
+
+### RES632 · [前沿实战 · 动作条件世界模型的反事实测试](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 多模态理解与生成、评测与安全、代码模型与具身智能。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 把同一初始画面分成左移、右移和静止三个分支，比较位置误差、动作响应和边界饱和。检查模型是否真的利用了动作。
+
+- **内容：** 具身智能、世界模型。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.15199)。
+
+<a id="res633"></a>
+
+### RES633 · [前沿实战 · 自主科研中的筛选偏差](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md)
+
+- **来源：** GitHub · 备考资料 · 已读正文。
+- **公司：** 通用资料。
+- **方向：** 推理优化与在线服务、评测与安全、领域模型与研究设计。
+- **时间：** 页面日期 2026-12-16；查阅 2026-12-16。
+- **备注：** 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。
+
+- **摘要：** 从二十个候选的偶然胜出概率入手，拆开正确性门槛、探索集排名和独立复验。给自动改进系统设计可撤回的晋级条件。
+
+- **内容：** 科研 Agent、算法研究、实验评测。
+
+- **其他入口：** [阅读页面](https://arxiv.org/abs/2612.11567)。

@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [来源说明](methodology.md)
 
-共556个去重链接，包括219篇面经、109份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
+共586个去重链接，包括219篇面经、119份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
 
 ## 公开面经
 
@@ -341,6 +341,16 @@
 | RES621 | [土豆姐 Lauren Tan 与 Matt Palmer · Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) | 2026-12-03 | 已读正文 | 日期按节目官网标注。节目中的团队数据属于嘉宾自述。 |
 | RES622 | [12 月大模型前沿选读 · 10 个方向与 24 篇论文](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers-2026-12.md) | 2026-12-16 | 已读正文 | 本站中文选读，逐篇链接 arXiv 摘要和提交记录。实验建议与作者报告的结果分开标明。 |
 | RES623 | [土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md) | 2026-12-16 | 已读正文 | 本站原创练习，已用 Python 标准库核对示例输出。X 长文只作目录线索。 |
+| RES624 | [前沿实战 · 编程 Agent 的补丁预算](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES625 | [前沿实战 · 长期记忆里的更正与撤回](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES626 | [前沿实战 · 搜索 Agent 的自进化与归因](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES627 | [前沿实战 · Agentic RL 的有效采样与动作奖励](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES628 | [前沿实战 · 测试时搜索与验证器选优](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES629 | [前沿实战 · LLM Infra 的 KV 分页与预取](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES630 | [前沿实战 · 全双工语音的打断与恢复](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES631 | [前沿实战 · 流式视频的短事件评测](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES632 | [前沿实战 · 动作条件世界模型的反事实测试](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
+| RES633 | [前沿实战 · 自主科研中的筛选偏差](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md) | 2026-12-16 | 已读正文 | 本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。 |
 
 ## 论文、官方仓库与文档
 
@@ -476,22 +486,39 @@
 | FR-2601.11868 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 2026-01-17 | 已读正文 | 已打开摘要；明确研究 Terminal-Bench 2.0 终端任务，不把论文分数作现在排名。 |
 | FR-2601.16725 | [LongCat-Flash-Thinking-2601 Technical Report](https://arxiv.org/abs/2601.16725) | 2026-01-23 | 已读正文 | 已打开摘要及版本；v2 为 2026-02-01；核查环境、噪声与 Heavy Thinking 论点，均作为报告主张。 |
 | FR-2602.05382 | [VRIQ: Benchmarking and Diagnosing the Visual-Reasoning IQ of Vision-Language Models](https://arxiv.org/abs/2602.05382) | 2026-02-05 | 已读正文 | 已打开摘要；v2 为 2026-10-10；核查描述干预与感知/推理诊断，不抄排名数字。 |
+| FR-2603.03417 | [Parallel Test-Time Scaling with Multi-Sequence Verifiers](https://arxiv.org/abs/2603.03417) | 2026-03-03 | 已核对论文摘要与版本 | 让验证器在整组候选的上下文中估计每个答案的正确性，并用校准后的分数研究提前停止。 2026 年 6 月 12 日修订。 |
 | FR-2603.24755 | [SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](https://arxiv.org/abs/2603.24755) | 2026-03-25 | 已读正文 | 已打开摘要；v2 为 2026-05-07；题量等与初版二手摘要不同，正文不混用数字。 |
+| FR-2606.11167 | [Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models](https://arxiv.org/abs/2606.11167) | 2026-06-09 | 已核对论文摘要与版本 | 将停顿处理、话轮切换、简短应答和用户打断拆成四项交互行为，分别设计训练信号。 2026 年 8 月 28 日修订。 |
+| FR-2611.00507 | [Selecting or Solving? What Best-of-N Verification Delivers in Video Reasoning](https://arxiv.org/abs/2611.00507) | 2026-10-31 | 已核对论文摘要与版本 | 在视频推理中，把看过候选再选择的验证器和直接独立解题的同一模型比较，分离两种能力。 |
 | FR-2612.03355 | [LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355) | 2026-12-02 | 已核对论文摘要与版本 | 12 月 12 日修订。比较传文本和传隐藏状态或 KV 缓存。将共享输入与各自掌握独立证据两类任务分开，统一核算正确率、延迟和通信量。 |
 | FR-2612.04978 | [Agent Memory Scaling Laws for Verified Trainium Kernel Generation](https://arxiv.org/abs/2612.04978) | 2026-12-03 | 已核对论文摘要与版本 | 固定形式化验收条件，用求解消耗的输出 token 衡量搜索成本。任务相关示例的收益要连同读入示例的开销一起算。 |
+| FR-2612.05657 | [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657) | 2026-12-03 | 已核对论文摘要与版本 | 固定模型，比较不同编程智能体运行框架的任务完成率与开销，并拆解各组件的影响。 |
+| FR-2612.09588 | [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](https://arxiv.org/abs/2612.09588) | 2026-12-06 | 已核对论文摘要与版本 | 让稀疏注意力提前给出所需 KV 块，在显存与固态存储之间留出搬运窗口，研究选块和读取的重叠。 |
+| FR-2612.09934 | [MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment](https://arxiv.org/abs/2612.09934) | 2026-12-06 | 已核对论文摘要与版本 | 面向视频生成中的稀疏注意力，将选中的碎片化 KV 块分组并打包，改善昇腾 NPU 上的计算利用率。 2026 年 12 月 12 日修订。 |
 | FR-2612.10884 | [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/abs/2612.10884) | 2026-12-07 | 已核对论文摘要与版本 | 用跨任务迁移和同一任务反复尝试两种设置，观察记忆在规则改变、无关打断和不同随机种子下是否仍有效。 |
+| FR-2612.11567 | [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) | 2026-12-07 | 已核对论文摘要与版本 | 将算子级数值验证与版本晋级分开，用独立校验约束基础设施优化系统的连续自我改进。 |
+| FR-2612.11940 | [Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?](https://arxiv.org/abs/2612.11940) | 2026-12-07 | 已核对论文摘要与版本 | 用不看视频的对照测量时间定位任务中的标注先验，检查仅凭问题或时间窗口能获得多少分。 2026 年 12 月 15 日修订。 |
+| FR-2612.12533 | [AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](https://arxiv.org/abs/2612.12533) | 2026-12-08 | 已核对论文摘要与版本 | 从接口组合构造可回放任务，结合执行反馈、参考动作和组内稀缺性，细分一次工具调用的贡献。 |
+| FR-2612.12957 | [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](https://arxiv.org/abs/2612.12957) | 2026-12-08 | 已核对论文摘要与版本 | 针对指定的模型与硬件组合联合搜索量化方案和配套内核，比较质量与效率的取舍。 |
 | FR-2612.13254 | [Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://arxiv.org/abs/2612.13254) | 2026-12-08 | 已核对论文摘要与版本 | 12 月 9 日修订。从行为规格和空目录开始，按公开接口检验每项能力。跨组件交接处即使只漏一个条件，也可能让整项任务失败。 |
+| FR-2612.13684 | [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684) | 2026-12-08 | 已核对论文摘要与版本 | 由实时对话前端和异步任务后端协作，处理语音、文本交错输入，以及执行中的打断和改口。 |
 | FR-2612.14598 | [VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents](https://arxiv.org/abs/2612.14598) | 2026-12-09 | 已核对论文摘要与版本 | 研究长程图文交互中投机解码越跑越慢的问题，分别处理草稿模型缓存的位置间隙和历史图像带来的特征偏移。 |
 | FR-2612.14829 | [X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](https://arxiv.org/abs/2612.14829) | 2026-12-09 | 已核对论文摘要与版本 | 用两个分支并行生成语音回复和工具控制信号。异步任务执行期间还要能接受追问、继续对话并跟踪任务结果。 |
+| FR-2612.15199 | [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199) | 2026-12-09 | 已核对论文摘要与版本 | 从相近环境中选取视频和动作示例作为上下文，让动作条件世界模型在推理时适应新的控制设定。 |
 | FR-2612.15230 | [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230) | 2026-12-09 | 已核对论文摘要与版本 | 固定评测端，依次检查检索工具、证据记忆、循环控制和研究规划。只在练习任务上改动执行流程，减少对评测集的适配。 |
+| FR-2612.15489 | [Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/abs/2612.15489) | 2026-12-09 | 已核对论文摘要与版本 | 从跨时间的图像中补充上下文，用信息量和视觉忠实度两类奖励约束记忆写入。 |
 | FR-2612.15490 | [StreamJIT: Duplex inference for Timely Proactive Video Interaction](https://arxiv.org/abs/2612.15490) | 2026-12-09 | 已核对论文摘要与版本 | 连续观察时提前准备候选答案，另行决定何时提醒。评测覆盖重复事件、提醒过密和目标事件始终没有发生的情况。 |
 | FR-2612.15631 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) | 2026-12-09 | 已核对论文摘要与版本 | 用可执行代码描述文字、图形、运动和音频，再通过渲染器还原内容。可分开检查代码能否执行、语义是否正确和局部修改的影响。 |
+| FR-2612.15898 | [Agentic Skill Attribution via Causal Graph Discovery](https://arxiv.org/abs/2612.15898) | 2026-12-09 | 已核对论文摘要与版本 | 把任务上下文、技能片段、行为和结果放到同一张图上，分析哪些片段可能帮助或妨碍完成任务。 |
 | FR-2612.16310 | [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) | 2026-12-10 | 已核对论文摘要与版本 | 把自回归模型转换为分块去噪模型。高置信位置提交离散 token，仍有疑问的位置保留连续状态，下一轮继续修正。 |
 | FR-2612.16321 | [JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://arxiv.org/abs/2612.16321) | 2026-12-10 | 已核对论文摘要与版本 | 在商品图文场景里联合训练视觉搜索、购物辅助与质量检查等能力。多种模型规格对应不同的时延和并发预算。 |
+| FR-2612.16400 | [B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400) | 2026-12-10 | 已核对论文摘要与版本 | 依据过去的动作和观察维护任务状态，在执行前判断检索到的技能是否适用，并提取可用部分。 |
+| FR-2612.16826 | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](https://arxiv.org/abs/2612.16826) | 2026-12-10 | 已核对论文摘要与版本 | 用冻结的检索环境回放多步取证任务，按答案类型和确定性规则判分，并用闭卷探针检查题目。 |
 | FR-2612.16984 | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | 2026-12-10 | 已核对论文摘要与版本 | 让编程智能体构建检索系统。公开验证查询供调试，私有查询检验泛化，同时测量检索效果、延迟和资源消耗。 |
 | FR-2612.17132 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | 2026-12-10 | 已核对论文摘要与版本 | 12 月 11 日修订。先预测动作开始执行时的观测，再让视觉语言动作模型规划下一段动作。预测本身也耗时，因此会改变需要预测的时间跨度。 |
 | FR-2612.18192 | [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](https://arxiv.org/abs/2612.18192) | 2026-12-11 | 已核对论文摘要与版本 | 12 月 14 日修订。规划器拆任务，控制器执行技能。先定位瓶颈并训练控制器，局部学习停滞时再修改规划流程和技能划分。 |
 | FR-2612.18226 | [CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226) | 2026-12-11 | 已核对论文摘要与版本 | 让世界模型预测动作后果，智能体据此修正动作。用任务结果学习应该表达的环境信息及表达形式。 |
+| FR-2612.18291 | [Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL](https://arxiv.org/abs/2612.18291) | 2026-12-11 | 已核对论文摘要与版本 | 分析低精度异步强化学习中主权重与实际采样权重的差异，并研究同步时随机舍入的作用。 |
 | FR-2612.18324 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324) | 2026-12-11 | 已核对论文摘要与版本 | 让语音教师模型对学生生成的波形重新编码并评分，绕开语音词表不一致的问题，再联合语义与质量约束做强化学习。 |
 | FR-2612.18501 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501) | 2026-12-11 | 已核对论文摘要与版本 | 把开放物理问题已有的文献结果作为参照，以程序检查、专家复核和实验轨迹审计衡量新结果，区分达到已知水平和推进边界。 |
 | FR-2612.18769 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | 2026-12-11 | 已核对论文摘要与版本 | 分开测量独立研究、从经验改进，以及改进机制能否继续改进。评测特别关注任务泄漏、迁移和跨轮次增益。 |
@@ -499,8 +526,11 @@
 | FR-2612.20313 | [NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313) | 2026-12-12 | 已核对论文摘要与版本 | 把持久训练状态放在主机内存，GPU 高带宽显存容纳当前计算集。用搬运与计算重叠减少等待，需同时测量主机带宽与重计算开销。 |
 | FR-2612.20507 | [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](https://arxiv.org/abs/2612.20507) | 2026-12-13 | 已核对论文摘要与版本 | 在 token 内按循环步调度共享权重的 Transformer。深度可变时，调度器要跟踪每个请求走到哪一步及对应的 KV 状态。 |
 | FR-2612.21036 | [Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation](https://arxiv.org/abs/2612.21036) | 2026-12-13 | 已核对论文摘要与版本 | 把 OpenMP 程序改写为 CUDA 后，在隐藏输入上检查正确性。计时范围包括主机计算和数据搬运，并统计达到目标加速比的任务占比。 |
+| FR-2612.21234 | [PreMortem: Predicting the Payoff of Agentic Code Changes](https://arxiv.org/abs/2612.21234) | 2026-12-13 | 已核对论文摘要与版本 | 比较评审模型看到想法、实施计划或代码差异时，能否在执行前预测改动的收益。 |
 | FR-2612.21487 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487) | 2026-12-14 | 已核对论文摘要与版本 | 结合独立采样与参考失败尝试的两组 logits 做对比解码，研究如何利用错误线索并保持候选多样性。 |
+| FR-2612.21727 | [Dual Stream Visual Perception for High-Frame-Rate Video Understanding](https://arxiv.org/abs/2612.21727) | 2026-12-14 | 已核对论文摘要与版本 | 以低帧率分支保留语义，再由高帧率分支捕捉细微动作，研究视频模型对快速变化的感知。 |
 | FR-2612.21970 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970) | 2026-12-14 | 已核对论文摘要与版本 | 利用执行轨迹改写过难或过易的训练任务，另由看不到参考解的智能体编写验证器，检查改写后的任务能否可靠评分。 |
+| FR-2612.22746 | [ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746) | 2026-12-14 | 已核对论文摘要与版本 | 在统一架构下比较不同视觉表征，分别检查动作恢复、世界与动作的一致性及规划效果。 |
 | FR-nist-genai-profile | [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | 未确认/持续更新 | 已读正文 | 已打开官方 PDF 正文；封面为 July 2024，未精确核实发布日故 published 为 null；框架参考不等于法律认证。 |
 | FR-paper-ai-research-2026 | [Towards end-to-end automation of AI research](https://www.nature.com/articles/s41586-026-10265-5) | 未确认/持续更新 | 仅搜索摘要 | 官方 Nature 搜索摘要与 DOI 确认 2026 论文标题；正文 cookie 认证重定向阻断，仅作后续研究入口，不引用详细实验或成绩。 |
 | FR-paper-alphafold3 | [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://www.nature.com/articles/s41586-024-07487-w) | 未确认/持续更新 | 仅搜索摘要 | 官方搜索摘要标注 Nature 2024；正文 cookie 认证重定向阻断，未读取全文；具体用途边界核对官方仓库。 |

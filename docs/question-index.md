@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [面经合集](interviews/README.md)
 
-共524道整理的复习题和练习，按专题编号查找；面经原帖中的问题另见上方链接。
+共544道整理的复习题和练习，按专题编号查找；面经原帖中的问题另见上方链接。
 
 ## Transformer、概率与训练数学
 
@@ -88,6 +88,8 @@
 - [A17 · 长推理 RL 的系统瓶颈怎样分析？](topics/04-alignment-and-rl.md#a17)
 - [A18 · 设计一套对齐实验，你会同时监控哪些指标？](topics/04-alignment-and-rl.md#a18)
 - [A19 · Agent 强化学习里，一组轨迹全对或全错时如何调整任务？](topics/04-alignment-and-rl.md#a19)
+- [A20 · 一条成功轨迹里多查了两次工具，怎样判断哪一次该扣分？](topics/04-alignment-and-rl.md#a20)
+- [A21 · 异步 RL 里主权重一直更新，低精度采样模型的动作却不变，先查什么？](topics/04-alignment-and-rl.md#a21)
 
 ## 模型架构、MoE、长上下文与状态空间模型
 
@@ -131,6 +133,8 @@
 - [R17 · 排障：召回了正确原文，回答仍旧错，下一步做什么？](topics/06-rag-and-retrieval.md#r17)
 - [R18 · 如何做一个能写进简历的 RAG 项目复盘？](topics/06-rag-and-retrieval.md#r18)
 - [R19 · 搜索 Agent 改了检索工具和规划逻辑，怎样定位收益来自哪里？](topics/06-rag-and-retrieval.md#r19)
+- [R20 · 两段搜索技能单独启用都有效，怎样找出组合后互相干扰的题？](topics/06-rag-and-retrieval.md#r20)
+- [R21 · 搜索 Agent 每晚按错题自动改规则，怎样防止它逐渐记住考题？](topics/06-rag-and-retrieval.md#r21)
 
 ## 07 · Agent、工具调用与自动化
 
@@ -227,6 +231,8 @@
 - [G91 · 新版 Skill 提高了成功率，却多用一倍预算，怎样盲评？](topics/07-agents-and-tool-use.md#g91)
 - [G92 · 夜间让 Agent 连续修复失败用例，怎样判断该停了？](topics/07-agents-and-tool-use.md#g92)
 - [G93 · Agent 接入长期记忆后少调了工具，怎样判断它真的学到了经验？](topics/07-agents-and-tool-use.md#g93)
+- [G94 · 长期记忆找到了正确的旧经验，为什么这一次仍要拒绝使用？](topics/07-agents-and-tool-use.md#g94)
+- [G95 · 多模态助手能回忆过去的照片，怎样排查它在回放时看到了未来？](topics/07-agents-and-tool-use.md#g95)
 
 ## 08 · 推理优化、调度与在线服务
 
@@ -249,6 +255,8 @@
 - [I17 · 为什么量化模型有时更慢？](topics/08-inference-and-serving.md#i17)
 - [I18 · 如何提交可信的推理性能报告？](topics/08-inference-and-serving.md#i18)
 - [I19 · 同一批循环模型请求需要不同计算深度，按 token 调度会怎样？](topics/08-inference-and-serving.md#i19)
+- [I20 · 每个请求读的 KV 块更少了，为什么 P95 逐 token 延迟反而变长？](topics/08-inference-and-serving.md#i20)
+- [I21 · 相同数量的 KV 块，为什么先打包再做注意力有时更快？](topics/08-inference-and-serving.md#i21)
 
 ## 09 · 分布式训练、并行与稳定性
 
@@ -313,6 +321,8 @@
 - [T17 · 可读的思维链是否是可靠解释？如何研究 faithfulness？](topics/11-reasoning-and-test-time-compute.md#t17)
 - [T18 · 读一篇 2026 推理技术报告，你会如何设计复现实验与反证？](topics/11-reasoning-and-test-time-compute.md#t18)
 - [T19 · 上一轮解错了，下一轮该独立重采样还是继续修正？](topics/11-reasoning-and-test-time-compute.md#t19)
+- [T20 · Best-of-N 比投票多对一题，怎样知道验证器有没有借到候选的力？](topics/11-reasoning-and-test-time-compute.md#t20)
+- [T21 · 候选越采越多，验证器的最高分越来越高，能据此提前停吗？](topics/11-reasoning-and-test-time-compute.md#t21)
 
 ## 12. 多模态：图文、音频、视频与生成
 
@@ -335,6 +345,8 @@
 - [V17 · 视频生成为什么不是把图像生成重复多次？](topics/12-multimodal.md#v17)
 - [V18 · 如何为多模态服务做预算、批处理与线上回归？](topics/12-multimodal.md#v18)
 - [V19 · 流式视频助手每次都看到了事件，为什么用户仍觉得提醒不好用？](topics/12-multimodal.md#v19)
+- [V20 · 视频采样从每秒两帧升到十帧，仍然漏掉快速变化，该怎么拆解？](topics/12-multimodal.md#v20)
+- [V21 · 不看画面的模型也能做好时间定位，怎样判断高分来自哪里？](topics/12-multimodal.md#v21)
 
 ## 13. 评测、可信性、对齐安全与风险治理
 
@@ -379,6 +391,10 @@
 - [B18 · 高层语言规划、世界模型与低层控制怎样组成可靠系统？](topics/14-code-and-embodied-models.md#b18)
 - [B19 · 编程 Agent 的用例通过率接近满分，为什么完整任务仍然交付不了？](topics/14-code-and-embodied-models.md#b19)
 - [B20 · 世界模型生成的机器人视频很逼真，能说明它学会执行动作了吗？](topics/14-code-and-embodied-models.md#b20)
+- [B21 · 评审模型只能挑两份补丁去测，怎样量化漏掉好方案的代价？](topics/14-code-and-embodied-models.md#b21)
+- [B22 · 同一个模型换了编程框架，完成率相近，费用翻倍，怎么定位？](topics/14-code-and-embodied-models.md#b22)
+- [B23 · 给世界模型看两段新环境的示范后预测更准，怎样证明它学到了控制规则？](topics/14-code-and-embodied-models.md#b23)
+- [B24 · 同一个世界模型，逐帧误差低却经常规划失败，下一步测什么？](topics/14-code-and-embodied-models.md#b24)
 
 ## 15. 领域模型、推荐搜索、AI for Science 与研究设计
 
@@ -401,6 +417,8 @@
 - [X17 · 复现一篇论文时，哪些证据应保存，哪些主张不能轻易接受？](topics/15-domain-models-and-research.md#x17)
 - [X18 · 如何在研究面试中讲清自己的项目，并诚实划分个人贡献？](topics/15-domain-models-and-research.md#x18)
 - [X19 · 没有标准答案的开放研究题，怎样评价 Agent 取得了进展？](topics/15-domain-models-and-research.md#x19)
+- [X20 · 自动优化程序每轮都拿最快版本当下一轮起点，怎样避免把误差带进后续实验？](topics/15-domain-models-and-research.md#x20)
+- [X21 · 科研 Agent 在一张卡上试了上百个量化组合，怎样报告最优方案才可信？](topics/15-domain-models-and-research.md#x21)
 
 ## 16. 大模型 + 搜索
 
@@ -549,6 +567,8 @@
 - [SP17 · 项目深挖怎样定位语音系统失败？](topics/22-llm-speech.md#sp17)
 - [SP18 · 开放设计：有工具操作的实时语音客服？](topics/22-llm-speech.md#sp18)
 - [SP19 · 全双工语音助手一边说话一边调用工具，用户突然改口怎么办？](topics/22-llm-speech.md#sp19)
+- [SP20 · 语音 Agent 已经取消旧回复，为什么插话后还能听到上一轮的声音？](topics/22-llm-speech.md#sp20)
+- [SP21 · 语音打断的响应快了一倍，用户却抱怨更难说完一句话，怎么评测？](topics/22-llm-speech.md#sp21)
 
 ## 23. 大模型与客服：知识、状态、执行和质检
 

@@ -303,6 +303,16 @@
 - [RES619 · 土豆姐 pstack 第 09 章 · Make it yours](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/09-make-it-yours.md) — 备考资料；已读正文
 - [RES622 · 12 月大模型前沿选读 · 10 个方向与 24 篇论文](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers-2026-12.md) — 备考资料；已读正文
 - [RES623 · 土豆姐的 AI 编程课 · pstack 中文导读与 Python 练习](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/lauren-tan-pstack.md) — 备考资料；已读正文
+- [RES624 · 前沿实战 · 编程 Agent 的补丁预算](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md) — 备考资料；已读正文
+- [RES625 · 前沿实战 · 长期记忆里的更正与撤回](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md) — 备考资料；已读正文
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md) — 备考资料；已读正文
+- [RES627 · 前沿实战 · Agentic RL 的有效采样与动作奖励](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md) — 备考资料；已读正文
+- [RES628 · 前沿实战 · 测试时搜索与验证器选优](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md) — 备考资料；已读正文
+- [RES629 · 前沿实战 · LLM Infra 的 KV 分页与预取](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md) — 备考资料；已读正文
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md) — 备考资料；已读正文
+- [RES631 · 前沿实战 · 流式视频的短事件评测](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md) — 备考资料；已读正文
+- [RES632 · 前沿实战 · 动作条件世界模型的反事实测试](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md) — 备考资料；已读正文
+- [RES633 · 前沿实战 · 自主科研中的筛选偏差](https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md) — 备考资料；已读正文
 
 ### Latent Space
 

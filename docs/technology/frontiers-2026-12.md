@@ -2,9 +2,11 @@
 
 [仓库首页](../../README.md) · [土豆姐的 pstack 教程](lauren-tan-pstack.md) · [来源目录](../source-catalog.md)
 
+[跳到 10 个动手实验](#labs) · [网页版筛选全部实验](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
+
 截至 12 月 16 日，选了 24 篇当月首发的预印本，按 10 个面试方向整理。日期取 arXiv 初次提交日，修订日另列。每篇核对了摘要和版本信息，文中的对照实验是复习建议，论文结果尚未独立复现。
 
-如果只读三组，可以按目标岗位选。
+按岗位选一条阅读路线。
 
 - **Agent 开发** · 先用 [pstack 动手练习](lauren-tan-pstack.md#pstack-lab) 复现一次竞态，再看[行为验收](#coding)、[长期记忆](#memory)和[搜索 Agent](#search)。
 - **模型训练与 Infra** · 从[强化学习](#agent-rl)梳理训练信号，再看[解码](#decoding)和[显存与调度](#infra)里的计算预算。
@@ -23,6 +25,29 @@
 | [具身智能与动作条件世界模型](#world) | 画面看着合理，是否真的响应了动作？ | [B20](../topics/14-code-and-embodied-models.md#b20) |
 | [自主科研与自我改进评测](#science) | 一次超过已知结果，怎样确认有新的研究贡献？ | [X19](../topics/15-domain-models-and-research.md#x19) |
 
+<a id="labs"></a>
+
+## 前沿实战
+
+10 个小实验各配两道面试题和两篇延伸阅读。新增的 20 篇预印本里，17 篇在 12 月首发，另外 3 篇补充验证器和语音交互的研究背景。下表的代码均使用合成输入，适合检查计算方法和反例，不能用来比较真实模型的性能。
+
+把任一篇里的 Python 代码复制到空文件 `lab.py`，执行 `python3 lab.py` 即可核对文中的输出。使用 Python 3.10 或更高版本，无需下载模型或安装依赖。
+
+| 动手主题 | 先猜结果，再跑代码 | 新题与解析 |
+| --- | --- | --- |
+| [编程 Agent 的补丁预算](frontiers/coding.md) | 两次测试机会，先跑哪两个补丁？ | [B21](../topics/14-code-and-embodied-models.md#b21) · [B22](../topics/14-code-and-embodied-models.md#b22) |
+| [长期记忆里的更正与撤回](frontiers/memory.md) | 迟到的旧消息会覆盖新偏好吗？ | [G94](../topics/07-agents-and-tool-use.md#g94) · [G95](../topics/07-agents-and-tool-use.md#g95) |
+| [搜索 Agent 的自进化与归因](frontiers/search.md) | 搜索策略改了两处，哪一处真正有用？ | [R20](../topics/06-rag-and-retrieval.md#r20) · [R21](../topics/06-rag-and-retrieval.md#r21) |
+| [Agentic RL 的有效采样与动作奖励](frontiers/agent-rl.md) | 成功率相同，哪批轨迹更值得训练？ | [A20](../topics/04-alignment-and-rl.md#a20) · [A21](../topics/04-alignment-and-rl.md#a21) |
+| [测试时搜索与验证器选优](frontiers/decoding.md) | 一次采四个候选，答案是谁选对的？ | [T20](../topics/11-reasoning-and-test-time-compute.md#t20) · [T21](../topics/11-reasoning-and-test-time-compute.md#t21) |
+| [LLM Infra 的 KV 分页与预取](frontiers/infra.md) | 共享 30 个 token，究竟能省多少显存？ | [I20](../topics/08-inference-and-serving.md#i20) · [I21](../topics/08-inference-and-serving.md#i21) |
+| [全双工语音的打断与恢复](frontiers/voice.md) | 服务端已经停了，用户怎么还听到旧回复？ | [SP20](../topics/22-llm-speech.md#sp20) · [SP21](../topics/22-llm-speech.md#sp21) |
+| [流式视频的短事件评测](frontiers/multimodal.md) | 三次闪烁报了四次，召回率怎么算？ | [V20](../topics/12-multimodal.md#v20) · [V21](../topics/12-multimodal.md#v21) |
+| [动作条件世界模型的反事实测试](frontiers/world.md) | 画面很准，为什么换了动作也不动？ | [B23](../topics/14-code-and-embodied-models.md#b23) · [B24](../topics/14-code-and-embodied-models.md#b24) |
+| [自主科研中的筛选偏差](frontiers/science.md) | 连试 20 个方案，最好的那个可信吗？ | [X20](../topics/15-domain-models-and-research.md#x20) · [X21](../topics/15-domain-models-and-research.md#x21) |
+
+想集中练 Agent 系统，可以连做四题。先用[长期记忆](frontiers/memory.md)排查时间泄漏，再用[搜索自进化](frontiers/search.md)验证策略改动，接着算 [Agentic RL](frontiers/agent-rl.md) 的有效采样，最后用 [LLM Infra](frontiers/infra.md) 估一次缓存开销。
+
 <a id="coding"></a>
 
 ## 编程智能体的行为验收
@@ -36,7 +61,7 @@
 
 把一个需求拆成三项对外承诺，提前写好每项必须通过的检查。先看一共有多少任务全部过关，再看通过且达到速度目标的任务占比。换成更快的实现后，要把数据搬运时间也算进去。
 
-[对照题解与追问 · B19](../topics/14-code-and-embodied-models.md#b19)
+[对照题解与追问 · B19](../topics/14-code-and-embodied-models.md#b19) · [动手实验 · 两次测试机会，先跑哪两个补丁？](frontiers/coding.md)
 
 <a id="memory"></a>
 
@@ -52,7 +77,7 @@
 
 用同一组新任务比较无记忆、相关记忆和等长无关记忆。再把部分旧规则改掉，观察失败是否集中在规则切换后。若采用多智能体，把发出的消息打乱，查看接收方还能答对多少。
 
-[对照题解与追问 · G93](../topics/07-agents-and-tool-use.md#g93)
+[对照题解与追问 · G93](../topics/07-agents-and-tool-use.md#g93) · [动手实验 · 迟到的旧消息会覆盖新偏好吗？](frontiers/memory.md)
 
 <a id="search"></a>
 
@@ -65,7 +90,7 @@
 
 冻结查询与语料快照，做两组替换实验。一组固定规划只换召回，一组回放同一批召回结果只换规划。最后看新查询上的引用正确率、延迟和成本。
 
-[对照题解与追问 · R19](../topics/06-rag-and-retrieval.md#r19)
+[对照题解与追问 · R19](../topics/06-rag-and-retrieval.md#r19) · [动手实验 · 搜索策略改了两处，哪一处真正有用？](frontiers/search.md)
 
 <a id="agent-rl"></a>
 
@@ -81,7 +106,7 @@
 
 从一条失败轨迹找出第一次偏离目标的位置。分别问任务是否清楚、规划器是否给出了可执行的子目标、执行器是否看到了关键信息。保留原题和未见题，检验修正后能否迁移。
 
-[对照题解与追问 · A19](../topics/04-alignment-and-rl.md#a19)
+[对照题解与追问 · A19](../topics/04-alignment-and-rl.md#a19) · [动手实验 · 成功率相同，哪批轨迹更值得训练？](frontiers/agent-rl.md)
 
 <a id="decoding"></a>
 
@@ -94,7 +119,7 @@
 
 FLEx 在多次尝试之间使用失败信息，SC-dLLM 在一个生成块内延后部分位置的决定。两项工作的计算单位不同。比较时同时记录完整前向次数、生成耗时、验证成本和最终正确率。
 
-[对照题解与追问 · T19](../topics/11-reasoning-and-test-time-compute.md#t19)
+[对照题解与追问 · T19](../topics/11-reasoning-and-test-time-compute.md#t19) · [动手实验 · 一次采四个候选，答案是谁选对的？](frontiers/decoding.md)
 
 <a id="infra"></a>
 
@@ -108,7 +133,7 @@ FLEx 在多次尝试之间使用失败信息，SC-dLLM 在一个生成块内延�
 
 准备三张图。训练看主机传输与 GPU 计算是否重叠，循环模型看不同计算深度请求的排队时间，多模态对话按轮次看草稿接受率和缓存长度。每张图都要标明硬件、负载与精度。
 
-[对照题解与追问 · I19](../topics/08-inference-and-serving.md#i19)
+[对照题解与追问 · I19](../topics/08-inference-and-serving.md#i19) · [动手实验 · 共享 30 个 token，究竟能省多少显存？](frontiers/infra.md)
 
 <a id="voice"></a>
 
@@ -123,7 +148,7 @@ X-Live 作者在自建的 AsyncVoiceBench 上报告，异步任务一次成功�
 
 给同一段话加一次改口和一次后台延迟。逐项记录用户说完到首音的时间、打断是否生效、任务最终状态和听感。语气再自然，也要检查关键内容有没有说错。
 
-[对照题解与追问 · SP19](../topics/22-llm-speech.md#sp19)
+[对照题解与追问 · SP19](../topics/22-llm-speech.md#sp19) · [动手实验 · 服务端已经停了，用户怎么还听到旧回复？](frontiers/voice.md)
 
 <a id="multimodal"></a>
 
@@ -137,7 +162,7 @@ X-Live 作者在自建的 AsyncVoiceBench 上报告，异步任务一次成功�
 
 视频提醒按整条请求检查时机和次数。可执行表示要测局部修改后无关部分是否保持稳定。商品图文可用外观接近、规格不同的样本检验属性识别，再按延迟预算选择模型。
 
-[对照题解与追问 · V19](../topics/12-multimodal.md#v19)
+[对照题解与追问 · V19](../topics/12-multimodal.md#v19) · [动手实验 · 三次闪烁报了四次，召回率怎么算？](frontiers/multimodal.md)
 
 <a id="world"></a>
 
@@ -150,7 +175,7 @@ X-Live 作者在自建的 AsyncVoiceBench 上报告，异步任务一次成功�
 
 同一初始画面下改变动作，记录生成结果变化。随后画出采集、预测、规划和执行的时间线。假设预测花 30 毫秒、规划花 70 毫秒，且两步串行无其他延迟，目标观测应对齐 100 毫秒后的执行时刻。
 
-[对照题解与追问 · B20](../topics/14-code-and-embodied-models.md#b20)
+[对照题解与追问 · B20](../topics/14-code-and-embodied-models.md#b20) · [动手实验 · 画面很准，为什么换了动作也不动？](frontiers/world.md)
 
 <a id="science"></a>
 
@@ -165,7 +190,7 @@ OpenPhysics-Bench 的 50 个任务中有 41 个开放问题。论文在每题 6 
 
 分别列出原始条件、文献里的已知结果、程序能确认的命题和仍需专家判断的部分。把每一轮学到的策略拿到未接触的任务上比较，才有证据讨论迁移。
 
-[对照题解与追问 · X19](../topics/15-domain-models-and-research.md#x19)
+[对照题解与追问 · X19](../topics/15-domain-models-and-research.md#x19) · [动手实验 · 连试 20 个方案，最好的那个可信吗？](frontiers/science.md)
 
 ## 把论文讲成一次实验
 

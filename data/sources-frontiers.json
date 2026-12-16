@@ -1214,5 +1214,323 @@
     "verification": "opened",
     "note": "分开测量独立研究、从经验改进，以及改进机制能否继续改进。评测特别关注任务泄漏、迁移和跨轮次增益。",
     "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.21234",
+    "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+    "url": "https://arxiv.org/abs/2612.21234",
+    "source_type": "paper",
+    "published": "2026-12-13",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "比较评审模型看到想法、实施计划或代码差异时，能否在执行前预测改动的收益。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.05657",
+    "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+    "url": "https://arxiv.org/abs/2612.05657",
+    "source_type": "paper",
+    "published": "2026-12-03",
+    "topics": [
+      "code",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "固定模型，比较不同编程智能体运行框架的任务完成率与开销，并拆解各组件的影响。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.16400",
+    "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.16400",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "agents",
+      "memory",
+      "reasoning"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "依据过去的动作和观察维护任务状态，在执行前判断检索到的技能是否适用，并提取可用部分。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15489",
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "url": "https://arxiv.org/abs/2612.15489",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "agents",
+      "memory",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从跨时间的图像中补充上下文，用信息量和视觉忠实度两类奖励约束记忆写入。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15898",
+    "title": "Agentic Skill Attribution via Causal Graph Discovery",
+    "url": "https://arxiv.org/abs/2612.15898",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "把任务上下文、技能片段、行为和结果放到同一张图上，分析哪些片段可能帮助或妨碍完成任务。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.16826",
+    "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "url": "https://arxiv.org/abs/2612.16826",
+    "source_type": "paper",
+    "published": "2026-12-10",
+    "topics": [
+      "agents",
+      "search",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用冻结的检索环境回放多步取证任务，按答案类型和确定性规则判分，并用闭卷探针检查题目。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.12533",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "agents",
+      "post-training",
+      "reinforcement-learning"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从接口组合构造可回放任务，结合执行反馈、参考动作和组内稀缺性，细分一次工具调用的贡献。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.18291",
+    "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+    "url": "https://arxiv.org/abs/2612.18291",
+    "source_type": "paper",
+    "published": "2026-12-11",
+    "topics": [
+      "post-training",
+      "training",
+      "inference"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "分析低精度异步强化学习中主权重与实际采样权重的差异，并研究同步时随机舍入的作用。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2611.00507",
+    "title": "Selecting or Solving? What Best-of-N Verification Delivers in Video Reasoning",
+    "url": "https://arxiv.org/abs/2611.00507",
+    "source_type": "paper",
+    "published": "2026-10-31",
+    "topics": [
+      "reasoning",
+      "evaluation",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在视频推理中，把看过候选再选择的验证器和直接独立解题的同一模型比较，分离两种能力。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2603.03417",
+    "title": "Parallel Test-Time Scaling with Multi-Sequence Verifiers",
+    "url": "https://arxiv.org/abs/2603.03417",
+    "source_type": "paper",
+    "published": "2026-03-03",
+    "topics": [
+      "reasoning",
+      "inference",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让验证器在整组候选的上下文中估计每个答案的正确性，并用校准后的分数研究提前停止。 2026 年 6 月 12 日修订。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.09588",
+    "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+    "url": "https://arxiv.org/abs/2612.09588",
+    "source_type": "paper",
+    "published": "2026-12-06",
+    "topics": [
+      "inference",
+      "serving",
+      "systems"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "让稀疏注意力提前给出所需 KV 块，在显存与固态存储之间留出搬运窗口，研究选块和读取的重叠。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.09934",
+    "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+    "url": "https://arxiv.org/abs/2612.09934",
+    "source_type": "paper",
+    "published": "2026-12-06",
+    "topics": [
+      "inference",
+      "systems",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "面向视频生成中的稀疏注意力，将选中的碎片化 KV 块分组并打包，改善昇腾 NPU 上的计算利用率。 2026 年 12 月 12 日修订。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.13684",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "audio",
+      "agents",
+      "multimodal"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "由实时对话前端和异步任务后端协作，处理语音、文本交错输入，以及执行中的打断和改口。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2606.11167",
+    "title": "Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models",
+    "url": "https://arxiv.org/abs/2606.11167",
+    "source_type": "paper",
+    "published": "2026-06-09",
+    "topics": [
+      "audio",
+      "alignment",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "将停顿处理、话轮切换、简短应答和用户打断拆成四项交互行为，分别设计训练信号。 2026 年 8 月 28 日修订。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.21727",
+    "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+    "url": "https://arxiv.org/abs/2612.21727",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "multimodal",
+      "video"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "以低帧率分支保留语义，再由高帧率分支捕捉细微动作，研究视频模型对快速变化的感知。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.11940",
+    "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+    "url": "https://arxiv.org/abs/2612.11940",
+    "source_type": "paper",
+    "published": "2026-12-07",
+    "topics": [
+      "multimodal",
+      "video",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "用不看视频的对照测量时间定位任务中的标注先验，检查仅凭问题或时间窗口能获得多少分。 2026 年 12 月 15 日修订。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.15199",
+    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+    "url": "https://arxiv.org/abs/2612.15199",
+    "source_type": "paper",
+    "published": "2026-12-09",
+    "topics": [
+      "embodied",
+      "multimodal",
+      "video"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "从相近环境中选取视频和动作示例作为上下文，让动作条件世界模型在推理时适应新的控制设定。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.22746",
+    "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+    "url": "https://arxiv.org/abs/2612.22746",
+    "source_type": "paper",
+    "published": "2026-12-14",
+    "topics": [
+      "embodied",
+      "multimodal",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "在统一架构下比较不同视觉表征，分别检查动作恢复、世界与动作的一致性及规划效果。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.11567",
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "url": "https://arxiv.org/abs/2612.11567",
+    "source_type": "paper",
+    "published": "2026-12-07",
+    "topics": [
+      "research",
+      "agents",
+      "evaluation"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "将算子级数值验证与版本晋级分开，用独立校验约束基础设施优化系统的连续自我改进。",
+    "read_scope": "abstract"
+  },
+  {
+    "id": "FR-2612.12957",
+    "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+    "url": "https://arxiv.org/abs/2612.12957",
+    "source_type": "paper",
+    "published": "2026-12-08",
+    "topics": [
+      "research",
+      "inference",
+      "agents"
+    ],
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "针对指定的模型与硬件组合联合搜索量化方案和配套内核，比较质量与效率的取舍。",
+    "read_scope": "abstract"
   }
 ]

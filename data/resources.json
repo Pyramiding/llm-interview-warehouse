@@ -2412,5 +2412,238 @@
     "verification": "opened",
     "note": "本站原创练习，已用 Python 标准库核对示例输出。X 长文只作目录线索。",
     "evidence_url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md"
+  },
+  {
+    "id": "RES624",
+    "title": "前沿实战 · 编程 Agent 的补丁预算",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/coding.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Coding Agent、研发效能",
+    "topics": [
+      "14",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "让评审模型给四个改动排序，用隐藏测试核算实际节省的时间。把漏掉的好方案、执行成本和回归失败都算进去。",
+    "reading_tip": "先按预测分排一次，再按单位测试时间的预期收益排一次。比较两种排序各自漏掉了什么。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.21234"
+  },
+  {
+    "id": "RES625",
+    "title": "前沿实战 · 长期记忆里的更正与撤回",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/memory.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Agent 开发、记忆系统",
+    "topics": [
+      "07",
+      "06",
+      "12"
+    ],
+    "domains": [],
+    "summary": "用三条乱序到达的偏好记录，区分事件时间、写入时间和查询时点。演示迟到、更正、失效后应该取哪条记忆。",
+    "reading_tip": "先猜第 5、7、9 天各该返回什么，再检查历史回放有没有偷用未来消息。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.16400"
+  },
+  {
+    "id": "RES626",
+    "title": "前沿实战 · 搜索 Agent 的自进化与归因",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/search.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "搜索算法、Agent 评测",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [
+      "搜索"
+    ],
+    "summary": "让搜索 Agent 根据失败记录改写查询和证据筛选规则。用四组配对结果拆出交互效应，再检查没参与调参的新题。",
+    "reading_tip": "用同一份网页快照和检索预算跑四组，记下救回和做坏的题号。别让出题、改策略和判分共用答案。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.15898"
+  },
+  {
+    "id": "RES627",
+    "title": "前沿实战 · Agentic RL 的有效采样与动作奖励",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/agent-rl.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "Agentic RL、后训练、RL Infra",
+    "topics": [
+      "04",
+      "07",
+      "09"
+    ],
+    "domains": [],
+    "summary": "两批轨迹都答对一半，组内有区分度的题数却完全不同。算出优势值、采样开销，再定位无用的工具调用。",
+    "reading_tip": "固定四条轨迹一组，先算全对、全错和只对一次三种情况，再把每组生成的 token 算进分母。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.12533"
+  },
+  {
+    "id": "RES628",
+    "title": "前沿实战 · 测试时搜索与验证器选优",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/decoding.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "推理算法、奖励模型",
+    "topics": [
+      "11",
+      "04",
+      "13"
+    ],
+    "domains": [],
+    "summary": "分开统计候选覆盖率、多数投票、验证器选优和验证器独答，找出答案生成、排序和重算各自贡献了多少。",
+    "reading_tip": "先遮住标准答案，预测缺少正确候选时选优器能做什么。再把候选数从四个缩到两个。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2611.00507"
+  },
+  {
+    "id": "RES629",
+    "title": "前沿实战 · LLM Infra 的 KV 分页与预取",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/infra.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "LLM Infra、推理引擎、性能优化",
+    "topics": [
+      "08",
+      "01",
+      "09"
+    ],
+    "domains": [],
+    "summary": "从 GQA 的 KV 头数手算每个 token 的存储量，再计入页尾空位、完整前缀页共享和冷页读取。附预取延迟的对照。",
+    "reading_tip": "把共用前缀从 30 改到 32 个 token，观察逻辑长度变大、实际分配反而变小的条件。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.09588"
+  },
+  {
+    "id": "RES630",
+    "title": "前沿实战 · 全双工语音的打断与恢复",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/voice.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "语音交互、实时 Agent",
+    "topics": [
+      "22",
+      "07",
+      "13"
+    ],
+    "domains": [
+      "语音"
+    ],
+    "summary": "沿一条插话时间线，分别测插话检测、停止播放、旧回复泄漏和新回复首音。补充应答词误打断与异步工具结果晚到的测试。",
+    "reading_tip": "把音频帧按实际播放时刻排序，先标出用户开口后仍能听到的部分，再检查取消信号走到了哪一层。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.13684"
+  },
+  {
+    "id": "RES631",
+    "title": "前沿实战 · 流式视频的短事件评测",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/multimodal.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "视频理解、多模态算法",
+    "topics": [
+      "12",
+      "13"
+    ],
+    "domains": [],
+    "summary": "给短事件做一对一时间匹配，分开算重复提醒、漏检和迟报。用空画面、乱序视频和盲猜时间点检查模型是否真的看了视频。",
+    "reading_tip": "先手算每一次提醒归到哪个事件，再把容许延迟从 200 ms 放宽到 300 ms，看排名会不会变化。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.21727"
+  },
+  {
+    "id": "RES632",
+    "title": "前沿实战 · 动作条件世界模型的反事实测试",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/world.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "具身智能、世界模型",
+    "topics": [
+      "14",
+      "12",
+      "13"
+    ],
+    "domains": [],
+    "summary": "把同一初始画面分成左移、右移和静止三个分支，比较位置误差、动作响应和边界饱和。检查模型是否真的利用了动作。",
+    "reading_tip": "先让原地不动的模型参加评测，再改变静止样本占比。单看全体平均误差很容易选错。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.15199"
+  },
+  {
+    "id": "RES633",
+    "title": "前沿实战 · 自主科研中的筛选偏差",
+    "url": "https://github.com/Pyramiding/llm-interview-warehouse/blob/main/docs/technology/frontiers/science.md",
+    "year": 2026,
+    "published": "2026-12-16",
+    "event_date": null,
+    "companies": [],
+    "role": "科研 Agent、算法研究、实验评测",
+    "topics": [
+      "15",
+      "13",
+      "08"
+    ],
+    "domains": [],
+    "summary": "从二十个候选的偶然胜出概率入手，拆开正确性门槛、探索集排名和独立复验。给自动改进系统设计可撤回的晋级条件。",
+    "reading_tip": "把候选数量从 1 改到 100，再分别用探索分、正确性和复验结果选一次，说明每种筛法的风险。",
+    "source_type": "preparation_resource",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "本站原创练习，数据为教学示例。已运行 Python 代码并核对输出，论文部分依据公开摘要。",
+    "evidence_url": "https://arxiv.org/abs/2612.11567"
   }
 ]

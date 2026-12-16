@@ -277,6 +277,7 @@
 - [RES104 · 大模型面试汇总：字节AI搜面经](resources.md#res104) — 仅搜索摘要
 - [RES211 · 搜推、NLP 与大模型岗位面试题整理：含飞猪/Shopee/得物（编目标题）](resources.md#res211) — 仅搜索摘要
 - [RES304 · Microsoft L65 Interview Experience](resources.md#res304) — 已读正文
+- [RES626 · 前沿实战 · 搜索 Agent 的自进化与归因](resources.md#res626)（备考资料） — 已读正文
 
 ### 广告
 
@@ -308,6 +309,7 @@
 
 - [RES219 · 搞定日处理 500 万语音通话，我的 AI 项目面试全攻略（上）](resources.md#res219)（备考资料） — 仅搜索摘要
 - [RES606 · 实时语音Agent系统设计：延迟、轮次与打断](resources.md#res606)（备考资料） — 仅搜索摘要
+- [RES630 · 前沿实战 · 全双工语音的打断与恢复](resources.md#res630)（备考资料） — 已读正文
 
 ### 客服
 

@@ -511,6 +511,20 @@
     "kind": "topic"
   },
   {
+    "id": "A20",
+    "title": "一条成功轨迹里多查了两次工具，怎样判断哪一次该扣分？",
+    "path": "docs/topics/04-alignment-and-rl.md",
+    "anchor": "a20",
+    "kind": "topic"
+  },
+  {
+    "id": "A21",
+    "title": "异步 RL 里主权重一直更新，低精度采样模型的动作却不变，先查什么？",
+    "path": "docs/topics/04-alignment-and-rl.md",
+    "anchor": "a21",
+    "kind": "topic"
+  },
+  {
     "id": "M01",
     "title": "Decoder-only、encoder-only 与 encoder-decoder 的核心区别是什么？",
     "path": "docs/topics/05-architectures-moe-long-context.md",
@@ -767,6 +781,20 @@
     "title": "搜索 Agent 改了检索工具和规划逻辑，怎样定位收益来自哪里？",
     "path": "docs/topics/06-rag-and-retrieval.md",
     "anchor": "r19",
+    "kind": "topic"
+  },
+  {
+    "id": "R20",
+    "title": "两段搜索技能单独启用都有效，怎样找出组合后互相干扰的题？",
+    "path": "docs/topics/06-rag-and-retrieval.md",
+    "anchor": "r20",
+    "kind": "topic"
+  },
+  {
+    "id": "R21",
+    "title": "搜索 Agent 每晚按错题自动改规则，怎样防止它逐渐记住考题？",
+    "path": "docs/topics/06-rag-and-retrieval.md",
+    "anchor": "r21",
     "kind": "topic"
   },
   {
@@ -1421,6 +1449,20 @@
     "kind": "topic"
   },
   {
+    "id": "G94",
+    "title": "长期记忆找到了正确的旧经验，为什么这一次仍要拒绝使用？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g94",
+    "kind": "topic"
+  },
+  {
+    "id": "G95",
+    "title": "多模态助手能回忆过去的照片，怎样排查它在回放时看到了未来？",
+    "path": "docs/topics/07-agents-and-tool-use.md",
+    "anchor": "g95",
+    "kind": "topic"
+  },
+  {
     "id": "I01",
     "title": "Prefill 与 decode 为什么瓶颈不同？",
     "path": "docs/topics/08-inference-and-serving.md",
@@ -1551,6 +1593,20 @@
     "title": "同一批循环模型请求需要不同计算深度，按 token 调度会怎样？",
     "path": "docs/topics/08-inference-and-serving.md",
     "anchor": "i19",
+    "kind": "topic"
+  },
+  {
+    "id": "I20",
+    "title": "每个请求读的 KV 块更少了，为什么 P95 逐 token 延迟反而变长？",
+    "path": "docs/topics/08-inference-and-serving.md",
+    "anchor": "i20",
+    "kind": "topic"
+  },
+  {
+    "id": "I21",
+    "title": "相同数量的 KV 块，为什么先打包再做注意力有时更快？",
+    "path": "docs/topics/08-inference-and-serving.md",
+    "anchor": "i21",
     "kind": "topic"
   },
   {
@@ -1939,6 +1995,20 @@
     "kind": "topic"
   },
   {
+    "id": "T20",
+    "title": "Best-of-N 比投票多对一题，怎样知道验证器有没有借到候选的力？",
+    "path": "docs/topics/11-reasoning-and-test-time-compute.md",
+    "anchor": "t20",
+    "kind": "topic"
+  },
+  {
+    "id": "T21",
+    "title": "候选越采越多，验证器的最高分越来越高，能据此提前停吗？",
+    "path": "docs/topics/11-reasoning-and-test-time-compute.md",
+    "anchor": "t21",
+    "kind": "topic"
+  },
+  {
     "id": "V01",
     "title": "一个典型视觉语言大模型如何把图片接入语言模型？",
     "path": "docs/topics/12-multimodal.md",
@@ -2069,6 +2139,20 @@
     "title": "流式视频助手每次都看到了事件，为什么用户仍觉得提醒不好用？",
     "path": "docs/topics/12-multimodal.md",
     "anchor": "v19",
+    "kind": "topic"
+  },
+  {
+    "id": "V20",
+    "title": "视频采样从每秒两帧升到十帧，仍然漏掉快速变化，该怎么拆解？",
+    "path": "docs/topics/12-multimodal.md",
+    "anchor": "v20",
+    "kind": "topic"
+  },
+  {
+    "id": "V21",
+    "title": "不看画面的模型也能做好时间定位，怎样判断高分来自哪里？",
+    "path": "docs/topics/12-multimodal.md",
+    "anchor": "v21",
     "kind": "topic"
   },
   {
@@ -2338,6 +2422,34 @@
     "kind": "topic"
   },
   {
+    "id": "B21",
+    "title": "评审模型只能挑两份补丁去测，怎样量化漏掉好方案的代价？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b21",
+    "kind": "topic"
+  },
+  {
+    "id": "B22",
+    "title": "同一个模型换了编程框架，完成率相近，费用翻倍，怎么定位？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b22",
+    "kind": "topic"
+  },
+  {
+    "id": "B23",
+    "title": "给世界模型看两段新环境的示范后预测更准，怎样证明它学到了控制规则？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b23",
+    "kind": "topic"
+  },
+  {
+    "id": "B24",
+    "title": "同一个世界模型，逐帧误差低却经常规划失败，下一步测什么？",
+    "path": "docs/topics/14-code-and-embodied-models.md",
+    "anchor": "b24",
+    "kind": "topic"
+  },
+  {
     "id": "X01",
     "title": "一个垂直领域任务，何时选提示、RAG、SFT、继续预训练或从头训练？",
     "path": "docs/topics/15-domain-models-and-research.md",
@@ -2468,6 +2580,20 @@
     "title": "没有标准答案的开放研究题，怎样评价 Agent 取得了进展？",
     "path": "docs/topics/15-domain-models-and-research.md",
     "anchor": "x19",
+    "kind": "topic"
+  },
+  {
+    "id": "X20",
+    "title": "自动优化程序每轮都拿最快版本当下一轮起点，怎样避免把误差带进后续实验？",
+    "path": "docs/topics/15-domain-models-and-research.md",
+    "anchor": "x20",
+    "kind": "topic"
+  },
+  {
+    "id": "X21",
+    "title": "科研 Agent 在一张卡上试了上百个量化组合，怎样报告最优方案才可信？",
+    "path": "docs/topics/15-domain-models-and-research.md",
+    "anchor": "x21",
     "kind": "topic"
   },
   {
@@ -3357,6 +3483,20 @@
     "title": "全双工语音助手一边说话一边调用工具，用户突然改口怎么办？",
     "path": "docs/topics/22-llm-speech.md",
     "anchor": "sp19",
+    "kind": "topic"
+  },
+  {
+    "id": "SP20",
+    "title": "语音 Agent 已经取消旧回复，为什么插话后还能听到上一轮的声音？",
+    "path": "docs/topics/22-llm-speech.md",
+    "anchor": "sp20",
+    "kind": "topic"
+  },
+  {
+    "id": "SP21",
+    "title": "语音打断的响应快了一倍，用户却抱怨更难说完一句话，怎么评测？",
+    "path": "docs/topics/22-llm-speech.md",
+    "anchor": "sp21",
     "kind": "topic"
   },
   {
