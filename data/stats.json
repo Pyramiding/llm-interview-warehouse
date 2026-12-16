@@ -1,28 +1,28 @@
 {
   "as_of": "2026-12-16",
-  "interview_records": 219,
+  "interview_records": 270,
   "reading_resources": 119,
-  "specialties": 29,
+  "specialties": 31,
   "topics": 23,
   "topic_questions": 518,
   "practice_questions": 26,
   "total_questions": 544,
-  "normalized_source_urls": 586,
+  "normalized_source_urls": 637,
   "research_source_urls": 248,
   "verification": {
-    "opened": 503,
-    "search_excerpt": 76,
+    "opened": 555,
+    "search_excerpt": 75,
     "metadata_only": 7
   },
   "interviews_by_year": {
     "2023": 12,
     "2024": 27,
-    "2025": 37,
-    "2026": 122,
+    "2025": 38,
+    "2026": 172,
     "null": 21
   },
   "interviews_by_platform": {
-    "牛客": 172,
+    "牛客": 223,
     "知乎": 20,
     "脉脉": 4,
     "人人都是产品经理": 1,
@@ -34,17 +34,18 @@
     "LeetCode国际站": 8
   },
   "interview_source_types": {
-    "interview_self_report": 219
+    "interview_self_report": 244,
+    "interview_record": 26
   },
   "interviews_by_domain": {
-    "业务领域未明确": 170,
-    "搜索": 14,
-    "推荐": 19,
+    "业务领域未明确": 217,
+    "搜索": 15,
+    "推荐": 20,
     "用户增长": 2,
-    "广告": 12,
+    "广告": 14,
     "风控": 8,
     "客服": 5,
-    "语音": 5,
+    "语音": 6,
     "营销": 2
   },
   "resources_by_platform": {

@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [来源说明](methodology.md)
 
-共586个去重链接，包括219篇面经、119份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
+共637个去重链接，包括270篇面经、119份参考资料，以及题解引用的论文和文档。详细查阅日期保存在data/中。
 
 ## 公开面经
 
@@ -204,7 +204,7 @@
 | INT521 | [科大讯飞秋招二面](https://www.nowcoder.com/feed/main/detail/f42d0f8b3a264cb98bd07e55dc1a9e78) | 2026-11-19 | 已读正文 | 面试月日沿用原帖。 |
 | INT554 | [字节跳动 AI Agent 开发工程师三面](https://www.nowcoder.com/discuss/953075892136259584) | 2026-11-19 | 已读正文 | 作者只记录了部分面试，原帖还附有作答思路。 |
 | INT555 | [科大讯飞 Agent 秋招二面复盘](https://www.nowcoder.com/feed/main/detail/0d53d7c1b74744ce9446d91a1fe6ddcf) | 2026-11-20 | 已读正文 | 面试月日沿用原帖。 |
-| INT556 | [腾讯算法面经 · 自进化 Harness 与 Agentic RL](https://www.nowcoder.com/feed/main/detail/85e0b157870e4b5bb3fafd5efc422ea6) | 2026-12-11 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 技术摘要对应可见的一面部分。 |
+| INT556 | [腾讯算法面经 · 自进化 Harness 与 Agentic RL](https://www.nowcoder.com/feed/main/detail/85e0b157870e4b5bb3fafd5efc422ea6) | 2026-12-11 | 已读正文 | 已核对公开正文。两条同文动态合并，保留仓库中原有链接。原帖按轮次列题，未确认是否为发布者亲历。 |
 | INT557 | [快手 AI 应用开发一面 · 知识库选型与链路排查](https://www.nowcoder.com/feed/main/detail/ede501abc16f445faf1ae77e8cbb9965) | 2026-12-11 | 已读正文 | 已查看牛客原帖公开正文。 |
 | INT558 | [AI 应用开发一面 · ReAct 及长上下文](https://www.nowcoder.com/feed/main/detail/8e1b513f99054bebbdcfdb4cefd5991c) | 2026-12-10 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 原作者未写明公司。 |
 | INT559 | [小红书跨境电商 AI 全栈面试 · AI 协作与幂等](https://www.nowcoder.com/feed/main/detail/0aa496b4322f4cde8eba5a986f9b97c9) | 2026-12-10 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 |
@@ -227,6 +227,57 @@
 | INT576 | [TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](https://www.nowcoder.com/feed/main/detail/cbc0da573aff420488d19240a1202431) | 2026-11-22 | 仅搜索摘要 | 依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 已将同题重复发布合为一条。 |
 | INT577 | [字节大模型算法三面 · Harness、幂等与评测](https://www.nowcoder.com/feed/main/detail/5b615567138b4c6495fb7b5c8060249b) | 2026-11-21 | 已读正文 | 已查看牛客原帖公开正文。 已将同题重复发布合为一条。 |
 | INT578 | [实在智能 Agent 开发一面 · 检索与轨迹归因](https://www.nowcoder.com/feed/main/detail/e998622b234540228866a0432ec1bee0) | 2026-11-29 | 仅搜索摘要 | 依据牛客相关推荐卡片的可见内容，面试时间取标题所载月日。 |
+| INT579 | [快手 大模型应用算法一面 · 长上下文的缓存复用](https://www.nowcoder.com/feed/main/detail/af505a03f332446685a8489d02ccdfea) | 2025-12-31 | 已读正文 | 应用算法岗位中的推理考点。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT580 | [小米 大模型推理框架开发一、二面 · vLLM 如何搬运 KV](https://www.nowcoder.com/feed/main/detail/205bf109de1843c8850d028fa8e29a05) | 2026-02-06 | 已读正文 | 标题写 26 届。正文明确两轮分别在 2026 年 1 月 30 日和 2 月 2 日。 |
+| INT581 | [字节 AI Infra 校招后端面试 · 量化对象和前缀缓存](https://www.nowcoder.com/feed/main/detail/45814e935b894c4fb13d5a72c81e23a6) | 2026-03-03 | 已读正文 | 作者回顾以往面试，没有给出具体面试日。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT582 | [Apple 大模型算法面试 · 推理框架对照与 GRPO 并行](https://www.nowcoder.com/feed/main/detail/6790299dba2544d8a25611b268863dd6) | 2026-03-25 | 已读正文 | 原帖未注明地区与面试轮次。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT583 | [字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](https://www.nowcoder.com/feed/main/detail/b896ad65e4834636ba8a5c1fbbc0571b) | 2026-03-31 | 已读正文 | 原帖称 TT 搜索，强化学习部分没有明确限定工具 Agent。 |
+| INT584 | [字节 AIGC 算法暑期实习一面 · AutoSkill 与技能内化](https://www.nowcoder.com/feed/main/detail/cd59994bdcc840ec93745dc32850739f) | 2026-04-11 | 已读正文 | 帖子同时提到训练和技能反馈，没有说整个流程都通过强化学习实现。 |
+| INT585 | [快手 日常实习一面 · RAG 属于哪一种记忆](https://www.nowcoder.com/feed/main/detail/0ded903f3c2c4f3ba049f1e12a984349) | 2026-04-16 | 已读正文 | 按标题归入日常实习，原帖没有标注团队。 |
+| INT586 | [阿里国际大模型算法实习一面 · 序列奖励如何分到 token](https://www.nowcoder.com/feed/main/detail/ad57f960fd8943febe317f995cf8b2a8) | 2026-04-23 | 已读正文 | 原帖将 GRPO 归因和多轮工具调用分开提问。 |
+| INT587 | [快手 AI 应用开发一面 · 短期记忆如何转为长期记忆](https://www.nowcoder.com/feed/main/detail/daa06f995ea74445a13de42d67f66265) | 2026-04-25 | 已读正文 | 作者说明以场景题为主。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT588 | [阿里巴巴 AI Infra 校招一面 · 训练与推理的缓存差异](https://www.nowcoder.com/feed/main/detail/84dc13404a6048c7b0f8431179d33623) | 2026-05-02 | 已读正文 | 推荐来自候选人的项目与追问，未据此推断招聘团队。 |
+| INT589 | [腾讯 TEG 大模型算法暑期实习三面 · MoE 换专家的成本](https://www.nowcoder.com/feed/main/detail/1cb38292bb8e44059159f1b72149b813) | 2026-05-05 | 已读正文 | 定价为开放题，没有提供企业报价。 |
+| INT590 | [美团 本地核心暑期实习一面 · 上下文截断与跨轮检索](https://www.nowcoder.com/feed/main/detail/f93993443fa543e5ad8d2d14d533db6e) | 2026-05-26 | 已读正文 | 暑期实习据原帖标签。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT591 | [字节 Agent 二面 · 逐轮写入与记忆膨胀](https://www.nowcoder.com/feed/main/detail/675f834ce9fa4a29b2c413d87241e6bb) | 2026-06-23 | 已读正文 | 静态与动态记忆的划分来自候选人的 Coding Agent 项目。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT592 | [美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](https://www.nowcoder.com/feed/main/detail/b264abf14d4d4c44bc022c9ea1dce981) | 2026-07-05 | 已读正文 | 训练系统和记忆是分开提问的，未将普通 GRPO 直接归作 Agentic RL。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT593 | [淘天 Agent 社招一面 · 记忆冲突与多步工具奖励](https://www.nowcoder.com/feed/main/detail/90afe4cd751f4bd38b1e48bcec35263f) | 2026-07-22 | 已读正文 | 淘天按原帖独立归组。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT594 | [字节 Agent 开发二面 · 工具记录该留在哪一层](https://www.nowcoder.com/feed/main/detail/eccea78e38b447c9a3ae73570c5d00b6) | 2026-07-24 | 已读正文 | 面试过程据作者公开自述。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT595 | [字节 Agent 开发实习一面 · 自进化产物如何验收](https://www.nowcoder.com/feed/main/detail/617d30ab75dc40db81b291b8b98dfb13) | 2026-07-31 | 已读正文 | 标题中的届别不作为面试年份。 |
+| INT596 | [小红书 AI 后端开发实习一面 · 触发记忆的时机](https://www.nowcoder.com/feed/main/detail/e07702037462474596f83b57f0d0ce72) | 2026-08-06 | 已读正文 | 原帖未说明记忆保留时长，LRU 是单独的手写题。 |
+| INT597 | [小红书 Agent 开发一面 · 投放策略如何自我迭代](https://www.nowcoder.com/feed/main/detail/f1ed02bfdae04730837753b62e0d58b9) | 2026-08-12 | 已读正文 | 广告来自场景题，迭代对象是投放策略，未提到模型参数更新。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT598 | [百度 AI Infra 提前批一面 · 预填充与解码资源配比](https://www.nowcoder.com/feed/main/detail/09c161adbf1f459f8e2799d908321420) | 2026-08-13 | 已读正文 | 原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT599 | [百度 Agent 算法一、二面 · 为什么给工具型 Agent 做 RL](https://www.nowcoder.com/feed/main/detail/b439e604612a4269b1d2f9405070951e) | 2026-08-14 | 已读正文 | 原文未指定具体的强化学习算法。同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT600 | [字节 AI Agent 日常实习一、二面 · Coding Agent 如何记住初始需求](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea) | 2026-08-18 | 已读正文 | 详细题目来自一面，二面只概述追问方式。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT601 | [腾讯 大模型算法一、二面 · 上下文压缩后的信用分配](https://www.nowcoder.com/feed/main/detail/7e01eb07510241b8b2cbe7dea6c7d7f8) | 2026-08-22 | 已读正文 | 同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT602 | [阿里控股 Agent Infra 秋招一面 · 进化指标与长期记忆失效](https://www.nowcoder.com/feed/main/detail/0354c1c8f1164c8aaf0e3bb796b535c8) | 2026-08-28 | 已读正文 | 原帖中的其他公司为履历追问。Agent Infra 在这里主要考察运行与评估。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT603 | [快手 客户端开发一面 · 相似 Skill 如何避免误选](https://www.nowcoder.com/feed/main/detail/5684736c73084ee2a7323bf6e1b05f85) | 2026-08-30 | 已读正文 | 标题写明客户端开发，原帖没有展开具体训练方法。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT604 | [字节 强化学习岗一面 · 长任务训练失稳](https://www.nowcoder.com/discuss/925525133706432512) | 2026-09-04 | 已读正文 | 原帖后半部分付费，仅整理公开可读的段落。答法来自作者本人。 |
+| INT605 | [华为 AI Infra 与大模型部署技术面 · Roofline 与动态形状](https://www.nowcoder.com/discuss/925527349217562624) | 2026-09-04 | 已读正文 | 原帖后半部分付费，仅整理公开可读的段落。 |
+| INT606 | [百度 AI Infra 一面 · DCU 上的 GEMM 切分](https://www.nowcoder.com/feed/main/detail/91f5187146864de5878349a2ecf497ce) | 2026-09-07 | 已读正文 | DCU 来自作者的项目经历。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT607 | [滴滴 大模型算法强化学习实习一面 · verl 的 Agent Loop 如何对接训练](https://www.nowcoder.com/discuss/927686406854438912) | 2026-09-10 | 已读正文 | 原帖后半部分付费，仅整理公开可读的段落。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT608 | [字节 AI Infra 后端一面 · 多机通信与性能排查](https://www.nowcoder.com/feed/main/detail/a1ce24c561874141abe6ba18a466f982) | 2026-09-14 | 已读正文 | 原帖标题标明 9 月 14 日。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT609 | [腾讯 Agent Infra 面试 · 自进化的数据与任务恢复](https://www.nowcoder.com/discuss/931894895701159936) | 2026-09-22 | 已读正文 | 原帖后半部分付费，仅整理公开可读的段落。自进化来自候选人的过往实习经历，面试轮次未注明。 |
+| INT610 | [腾讯 混元大模型算法一面 · 过程奖励如何进入优势估计](https://www.nowcoder.com/feed/main/detail/bc65bb6416874d358bbe20ba079b401a) | 2026-09-22 | 已读正文 | 同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT611 | [百度 Agent 算法秋招一、二面 · 三级记忆与写入校验](https://www.nowcoder.com/feed/main/detail/8a52d4f70093426fb8fc32e6825466e3) | 2026-09-23 | 已读正文 | 原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT612 | [滴滴 AI Infra 算法一、二面 · KV 估算与分块预填充](https://www.nowcoder.com/feed/main/detail/8b715101d4e64dec8bb2ea742861fdbf) | 2026-10-01 | 已读正文 | 同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT613 | [腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失](https://www.nowcoder.com/feed/main/detail/21495a0c52c74f5bac93ae94129de7f6) | 2026-10-02 | 已读正文 | 同一篇覆盖两轮与后续进展。 |
+| INT614 | [字节 大模型算法秋招一面 · FlashAttention 和分页缓存](https://www.nowcoder.com/feed/main/detail/ef1c94ea060f4dfdbb2b8e28ed40c489) | 2026-10-02 | 已读正文 | 原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT615 | [阿里云 Agent 开发一、二面 · 自进化和模型训练的区别](https://www.nowcoder.com/feed/main/detail/fee780e1140147fbbad0f23a74e265c6) | 2026-10-05 | 已读正文 | 自进化相关问题出现在二面。 |
+| INT616 | [美团 全栈开发日常实习一面 · 自进化的触发条件与产物](https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da) | 2026-10-12 | 已读正文 | 全栈岗的项目追问。作者说明题目经 AI 辅助整理。 |
+| INT617 | [Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配](https://www.nowcoder.com/feed/main/detail/6585532318ba4570bf16f72c22427bad) | 2026-10-12 | 已读正文 | 公司栏用 Shopee，标题保留中文常用名虾皮。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT618 | [百度 大模型算法面试 · 注意力头数与分页显存](https://www.nowcoder.com/feed/main/detail/8eabfefc27d845f9ab6d6e147849aad3) | 2026-10-13 | 已读正文 | 原帖未标面试轮次。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT619 | [腾讯 混元 AI Infra 二面 · 缓存感知路由与热点实例](https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c) | 2026-10-15 | 已读正文 | 与仓库的混元一面来自不同帖子，不推断属于同一候选人。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT620 | [字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](https://www.nowcoder.com/feed/main/detail/fa2f72d801044dc0b15750bc67a94197) | 2026-10-20 | 已读正文 | 交易与广告见岗位标题，语音来自会议纪要场景题。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT621 | [美团 AI Agent 开发秋招一面 · 记忆更新匹配错了怎么办](https://www.nowcoder.com/feed/main/detail/a826dc9c857e4351bde7dc1d43840072) | 2026-10-20 | 已读正文 | Markdown 是候选人方案。面试月日见原帖，年份据同一招聘周期推断。 |
+| INT622 | [百度 大模型算法一面 · Agentic GRPO 的奖励与数据](https://www.nowcoder.com/feed/main/detail/f2572e2cb00144458b7605876c763603) | 2026-10-21 | 已读正文 | 原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT623 | [字节 后端日常实习一面 · 上下文压缩后的记忆保留率](https://www.nowcoder.com/feed/main/detail/c8b607223c6444dc93ad1a22357ee177) | 2026-11-05 | 已读正文 | 作者注明问题顺序凭回忆整理。 |
+| INT624 | [腾讯 混元 AI Infra 一面 · 张量切分与通信量](https://www.nowcoder.com/feed/main/detail/f465c867e1a44dbe94bd6379a465d278) | 2026-11-09 | 已读正文 | 团队方向按原帖标题和开头记录。同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT625 | [字节 Agent 一面 · 跨会话偏好与当前指令](https://www.nowcoder.com/feed/main/detail/15088f2c0fd545b9bc37bd9becf58c90) | 2026-11-27 | 已读正文 | 原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT626 | [小红书 Agent 二面 · 个人记忆的写入与多路召回](https://www.nowcoder.com/feed/main/detail/37a6706cba234b39a5725d5f7a1cc61b) | 2026-12-04 | 已读正文 | 个人助手是面试题中的系统场景。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT627 | [蚂蚁集团 Agent 一面 · 长期记忆与 RAG 的分工](https://www.nowcoder.com/feed/main/detail/f8e19f0ec3aa4143a6bcf2ced44a3ae2) | 2026-12-05 | 已读正文 | 原帖只写了蚂蚁，没有细分业务团队。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT628 | [字节 Agent 二面 · 记忆优化与接口延迟](https://www.nowcoder.com/feed/main/detail/5b3c7915e9974c42b759064156aa3013) | 2026-12-14 | 已读正文 | 原帖未说明记忆保留时长，只按记忆设计收录。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。 |
+| INT629 | [字节 Agent 应用开发技术面 · 记忆设计和工具失败](https://www.nowcoder.com/discuss/962406026928463872) | 2026-12-15 | 已读正文 | 跨会话偏好与遗忘策略出自作者事后复盘。 原帖末尾有个人专栏介绍。 |
 
 ## 补充阅读/汇编
 

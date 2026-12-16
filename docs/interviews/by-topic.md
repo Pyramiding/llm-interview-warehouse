@@ -1,6 +1,6 @@
 # 按方向找面经
 
-[按年份](README.md) · [按公司](by-company.md) · [题目索引](../question-index.md)
+[前沿面经](frontier-cases.md) · [按年份](README.md) · [按公司](by-company.md) · [题目索引](../question-index.md)
 
 每个方向先列面经，再列题库和教程。一篇涉及多个方向时会重复出现在列表中。
 
@@ -67,6 +67,10 @@
 - [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565)（2026；直播推荐算法实习一面）
 - [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 - [INT570 · 小红书 AI 全栈实习一二面 · 大模型与知识库追问](README.md#int570)（2026；AI 全栈日常实习一、二面）
+- [INT579 · 快手 大模型应用算法一面 · 长上下文的缓存复用](README.md#int579)（2025；大模型应用算法一面）
+- [INT588 · 阿里巴巴 AI Infra 校招一面 · 训练与推理的缓存差异](README.md#int588)（2026；AI Infra 校招一面）
+- [INT606 · 百度 AI Infra 一面 · DCU 上的 GEMM 切分](README.md#int606)（2026；AI Infra 一面）
+- [INT618 · 百度 大模型算法面试 · 注意力头数与分页显存](README.md#int618)（2026；大模型算法面试）
 
 ### 参考资料
 
@@ -132,6 +136,8 @@
 - [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
 - [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
 - [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT615 · 阿里云 Agent 开发一、二面 · 自进化和模型训练的区别](README.md#int615)（2026；Agent 开发一、二面）
+- [INT622 · 百度 大模型算法一面 · Agentic GRPO 的奖励与数据](README.md#int622)（2026；大模型算法一面）
 
 ### 参考资料
 
@@ -200,6 +206,9 @@
 - [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
 - [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 - [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT579 · 快手 大模型应用算法一面 · 长上下文的缓存复用](README.md#int579)（2025；大模型应用算法一面）
+- [INT592 · 美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](README.md#int592)（2026；大模型算法一、二面）
+- [INT615 · 阿里云 Agent 开发一、二面 · 自进化和模型训练的区别](README.md#int615)（2026；Agent 开发一、二面）
 
 ### 参考资料
 
@@ -281,6 +290,22 @@
 - [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
 - [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 - [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT582 · Apple 大模型算法面试 · 推理框架对照与 GRPO 并行](README.md#int582)（2026；大模型算法面试）
+- [INT583 · 字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](README.md#int583)（2026；TT 搜索大模型算法日常实习）
+- [INT584 · 字节 AIGC 算法暑期实习一面 · AutoSkill 与技能内化](README.md#int584)（2026；AIGC 算法暑期实习一面）
+- [INT586 · 阿里国际大模型算法实习一面 · 序列奖励如何分到 token](README.md#int586)（2026；阿里国际大模型算法实习一面）
+- [INT592 · 美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](README.md#int592)（2026；大模型算法一、二面）
+- [INT593 · 淘天 Agent 社招一面 · 记忆冲突与多步工具奖励](README.md#int593)（2026；Agent 社招一面）
+- [INT599 · 百度 Agent 算法一、二面 · 为什么给工具型 Agent 做 RL](README.md#int599)（2026；Agent 算法一、二面）
+- [INT601 · 腾讯 大模型算法一、二面 · 上下文压缩后的信用分配](README.md#int601)（2026；大模型算法一、二面）
+- [INT604 · 字节 强化学习岗一面 · 长任务训练失稳](README.md#int604)（2026；强化学习岗一面）
+- [INT607 · 滴滴 大模型算法强化学习实习一面 · verl 的 Agent Loop 如何对接训练](README.md#int607)（2026；大模型算法强化学习实习一面）
+- [INT610 · 腾讯 混元大模型算法一面 · 过程奖励如何进入优势估计](README.md#int610)（2026；混元大模型算法一面）
+- [INT613 · 腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失](README.md#int613)（2026；大模型算法一、二面）
+- [INT614 · 字节 大模型算法秋招一面 · FlashAttention 和分页缓存](README.md#int614)（2026；大模型算法秋招一面）
+- [INT615 · 阿里云 Agent 开发一、二面 · 自进化和模型训练的区别](README.md#int615)（2026；Agent 开发一、二面）
+- [INT617 · Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配](README.md#int617)（2026；虾皮大模型后训练日常实习一、二面）
+- [INT622 · 百度 大模型算法一面 · Agentic GRPO 的奖励与数据](README.md#int622)（2026；大模型算法一面）
 
 ### 参考资料
 
@@ -337,6 +362,12 @@
 - [INT548 · 快手 AI Platform 面经](README.md#int548)（2026；AI Platform 秋招技术面）
 - [INT542 · 阿里云后端与 Agent 开发秋招二面](README.md#int542)（2026；后端 / Agent 开发秋招二面）
 - [INT541 · MiniMax 大模型应用一面](README.md#int541)（2026；大模型应用 / Agent 一面）
+- [INT589 · 腾讯 TEG 大模型算法暑期实习三面 · MoE 换专家的成本](README.md#int589)（2026；TEG 大模型算法暑期实习三面）
+- [INT598 · 百度 AI Infra 提前批一面 · 预填充与解码资源配比](README.md#int598)（2026；AI Infra 提前批一面）
+- [INT601 · 腾讯 大模型算法一、二面 · 上下文压缩后的信用分配](README.md#int601)（2026；大模型算法一、二面）
+- [INT612 · 滴滴 AI Infra 算法一、二面 · KV 估算与分块预填充](README.md#int612)（2026；AI Infra 算法一、二面）
+- [INT614 · 字节 大模型算法秋招一面 · FlashAttention 和分页缓存](README.md#int614)（2026；大模型算法秋招一面）
+- [INT618 · 百度 大模型算法面试 · 注意力头数与分页显存](README.md#int618)（2026；大模型算法面试）
 
 ### 参考资料
 
@@ -435,6 +466,22 @@
 - [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
 - [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
 - [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
+- [INT583 · 字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](README.md#int583)（2026；TT 搜索大模型算法日常实习）
+- [INT584 · 字节 AIGC 算法暑期实习一面 · AutoSkill 与技能内化](README.md#int584)（2026；AIGC 算法暑期实习一面）
+- [INT585 · 快手 日常实习一面 · RAG 属于哪一种记忆](README.md#int585)（2026；日常实习一面）
+- [INT591 · 字节 Agent 二面 · 逐轮写入与记忆膨胀](README.md#int591)（2026；Agent 二面）
+- [INT592 · 美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](README.md#int592)（2026；大模型算法一、二面）
+- [INT593 · 淘天 Agent 社招一面 · 记忆冲突与多步工具奖励](README.md#int593)（2026；Agent 社招一面）
+- [INT594 · 字节 Agent 开发二面 · 工具记录该留在哪一层](README.md#int594)（2026；Agent 开发二面）
+- [INT596 · 小红书 AI 后端开发实习一面 · 触发记忆的时机](README.md#int596)（2026；AI 后端开发实习一面）
+- [INT611 · 百度 Agent 算法秋招一、二面 · 三级记忆与写入校验](README.md#int611)（2026；Agent 算法秋招一、二面）
+- [INT616 · 美团 全栈开发日常实习一面 · 自进化的触发条件与产物](README.md#int616)（2026；全栈开发日常实习一面）
+- [INT620 · 字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](README.md#int620)（2026；中国交易与广告后端秋招二面）
+- [INT621 · 美团 AI Agent 开发秋招一面 · 记忆更新匹配错了怎么办](README.md#int621)（2026；AI Agent 开发秋招一面）
+- [INT625 · 字节 Agent 一面 · 跨会话偏好与当前指令](README.md#int625)（2026；Agent 一面）
+- [INT626 · 小红书 Agent 二面 · 个人记忆的写入与多路召回](README.md#int626)（2026；Agent 二面）
+- [INT627 · 蚂蚁集团 Agent 一面 · 长期记忆与 RAG 的分工](README.md#int627)（2026；Agent 一面）
+- [INT628 · 字节 Agent 二面 · 记忆优化与接口延迟](README.md#int628)（2026；Agent 二面）
 
 ### 参考资料
 
@@ -586,6 +633,44 @@
 - [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574)（2026；千问办公客户端日常实习一面）
 - [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
 - [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
+- [INT581 · 字节 AI Infra 校招后端面试 · 量化对象和前缀缓存](README.md#int581)（2026；AI Infra 校招后端面试）
+- [INT584 · 字节 AIGC 算法暑期实习一面 · AutoSkill 与技能内化](README.md#int584)（2026；AIGC 算法暑期实习一面）
+- [INT585 · 快手 日常实习一面 · RAG 属于哪一种记忆](README.md#int585)（2026；日常实习一面）
+- [INT586 · 阿里国际大模型算法实习一面 · 序列奖励如何分到 token](README.md#int586)（2026；阿里国际大模型算法实习一面）
+- [INT587 · 快手 AI 应用开发一面 · 短期记忆如何转为长期记忆](README.md#int587)（2026；AI 应用开发一面）
+- [INT590 · 美团 本地核心暑期实习一面 · 上下文截断与跨轮检索](README.md#int590)（2026；本地核心暑期实习一面）
+- [INT591 · 字节 Agent 二面 · 逐轮写入与记忆膨胀](README.md#int591)（2026；Agent 二面）
+- [INT592 · 美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](README.md#int592)（2026；大模型算法一、二面）
+- [INT593 · 淘天 Agent 社招一面 · 记忆冲突与多步工具奖励](README.md#int593)（2026；Agent 社招一面）
+- [INT594 · 字节 Agent 开发二面 · 工具记录该留在哪一层](README.md#int594)（2026；Agent 开发二面）
+- [INT595 · 字节 Agent 开发实习一面 · 自进化产物如何验收](README.md#int595)（2026；Agent 开发实习一面）
+- [INT596 · 小红书 AI 后端开发实习一面 · 触发记忆的时机](README.md#int596)（2026；AI 后端开发实习一面）
+- [INT597 · 小红书 Agent 开发一面 · 投放策略如何自我迭代](README.md#int597)（2026；Agent 开发一面）
+- [INT599 · 百度 Agent 算法一、二面 · 为什么给工具型 Agent 做 RL](README.md#int599)（2026；Agent 算法一、二面）
+- [INT600 · 字节 AI Agent 日常实习一、二面 · Coding Agent 如何记住初始需求](README.md#int600)（2026；AI Agent 日常实习一、二面）
+- [INT601 · 腾讯 大模型算法一、二面 · 上下文压缩后的信用分配](README.md#int601)（2026；大模型算法一、二面）
+- [INT602 · 阿里控股 Agent Infra 秋招一面 · 进化指标与长期记忆失效](README.md#int602)（2026；阿里控股 Agent Infra 秋招一面）
+- [INT603 · 快手 客户端开发一面 · 相似 Skill 如何避免误选](README.md#int603)（2026；客户端开发一面）
+- [INT604 · 字节 强化学习岗一面 · 长任务训练失稳](README.md#int604)（2026；强化学习岗一面）
+- [INT607 · 滴滴 大模型算法强化学习实习一面 · verl 的 Agent Loop 如何对接训练](README.md#int607)（2026；大模型算法强化学习实习一面）
+- [INT608 · 字节 AI Infra 后端一面 · 多机通信与性能排查](README.md#int608)（2026；AI Infra 后端一面）
+- [INT609 · 腾讯 Agent Infra 面试 · 自进化的数据与任务恢复](README.md#int609)（2026；Agent Infra 面试）
+- [INT610 · 腾讯 混元大模型算法一面 · 过程奖励如何进入优势估计](README.md#int610)（2026；混元大模型算法一面）
+- [INT611 · 百度 Agent 算法秋招一、二面 · 三级记忆与写入校验](README.md#int611)（2026；Agent 算法秋招一、二面）
+- [INT613 · 腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失](README.md#int613)（2026；大模型算法一、二面）
+- [INT614 · 字节 大模型算法秋招一面 · FlashAttention 和分页缓存](README.md#int614)（2026；大模型算法秋招一面）
+- [INT615 · 阿里云 Agent 开发一、二面 · 自进化和模型训练的区别](README.md#int615)（2026；Agent 开发一、二面）
+- [INT616 · 美团 全栈开发日常实习一面 · 自进化的触发条件与产物](README.md#int616)（2026；全栈开发日常实习一面）
+- [INT617 · Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配](README.md#int617)（2026；虾皮大模型后训练日常实习一、二面）
+- [INT620 · 字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](README.md#int620)（2026；中国交易与广告后端秋招二面）
+- [INT621 · 美团 AI Agent 开发秋招一面 · 记忆更新匹配错了怎么办](README.md#int621)（2026；AI Agent 开发秋招一面）
+- [INT622 · 百度 大模型算法一面 · Agentic GRPO 的奖励与数据](README.md#int622)（2026；大模型算法一面）
+- [INT623 · 字节 后端日常实习一面 · 上下文压缩后的记忆保留率](README.md#int623)（2026；后端日常实习一面）
+- [INT625 · 字节 Agent 一面 · 跨会话偏好与当前指令](README.md#int625)（2026；Agent 一面）
+- [INT626 · 小红书 Agent 二面 · 个人记忆的写入与多路召回](README.md#int626)（2026；Agent 二面）
+- [INT627 · 蚂蚁集团 Agent 一面 · 长期记忆与 RAG 的分工](README.md#int627)（2026；Agent 一面）
+- [INT628 · 字节 Agent 二面 · 记忆优化与接口延迟](README.md#int628)（2026；Agent 二面）
+- [INT629 · 字节 Agent 应用开发技术面 · 记忆设计和工具失败](README.md#int629)（2026；Agent 应用开发技术面）
 
 ### 参考资料
 
@@ -710,6 +795,22 @@
 - [INT563 · 蔚来大模型二面 · 训练、对齐与推理](README.md#int563)（2026；大模型二面）
 - [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 - [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
+- [INT579 · 快手 大模型应用算法一面 · 长上下文的缓存复用](README.md#int579)（2025；大模型应用算法一面）
+- [INT580 · 小米 大模型推理框架开发一、二面 · vLLM 如何搬运 KV](README.md#int580)（2026；大模型推理框架开发一、二面）
+- [INT581 · 字节 AI Infra 校招后端面试 · 量化对象和前缀缓存](README.md#int581)（2026；AI Infra 校招后端面试）
+- [INT582 · Apple 大模型算法面试 · 推理框架对照与 GRPO 并行](README.md#int582)（2026；大模型算法面试）
+- [INT583 · 字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](README.md#int583)（2026；TT 搜索大模型算法日常实习）
+- [INT588 · 阿里巴巴 AI Infra 校招一面 · 训练与推理的缓存差异](README.md#int588)（2026；AI Infra 校招一面）
+- [INT589 · 腾讯 TEG 大模型算法暑期实习三面 · MoE 换专家的成本](README.md#int589)（2026；TEG 大模型算法暑期实习三面）
+- [INT598 · 百度 AI Infra 提前批一面 · 预填充与解码资源配比](README.md#int598)（2026；AI Infra 提前批一面）
+- [INT605 · 华为 AI Infra 与大模型部署技术面 · Roofline 与动态形状](README.md#int605)（2026；AI Infra 与大模型部署技术面）
+- [INT608 · 字节 AI Infra 后端一面 · 多机通信与性能排查](README.md#int608)（2026；AI Infra 后端一面）
+- [INT612 · 滴滴 AI Infra 算法一、二面 · KV 估算与分块预填充](README.md#int612)（2026；AI Infra 算法一、二面）
+- [INT614 · 字节 大模型算法秋招一面 · FlashAttention 和分页缓存](README.md#int614)（2026；大模型算法秋招一面）
+- [INT618 · 百度 大模型算法面试 · 注意力头数与分页显存](README.md#int618)（2026；大模型算法面试）
+- [INT619 · 腾讯 混元 AI Infra 二面 · 缓存感知路由与热点实例](README.md#int619)（2026；混元 AI Infra 二面）
+- [INT624 · 腾讯 混元 AI Infra 一面 · 张量切分与通信量](README.md#int624)（2026；混元 AI Infra 一面）
+- [INT627 · 蚂蚁集团 Agent 一面 · 长期记忆与 RAG 的分工](README.md#int627)（2026；Agent 一面）
 
 ### 参考资料
 
@@ -794,6 +895,20 @@
 - [INT535 · 光轮 Data Infra 二面](README.md#int535)（2026；Data Infra 二面）
 - [INT526 · MiniMax AI Infra 平台研发一面](README.md#int526)（2026；AI Infra 平台研发一面）
 - [INT525 · MiniMax AI Infra 平台研发二面](README.md#int525)（2026；AI Infra 平台研发二面）
+- [INT580 · 小米 大模型推理框架开发一、二面 · vLLM 如何搬运 KV](README.md#int580)（2026；大模型推理框架开发一、二面）
+- [INT582 · Apple 大模型算法面试 · 推理框架对照与 GRPO 并行](README.md#int582)（2026；大模型算法面试）
+- [INT589 · 腾讯 TEG 大模型算法暑期实习三面 · MoE 换专家的成本](README.md#int589)（2026；TEG 大模型算法暑期实习三面）
+- [INT592 · 美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算](README.md#int592)（2026；大模型算法一、二面）
+- [INT598 · 百度 AI Infra 提前批一面 · 预填充与解码资源配比](README.md#int598)（2026；AI Infra 提前批一面）
+- [INT605 · 华为 AI Infra 与大模型部署技术面 · Roofline 与动态形状](README.md#int605)（2026；AI Infra 与大模型部署技术面）
+- [INT606 · 百度 AI Infra 一面 · DCU 上的 GEMM 切分](README.md#int606)（2026；AI Infra 一面）
+- [INT607 · 滴滴 大模型算法强化学习实习一面 · verl 的 Agent Loop 如何对接训练](README.md#int607)（2026；大模型算法强化学习实习一面）
+- [INT608 · 字节 AI Infra 后端一面 · 多机通信与性能排查](README.md#int608)（2026；AI Infra 后端一面）
+- [INT612 · 滴滴 AI Infra 算法一、二面 · KV 估算与分块预填充](README.md#int612)（2026；AI Infra 算法一、二面）
+- [INT613 · 腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失](README.md#int613)（2026；大模型算法一、二面）
+- [INT617 · Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配](README.md#int617)（2026；虾皮大模型后训练日常实习一、二面）
+- [INT619 · 腾讯 混元 AI Infra 二面 · 缓存感知路由与热点实例](README.md#int619)（2026；混元 AI Infra 二面）
+- [INT624 · 腾讯 混元 AI Infra 一面 · 张量切分与通信量](README.md#int624)（2026；混元 AI Infra 一面）
 
 ### 参考资料
 
@@ -843,6 +958,9 @@
 - [INT546 · 字节后台开发秋招一面](README.md#int546)（2026；后台开发秋招一面）
 - [INT568 · 腾讯大模型算法一二面 · Agent 压缩、缓存与蒸馏](README.md#int568)（2026；大模型算法一、二面）
 - [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
+- [INT581 · 字节 AI Infra 校招后端面试 · 量化对象和前缀缓存](README.md#int581)（2026；AI Infra 校招后端面试）
+- [INT601 · 腾讯 大模型算法一、二面 · 上下文压缩后的信用分配](README.md#int601)（2026；大模型算法一、二面）
+- [INT619 · 腾讯 混元 AI Infra 二面 · 缓存感知路由与热点实例](README.md#int619)（2026；混元 AI Infra 二面）
 
 ### 参考资料
 
@@ -904,6 +1022,7 @@
 - [INT561 · 有鹿机器人、白犀牛、云深处等感知与具身实习复盘](README.md#int561)（2026；感知、自动驾驶和具身导航实习）
 - [INT569 · 科大讯飞大模型预训练数据研究一面 · 获取、去重与诊断](README.md#int569)（2026；预训练数据研究一面）
 - [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
+- [INT618 · 百度 大模型算法面试 · 注意力头数与分页显存](README.md#int618)（2026；大模型算法面试）
 
 ### 参考资料
 
@@ -1039,6 +1158,23 @@
 - [INT576 · TikTok TNS 大模型算法实习一二面 · 教师模型与标注对照](README.md#int576)（2026；TikTok TNS 大模型算法实习一、二面）
 - [INT577 · 字节大模型算法三面 · Harness、幂等与评测](README.md#int577)（2026；大模型算法三面）
 - [INT578 · 实在智能 Agent 开发一面 · 检索与轨迹归因](README.md#int578)（2026；Agent 开发一面）
+- [INT582 · Apple 大模型算法面试 · 推理框架对照与 GRPO 并行](README.md#int582)（2026；大模型算法面试）
+- [INT583 · 字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](README.md#int583)（2026；TT 搜索大模型算法日常实习）
+- [INT595 · 字节 Agent 开发实习一面 · 自进化产物如何验收](README.md#int595)（2026；Agent 开发实习一面）
+- [INT596 · 小红书 AI 后端开发实习一面 · 触发记忆的时机](README.md#int596)（2026；AI 后端开发实习一面）
+- [INT599 · 百度 Agent 算法一、二面 · 为什么给工具型 Agent 做 RL](README.md#int599)（2026；Agent 算法一、二面）
+- [INT602 · 阿里控股 Agent Infra 秋招一面 · 进化指标与长期记忆失效](README.md#int602)（2026；阿里控股 Agent Infra 秋招一面）
+- [INT609 · 腾讯 Agent Infra 面试 · 自进化的数据与任务恢复](README.md#int609)（2026；Agent Infra 面试）
+- [INT610 · 腾讯 混元大模型算法一面 · 过程奖励如何进入优势估计](README.md#int610)（2026；混元大模型算法一面）
+- [INT611 · 百度 Agent 算法秋招一、二面 · 三级记忆与写入校验](README.md#int611)（2026；Agent 算法秋招一、二面）
+- [INT613 · 腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失](README.md#int613)（2026；大模型算法一、二面）
+- [INT616 · 美团 全栈开发日常实习一面 · 自进化的触发条件与产物](README.md#int616)（2026；全栈开发日常实习一面）
+- [INT620 · 字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](README.md#int620)（2026；中国交易与广告后端秋招二面）
+- [INT621 · 美团 AI Agent 开发秋招一面 · 记忆更新匹配错了怎么办](README.md#int621)（2026；AI Agent 开发秋招一面）
+- [INT622 · 百度 大模型算法一面 · Agentic GRPO 的奖励与数据](README.md#int622)（2026；大模型算法一面）
+- [INT623 · 字节 后端日常实习一面 · 上下文压缩后的记忆保留率](README.md#int623)（2026；后端日常实习一面）
+- [INT625 · 字节 Agent 一面 · 跨会话偏好与当前指令](README.md#int625)（2026；Agent 一面）
+- [INT629 · 字节 Agent 应用开发技术面 · 记忆设计和工具失败](README.md#int629)（2026；Agent 应用开发技术面）
 
 ### 参考资料
 
@@ -1128,6 +1264,10 @@
 - [INT573 · 多益 AI 应用开发一面 · 多 Agent 编排与工具选择](README.md#int573)（2026；AI 应用开发工程师一面）
 - [INT574 · 千问办公客户端实习一面 · WebView 与 AI 协作开发](README.md#int574)（2026；千问办公客户端日常实习一面）
 - [INT575 · 华宇信息 AI 应用开发一面 · 图像识别与交付验证](README.md#int575)（2026；AI 应用开发一面）
+- [INT591 · 字节 Agent 二面 · 逐轮写入与记忆膨胀](README.md#int591)（2026；Agent 二面）
+- [INT600 · 字节 AI Agent 日常实习一、二面 · Coding Agent 如何记住初始需求](README.md#int600)（2026；AI Agent 日常实习一、二面）
+- [INT617 · Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配](README.md#int617)（2026；虾皮大模型后训练日常实习一、二面）
+- [INT623 · 字节 后端日常实习一面 · 上下文压缩后的记忆保留率](README.md#int623)（2026；后端日常实习一面）
 
 ### 参考资料
 
@@ -1216,6 +1356,7 @@
 - [INT310 · 字节搜广推算法秋招一面](README.md#int310)（2026；搜广推算法秋招一面）
 - [INT401 · 字节业务中台AI全栈凉经](README.md#int401)（2026；业务中台AI全栈日常实习一二面及HR面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
+- [INT583 · 字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样](README.md#int583)（2026；TT 搜索大模型算法日常实习）
 
 ### 参考资料
 
@@ -1242,6 +1383,8 @@
 - [INT310 · 字节搜广推算法秋招一面](README.md#int310)（2026；搜广推算法秋招一面）
 - [INT318 · 字节跳动广告算法面经](README.md#int318)（2026；广告算法面试）
 - [INT404 · 快手OneRec算法岗一二面面经](README.md#int404)（2026；OneRec算法一二面）
+- [INT597 · 小红书 Agent 开发一面 · 投放策略如何自我迭代](README.md#int597)（2026；Agent 开发一面）
+- [INT620 · 字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](README.md#int620)（2026；中国交易与广告后端秋招二面）
 
 ### 参考资料
 
@@ -1271,6 +1414,7 @@
 - [INT552 · 美团到店推荐算法三轮复盘](README.md#int552)（2026；推荐算法一至三面）
 - [INT537 · 字节搜索大模型一面](README.md#int537)（2026；搜索大模型一面）
 - [INT565 · 快手直播推荐算法实习一面 · 序列建模与融分](README.md#int565)（2026；直播推荐算法实习一面）
+- [INT588 · 阿里巴巴 AI Infra 校招一面 · 训练与推理的缓存差异](README.md#int588)（2026；AI Infra 校招一面）
 
 ### 参考资料
 
@@ -1337,6 +1481,7 @@
 - [INT513 · 豆包手机测开面经](README.md#int513)（2026；豆包手机测开一二面）
 - [INT518 · 字节AI Agent开发秋招一面面经](README.md#int518)（年份未确认；TikTok Agent秋招一面：会议语音转写）
 - [INT540 · 米哈游 NPC Agent 一面](README.md#int540)（2026；游戏 NPC Agent 一面）
+- [INT620 · 字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈](README.md#int620)（2026；中国交易与广告后端秋招二面）
 
 ### 参考资料
 

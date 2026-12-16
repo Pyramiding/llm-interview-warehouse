@@ -10416,20 +10416,25 @@
       "13"
     ],
     "domains": [],
-    "summary": "一面公开摘录围绕自进化 Harness、变更边界、提案验收与回滚，并追问 Agentic RL 的逐步信用分配及 GIGPO。",
+    "summary": "一面记录了自进化 Harness 的修改边界、版本回滚和动作归因。二面追问离线奖励查表、DPO 样本及自定义评分维度，最后一轮为 HR 沟通。",
     "reading_tip": "用一次版本化的改动说明基线、验收指标和回滚点，再准备如何控制评测领域的样本比例。",
-    "source_type": "interview_self_report",
-    "accessed": "2026-12-11",
-    "verification": "search_excerpt",
-    "note": "依据牛客公开搜索结果中的文字片段，引用范围限于可见内容。 技术摘要对应可见的一面部分。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "已核对公开正文。两条同文动态合并，保留仓库中原有链接。原帖按轮次列题，未确认是否为发布者亲历。",
     "question_prompts": [
       "给 Agent 开放哪些可修改对象，效果不达标时怎样恢复？",
-      "同一状态的候选动作如何比较，怎样把奖励归因到动作？"
+      "同一状态的候选动作如何比较，怎样把奖励归因到动作？",
+      "原来需要在线打分的计算为何可以改成离线查表？",
+      "相较标准 GRPO，项目改动了哪些训练环节，怎样计算各项得分？"
     ],
     "platform": "牛客",
     "published_at": "2026-12-11T13:05:17+08:00",
-    "publication_basis": "牛客公开搜索结果中的首发时间",
-    "content_fingerprint": "78c996792eec65738757b8be1c3d9b7aa3f7116441e91b6ca084b91296c7a1bf",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "content_fingerprint": "1ab7687d7ceda9fe94df6a5898214ed520b88801408736ea6982c7b1251052de",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/da2cfd972143420ab04189e4a0e51159"
+    ],
     "canonical_url": "https://www.nowcoder.com/feed/main/detail/85e0b157870e4b5bb3fafd5efc422ea6",
     "aliases": [
       "INT556"
@@ -11264,6 +11269,1868 @@
     "canonical_url": "https://www.nowcoder.com/feed/main/detail/e998622b234540228866a0432ec1bee0",
     "aliases": [
       "INT578"
+    ]
+  },
+  {
+    "id": "INT579",
+    "title": "快手 大模型应用算法一面 · 长上下文的缓存复用",
+    "url": "https://www.nowcoder.com/feed/main/detail/af505a03f332446685a8489d02ccdfea",
+    "year": 2025,
+    "published": "2025-12-31",
+    "event_date": null,
+    "companies": [
+      "快手"
+    ],
+    "role": "大模型应用算法一面",
+    "topics": [
+      "01",
+      "03",
+      "08"
+    ],
+    "domains": [],
+    "summary": "项目与论文之后，作者记下了归一化、参数高效微调、生成加速与长上下文缓存，最后是两道手写题。",
+    "reading_tip": "从逐步生成时哪些状态重复计算讲起，再解释上下文变长时的显存代价。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "应用算法岗位中的推理考点。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "推理能从哪些环节加速？",
+      "KV 缓存复用了什么？",
+      "为什么上下文变长时要格外考虑缓存？"
+    ],
+    "platform": "牛客",
+    "published_at": "2025-12-31T16:25:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/af505a03f332446685a8489d02ccdfea",
+    "aliases": [
+      "INT579"
+    ]
+  },
+  {
+    "id": "INT580",
+    "title": "小米 大模型推理框架开发一、二面 · vLLM 如何搬运 KV",
+    "url": "https://www.nowcoder.com/feed/main/detail/205bf109de1843c8850d028fa8e29a05",
+    "year": 2026,
+    "published": "2026-02-06",
+    "event_date": "2026-01-30、2026-02-02",
+    "companies": [
+      "小米"
+    ],
+    "role": "大模型推理框架开发一、二面",
+    "topics": [
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "一面从单请求缓存量，问到 LMCache 和 vLLM 如何在主存与显存间搬运缓存、请求生命周期以及多卡切分。二面主要聊论文和实习。",
+    "reading_tip": "画出请求首次执行与缓存命中时的两条路径，标明分配、传输和等待分别发生在哪一步。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "标题写 26 届。正文明确两轮分别在 2026 年 1 月 30 日和 2 月 2 日。",
+    "question_prompts": [
+      "KV Connector 怎么把缓存送到主存又取回来？",
+      "请求在 vLLM 内部如何流转？",
+      "多卡部署怎样分配权重、计算与通信？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-02-06T11:18:31+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-02-23T14:54:15+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/205bf109de1843c8850d028fa8e29a05",
+    "aliases": [
+      "INT580"
+    ]
+  },
+  {
+    "id": "INT581",
+    "title": "字节 AI Infra 校招后端面试 · 量化对象和前缀缓存",
+    "url": "https://www.nowcoder.com/feed/main/detail/45814e935b894c4fb13d5a72c81e23a6",
+    "year": 2026,
+    "published": "2026-03-03",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "AI Infra 校招后端面试",
+    "topics": [
+      "07",
+      "08",
+      "10"
+    ],
+    "domains": [],
+    "summary": "从推理加速问到压缩与量化，分别讨论权重、激活、KV，再接着问分页注意力和前缀缓存。",
+    "reading_tip": "对照一批公共前缀相同和一批前缀不同的请求，说明量化、分页和复用各改变了什么。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "作者回顾以往面试，没有给出具体面试日。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "权重、激活与 KV 量化的收益有什么不同？",
+      "分页访问怎么工作？",
+      "前缀缓存解决什么问题？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-03-03T19:30:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/45814e935b894c4fb13d5a72c81e23a6",
+    "aliases": [
+      "INT581"
+    ]
+  },
+  {
+    "id": "INT582",
+    "title": "Apple 大模型算法面试 · 推理框架对照与 GRPO 并行",
+    "url": "https://www.nowcoder.com/feed/main/detail/6790299dba2544d8a25611b268863dd6",
+    "year": 2026,
+    "published": "2026-03-25",
+    "event_date": null,
+    "companies": [
+      "Apple"
+    ],
+    "role": "大模型算法面试",
+    "topics": [
+      "04",
+      "08",
+      "09",
+      "13"
+    ],
+    "domains": [],
+    "summary": "作者从合成数据质量和计算量估算讲到推理部署，涉及预填充与解码拆分、框架对比和 GRPO 并行配置。",
+    "reading_tip": "给出比较 vLLM 与 SGLang 时会固定的输入分布和硬件，再区分采样端与更新端如何分卡。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖未注明地区与面试轮次。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "怎样比较两个推理框架的效果？",
+      "如何衡量 PD 分离的收益？",
+      "训练 GRPO 时 TP、DP 参数为什么这样定？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-03-25T03:40:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/6790299dba2544d8a25611b268863dd6",
+    "aliases": [
+      "INT582"
+    ]
+  },
+  {
+    "id": "INT583",
+    "title": "字节 TT 搜索大模型算法日常实习 · 搜索流量与全零采样",
+    "url": "https://www.nowcoder.com/feed/main/detail/b896ad65e4834636ba8a5c1fbbc0571b",
+    "year": 2026,
+    "published": "2026-03-31",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "TT 搜索大模型算法日常实习",
+    "topics": [
+      "04",
+      "06",
+      "08",
+      "13",
+      "16"
+    ],
+    "domains": [
+      "搜索"
+    ],
+    "summary": "搜索场景围绕意图漂移、流量大时如何利用模型与 vLLM 展开。另有裁判模型消融和整批采样都拿零分的训练排查。",
+    "reading_tip": "分别考虑离线计算、缓存和按需推理的时效性。把采样无正例的训练问题单独讨论。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖称 TT 搜索，强化学习部分没有明确限定工具 Agent。",
+    "question_prompts": [
+      "查询意图随热点变化怎么办？",
+      "高流量下能否避免逐请求跑模型？",
+      "连续采不到正确轨迹如何处理？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-03-31T16:00:01+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/b896ad65e4834636ba8a5c1fbbc0571b",
+    "aliases": [
+      "INT583"
+    ]
+  },
+  {
+    "id": "INT584",
+    "title": "字节 AIGC 算法暑期实习一面 · AutoSkill 与技能内化",
+    "url": "https://www.nowcoder.com/feed/main/detail/cd59994bdcc840ec93745dc32850739f",
+    "year": 2026,
+    "published": "2026-04-11",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "AIGC 算法暑期实习一面",
+    "topics": [
+      "04",
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "候选人回忆了技能库、技能内化、检索结果如何交给模型，并记录奖励设计、GRPO 与 PPO、自进化反馈等追问。",
+    "reading_tip": "画出技能生成、检索、执行和反馈四步，另标出哪一步真的更新模型参数。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "帖子同时提到训练和技能反馈，没有说整个流程都通过强化学习实现。",
+    "question_prompts": [
+      "技能库里的一项技能是什么样的？",
+      "召回后怎样交给模型？",
+      "AutoSkill 如何获取改进反馈？",
+      "GRPO 和 PPO 的损失有什么差异？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-04-11T22:25:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/cd59994bdcc840ec93745dc32850739f",
+    "aliases": [
+      "INT584"
+    ]
+  },
+  {
+    "id": "INT585",
+    "title": "快手 日常实习一面 · RAG 属于哪一种记忆",
+    "url": "https://www.nowcoder.com/feed/main/detail/0ded903f3c2c4f3ba049f1e12a984349",
+    "year": 2026,
+    "published": "2026-04-16",
+    "event_date": null,
+    "companies": [
+      "快手"
+    ],
+    "role": "日常实习一面",
+    "topics": [
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "AI 部分连问记忆分类和 RAG 的关系，后续转入 Java 与手写题。",
+    "reading_tip": "分别从信息来源、保存期限、访问方式作答，给出两个使用同一检索接口的不同例子。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "按标题归入日常实习，原帖没有标注团队。",
+    "question_prompts": [
+      "智能体有哪些记忆形式？",
+      "长期和短期分别有哪些例子？",
+      "该怎样理解 RAG 在其中的角色？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-04-16T15:44:47+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/0ded903f3c2c4f3ba049f1e12a984349",
+    "aliases": [
+      "INT585"
+    ]
+  },
+  {
+    "id": "INT586",
+    "title": "阿里国际大模型算法实习一面 · 序列奖励如何分到 token",
+    "url": "https://www.nowcoder.com/feed/main/detail/ad57f960fd8943febe317f995cf8b2a8",
+    "year": 2026,
+    "published": "2026-04-23",
+    "event_date": null,
+    "companies": [
+      "阿里巴巴"
+    ],
+    "role": "阿里国际大模型算法实习一面",
+    "topics": [
+      "04",
+      "07"
+    ],
+    "domains": [],
+    "summary": "从为何选 GRPO、训练时看哪些信号，问到序列级奖励如何影响各个 token，最后转向工具的单轮与多轮差异。",
+    "reading_tip": "画出回答和工具观察交替出现的序列，先解释优势的来源，再讨论哪些位置参与训练。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖将 GRPO 归因和多轮工具调用分开提问。",
+    "question_prompts": [
+      "为什么不直接拿奖励做更新？",
+      "整段生成得到高分时如何归因给 token？",
+      "多轮工具调用比单轮多哪些难点？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-04-23T14:30:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/ad57f960fd8943febe317f995cf8b2a8",
+    "aliases": [
+      "INT586"
+    ]
+  },
+  {
+    "id": "INT587",
+    "title": "快手 AI 应用开发一面 · 短期记忆如何转为长期记忆",
+    "url": "https://www.nowcoder.com/feed/main/detail/daa06f995ea74445a13de42d67f66265",
+    "year": 2026,
+    "published": "2026-04-25",
+    "event_date": "2026-04-13",
+    "companies": [
+      "快手"
+    ],
+    "role": "AI 应用开发一面",
+    "topics": [
+      "07"
+    ],
+    "domains": [],
+    "summary": "面试以三层记忆设计为场景，追问压缩触发、滑窗新旧摘要的处理，以及把短期信息长期保存的判断条件。",
+    "reading_tip": "把两轮相互矛盾的摘要放在一起，比较合并更新与分段保留各自的代价。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "作者说明以场景题为主。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "什么情况会触发压缩？",
+      "相邻窗口的摘要是合并还是分存？",
+      "短期信息怎样决定是否长期保存？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-04-25T18:17:22+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-05-03T12:03:52+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/daa06f995ea74445a13de42d67f66265",
+    "aliases": [
+      "INT587"
+    ]
+  },
+  {
+    "id": "INT588",
+    "title": "阿里巴巴 AI Infra 校招一面 · 训练与推理的缓存差异",
+    "url": "https://www.nowcoder.com/feed/main/detail/84dc13404a6048c7b0f8431179d33623",
+    "year": 2026,
+    "published": "2026-05-02",
+    "event_date": null,
+    "companies": [
+      "阿里巴巴"
+    ],
+    "role": "AI Infra 校招一面",
+    "topics": [
+      "01",
+      "08",
+      "18"
+    ],
+    "domains": [
+      "推荐"
+    ],
+    "summary": "从推荐项目的样本构造、生成式推荐和语义 ID 转到 FlashAttention、KV Cache，以及训练和推理访问历史状态的区别。",
+    "reading_tip": "从并行训练与逐步生成的输入差别讲起，再讨论哪些中间量能复用。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "推荐来自候选人的项目与追问，未据此推断招聘团队。",
+    "question_prompts": [
+      "新闻推荐如何构造正负样本？",
+      "生成式推荐的语义 ID 如何训练？",
+      "常规训练和推理对 KV 复用的需求有何不同？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-05-02T09:30:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/84dc13404a6048c7b0f8431179d33623",
+    "aliases": [
+      "INT588"
+    ]
+  },
+  {
+    "id": "INT589",
+    "title": "腾讯 TEG 大模型算法暑期实习三面 · MoE 换专家的成本",
+    "url": "https://www.nowcoder.com/feed/main/detail/1cb38292bb8e44059159f1b72149b813",
+    "year": 2026,
+    "published": "2026-05-05",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "TEG 大模型算法暑期实习三面",
+    "topics": [
+      "05",
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "作者记下了 KV 显存估算、稠密与稀疏模型的延迟比较、连续请求切换专家的代价和不同上下文长度下的服务定价题。",
+    "reading_tip": "把激活参数量、常驻权重和实际搬运量放在三列，分别解释它们影响哪个环节。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "定价为开放题，没有提供企业报价。",
+    "question_prompts": [
+      "估算 KV 需要哪些信息？",
+      "激活参数接近时，稠密模型与 MoE 延迟如何比较？",
+      "相邻请求命中不同专家会多出哪些开销？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-05-05T07:35:00+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/1cb38292bb8e44059159f1b72149b813",
+    "aliases": [
+      "INT589"
+    ]
+  },
+  {
+    "id": "INT590",
+    "title": "美团 本地核心暑期实习一面 · 上下文截断与跨轮检索",
+    "url": "https://www.nowcoder.com/feed/main/detail/f93993443fa543e5ad8d2d14d533db6e",
+    "year": 2026,
+    "published": "2026-05-26",
+    "event_date": "2026-04-24",
+    "companies": [
+      "美团"
+    ],
+    "role": "本地核心暑期实习一面",
+    "topics": [
+      "07"
+    ],
+    "domains": [],
+    "summary": "后端项目面试在问完缓存和数据一致性后，继续比较固定截断与压缩、长短期记忆的保存和读取。",
+    "reading_tip": "解释服务缓存和智能体记忆分别在什么时候失效，哪一类错会改变后续回答。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "暑期实习据原帖标签。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "上下文超长时直接截断还是压缩？",
+      "两类记忆分别怎么存？",
+      "下一轮又怎样找回来？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-05-26T17:04:16+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/f93993443fa543e5ad8d2d14d533db6e",
+    "aliases": [
+      "INT590"
+    ]
+  },
+  {
+    "id": "INT591",
+    "title": "字节 Agent 二面 · 逐轮写入与记忆膨胀",
+    "url": "https://www.nowcoder.com/feed/main/detail/675f834ce9fa4a29b2c413d87241e6bb",
+    "year": 2026,
+    "published": "2026-06-23",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 二面",
+    "topics": [
+      "06",
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "公开摘录把静态与动态长期记忆分开，追问逐轮写入的累积问题、召回时机和压缩阈值。",
+    "reading_tip": "用一段反复确认的对话比较逐轮写入、去重和合并三种做法。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "静态与动态记忆的划分来自候选人的 Coding Agent 项目。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "为什么把长期记忆再分成两种？",
+      "每轮都写入会不会积累过多？",
+      "模型怎么判断该不该召回？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-06-23T17:25:23+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/675f834ce9fa4a29b2c413d87241e6bb",
+    "aliases": [
+      "INT591"
+    ]
+  },
+  {
+    "id": "INT592",
+    "title": "美团 大模型算法一、二面 · 7B 模型做 GRPO 的显存预算",
+    "url": "https://www.nowcoder.com/feed/main/detail/b264abf14d4d4c44bc022c9ea1dce981",
+    "year": 2026,
+    "published": "2026-07-05",
+    "event_date": null,
+    "companies": [
+      "美团"
+    ],
+    "role": "大模型算法一、二面",
+    "topics": [
+      "03",
+      "04",
+      "06",
+      "07",
+      "09"
+    ],
+    "domains": [],
+    "summary": "一面比较 Memory 和 RAG，要求估算 7B 模型进行 GRPO 训练时的显存。二面讨论标注、切换训练阶段及奖励异常。",
+    "reading_tip": "把权重、训练状态、激活和采样缓存分项列出，再解释哪些开销随每题采样数改变。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "训练系统和记忆是分开提问的，未将普通 GRPO 直接归作 Agentic RL。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "记忆和检索增强分别适合什么情形？",
+      "怎样估算并降低 GRPO 的显存占用？",
+      "什么信号支持从 SFT 进入 RL？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-07-05T23:02:14+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/b264abf14d4d4c44bc022c9ea1dce981",
+    "aliases": [
+      "INT592"
+    ]
+  },
+  {
+    "id": "INT593",
+    "title": "淘天 Agent 社招一面 · 记忆冲突与多步工具奖励",
+    "url": "https://www.nowcoder.com/feed/main/detail/90afe4cd751f4bd38b1e48bcec35263f",
+    "year": 2026,
+    "published": "2026-07-22",
+    "event_date": null,
+    "companies": [
+      "淘天"
+    ],
+    "role": "Agent 社招一面",
+    "topics": [
+      "04",
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "面试从分类任务的偏好优化问到技能、记忆和检索的分工，随后把新旧经验冲突与工具轨迹的奖励分配放在一起讨论。",
+    "reading_tip": "以一次检索错误但最终答对的任务为例，分别说明应该改写哪条记忆、怎样给动作分配奖励。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "淘天按原帖独立归组。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "新经验和旧记录冲突怎么取舍？",
+      "单靠最终结果能训练好多步工具调用吗？",
+      "DPO 后还能怎样接续训练？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-07-22T21:40:12+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/90afe4cd751f4bd38b1e48bcec35263f",
+    "aliases": [
+      "INT593"
+    ]
+  },
+  {
+    "id": "INT594",
+    "title": "字节 Agent 开发二面 · 工具记录该留在哪一层",
+    "url": "https://www.nowcoder.com/feed/main/detail/eccea78e38b447c9a3ae73570c5d00b6",
+    "year": 2026,
+    "published": "2026-07-24",
+    "event_date": "2026-07-18",
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 开发二面",
+    "topics": [
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "作者从规划模块由框架还是模型承担，讲到长期与短期记忆的区别，以及短期状态是否保留工具调用。",
+    "reading_tip": "选一次需要沿用上轮结果的任务，删除工具调用记录后重新执行。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "面试过程据作者公开自述。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "规划由框架负责还是模型负责？",
+      "长短期记忆怎么分？",
+      "不保留函数调用信息会有什么影响？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-07-24T14:34:05+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/eccea78e38b447c9a3ae73570c5d00b6",
+    "aliases": [
+      "INT594"
+    ]
+  },
+  {
+    "id": "INT595",
+    "title": "字节 Agent 开发实习一面 · 自进化产物如何验收",
+    "url": "https://www.nowcoder.com/feed/main/detail/617d30ab75dc40db81b291b8b98dfb13",
+    "year": 2026,
+    "published": "2026-07-31",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 开发实习一面",
+    "topics": [
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "作者从数据来源讲到经验提取，随后被追问评测体系、沙箱快照和回滚时机。",
+    "reading_tip": "准备一条采集、提炼、验收、撤回的完整记录，单独说明哪一步会淘汰低质量经验。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "标题中的届别不作为面试年份。",
+    "question_prompts": [
+      "自进化留下什么产物，质量怎么量？",
+      "能用来学习的轨迹从哪里选？",
+      "沙箱在什么时刻保存快照？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-07-31T11:59:43+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-08-05T21:59:46+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/617d30ab75dc40db81b291b8b98dfb13",
+    "aliases": [
+      "INT595"
+    ]
+  },
+  {
+    "id": "INT596",
+    "title": "小红书 AI 后端开发实习一面 · 触发记忆的时机",
+    "url": "https://www.nowcoder.com/feed/main/detail/e07702037462474596f83b57f0d0ce72",
+    "year": 2026,
+    "published": "2026-08-06",
+    "event_date": null,
+    "companies": [
+      "小红书"
+    ],
+    "role": "AI 后端开发实习一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "原帖后段连续追问重排效果、标注与基准，然后切到 Agent 记忆的触发时点和 LRU 手写。",
+    "reading_tip": "先问清触发的是写入还是读取，再举一个不该触发的输入。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖未说明记忆保留时长，LRU 是单独的手写题。",
+    "question_prompts": [
+      "重排效果如何判断？",
+      "评测集怎么来？",
+      "在什么时机会触发 Agent 记忆？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-06T20:28:36+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-08-07T15:32:21+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/e07702037462474596f83b57f0d0ce72",
+    "aliases": [
+      "INT596"
+    ]
+  },
+  {
+    "id": "INT597",
+    "title": "小红书 Agent 开发一面 · 投放策略如何自我迭代",
+    "url": "https://www.nowcoder.com/feed/main/detail/f1ed02bfdae04730837753b62e0d58b9",
+    "year": 2026,
+    "published": "2026-08-12",
+    "event_date": "2026-08-12",
+    "companies": [
+      "小红书"
+    ],
+    "role": "Agent 开发一面",
+    "topics": [
+      "07",
+      "17"
+    ],
+    "domains": [
+      "广告"
+    ],
+    "summary": "作者记录了并发控制、长短期记忆和规划分工，末尾是一道让智能体自行评估和调整广告投放的设计题。",
+    "reading_tip": "先定义策略比较的单位，再考虑反馈晚到、样本太少和切换失败时的处理。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "广告来自场景题，迭代对象是投放策略，未提到模型参数更新。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "长时和短时记忆分别如何实现？",
+      "规划、执行、评价由谁负责？",
+      "如何让 Agent 选出更合适的投放方式并执行？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-12T22:39:47+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-09-02T14:48:05+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/f1ed02bfdae04730837753b62e0d58b9",
+    "aliases": [
+      "INT597"
+    ]
+  },
+  {
+    "id": "INT598",
+    "title": "百度 AI Infra 提前批一面 · 预填充与解码资源配比",
+    "url": "https://www.nowcoder.com/feed/main/detail/09c161adbf1f459f8e2799d908321420",
+    "year": 2026,
+    "published": "2026-08-13",
+    "event_date": null,
+    "companies": [
+      "百度"
+    ],
+    "role": "AI Infra 提前批一面",
+    "topics": [
+      "05",
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "从注意力、MTP 和模型结构转到 PD 分离、预填充与解码资源如何分配、算子融合和分页注意力。",
+    "reading_tip": "分别选择长输入短输出与短输入长输出的负载，预测瓶颈会落到哪一端。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "为什么把预填充和解码拆开？",
+      "两侧资源比例受什么影响？",
+      "PagedAttention 主要处理什么问题？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-13T17:04:32+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/09c161adbf1f459f8e2799d908321420",
+    "aliases": [
+      "INT598"
+    ]
+  },
+  {
+    "id": "INT599",
+    "title": "百度 Agent 算法一、二面 · 为什么给工具型 Agent 做 RL",
+    "url": "https://www.nowcoder.com/feed/main/detail/b439e604612a4269b1d2f9405070951e",
+    "year": 2026,
+    "published": "2026-08-14",
+    "event_date": null,
+    "companies": [
+      "百度"
+    ],
+    "role": "Agent 算法一、二面",
+    "topics": [
+      "04",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "一面从工具选择困难转到引入强化学习的理由与评测方式，二面讨论工具误选和重复调用。",
+    "reading_tip": "先用一个能靠工具描述修复的错误，再换成一个需要多步探索的错误，解释何时值得训练。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原文未指定具体的强化学习算法。同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "Agentic RL 要解决什么问题？",
+      "除任务成败还能测什么？",
+      "反复调用同一工具怎么办？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-14T20:17:37+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/fc3d5bfe42cd4adcbbd06c5994bbf0ce"
+    ],
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/b439e604612a4269b1d2f9405070951e",
+    "aliases": [
+      "INT599"
+    ]
+  },
+  {
+    "id": "INT600",
+    "title": "字节 AI Agent 日常实习一、二面 · Coding Agent 如何记住初始需求",
+    "url": "https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea",
+    "year": 2026,
+    "published": "2026-08-18",
+    "event_date": "2026-08-13、2026-08-16",
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "AI Agent 日常实习一、二面",
+    "topics": [
+      "07",
+      "14"
+    ],
+    "domains": [],
+    "summary": "作者在一面记录中拆出了压缩、保留用户要求、长期记忆的提取和检索，还讨论了小模型承担部分工作的可能性。",
+    "reading_tip": "把用户一开始提出的限制藏在长轨迹开头，压缩后逐项检查任务是否仍满足限制。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "详细题目来自一面，二面只概述追问方式。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "压缩时哪些信息可以舍弃？",
+      "怎样避免丢掉初始要求？",
+      "记忆处理交给小模型有什么好处？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-18T16:43:20+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea",
+    "aliases": [
+      "INT600"
+    ]
+  },
+  {
+    "id": "INT601",
+    "title": "腾讯 大模型算法一、二面 · 上下文压缩后的信用分配",
+    "url": "https://www.nowcoder.com/feed/main/detail/7e01eb07510241b8b2cbe7dea6c7d7f8",
+    "year": 2026,
+    "published": "2026-08-22",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "大模型算法一、二面",
+    "topics": [
+      "04",
+      "05",
+      "07",
+      "10"
+    ],
+    "domains": [],
+    "summary": "一面区分 Agent 自进化与自主训练，也问长任务训练失稳。二面追问压缩上下文后如何归因，以及奖励被钻空子的原因。",
+    "reading_tip": "拿同一条工具轨迹，对比压缩前后的可见状态，找出无法再还原的决策依据。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "自进化一定要让模型自行训练吗？",
+      "长任务训练为何不稳定？",
+      "压缩上下文怎样影响动作归因？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-22T11:02:52+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/0b6a9775cf3945efad01530fa0637b32"
+    ],
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/7e01eb07510241b8b2cbe7dea6c7d7f8",
+    "aliases": [
+      "INT601"
+    ]
+  },
+  {
+    "id": "INT602",
+    "title": "阿里控股 Agent Infra 秋招一面 · 进化指标与长期记忆失效",
+    "url": "https://www.nowcoder.com/feed/main/detail/0354c1c8f1164c8aaf0e3bb796b535c8",
+    "year": 2026,
+    "published": "2026-08-28",
+    "event_date": "2026-08-17",
+    "companies": [
+      "阿里巴巴"
+    ],
+    "role": "阿里控股 Agent Infra 秋招一面",
+    "topics": [
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "从多智能体如何选人、分工，问到长期记忆带来的错误。后半场要求说明自进化指标的来源及采集方法。",
+    "reading_tip": "选一条曾经有用、现在失效的经验，展示如何发现问题并验证修订后的表现。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖中的其他公司为履历追问。Agent Infra 在这里主要考察运行与评估。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "长期记忆引发的错误怎么处理？",
+      "Agent 如何自进化？",
+      "进化指标从哪里来，怎样采集？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-28T17:56:11+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/0354c1c8f1164c8aaf0e3bb796b535c8",
+    "aliases": [
+      "INT602"
+    ]
+  },
+  {
+    "id": "INT603",
+    "title": "快手 客户端开发一面 · 相似 Skill 如何避免误选",
+    "url": "https://www.nowcoder.com/feed/main/detail/5684736c73084ee2a7323bf6e1b05f85",
+    "year": 2026,
+    "published": "2026-08-30",
+    "event_date": "2026-08-04",
+    "companies": [
+      "快手"
+    ],
+    "role": "客户端开发一面",
+    "topics": [
+      "07"
+    ],
+    "domains": [],
+    "summary": "短帖把技能自进化和相似技能误命中连着问，另有客户端岗位匹配与手写题。",
+    "reading_tip": "准备一对功能相近的技能。改完描述后，用相同输入检查误选是否变少。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "标题写明客户端开发，原帖没有展开具体训练方法。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "一项 Skill 如何随使用经历改进？",
+      "相似技能放在一起时，怎样避免选错？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-08-30T01:00:13+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/5684736c73084ee2a7323bf6e1b05f85",
+    "aliases": [
+      "INT603"
+    ]
+  },
+  {
+    "id": "INT604",
+    "title": "字节 强化学习岗一面 · 长任务训练失稳",
+    "url": "https://www.nowcoder.com/discuss/925525133706432512",
+    "year": 2026,
+    "published": "2026-09-04",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "强化学习岗一面",
+    "topics": [
+      "04",
+      "07"
+    ],
+    "domains": [],
+    "summary": "作者记录了现场回答和面试官追问，涉及动作归因、长序列训练稳定性以及 GRPO 的损失异常。",
+    "reading_tip": "把全组同分、奖励稀疏和更新幅度异常分成三种故障，分别给出可观察信号。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖后半部分付费，仅整理公开可读的段落。答法来自作者本人。",
+    "question_prompts": [
+      "多步交互的奖励归因为什么难？",
+      "长任务训练不稳定时如何缓解？",
+      "GRPO 损失为零先排查什么？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-04T23:06:27+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createTime，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/discuss/925525133706432512",
+    "aliases": [
+      "INT604"
+    ]
+  },
+  {
+    "id": "INT605",
+    "title": "华为 AI Infra 与大模型部署技术面 · Roofline 与动态形状",
+    "url": "https://www.nowcoder.com/discuss/925527349217562624",
+    "year": 2026,
+    "published": "2026-09-04",
+    "event_date": null,
+    "companies": [
+      "华为"
+    ],
+    "role": "AI Infra 与大模型部署技术面",
+    "topics": [
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "公开部分从模型格式转换和图优化，问到如何区分计算与带宽瓶颈、动态形状下的 CUDA Graph 和 KV 占用。",
+    "reading_tip": "选一个算子，准备输入形状、计算量和读写量，用一次测量检验瓶颈判断。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖后半部分付费，仅整理公开可读的段落。",
+    "question_prompts": [
+      "怎样用 Roofline 判断性能上限？",
+      "动态形状如何使用 CUDA Graph？",
+      "如何估算推理缓存？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-04T23:15:16+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createTime，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/discuss/925527349217562624",
+    "aliases": [
+      "INT605"
+    ]
+  },
+  {
+    "id": "INT606",
+    "title": "百度 AI Infra 一面 · DCU 上的 GEMM 切分",
+    "url": "https://www.nowcoder.com/feed/main/detail/91f5187146864de5878349a2ecf497ce",
+    "year": 2026,
+    "published": "2026-09-07",
+    "event_date": "2026-09-07",
+    "companies": [
+      "百度"
+    ],
+    "role": "AI Infra 一面",
+    "topics": [
+      "01",
+      "09"
+    ],
+    "domains": [],
+    "summary": "作者从 DCU 项目被追问到 SIMT 分支、寄存器与片上共享，随后讨论大矩阵乘法和模型并行。",
+    "reading_tip": "先画单个芯片上的数据搬运，再解释跨设备切分时增加了哪些依赖。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "DCU 来自作者的项目经历。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "分支如何影响 SIMT 执行？",
+      "DCU 上怎样切分大型 GEMM？",
+      "张量并行和流水线并行分别怎么用？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-07T20:10:53+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/91f5187146864de5878349a2ecf497ce",
+    "aliases": [
+      "INT606"
+    ]
+  },
+  {
+    "id": "INT607",
+    "title": "滴滴 大模型算法强化学习实习一面 · verl 的 Agent Loop 如何对接训练",
+    "url": "https://www.nowcoder.com/discuss/927686406854438912",
+    "year": 2026,
+    "published": "2026-09-10",
+    "event_date": null,
+    "companies": [
+      "滴滴"
+    ],
+    "role": "大模型算法强化学习实习一面",
+    "topics": [
+      "04",
+      "07",
+      "09"
+    ],
+    "domains": [],
+    "summary": "公开段落从项目训练框架问到 verl 如何组织 Agent 循环、采样与训练的交接，再比较 GRPO 和 PPO。",
+    "reading_tip": "在训练流程图中标出环境响应、轨迹完成和训练器收样三个时点。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖后半部分付费，仅整理公开可读的段落。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "项目选用现成框架还是自建？",
+      "Agent Loop 产出的轨迹怎么交给训练器？",
+      "GRPO 为什么能省去独立 critic？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-10T22:14:35+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createTime，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/discuss/927686406854438912",
+    "aliases": [
+      "INT607"
+    ]
+  },
+  {
+    "id": "INT608",
+    "title": "字节 AI Infra 后端一面 · 多机通信与性能排查",
+    "url": "https://www.nowcoder.com/feed/main/detail/a1ce24c561874141abe6ba18a466f982",
+    "year": 2026,
+    "published": "2026-09-14",
+    "event_date": "2026-09-14",
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "AI Infra 后端一面",
+    "topics": [
+      "07",
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "先从大模型部署需要哪些硬件指标问起，再转到互联、MPI 归约过慢、在线服务可靠性和实际性能定位经验。",
+    "reading_tip": "区分单机 CPU 与 GPU 传输、节点内互联、跨节点网络，说明如何逐段测量。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖标题标明 9 月 14 日。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "多机部署还要关注哪些硬件指标？",
+      "MPI 归约太慢怎样定位？",
+      "做过哪些性能分析和实际改动？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-14T17:33:34+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/a1ce24c561874141abe6ba18a466f982",
+    "aliases": [
+      "INT608"
+    ]
+  },
+  {
+    "id": "INT609",
+    "title": "腾讯 Agent Infra 面试 · 自进化的数据与任务恢复",
+    "url": "https://www.nowcoder.com/discuss/931894895701159936",
+    "year": 2026,
+    "published": "2026-09-22",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "Agent Infra 面试",
+    "topics": [
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "面试从以往的自进化项目问到指标和数据采集，再让作者设计能在重启后恢复的长任务。",
+    "reading_tip": "将学习策略的版本与正在执行的任务状态分别画出来，解释失败时各恢复到哪里。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖后半部分付费，仅整理公开可读的段落。自进化来自候选人的过往实习经历，面试轮次未注明。",
+    "question_prompts": [
+      "如何定义进化效果并收集数据？",
+      "服务重启后哪些任务状态要恢复？",
+      "多久做一次快照？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-22T12:57:37+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createTime，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/discuss/931894895701159936",
+    "aliases": [
+      "INT609"
+    ]
+  },
+  {
+    "id": "INT610",
+    "title": "腾讯 混元大模型算法一面 · 过程奖励如何进入优势估计",
+    "url": "https://www.nowcoder.com/feed/main/detail/bc65bb6416874d358bbe20ba079b401a",
+    "year": 2026,
+    "published": "2026-09-22",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "混元大模型算法一面",
+    "topics": [
+      "04",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "原帖把结果奖励、过程奖励和规则奖励放在同一题里比较，又问过程奖励模型如何参与动作归因与参数更新。",
+    "reading_tip": "给一次最终成功但中途绕路的轨迹分别打分，说明分数在哪里参与学习。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "何时使用规则分、过程分或终局分？",
+      "长轨迹为什么难以归因？",
+      "PRM 的判断怎样进入优势估计？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-22T22:46:52+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/b11b6fee1e454010bae30726449b22c3"
+    ],
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/bc65bb6416874d358bbe20ba079b401a",
+    "aliases": [
+      "INT610"
+    ]
+  },
+  {
+    "id": "INT611",
+    "title": "百度 Agent 算法秋招一、二面 · 三级记忆与写入校验",
+    "url": "https://www.nowcoder.com/feed/main/detail/8a52d4f70093426fb8fc32e6825466e3",
+    "year": 2026,
+    "published": "2026-09-23",
+    "event_date": null,
+    "companies": [
+      "百度"
+    ],
+    "role": "Agent 算法秋招一、二面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "一面追问长期片段如何存取，二面问了为什么需要三级记忆，又追问自动标注、入库校验和双引擎检索。",
+    "reading_tip": "固定一条问题，分别去掉中期记忆、字面检索和写入校验，解释会失去哪种能力。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "为什么要区分三层记忆？",
+      "模型标注的记录如何验真？",
+      "两种存储引擎各负责什么？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-09-23T20:05:13+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/8a52d4f70093426fb8fc32e6825466e3",
+    "aliases": [
+      "INT611"
+    ]
+  },
+  {
+    "id": "INT612",
+    "title": "滴滴 AI Infra 算法一、二面 · KV 估算与分块预填充",
+    "url": "https://www.nowcoder.com/feed/main/detail/8b715101d4e64dec8bb2ea742861fdbf",
+    "year": 2026,
+    "published": "2026-10-01",
+    "event_date": null,
+    "companies": [
+      "滴滴"
+    ],
+    "role": "AI Infra 算法一、二面",
+    "topics": [
+      "05",
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "一面涵盖 GQA 缓存、ZeRO 通信和 CUDA 手写。二面从不等长请求调度追到编译、分块预填充和 Triton 精度排查。",
+    "reading_tip": "先手算一条请求的占用，再把它和短请求混在一起，比较调度变化前后的首字延迟。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "GQA 缓存需要哪些参数？",
+      "ZeRO 的不同阶段分别增加什么通信？",
+      "分块预填充会怎样影响首个 token 的等待？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-01T10:00:49+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/e5bfb229590649e585137484383a9f49"
+    ],
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/8b715101d4e64dec8bb2ea742861fdbf",
+    "aliases": [
+      "INT612"
+    ]
+  },
+  {
+    "id": "INT613",
+    "title": "腾讯 大模型算法一、二面 · 多轮 rollout 何时算损失",
+    "url": "https://www.nowcoder.com/feed/main/detail/21495a0c52c74f5bac93ae94129de7f6",
+    "year": 2026,
+    "published": "2026-10-02",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "大模型算法一、二面",
+    "topics": [
+      "04",
+      "07",
+      "09",
+      "13"
+    ],
+    "domains": [],
+    "summary": "一面问工具调用后何时算损失，二面接着问裁判能看到哪些观察、工具返回慢时怎样组织批次，以及如何定位效果回退。",
+    "reading_tip": "在一次两步调用中标出动作、观察、计分和参数更新的位置，再找出最慢的一段。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "同一篇覆盖两轮与后续进展。",
+    "question_prompts": [
+      "逐步算损失和整条轨迹结束再算有何取舍？",
+      "裁判要看工具返回值吗？",
+      "等待工具时如何组织训练批次？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-02T00:44:45+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/21495a0c52c74f5bac93ae94129de7f6",
+    "aliases": [
+      "INT613"
+    ]
+  },
+  {
+    "id": "INT614",
+    "title": "字节 大模型算法秋招一面 · FlashAttention 和分页缓存",
+    "url": "https://www.nowcoder.com/feed/main/detail/ef1c94ea060f4dfdbb2b8e28ed40c489",
+    "year": 2026,
+    "published": "2026-10-02",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "大模型算法秋招一面",
+    "topics": [
+      "04",
+      "05",
+      "07",
+      "08"
+    ],
+    "domains": [],
+    "summary": "从上下文压缩与长程 Agent 优化，追问 FlashAttention 的分块读写、vLLM 的缓存管理，最后手写自注意力。",
+    "reading_tip": "画一张注意力计算过程图和一张缓存分配图，分别解释每种优化少做了什么。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "标称窗口与有效长度为何有差异？",
+      "分块如何影响显存读写？",
+      "vLLM 如何管理 KV 页？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-02T23:43:43+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/ef1c94ea060f4dfdbb2b8e28ed40c489",
+    "aliases": [
+      "INT614"
+    ]
+  },
+  {
+    "id": "INT615",
+    "title": "阿里云 Agent 开发一、二面 · 自进化和模型训练的区别",
+    "url": "https://www.nowcoder.com/feed/main/detail/fee780e1140147fbbad0f23a74e265c6",
+    "year": 2026,
+    "published": "2026-10-05",
+    "event_date": null,
+    "companies": [
+      "阿里云"
+    ],
+    "role": "Agent 开发一、二面",
+    "topics": [
+      "02",
+      "03",
+      "04",
+      "07"
+    ],
+    "domains": [],
+    "summary": "一面以进程、线程和编程为主。二面转到自进化的原理、影响条件和学习来源，也问了预训练、SFT、RLHF 与 Harness。",
+    "reading_tip": "分别举出修改提示词、更新技能和训练参数的例子，说明每种改动如何验收。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "自进化相关问题出现在二面。",
+    "question_prompts": [
+      "哪些因素会影响 Agent 自进化？",
+      "你从哪里了解这种方法？",
+      "预训练、SFT 和 RLHF 各自解决什么问题？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-05T18:01:44+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-10-05T18:02:04+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/fee780e1140147fbbad0f23a74e265c6",
+    "aliases": [
+      "INT615"
+    ]
+  },
+  {
+    "id": "INT616",
+    "title": "美团 全栈开发日常实习一面 · 自进化的触发条件与产物",
+    "url": "https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da",
+    "year": 2026,
+    "published": "2026-10-12",
+    "event_date": null,
+    "companies": [
+      "美团"
+    ],
+    "role": "全栈开发日常实习一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "沿着路由、Skill 和多路召回追问会话压缩与历史调取。自进化部分要求分别解释轨迹、知识、更新触发条件及最终产物。",
+    "reading_tip": "拿一条示例轨迹，标出哪些细节留在记录里，哪些可以复用到下一题。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "全栈岗的项目追问。作者说明题目经 AI 辅助整理。",
+    "question_prompts": [
+      "轨迹层和知识层各放什么？",
+      "什么事件触发一次更新，会留下什么？",
+      "历史对话怎样按需读回？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-12T12:09:08+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da",
+    "aliases": [
+      "INT616"
+    ]
+  },
+  {
+    "id": "INT617",
+    "title": "Shopee 虾皮大模型后训练日常实习一、二面 · SWE Agent 的失败组与信用分配",
+    "url": "https://www.nowcoder.com/feed/main/detail/6585532318ba4570bf16f72c22427bad",
+    "year": 2026,
+    "published": "2026-10-12",
+    "event_date": null,
+    "companies": [
+      "Shopee"
+    ],
+    "role": "虾皮大模型后训练日常实习一、二面",
+    "topics": [
+      "04",
+      "07",
+      "09",
+      "14"
+    ],
+    "domains": [],
+    "summary": "一面从训练卡能否放下 7B 模型问到全失败组、难题消融和奖励停滞，二面继续追问训练框架与 Agent 的信用分配。",
+    "reading_tip": "分别统计采样成本、组内分数差异和未见难题通过率，解释丢弃一组轨迹的代价。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "公司栏用 Shopee，标题保留中文常用名虾皮。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "怎样估算两张训练卡够不够？",
+      "为什么保留失败样本组？",
+      "奖励停涨怎么查？",
+      "如何分配轨迹里的功劳？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-12T22:26:18+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-10-12T22:28:01+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/6585532318ba4570bf16f72c22427bad",
+    "aliases": [
+      "INT617"
+    ]
+  },
+  {
+    "id": "INT618",
+    "title": "百度 大模型算法面试 · 注意力头数与分页显存",
+    "url": "https://www.nowcoder.com/feed/main/detail/8eabfefc27d845f9ab6d6e147849aad3",
+    "year": 2026,
+    "published": "2026-10-13",
+    "event_date": null,
+    "companies": [
+      "百度"
+    ],
+    "role": "大模型算法面试",
+    "topics": [
+      "01",
+      "05",
+      "08",
+      "12"
+    ],
+    "domains": [],
+    "summary": "原帖先问视觉编码和多模态适配，再比较不同注意力结构的 KV 占用，追问分页管理究竟节省了哪部分显存。",
+    "reading_tip": "把有效 KV 数据、页内空位和预留空间分开算，避免混淆模型结构与内存管理。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖未标面试轮次。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "不同 KV 头数会让 MHA、MQA、GQA 的缓存相差多少？",
+      "分页管理为什么可能减少分配量？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-13T23:12:57+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/8eabfefc27d845f9ab6d6e147849aad3",
+    "aliases": [
+      "INT618"
+    ]
+  },
+  {
+    "id": "INT619",
+    "title": "腾讯 混元 AI Infra 二面 · 缓存感知路由与热点实例",
+    "url": "https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c",
+    "year": 2026,
+    "published": "2026-10-15",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "混元 AI Infra 二面",
+    "topics": [
+      "08",
+      "09",
+      "10"
+    ],
+    "domains": [],
+    "summary": "从 GPU 架构差异，问到缓存命中与单实例负载权衡、跨实例 KV 共享，以及低精度稀疏算子和 Softmax 手写。",
+    "reading_tip": "固定请求分布，分别比较优先缓存、优先空闲实例和混合路由下的命中率与尾延迟。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "与仓库的混元一面来自不同帖子，不推断属于同一候选人。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "如何同时使用缓存得分与负载得分？",
+      "什么时候值得跨实例传输 KV？",
+      "怎样减少 Softmax 归约时的重复读写？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-15T20:49:05+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/c90e13bc30a4485d930808c2e7196e5c",
+    "aliases": [
+      "INT619"
+    ]
+  },
+  {
+    "id": "INT620",
+    "title": "字节 中国交易与广告后端秋招二面 · 会议纪要如何利用失败反馈",
+    "url": "https://www.nowcoder.com/feed/main/detail/fa2f72d801044dc0b15750bc67a94197",
+    "year": 2026,
+    "published": "2026-10-20",
+    "event_date": "2026-10-20",
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "中国交易与广告后端秋招二面",
+    "topics": [
+      "06",
+      "07",
+      "13",
+      "17",
+      "22"
+    ],
+    "domains": [
+      "广告",
+      "语音"
+    ],
+    "summary": "会议纪要场景从转写错误问到多次重试仍失败，接着讨论怎样让系统从成功和失败记录中改进。",
+    "reading_tip": "各准备一次转写失败、推理错误和节点超时，说明哪种值得写成经验，哪种只要重试。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "交易与广告见岗位标题，语音来自会议纪要场景题。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "不改底座，助手怎么处理转写错误？",
+      "重试耗尽还可以怎么恢复？",
+      "沉淀经验时要保留失败记录吗？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-20T17:59:01+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/fa2f72d801044dc0b15750bc67a94197",
+    "aliases": [
+      "INT620"
+    ]
+  },
+  {
+    "id": "INT621",
+    "title": "美团 AI Agent 开发秋招一面 · 记忆更新匹配错了怎么办",
+    "url": "https://www.nowcoder.com/feed/main/detail/a826dc9c857e4351bde7dc1d43840072",
+    "year": 2026,
+    "published": "2026-10-20",
+    "event_date": "2026-10-15",
+    "companies": [
+      "美团"
+    ],
+    "role": "AI Agent 开发秋招一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "候选人用 Markdown 管理记忆，面试官追到语义匹配的准确性、误更新后的修正及全自动执行的可靠性。",
+    "reading_tip": "把新增、覆盖、保留冲突三种决策做成小测试，单独统计误覆盖。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "Markdown 是候选人方案。面试月日见原帖，年份据同一招聘周期推断。",
+    "question_prompts": [
+      "为什么用 Markdown 管理记忆？",
+      "更新时怎么确认找对了原记录？",
+      "匹配错误如何处置？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-20T21:22:59+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-10-22T12:15:34+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/a826dc9c857e4351bde7dc1d43840072",
+    "aliases": [
+      "INT621"
+    ]
+  },
+  {
+    "id": "INT622",
+    "title": "百度 大模型算法一面 · Agentic GRPO 的奖励与数据",
+    "url": "https://www.nowcoder.com/feed/main/detail/f2572e2cb00144458b7605876c763603",
+    "year": 2026,
+    "published": "2026-10-21",
+    "event_date": null,
+    "companies": [
+      "百度"
+    ],
+    "role": "大模型算法一面",
+    "topics": [
+      "02",
+      "04",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "原帖围绕项目为何采用 Agentic GRPO 展开，追问训练规模、奖励拆分、推理数据构建和样本质量。",
+    "reading_tip": "用一张实验表对应训练配置、奖励各项和单独的验证指标，解释为什么选这个算法。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "项目用 Agentic GRPO 解决了什么？",
+      "奖励怎么划分维度和调节权重？",
+      "训练数据如何检查质量？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-10-21T22:34:02+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/f2572e2cb00144458b7605876c763603",
+    "aliases": [
+      "INT622"
+    ]
+  },
+  {
+    "id": "INT623",
+    "title": "字节 后端日常实习一面 · 上下文压缩后的记忆保留率",
+    "url": "https://www.nowcoder.com/feed/main/detail/c8b607223c6444dc93ad1a22357ee177",
+    "year": 2026,
+    "published": "2026-11-05",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "后端日常实习一面",
+    "topics": [
+      "07",
+      "13",
+      "14"
+    ],
+    "domains": [],
+    "summary": "作者回忆了文件与数据库的选择、工具调用信息如何压缩，以及面试官对简历里记忆保留率的追问。",
+    "reading_tip": "先写出保留率分母，再举一个保留了原文却没正确执行要求的反例。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "作者注明问题顺序凭回忆整理。",
+    "question_prompts": [
+      "摘要覆盖哪些对话与工具结果？",
+      "长期记忆和短期状态矛盾时听谁的？",
+      "关键记忆保留率如何测量？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-05T15:39:05+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-11-06T11:52:50+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/c8b607223c6444dc93ad1a22357ee177",
+    "aliases": [
+      "INT623"
+    ]
+  },
+  {
+    "id": "INT624",
+    "title": "腾讯 混元 AI Infra 一面 · 张量切分与通信量",
+    "url": "https://www.nowcoder.com/feed/main/detail/f465c867e1a44dbe94bd6379a465d278",
+    "year": 2026,
+    "published": "2026-11-09",
+    "event_date": null,
+    "companies": [
+      "腾讯"
+    ],
+    "role": "混元 AI Infra 一面",
+    "topics": [
+      "08",
+      "09"
+    ],
+    "domains": [],
+    "summary": "原帖沿线性层、QKV 和 FFN 的切分追到集合通信量，再比较推理中的数据并行、流水线气泡与请求延迟。",
+    "reading_tip": "用同一组张量形状画出两卡和四卡方案，标出每次跨卡同步的位置和传输量。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "团队方向按原帖标题和开头记录。同题重复发布只计一篇。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "QKV 和两层 FFN 各怎么切？",
+      "TP 从两卡改到四卡，通信量如何变化？",
+      "扩 DP 对单条请求有什么影响？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-09T22:35:26+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "alternate_urls": [
+      "https://www.nowcoder.com/feed/main/detail/d9f0d9a86bf34559a918e5446c84c6fc"
+    ],
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/f465c867e1a44dbe94bd6379a465d278",
+    "aliases": [
+      "INT624"
+    ]
+  },
+  {
+    "id": "INT625",
+    "title": "字节 Agent 一面 · 跨会话偏好与当前指令",
+    "url": "https://www.nowcoder.com/feed/main/detail/15088f2c0fd545b9bc37bd9becf58c90",
+    "year": 2026,
+    "published": "2026-11-27",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 一面",
+    "topics": [
+      "06",
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "先问异步工具和分层上下文，再追问跨会话提取哪些用户信息，旧偏好和本轮意图冲突时如何决定。",
+    "reading_tip": "用一次例外与永久改口作对照，解释本轮要不要读、要不要改写旧记录。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "历史对话应提取哪些内容？",
+      "每轮都要加载长期记忆吗？",
+      "新请求与旧记忆矛盾怎么办？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-11-27T21:22:58+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "updated_at": "2026-11-27T21:23:12+08:00",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/15088f2c0fd545b9bc37bd9becf58c90",
+    "aliases": [
+      "INT625"
+    ]
+  },
+  {
+    "id": "INT626",
+    "title": "小红书 Agent 二面 · 个人记忆的写入与多路召回",
+    "url": "https://www.nowcoder.com/feed/main/detail/37a6706cba234b39a5725d5f7a1cc61b",
+    "year": 2026,
+    "published": "2026-12-04",
+    "event_date": null,
+    "companies": [
+      "小红书"
+    ],
+    "role": "Agent 二面",
+    "topics": [
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "从个人助手如何分层存储，追到多路召回后的排序、冲突消解、片段裁剪和写入时机。",
+    "reading_tip": "固定一批相互矛盾的候选，分别演示时间过滤、相关性排序和长度裁剪。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "个人助手是面试题中的系统场景。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "什么情况值得写入长期记忆？",
+      "候选记忆彼此冲突怎么处理？",
+      "多个召回渠道的结果怎样打分和裁剪？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-04T10:04:38+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/37a6706cba234b39a5725d5f7a1cc61b",
+    "aliases": [
+      "INT626"
+    ]
+  },
+  {
+    "id": "INT627",
+    "title": "蚂蚁集团 Agent 一面 · 长期记忆与 RAG 的分工",
+    "url": "https://www.nowcoder.com/feed/main/detail/f8e19f0ec3aa4143a6bcf2ced44a3ae2",
+    "year": 2026,
+    "published": "2026-12-05",
+    "event_date": null,
+    "companies": [
+      "蚂蚁集团"
+    ],
+    "role": "Agent 一面",
+    "topics": [
+      "06",
+      "07",
+      "08"
+    ],
+    "domains": [],
+    "summary": "围绕上下文超长、工具参数和知识来源展开，要求区分长短期记忆与 RAG，也追问 KV Cache 对调用的影响。",
+    "reading_tip": "用一次用户改口和一次文档更新，解释分别修改什么，最后单列推理缓存。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖只写了蚂蚁，没有细分业务团队。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "短时、长时记忆与检索库如何区分？",
+      "上下文超长时有哪些取舍？",
+      "KV Cache 会怎样影响延迟和成本？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-05T12:36:58+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/f8e19f0ec3aa4143a6bcf2ced44a3ae2",
+    "aliases": [
+      "INT627"
+    ]
+  },
+  {
+    "id": "INT628",
+    "title": "字节 Agent 二面 · 记忆优化与接口延迟",
+    "url": "https://www.nowcoder.com/feed/main/detail/5b3c7915e9974c42b759064156aa3013",
+    "year": 2026,
+    "published": "2026-12-14",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 二面",
+    "topics": [
+      "06",
+      "07"
+    ],
+    "domains": [],
+    "summary": "从项目如何做记忆、还能改什么，转到工具和 Skill 的差别、RAG 切分与后端接口耗时。",
+    "reading_tip": "把一次读写路径拆成存储、召回、拼装和生成，逐步定位耗时。",
+    "source_type": "interview_record",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "原帖未说明记忆保留时长，只按记忆设计收录。原帖按面试轮次或岗位列题，未确认是否为发布者亲历。",
+    "question_prompts": [
+      "项目怎样实现并改进记忆？",
+      "Tool 和 Skill 有什么区别？",
+      "数据库已很快，接口为何仍慢？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-14T09:59:43+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createdAt，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/feed/main/detail/5b3c7915e9974c42b759064156aa3013",
+    "aliases": [
+      "INT628"
+    ]
+  },
+  {
+    "id": "INT629",
+    "title": "字节 Agent 应用开发技术面 · 记忆设计和工具失败",
+    "url": "https://www.nowcoder.com/discuss/962406026928463872",
+    "year": 2026,
+    "published": "2026-12-15",
+    "event_date": null,
+    "companies": [
+      "字节跳动"
+    ],
+    "role": "Agent 应用开发技术面",
+    "topics": [
+      "07",
+      "13"
+    ],
+    "domains": [],
+    "summary": "作者回顾了技术面中的记忆设计、工具接入和失败恢复，逐题区分当时的回答与后来补充的思路。",
+    "reading_tip": "先只看原问题，再独立写出首轮回答，最后对照作者的复盘。",
+    "source_type": "interview_self_report",
+    "accessed": "2026-12-16",
+    "verification": "opened",
+    "note": "跨会话偏好与遗忘策略出自作者事后复盘。 原帖末尾有个人专栏介绍。",
+    "question_prompts": [
+      "怎样设计智能体的记忆？",
+      "工具重试仍失败怎么办？",
+      "如何评价整个 Agent？"
+    ],
+    "platform": "牛客",
+    "published_at": "2026-12-15T17:37:57+08:00",
+    "publication_basis": "牛客原帖公开时间字段 createTime，按北京时间记录。",
+    "canonical_url": "https://www.nowcoder.com/discuss/962406026928463872",
+    "aliases": [
+      "INT629"
     ]
   },
   {

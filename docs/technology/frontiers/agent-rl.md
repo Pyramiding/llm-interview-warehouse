@@ -1,6 +1,6 @@
 # Agentic RL 的有效采样与动作奖励
 
-[前沿实战目录](../frontiers-2026-12.md#labs) · [本方向的论文选读](../frontiers-2026-12.md#agent-rl) · [网页版查练习](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
+[大厂面经 · Agentic RL](../../interviews/frontier-cases.md#agent-rl) · [前沿实战目录](../frontiers-2026-12.md#labs) · [本方向的论文选读](../frontiers-2026-12.md#agent-rl) · [网页版查练习](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
 
 **成功率相同，哪批轨迹更值得训练？**
 

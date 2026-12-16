@@ -1,6 +1,6 @@
 # 长期记忆里的更正与撤回
 
-[前沿实战目录](../frontiers-2026-12.md#labs) · [本方向的论文选读](../frontiers-2026-12.md#memory) · [网页版查练习](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
+[大厂面经 · 长期记忆与上下文](../../interviews/frontier-cases.md#memory) · [前沿实战目录](../frontiers-2026-12.md#labs) · [本方向的论文选读](../frontiers-2026-12.md#memory) · [网页版查练习](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
 
 **迟到的旧消息会覆盖新偏好吗？**
 

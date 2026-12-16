@@ -2,7 +2,7 @@
 
 [仓库首页](../../README.md) · [土豆姐的 pstack 教程](lauren-tan-pstack.md) · [来源目录](../source-catalog.md)
 
-[跳到 10 个动手实验](#labs) · [网页版筛选全部实验](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
+[按公司找面经](../interviews/frontier-cases.md#companies) · [跳到 10 个动手实验](#labs) · [网页版筛选全部实验](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98#library)
 
 截至 12 月 16 日，选了 24 篇当月首发的预印本，按 10 个面试方向整理。日期取 arXiv 初次提交日，修订日另列。每篇核对了摘要和版本信息，文中的对照实验是复习建议，论文结果尚未独立复现。
 
@@ -77,7 +77,7 @@
 
 用同一组新任务比较无记忆、相关记忆和等长无关记忆。再把部分旧规则改掉，观察失败是否集中在规则切换后。若采用多智能体，把发出的消息打乱，查看接收方还能答对多少。
 
-[对照题解与追问 · G93](../topics/07-agents-and-tool-use.md#g93) · [动手实验 · 迟到的旧消息会覆盖新偏好吗？](frontiers/memory.md)
+[对照题解与追问 · G93](../topics/07-agents-and-tool-use.md#g93) · [动手实验 · 迟到的旧消息会覆盖新偏好吗？](frontiers/memory.md) · [相关面经](../interviews/frontier-cases.md#memory)
 
 <a id="search"></a>
 
@@ -90,7 +90,7 @@
 
 冻结查询与语料快照，做两组替换实验。一组固定规划只换召回，一组回放同一批召回结果只换规划。最后看新查询上的引用正确率、延迟和成本。
 
-[对照题解与追问 · R19](../topics/06-rag-and-retrieval.md#r19) · [动手实验 · 搜索策略改了两处，哪一处真正有用？](frontiers/search.md)
+[对照题解与追问 · R19](../topics/06-rag-and-retrieval.md#r19) · [动手实验 · 搜索策略改了两处，哪一处真正有用？](frontiers/search.md) · [相关面经](../interviews/frontier-cases.md#evolution)
 
 <a id="agent-rl"></a>
 
@@ -106,7 +106,7 @@
 
 从一条失败轨迹找出第一次偏离目标的位置。分别问任务是否清楚、规划器是否给出了可执行的子目标、执行器是否看到了关键信息。保留原题和未见题，检验修正后能否迁移。
 
-[对照题解与追问 · A19](../topics/04-alignment-and-rl.md#a19) · [动手实验 · 成功率相同，哪批轨迹更值得训练？](frontiers/agent-rl.md)
+[对照题解与追问 · A19](../topics/04-alignment-and-rl.md#a19) · [动手实验 · 成功率相同，哪批轨迹更值得训练？](frontiers/agent-rl.md) · [相关面经](../interviews/frontier-cases.md#agent-rl)
 
 <a id="decoding"></a>
 
@@ -133,7 +133,7 @@ FLEx 在多次尝试之间使用失败信息，SC-dLLM 在一个生成块内延�
 
 准备三张图。训练看主机传输与 GPU 计算是否重叠，循环模型看不同计算深度请求的排队时间，多模态对话按轮次看草稿接受率和缓存长度。每张图都要标明硬件、负载与精度。
 
-[对照题解与追问 · I19](../topics/08-inference-and-serving.md#i19) · [动手实验 · 共享 30 个 token，究竟能省多少显存？](frontiers/infra.md)
+[对照题解与追问 · I19](../topics/08-inference-and-serving.md#i19) · [动手实验 · 共享 30 个 token，究竟能省多少显存？](frontiers/infra.md) · [相关面经](../interviews/frontier-cases.md#infra)
 
 <a id="voice"></a>
 

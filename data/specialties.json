@@ -9,7 +9,11 @@
       "INT219",
       "INT502",
       "INT511",
-      "INT548"
+      "INT548",
+      "INT582",
+      "INT592",
+      "INT612",
+      "INT617"
     ],
     "resource_ids": [
       "RES601",
@@ -26,7 +30,13 @@
     "group": "LLM Infra",
     "description": "采样环境、Rollout、AgentLoop、训练与采样协同，以及多轮RL评测。",
     "interview_ids": [
-      "INT218"
+      "INT218",
+      "INT582",
+      "INT583",
+      "INT592",
+      "INT607",
+      "INT613",
+      "INT617"
     ],
     "resource_ids": [
       "RES601",
@@ -49,7 +59,13 @@
       "INT502",
       "INT503",
       "INT505",
-      "INT511"
+      "INT511",
+      "INT588",
+      "INT598",
+      "INT606",
+      "INT612",
+      "INT614",
+      "INT619"
     ],
     "resource_ids": [
       "RES215",
@@ -66,7 +82,9 @@
     "group": "LLM Infra",
     "description": "CUDA Graph、动态shape和编译执行。目前面经主要涉及图执行，编译器专岗还待补充。",
     "interview_ids": [
-      "INT502"
+      "INT502",
+      "INT605",
+      "INT612"
     ],
     "resource_ids": [
       "RES601",
@@ -82,7 +100,11 @@
       "INT219",
       "INT220",
       "INT502",
-      "INT511"
+      "INT511",
+      "INT580",
+      "INT606",
+      "INT608",
+      "INT624"
     ],
     "resource_ids": [
       "RES601",
@@ -110,7 +132,22 @@
       "INT537",
       "INT541",
       "INT542",
-      "INT553"
+      "INT553",
+      "INT579",
+      "INT580",
+      "INT581",
+      "INT582",
+      "INT583",
+      "INT588",
+      "INT589",
+      "INT598",
+      "INT605",
+      "INT612",
+      "INT614",
+      "INT618",
+      "INT619",
+      "INT624",
+      "INT627"
     ],
     "resource_ids": [
       "RES220",
@@ -156,7 +193,10 @@
       "INT525",
       "INT526",
       "INT535",
-      "INT548"
+      "INT548",
+      "INT589",
+      "INT605",
+      "INT608"
     ],
     "resource_ids": [
       "RES215",
@@ -181,7 +221,13 @@
       "INT306",
       "INT414",
       "INT501",
-      "INT515"
+      "INT515",
+      "INT581",
+      "INT598",
+      "INT605",
+      "INT606",
+      "INT608",
+      "INT619"
     ],
     "resource_ids": [
       "RES601",
@@ -219,7 +265,30 @@
       "INT550",
       "INT553",
       "INT554",
-      "INT555"
+      "INT555",
+      "INT584",
+      "INT585",
+      "INT587",
+      "INT590",
+      "INT593",
+      "INT594",
+      "INT595",
+      "INT597",
+      "INT599",
+      "INT600",
+      "INT601",
+      "INT602",
+      "INT603",
+      "INT609",
+      "INT613",
+      "INT615",
+      "INT616",
+      "INT620",
+      "INT621",
+      "INT625",
+      "INT627",
+      "INT628",
+      "INT629"
     ],
     "resource_ids": [
       "RES604",
@@ -244,7 +313,28 @@
       "INT511",
       "INT512",
       "INT540",
-      "INT555"
+      "INT555",
+      "INT536",
+      "INT585",
+      "INT587",
+      "INT590",
+      "INT591",
+      "INT592",
+      "INT593",
+      "INT594",
+      "INT596",
+      "INT597",
+      "INT600",
+      "INT602",
+      "INT611",
+      "INT616",
+      "INT621",
+      "INT623",
+      "INT625",
+      "INT626",
+      "INT627",
+      "INT628",
+      "INT629"
     ],
     "resource_ids": [
       "RES501",
@@ -252,6 +342,53 @@
       "RES604",
       "RES622",
       "RES625"
+    ]
+  },
+  {
+    "id": "eng-evolution",
+    "name": "Agent 自进化",
+    "group": "Agent与模型工程",
+    "description": "从轨迹提取经验、更新 Skill 或策略、收集反馈、检验效果和撤回失败改动。",
+    "interview_ids": [
+      "INT410",
+      "INT556",
+      "INT584",
+      "INT595",
+      "INT597",
+      "INT601",
+      "INT602",
+      "INT603",
+      "INT609",
+      "INT615",
+      "INT616",
+      "INT620"
+    ],
+    "resource_ids": [
+      "RES626",
+      "RES633"
+    ]
+  },
+  {
+    "id": "eng-agent-rl",
+    "name": "Agentic RL",
+    "group": "Agent与模型工程",
+    "description": "智能体在多步交互中的采样、过程奖励、动作归因和训练稳定性。一般的 RL 知识题单独归到强化学习专题。",
+    "interview_ids": [
+      "INT218",
+      "INT556",
+      "INT586",
+      "INT593",
+      "INT599",
+      "INT601",
+      "INT604",
+      "INT607",
+      "INT610",
+      "INT613",
+      "INT617",
+      "INT622"
+    ],
+    "resource_ids": [
+      "RES627"
     ]
   },
   {
@@ -266,7 +403,11 @@
       "INT531",
       "INT532",
       "INT543",
-      "INT555"
+      "INT555",
+      "INT591",
+      "INT600",
+      "INT617",
+      "INT623"
     ],
     "resource_ids": [
       "RB001",
@@ -305,7 +446,25 @@
       "INT549",
       "INT550",
       "INT553",
-      "INT554"
+      "INT554",
+      "INT556",
+      "INT583",
+      "INT586",
+      "INT595",
+      "INT596",
+      "INT597",
+      "INT599",
+      "INT602",
+      "INT604",
+      "INT609",
+      "INT610",
+      "INT611",
+      "INT613",
+      "INT616",
+      "INT621",
+      "INT622",
+      "INT623",
+      "INT629"
     ],
     "resource_ids": [
       "RES503",
@@ -335,7 +494,12 @@
     "interview_ids": [
       "INT105",
       "INT519",
-      "INT520"
+      "INT520",
+      "INT584",
+      "INT595",
+      "INT616",
+      "INT620",
+      "INT622"
     ],
     "resource_ids": [
       "RES503",
@@ -403,7 +567,8 @@
       "INT224",
       "INT513",
       "INT518",
-      "INT540"
+      "INT540",
+      "INT620"
     ],
     "resource_ids": [
       "RES219",
@@ -521,7 +686,9 @@
     "description": "用户画像、偏好写入与衰减，以及偏好变更确认。情感陪伴专项还待补充。",
     "interview_ids": [
       "INT207",
-      "INT317"
+      "INT317",
+      "INT625",
+      "INT626"
     ],
     "resource_ids": [
       "RES625"

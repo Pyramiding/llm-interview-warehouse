@@ -5,15 +5,16 @@
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/) · [收录说明](docs/methodology.md)
 
 <!-- STATS:START -->
-219篇面经 · 23个专题 · 29个细分方向
+270篇面经 · 23个专题 · 31个细分方向
 
-另有119份参考资料、518道专题题解和26道项目/手写练习。论文、文档和原帖共586个去重链接，见[来源目录](docs/source-catalog.md)。
+另有119份参考资料、518道专题题解和26道项目/手写练习。论文、文档和原帖共637个去重链接，见[来源目录](docs/source-catalog.md)。
 <!-- STATS:END -->
 
 ## 从这里开始
 
 | 你想做什么 | 入口 |
 |---|---|
+| 准备 Agent 和推理系统面试 | [四个方向的大厂面经](docs/interviews/frontier-cases.md) · [自进化](https://pyramiding.github.io/llm-interview-warehouse/?view=interviews&specialty=eng-evolution#library) · [长期记忆](https://pyramiding.github.io/llm-interview-warehouse/?view=interviews&specialty=eng-memory#library) · [Agentic RL](https://pyramiding.github.io/llm-interview-warehouse/?view=interviews&specialty=eng-agent-rl#library) · [LLM Infra](https://pyramiding.github.io/llm-interview-warehouse/?view=interviews&collection=infra#library) |
 | 看某家公司或方向问过什么 | [网页版面经](https://pyramiding.github.io/llm-interview-warehouse/?view=interviews#library) · [按公司](docs/interviews/by-company.md) · [按方向](docs/interviews/by-topic.md) |
 | 看岗位、确定准备范围 | [找岗位](https://pyramiding.github.io/llm-interview-warehouse/?view=jobs#library) · [岗位备战路线](https://pyramiding.github.io/llm-interview-warehouse/preparation.html) · [27 届校招](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=campus) |
 | 刷题或模拟一轮 | [专题题解](https://pyramiding.github.io/llm-interview-warehouse/?view=questions#library) · [Agent 开发专项](docs/topics/07-agents-and-tool-use.md#agent-development) · [模拟面试与评分](https://pyramiding.github.io/llm-interview-warehouse/career.html?module=mock) |
@@ -102,6 +103,7 @@
 
 ## 最近更新
 
+- **2026-12-16** [四个方向的大厂面经](docs/interviews/frontier-cases.md)新增 51 篇记录和 153 个问题，另补充腾讯算法岗二面内容。
 - **2026-12-16** 补充[十个前沿实验](docs/technology/frontiers-2026-12.md#labs)，每篇附可运行代码、预期输出和两道面试题。
 - **2026-12-16** 新增[土豆姐 pstack 中文导读](docs/technology/lauren-tan-pstack.md)、[12 月前沿论文选读](docs/technology/frontiers-2026-12.md)和 12 道配套练习。 [网页版查教程](https://pyramiding.github.io/llm-interview-warehouse/?view=resources&q=%E5%9C%9F%E8%B1%86%E5%A7%90#library)
 - **2026-12-11** 整理六家大模型团队的 44 位负责人和研究者，附公开任职或贡献出处、主页及代表作。 [六家大模型团队人物](docs/people-model-teams.md)

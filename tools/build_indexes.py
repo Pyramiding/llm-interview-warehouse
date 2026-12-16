@@ -1,6 +1,7 @@
 """Build stable, cross-linked Markdown indexes from the curated source data."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from collections import Counter, defaultdict
@@ -134,7 +135,7 @@ def access_label(item):
 
 
 def source_label(item):
-    return {'interview_self_report': '面经', 'interview_collection': '汇编',
+    return {'interview_self_report': '面经', 'interview_record': '面试题目记录（亲历未确认）', 'interview_collection': '汇编',
             'preparation_resource': '备考资料', 'interview_analysis': '题目解析',
             'repost_reference': '转载'}.get(item.get('source_type'), '参考资料')
 
@@ -163,7 +164,7 @@ def build_specialty_indexes(interviews, resources):
     specialties = read_json(ROOT/'data/specialties.json')
     interview_map = {x['id']: x for x in interviews}
     resource_map = {x['id']: x for x in resources}
-    nav = ('[返回首页](../../README.md) · [按公司](by-company.md) · '
+    nav = ('[返回首页](../../README.md) · [前沿面经](frontier-cases.md) · [按公司](by-company.md) · '
            '[研究专题](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra专页](llm-infra.md)')
     page = ['# 按细分方向找面经', '', nav, '',
             '按技术问题和应用场景整理。一篇面经可以出现在多个方向；具体是岗位要求、项目经历还是场景题，见原条目的备注。', '',
@@ -197,7 +198,7 @@ def build_specialty_indexes(interviews, resources):
              '| 分布式训练/RL Infra | [训练向NLP实习](README.md#int042) → [Agentic RL](README.md#int218) → [分布式专题](../topics/09-distributed-training.md) | 状态与显存、并行边界、通信、采样环境、恢复与评测 |',
              '| GPU平台/云原生 | [讯飞推理工程](README.md#int306) → [云原生路线](resources.md#res605) → [Infra指南](resources.md#res604) | GPU池化、配额与隔离、弹性、观测、故障与成本 |', '',
              '## 几份资料的备注', '',
-             '- [混元Infra解析](resources.md#res610)来自汇编，牛客原帖暂时读不到。',
+             '- [混元一面原帖](README.md#int624)讨论切分和通信。[混元二面原帖](README.md#int619)涉及缓存路由、跨实例 KV 和算子手写。[相关解析](resources.md#res610)单列为备考资料。',
              '- [AIInfraGuide](resources.md#res601)内容比较多，也包括数据库和操作系统题，阅读时按岗位挑选。',
              '- [快手题单解析](resources.md#res609)把模型量化答成了金融交易策略，这一段有明显问题。',
              '- AI编译器、通信网络、生产RL系统和大集群容错的面经还比较少，欢迎补充。', '',
@@ -305,7 +306,7 @@ def main():
     write(ROOT/'data/questions.json', json.dumps(questions, ensure_ascii=False, indent=2))
 
     interview_date = max((row['accessed'] for row in interviews), default=AS_OF)
-    intro = ['# 面经合集（重点2023—2026）', '', '[返回首页](../../README.md) · [按公司](by-company.md) · [按方向](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra](llm-infra.md) · [按平台](by-platform.md) · [按岗位](by-role.md) · [按年份](by-year.md) · [按业务](by-domain.md) · [来源说明](../methodology.md)', '',
+    intro = ['# 面经合集（重点2023—2026）', '', '[返回首页](../../README.md) · [前沿面经](frontier-cases.md) · [按公司](by-company.md) · [按方向](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra](llm-infra.md) · [按平台](by-platform.md) · [按岗位](by-role.md) · [按年份](by-year.md) · [按业务](by-domain.md) · [来源说明](../methodology.md)', '',
              f'更新于{interview_date}，共{len(interviews)}篇。这里整理公开发帖的求职经历，每篇保留原链接、时间、内容摘要和备注；多公司复盘按一篇计。', '',
              '问题摘录做了简短改写，完整内容请看原帖。“仅搜索摘要”表示还没读到正文，付费截断和日期疑问在备注中说明。题库和教程另放在[参考资料](resources.md)。', '']
     for year in sorted({x['year'] for x in interviews}, key=lambda y: (y is None, y or 0)):
@@ -332,7 +333,7 @@ def main():
     intro += ['更多题库、教程和汇编见[参考资料](resources.md)，论文和文档见[来源目录](../source-catalog.md)。']
     write(ROOT/'docs/interviews/README.md', '\n'.join(intro))
 
-    topic_page = ['# 按方向找面经', '', '[按年份](README.md) · [按公司](by-company.md) · [题目索引](../question-index.md)', '', '每个方向先列面经，再列题库和教程。一篇涉及多个方向时会重复出现在列表中。', '']
+    topic_page = ['# 按方向找面经', '', '[前沿面经](frontier-cases.md) · [按年份](README.md) · [按公司](by-company.md) · [题目索引](../question-index.md)', '', '每个方向先列面经，再列题库和教程。一篇涉及多个方向时会重复出现在列表中。', '']
     for code, name, filename, desc in TOPICS:
         selected = [x for x in interviews if code in x['topics']]
         topic_page += [f'## {code} · {name}', '', f'[进入专题题解](../topics/{filename}) · {desc}', '']
@@ -353,13 +354,17 @@ def main():
     for item in resources:
         for company in normalized_companies(item): resource_companies[company].append(item)
     company_names = sorted(set(companies) | set(resource_companies))
-    company_page = ['# 按公司找面经', '', '[按年份](README.md) · [按方向](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra](llm-infra.md) · [公司与业务](company-direction.md) · [参考资料](resources.md)', '',
+    # Old bookmarks use numbers. Sorting a new company into the list must not move them.
+    legacy = read_json(ROOT/'data/interview-company-anchors.json')
+    anchors = {name: legacy.get(name) or 'company-' + hashlib.sha256(name.encode('utf-8')).hexdigest()[:12]
+               for name in company_names}
+    company_page = ['# 按公司找面经', '', '[前沿面经](frontier-cases.md#companies) · [按年份](README.md) · [按方向](by-topic.md) · [细分方向](by-specialty.md) · [LLM Infra](llm-infra.md) · [公司与业务](company-direction.md) · [参考资料](resources.md)', '',
                     '先选公司，再看岗位和年份。不同团队的面试差别很大，具体问题以原帖为准。', '']
-    company_page += ['## 公司快速导航', '', ' · '.join(f'[{name}](#company-{i:03d})' for i,name in enumerate(company_names,1)), '',
+    company_page += ['## 公司快速导航', '', ' · '.join(f'[{name}](#{anchors[name]})' for name in company_names), '',
                      '阿里云、达摩院等名称在导航里合并到集团，条目保留原帖写法。公司不明和多公司未分段的文章单列。', '']
-    for i,company in enumerate(company_names,1):
+    for company in company_names:
         items = companies[company]
-        company_page += [f'<a id="company-{i:03d}"></a>', '', f'## {company}', '']
+        company_page += [f'<a id="{anchors[company]}"></a>', '', f'## {company}', '']
         company_page += [f'### 面经（{len(items)}篇）', '']
         company_page += [f'- [{x["id"]} · {x["title"]}](README.md#{x["id"].lower()})（{x["year"] or "年份未确认"}；{x["role"]}）' for x in items]
         if not items: company_page += ['暂未收录面经。']
@@ -421,7 +426,7 @@ def main():
         count = sum(x['path']==f'docs/topics/{filename}' for x in questions)
         coverage.append(f'| [{name}](topics/{filename}) | {count} | {sum(code in x["topics"] for x in interviews)} | {desc} |')
     coverage += ['', '目前收录以国内中文面经为主。海外现场面、资深岗位、语音、编译器、世界模型和AI4Science还比较少，欢迎补充原帖。上表只统计本仓库的资料，一篇可出现在多个方向。']
-    coverage += ['', '## 更新记录', '', '[12月16日前沿选读](technology/frontiers-2026-12.md) · [土豆姐 pstack 导读](technology/lauren-tan-pstack.md) · [12月11日资料更新](incremental-2026-12-11.md) · [11月20日面经与岗位](incremental-2026-11-20.md) · [11月6日来源复核](source-verification-2026-11-06.md) · [11月5日应用与Infra](expansion-applications-infra-2026-11-05.md) · [11月5日增量](incremental-2026-11-05.md) · [11月2日增量](incremental-2026-11-02.md) · [10月23日平台补充](platform-expansion-2026-10-23.md) · [首次检索](research-platforms-a.md) · [其他平台](research-platforms-b.md)', '', '也可以从[平台](interviews/by-platform.md)、[细分方向](interviews/by-specialty.md)、[LLM Infra](interviews/llm-infra.md)或[公司与业务](interviews/company-direction.md)继续查找。']
+    coverage += ['', '## 更新记录', '', '[12月16日前沿面经](interviews/frontier-cases.md) · [12月16日前沿选读](technology/frontiers-2026-12.md) · [土豆姐 pstack 导读](technology/lauren-tan-pstack.md) · [12月11日资料更新](incremental-2026-12-11.md) · [11月20日面经与岗位](incremental-2026-11-20.md) · [11月6日来源复核](source-verification-2026-11-06.md) · [11月5日应用与Infra](expansion-applications-infra-2026-11-05.md) · [11月5日增量](incremental-2026-11-05.md) · [11月2日增量](incremental-2026-11-02.md) · [10月23日平台补充](platform-expansion-2026-10-23.md) · [首次检索](research-platforms-a.md) · [其他平台](research-platforms-b.md)', '', '也可以从[平台](interviews/by-platform.md)、[细分方向](interviews/by-specialty.md)、[LLM Infra](interviews/llm-infra.md)或[公司与业务](interviews/company-direction.md)继续查找。']
     write(ROOT/'docs/coverage.md', '\n'.join(coverage))
     print(json.dumps(stats, ensure_ascii=False, indent=2))
 
