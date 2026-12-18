@@ -65,6 +65,38 @@ def load_discussions():
     return data
 
 
+def build_github_index(rows, categories):
+    """Link GitHub threads to the full discussion notes without copying their summaries."""
+    github = [row for row in rows if row['platform'] == 'GitHub']
+    query = urlencode({'view': 'discussions', 'platform': 'GitHub'})
+    groups = {key: [row for row in github if row['category'] == key] for key in categories}
+    lines = [
+        '# GitHub 话题索引', '',
+        f'[在网页筛选这 {len(github)} 条话题]({SITE_URL}?{query}#library) · [全部来源](discussions.md) · [仓库首页](../README.md)', '',
+        '点标题读中文摘要和讨论焦点，点来源看原帖。日期按发帖或创建 PR 的时间排列，合并时间见条目备注。',
+        '提案记录的是作者的建议。PR 已合并只说明代码进入了目标分支，具体版本是否包含该改动还要查发布记录。', '',
+        ' · '.join(f'[{categories[key]}（{len(group)}）](#github-{key})' for key, group in groups.items() if group), '',
+    ]
+    for key, group in groups.items():
+        if not group:
+            continue
+        lines.extend([
+            f'<a id="github-{key}"></a>', '', f'## {categories[key]}', '',
+            f'[在网页看这一组]({SITE_URL}?{query}&discussion_category={key}#library)', '',
+            '| 日期 | 话题 | 来源 | 相关链接 |', '|---|---|---|---|',
+        ])
+        for row in group:
+            path = urlsplit(row['url']).path.strip('/').split('/')
+            project = 'GitHub Community' if path[:2] == ['orgs', 'community'] else '/'.join(path[:2])
+            title = row['title'].replace('|', r'\|')
+            detail = f'[{title}](discussions.md#{row["id"].lower()})'
+            source = f'[{project} · {row["post_type"]}]({row["url"]})'
+            related = f'[{row["evidence_label"]}]({row["evidence_url"]})' if row.get('evidence_url') else '—'
+            lines.append(f'| {row["published"] or "日期未确认"} | {detail} | {source} | {related} |')
+        lines.append('')
+    (ROOT / 'docs/github-discussions.md').write_text('\n'.join(lines).rstrip() + '\n')
+
+
 def build_discussion_index():
     data = load_discussions()
     rows = sorted(data['discussions'], key=lambda row: (row['published'] or '', row['id']), reverse=True)
@@ -79,13 +111,15 @@ def build_discussion_index():
     lines.extend([' · '.join(f'[{label}（{len(by_category[key])}）](#discussions-{key})'
                              for key, label in data['categories'].items() if by_category[key]), ''])
     channel_links = []
-    for platform in ('脉脉', '小红书'):
+    for platform in ('GitHub', '脉脉', '小红书'):
         count = sum(row['platform'] == platform for row in rows)
         if count:
             query = urlencode({'view': 'discussions', 'platform': platform})
             channel_links.append(f'[{platform}（{count}）]({SITE_URL}?{query}#library)')
     if channel_links:
         lines.extend(['在网页按来源浏览 ' + ' · '.join(channel_links), ''])
+    build_github_index(rows, data['categories'])
+    lines.extend(['[GitHub 话题索引](github-discussions.md)按方向列出原帖、关联 Issue 和 PR，方便追查改动进展。', ''])
     for category, label in data['categories'].items():
         selected = by_category[category]
         if not selected:

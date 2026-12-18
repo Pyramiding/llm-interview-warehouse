@@ -6,11 +6,13 @@
 大厂动态收录日报、人事报道和社区观点。有对应的公司回应、公告或报道时，附在条目下方。
 日期为原帖发布时间。部分页面需登录或在 App 里继续阅读，已知限制见各条备注。
 
-共 156 条，按话题分组，组内按发帖日期倒序。
+共 201 条，按话题分组，组内按发帖日期倒序。
 
-[大厂动态（56）](#discussions-bigtech) · [模型与评测（13）](#discussions-models) · [Agent 与编程（15）](#discussions-agents) · [算力与推理（14）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（8）](#discussions-research)
+[大厂动态（56）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource)
 
-在网页按来源浏览 [脉脉（28）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（20）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library)
+在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（28）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（20）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library)
+
+[GitHub 话题索引](github-discussions.md)按方向列出原帖、关联 Issue 和 PR，方便追查改动进展。
 
 <a id="discussions-bigtech"></a>
 
@@ -790,6 +792,34 @@ IT之家 · 公司回应 · 2026-10-28 · 已读原帖
 
 ## 模型与评测
 
+<a id="disc197"></a>
+
+### 补丁行为对了，却没猜中测试指定的函数名，该扣分吗？
+
+GitHub · 评测复核 #744 · 2026-12-14 · 已读原帖
+
+作者排查 SWE-bench Verified 测试引用的新名字，逐一核对题面和提示后，列出 Django 与 Pylint 两个疑似要求未声明接口的任务。
+
+**讨论焦点** 写评测时，什么情形必须检查接口名？如果题目只规定行为，测试怎样兼容不同的正确实现？
+
+SWE-bench/SWE-bench · 查阅时 Issue 仍开放。这是社区成员对两道题的复核，尚不能据此推算整个榜单受影响的幅度。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/SWE-bench/SWE-bench/issues/744)
+
+<a id="disc201"></a>
+
+### 推理时放开采样，写最终答案时再收紧，有用吗？
+
+GitHub · 采样实验 #55926 · 2026-12-07 · 已读原帖
+
+SGLang 提案附了 DeepSeek-V4.1-Flash 的数学题对照实验。提高推理段温度后，作者观察到截断减少。推理温度相同时，两组不同输出温度的总答对数只差一次。
+
+**讨论焦点** 数学题只要交一个结果，工具调用还要满足字段约束。换成后者，应该怎样同时看正确率、格式错误和重复生成？
+
+sgl-project/sglang · 查阅时 Issue 仍开放。原帖用 60 道 AIME 题、两个随机种子、三组温度共做 360 次采样，未独立复跑。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/sgl-project/sglang/issues/55926)
+
 <a id="disc149"></a>
 
 ### Qwen 4 开放权重，端侧推理怎样测？
@@ -966,9 +996,135 @@ Kimi 发布模型之后，这条帖里的讨论集中在实际编程速度、额
 
 查阅于 2026-11-20 · [看原帖](https://www.v2ex.com/t/1251425) · [看月之暗面发布原文](https://mp.weixin.qq.com/s/Q6Z-skAUH_na9g37VWbHew)
 
+<a id="disc200"></a>
+
+### 长期记忆系统怎么比，才能看出到底是谁找得准？
+
+GitHub · 评测提案 #7453 · 2026-09-25 · 已读原帖
+
+一位记忆工具开发者在 Mem0 仓库征求对照方案意见。他打算分开测检索、最终问答、过期事实处理和本机开销，固定回答模型与上下文预算。
+
+**讨论焦点** 两个系统都取前五条，一个返回整段会话，一个返回短句。按条数对齐和按 token 对齐，结论可能怎样变化？
+
+mem0ai/mem0 · 查阅时 Issue 仍开放。原帖征集评测方法，未给出系统排名。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/mem0ai/mem0/issues/7453)
+
+<a id="disc199"></a>
+
+### MBPP+ 的公开示例，会不会恰好也是唯一的评分用例？
+
+GitHub · 评测复核 #4212 · 2026-09-23 · 已读原帖
+
+有人检查 lm-evaluation-harness 的一项编程任务，发现打分取了题面展示的断言。作者后来更正了初版建议，示例还承担说明函数名的作用，应保留题面，另行更换评分用例。
+
+**讨论焦点** 怎样设计一个只通过示例的错误实现和一个真正正确的实现，用它们检查评分流程是否接上完整测试集？
+
+EleutherAI/lm-evaluation-harness · 查阅时 Issue 仍开放。范围限于原帖检查的 mbpp_plus_instruct 任务。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/EleutherAI/lm-evaluation-harness/issues/4212) · [讨论中 PR #4228](https://github.com/EleutherAI/lm-evaluation-harness/pull/4228)
+
+<a id="disc198"></a>
+
+### 模型拒答了，准确率的分母也跟着变小？
+
+GitHub · 评测复核 #4062 · 2026-08-29 · 已读原帖
+
+lm-evaluation-harness 用户发现，某些任务遇到无法评分的回答时会省略指标，导致不同指标统计的样本数不一致。后续 PR 提议逐项报告有效样本数。
+
+**讨论焦点** 一百题中有十题解析失败，另外九十题答对八十一题。报告 81% 和 90% 各回答了什么问题？
+
+EleutherAI/lm-evaluation-harness · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/EleutherAI/lm-evaluation-harness/issues/4062) · [讨论中 PR #4092](https://github.com/EleutherAI/lm-evaluation-harness/pull/4092)
+
+<a id="disc196"></a>
+
+### SWE-bench Verified 差几个百分点，能排出高下吗？
+
+GitHub · 榜单讨论 #621 · 2026-07-19 · 已读原帖
+
+作者把同一批题的逐题结果配对，只比较两个 Agent 中恰好一个做对的题，用 McNemar 检验重新看当时的名次。讨论随后延伸到榜单怎样显示抽样误差。
+
+**讨论焦点** 两组模型都相差四道题，一组只在四题上分歧，另一组却在上百题上分歧。这两个差距的证据一样强吗？
+
+SWE-bench/SWE-bench · 查阅时 Issue 已关闭。分析针对当时的提交。差异没有达到显著性，并不证明两个系统等效。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/SWE-bench/SWE-bench/issues/621) · [讨论中 PR #60](https://github.com/SWE-bench/swe-bench.github.io/pull/60)
+
 <a id="discussions-agents"></a>
 
 ## Agent 与编程
+
+<a id="disc172"></a>
+
+### Codex 搜长期记忆，怎样用一次扫描筛掉多余的命中区间？
+
+GitHub · 已合并 PR #68822 · 2026-12-17 · 已读原帖
+
+同一组关键词可能命中多个互相包含的行区间。Codex 利用起点右移时最早可行终点不会左移的性质，跳过终点相同的较长区间，省掉了两两比较。
+
+**讨论焦点** 关键词重复出现时，能否构造两个相交但互不包含的最短区间？为什么它们都该留下？
+
+openai/codex 于 2026-12-17 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openai/codex/pull/68822)
+
+<a id="disc173"></a>
+
+### Codex 导入其他 Agent 的记忆，没读到文件等于项目被删了吗？
+
+GitHub · 已合并 PR #68286 · 2026-12-15 · 已读原帖
+
+这次改动把外部记忆导入标为稳定功能。找不到完整会话记录或记忆探测失败时，导入流程仍保留其他可迁移项，避免把暂时读不到的目录当成已删除。
+
+**讨论焦点** 同一批项目重复导入，两次之间恰好有一个目录暂时不可读。该怎么保证不重复写，也不误删？
+
+openai/codex 于 2026-12-15 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openai/codex/pull/68286)
+
+<a id="disc174"></a>
+
+### OpenClaw 日记里写着上周的事，长期记忆该记哪一天？
+
+GitHub · 已合并 PR #221786 · 2026-12-13 · 已读原帖
+
+导入日记时，文件名里的日期可能只代表记笔记那天。这个 PR 让提取器保留原文的时间精度，遇到冲突先保存有依据的事实，留下待核对的部分再读。
+
+**讨论焦点** 一句话只提了月份，另一句明确写了某一天。以后问“那件事是哪天发生的”，系统应怎样表达不确定性？
+
+openclaw/openclaw 于 2026-12-16 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openclaw/openclaw/pull/221786)
+
+<a id="disc171"></a>
+
+### Hermes 按名字找一个 Skill，为什么要反复解析整套技能库？
+
+GitHub · 已合并 PR #169495 · 2026-12-13 · 已读原帖
+
+原来每次按名查找都会重新解析大量文件头。这个 PR 缓存解析结果，但依然读取文件，只有内容摘要和解析函数都匹配才复用。
+
+**讨论焦点** 如果技能库放在慢磁盘上，怎样测出瓶颈是读文件还是解析文件头？换了解析器后，缓存怎样失效？
+
+NousResearch/hermes-agent 于 2026-12-14 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/NousResearch/hermes-agent/pull/169495)
+
+<a id="disc175"></a>
+
+### 一次工具调用塞满上下文，OpenClaw 还来得及写记忆吗？
+
+GitHub · 已合并 PR #216648 · 2026-12-09 · 已读原帖
+
+长工具返回可能让上下文一步越过写入阈值，下一轮请求直接开始压缩。修复把保存机会补在这条压缩路径之前，并限制同一轮的重复尝试。
+
+**讨论焦点** 测试里分别用很多小返回、一次超长返回和压缩重试，怎么检查关键事实既没丢失也没写两遍？
+
+openclaw/openclaw 于 2026-12-14 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openclaw/openclaw/pull/216648) · [关联 Issue #216412](https://github.com/openclaw/openclaw/issues/216412)
 
 <a id="disc154"></a>
 
@@ -983,6 +1139,48 @@ LangChain 发布面向持续运行任务的托管 Agent，提供 Studio 原型�
 部署选项、能力范围与交付条件见官方公告。
 
 查阅于 2026-12-11 · [看原帖](https://www.langchain.com/blog/langsmith-managed-agents)
+
+<a id="disc178"></a>
+
+### 换了一个仓库，为什么又得教 Claude Code 同一件事？
+
+GitHub · 使用反馈 #114946 · 2026-12-07 · 已读原帖
+
+一位用户在项目里纠正了给 GitHub Issue 附图的操作，换到另一个项目后又遇到同样的问题。帖子建议让用户决定哪些纠正应该跨项目复用。
+
+**讨论焦点** 通用工具用法、个人偏好和某个仓库的发布规则分别放在哪一层？用户撤回偏好后，旧会话怎么办？
+
+anthropics/claude-code · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/anthropics/claude-code/issues/114946)
+
+<a id="disc169"></a>
+
+### OpenClaw 自进化，怎么把「这次先等等」学成了永久规则？
+
+GitHub · 已合并 PR #215245 · 2026-12-07 · 已读原帖
+
+一次临时要求被写进长期技能，后来连已经撤销的流程也被重新学了回来。OpenClaw 修改了生成技能的写作指导，要求说明哪些是硬约束，哪些是默认做法，哪些只在示例中成立。
+
+**讨论焦点** 做 Agent 自进化评测时，给它两道表面相似、规则正好相反的新任务，怎样判断它学会了适用条件？
+
+openclaw/openclaw 于 2026-12-09 合并此 PR。改动范围是技能编写提示，原作者也写明首轮试验未能证明稳定提升。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openclaw/openclaw/pull/215245) · [关联 Issue #202693](https://github.com/openclaw/openclaw/issues/202693)
+
+<a id="disc179"></a>
+
+### Copilot CLI 为什么在上下文还很空时就开始压缩？
+
+GitHub · 使用反馈 #5607 · 2026-11-27 · 已读原帖
+
+用户在接入自选推理模型时，发现本地估计的用量明显高于服务端收到的输入。他怀疑以前轮次的推理内容仍在本地计数，讨论里又拆开了阈值和估算误差。
+
+**讨论焦点** 如果服务端模板移除了上一轮的推理内容，客户端该在哪个时点校准估计值？怎样避免压缩太晚又超限？
+
+github/copilot-cli · 查阅时 Issue 仍开放。原帖基于用户自选模型和特定接入方式，原因有待复核。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/github/copilot-cli/issues/5607)
 
 <a id="disc148"></a>
 
@@ -1064,6 +1262,20 @@ Tw93 分享了把闲置设备和主力 Mac 一起用于 Agent 开发。项目同
 
 查阅于 2026-11-20 · [看原帖](https://x.com/HiTw93/status/2122266871827398881)
 
+<a id="disc170"></a>
+
+### Hermes 的后台复盘和主会话一起改 Skill，最后听谁的？
+
+GitHub · 功能请求 #156124 · 2026-11-15 · 已读原帖
+
+发帖人让主会话按一份固定版本审阅技能时，后台复盘也在改同一份共享文件。他希望可以单独选择复盘模型，并让共享技能先收修改建议。
+
+**讨论焦点** 后台建议生成后，原文件又被人改过。怎样识别冲突，哪些建议可以自动合入，哪些需要重新审阅？
+
+NousResearch/hermes-agent · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/NousResearch/hermes-agent/issues/156124)
+
 <a id="disc065"></a>
 
 ### 两个 Agent 对工单都看得懂，为什么同事反而看不懂？
@@ -1117,6 +1329,34 @@ Droidance 的开发者展示了在安卓端运行开源 GUI Agent，让它读屏
 手机网页可读到笔记正文，评论区或图片可能需要在小红书 App 查看。
 
 查阅于 2026-11-21 · [看原帖](https://xhslink.cn/o/5hY2sDjukcq) · [看 Droidance 源码](https://github.com/ybblab/Droidance)
+
+<a id="disc177"></a>
+
+### Mem0 为什么把已经过期的回答排在新事实前面？
+
+GitHub · 检索实测 #7535 · 2026-10-03 · 已读原帖
+
+作者跳过抽取步骤，直接写入不同时点的事实做检索。旧描述和提问更像时，它可能排在新版本之前。回帖还区分了事实发生时间与写入时间。
+
+**讨论焦点** 用户问“我现在住哪儿”和“去年住哪儿”，同一对记忆该怎么排？后来补录的旧信息会怎样干扰排序？
+
+mem0ai/mem0 · 查阅时 Issue 仍开放。附时间权重方案供对照。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/mem0ai/mem0/issues/7535) · [已关闭未合并 PR #7538](https://github.com/mem0ai/mem0/pull/7538)
+
+<a id="disc176"></a>
+
+### Mem0 记住了职业，却把亲属的职业记到了用户头上
+
+GitHub · 设计提案 #7283 · 2026-09-11 · 已读原帖
+
+发帖人指出，候选记忆可以和原话高度相似，同时把事实归给了错误的人。他建议在写入前加一道可替换的检查，专门核查转述和归属。
+
+**讨论焦点** 把“同事会日语”“我跟同事学日语”“我会日语”放在一起，什么证据足以写成用户掌握日语？
+
+mem0ai/mem0 · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/mem0ai/mem0/issues/7283)
 
 <a id="disc120"></a>
 
@@ -1178,6 +1418,34 @@ Droidance 的开发者展示了在安卓端运行开源 GUI Agent，让它读屏
 
 ## 算力与推理
 
+<a id="disc195"></a>
+
+### vLLM 动态投机解码，哪些 CUDA 图根本用不上？
+
+GitHub · 已合并 PR #74881 · 2026-12-16 · 已读原帖
+
+草稿长度按真实请求数决定，CUDA 图却按补齐后的批大小复用。vLLM 这次只捕获调度可能用到的组合，同一补齐尺寸仍可对应多种草稿长度。
+
+**讨论焦点** 9 条和 10 条请求都补齐到 10，却要用不同的草稿长度。只按补齐尺寸去重会漏掉什么？
+
+vllm-project/vllm 于 2026-12-17 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/vllm-project/vllm/pull/74881)
+
+<a id="disc190"></a>
+
+### JSON 的下一个字段名已经确定，还要模型逐字猜吗？
+
+GitHub · 设计提案 #57870 · 2026-12-14 · 已读原帖
+
+SGLang 的 GaaD 提案让 XGrammar 先写出语法唯一确定的片段，再由主模型一次验证。在字段顺序固定的工具调用里，分隔符和键名都有可能连起来处理。
+
+**讨论焦点** 一旦允许可选空格、字段换序或省略某个键，确定的片段在哪里结束？怎样测出省下的前向计算抵过了语法处理开销？
+
+sgl-project/sglang · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/sgl-project/sglang/issues/57870)
+
 <a id="disc156"></a>
 
 ### ZAYA1.5-8B-Diffusion，怎样在一次前向里起草和验证？
@@ -1191,6 +1459,20 @@ Zyphra 发布自投机扩散模型，将候选 Token 的起草与因果验证放
 速度对比的硬件、基线和负载见发布方及 vLLM 原文。
 
 查阅于 2026-12-11 · [看原帖](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) · [vLLM 集成说明](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion)
+
+<a id="disc193"></a>
+
+### 调一次 KV 缓存就重启整个 vLLM，时间花在哪儿了？
+
+GitHub · 设计提案 #73184 · 2026-12-09 · 已读原帖
+
+这份 LLM Infra 提案把加载权重、编译、显存规划和 CUDA 图捕获拆开计时，讨论哪些改动能在线完成，哪些需要利用已经加载的权重重新启动。
+
+**讨论焦点** 修改批大小、缓存容量和并行度，分别会使哪些已有状态失效？变更失败时，排队中和生成中的请求如何处理？
+
+vllm-project/vllm · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/vllm-project/vllm/issues/73184)
 
 <a id="disc151"></a>
 
@@ -1206,6 +1488,20 @@ PyPI 记录此版本于 12 月 8 日发布。默认镜像配置与可选构建�
 
 查阅于 2026-12-11 · [看原帖](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) · [PyPI 发布记录](https://pypi.org/project/vllm/0.35.0/)
 
+<a id="disc191"></a>
+
+### MoE 推理把常用同一批专家的请求凑在一起，值得吗？
+
+GitHub · 调度提案 #55997 · 2026-12-07 · 已读原帖
+
+SGLang 社区讨论了专家缓存装不下全部权重的场景。并发解码时，混在一起的请求可能用到很多不同专家，提案希望利用路由重合度减少冷专家搬运。
+
+**讨论焦点** 若只按缓存命中率排队，冷门请求会等多久？比较调度策略时，怎样同时看每个输出词的搬运量和尾延迟？
+
+sgl-project/sglang · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/sgl-project/sglang/issues/55997)
+
 <a id="disc150"></a>
 
 ### MiniMax 开源 MFlashKV，SSD 上的 KV 怎样跟上稀疏注意力？
@@ -1219,6 +1515,34 @@ MFlashKV 为长上下文稀疏注意力设计了 SSD 侧 KV 扩展。论文从�
 日期沿用 MiniMax 的公开发布活动。性能和成本受模型、缓存比例、拓扑及硬件条件影响。
 
 查阅于 2026-12-11 · [看原帖](https://github.com/MiniMax-AI/MFlashKV) · [MFlashKV 论文](https://arxiv.org/abs/2612.09588)
+
+<a id="disc194"></a>
+
+### 多模态推理先卡在 CPU，缩图和切块要搬到 GPU 吗？
+
+GitHub · 设计提案 #71462 · 2026-12-03 · 已读原帖
+
+vLLM 社区有人用不同分辨率和像素预算，单独测了图像缩放与切块的耗时。他建议多个视觉模型共享一条 GPU 预处理路径。
+
+**讨论焦点** 把图像搬运、排队和解码竞争也算进去，小图和大图各在哪种并发下能缩短首字等待？
+
+vllm-project/vllm · 查阅时 Issue 仍开放。帖子列的是图像预处理阶段耗时，整次请求还要经过视觉编码和语言模型推理。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/vllm-project/vllm/issues/71462)
+
+<a id="disc192"></a>
+
+### 同一套 EAGLE-3，换种语言怎么就快不起来了？
+
+GitHub · 多语种实测 #71515 · 2026-12-03 · 已读原帖
+
+vLLM 用户检查了两个面向 Qwen3-8B 的草稿头，发现裁剪后的词表很难覆盖几种南亚语言的起始词元。即便预测准确，缺失的词元也无法由草稿头提出。
+
+**讨论焦点** 如果换语种后接受长度骤降，怎样把词表覆盖率、候选命中率和端到端速度分开测？
+
+vllm-project/vllm · 查阅时 Issue 仍开放。后续 RFC 建议声明训练语种。声明本身不能替代接受率实测。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/vllm-project/vllm/issues/71515) · [关联 Issue #72243](https://github.com/vllm-project/vllm/issues/72243)
 
 <a id="disc139"></a>
 
@@ -2070,6 +2394,48 @@ Hacker News · 职业分工争论 · 2026-11-21 · 已读原帖
 
 ## 算法与研究
 
+<a id="disc186"></a>
+
+### ms-swift 的 GRPO 训练里，策略动了，KL 为什么还显示为零？
+
+GitHub · 已合并 PR #10826 · 2026-12-16 · 已读原帖
+
+两边的对数概率非常接近时，旧公式在 FP32 中可能把微小差异舍掉。这个 PR 改用 expm1 计算参考策略的逐 token KL 项，保留接近零时的有效数字。
+
+**讨论焦点** 怎样选一组差值，用高精度结果核对损失和梯度？哪些监控指标未必与损失共用实现？
+
+modelscope/ms-swift 于 2026-12-16 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/modelscope/ms-swift/pull/10826) · [关联 Issue #10823](https://github.com/modelscope/ms-swift/issues/10823)
+
+<a id="disc187"></a>
+
+### 同组奖励完全一样，GRPO 怎么算出了非零优势？
+
+GitHub · 已合并 PR #10804 · 2026-12-14 · 已读原帖
+
+ms-swift 的一处组内求均值会留下微小的浮点误差，标准化再把误差放大。修复只对奖励完全相等的组直接取首个值，测试还保留了极小但真实的奖励差。
+
+**讨论焦点** 写回归测试时，为什么只测全相等还不够？怎样确认优化没有顺手抹掉微弱的学习信号？
+
+modelscope/ms-swift 于 2026-12-15 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/modelscope/ms-swift/pull/10804) · [关联 Issue #10803](https://github.com/modelscope/ms-swift/issues/10803)
+
+<a id="disc188"></a>
+
+### 工具调用跑完了，Agentic RL 的环境奖励却不见了
+
+GitHub · 已合并 PR #10787 · 2026-12-13 · 已读原帖
+
+ms-swift 的 GRPO 用户切到 Transformers 后端后，多轮交互跑通了，Gym 奖励却没进训练。PR 把环境选项的读取移到后端选择之前，并分别测试显式开启、关闭和未指定。
+
+**讨论焦点** 平均奖励为零时，如何区分所有轨迹都得零分和整列奖励根本没注册？给一个两轮任务设计最小检查。
+
+modelscope/ms-swift 于 2026-12-14 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/modelscope/ms-swift/pull/10787) · [关联 Issue #10786](https://github.com/modelscope/ms-swift/issues/10786)
+
 <a id="disc152"></a>
 
 ### OpenRouter 年度报告怎样定义 Agentic API Key？
@@ -2083,6 +2449,48 @@ OpenRouter 按平台流量中的 API Key 行为区分 Agentic 使用，报告称
 日期取发布方公告的 UTC 日期。统计口径覆盖 OpenRouter 平台，其它平台或全市场需独立样本。
 
 查阅于 2026-12-11 · [看原帖](https://openrouter.ai/state-of-ai/2026)
+
+<a id="disc184"></a>
+
+### GRPO 权重没变，为什么日志里还有训练和推理偏差？
+
+GitHub · 问题复现 #10649 · 2026-11-30 · 已读原帖
+
+ms-swift 用户对比了 vLLM 经过采样过滤后的概率和训练端按全词表重算的概率。帖子指出，即便两端模型相同，截断和重复惩罚也可能改变重要性权重。
+
+**讨论焦点** 把温度固定，逐项开启 top-p、top-k、重复惩罚。哪些差异来自重新归一化，哪些才可能来自权重滞后？
+
+modelscope/ms-swift · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/modelscope/ms-swift/issues/10649)
+
+<a id="disc180"></a>
+
+### verl 的训练端发完权重就往下跑，采样端怎样跟上？
+
+GitHub · 设计提案 #8919 · 2026-11-30 · 已读原帖
+
+这份面向强化学习训练的提案把权重同步分成两步。训练端先发布带版本的主机内存快照，采样端再按各自需要拉取分片。训练和采样用不同数量的卡时，双方可以分开安排传输。
+
+**讨论焦点** 采样端还没读完上一版，训练端又要发布新版。快照何时可以回收？怎样识别一条轨迹用的是哪版策略？
+
+verl-project/verl · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/verl-project/verl/issues/8919)
+
+<a id="disc183"></a>
+
+### verl 接上 SGLang 后，训练端拿到的是截断前还是截断后的概率？
+
+GitHub · 已合并 PR #8899 · 2026-11-28 · 已读原帖
+
+这个 PR 给 SGLang 采样接入了 REINFORCE 的 Score Centering。作者分开处理全词表采样和限制候选数的采样，对无法提供所需概率的配置直接报错。
+
+**讨论焦点** 换一次采样引擎，怎样用小词表测试选中词和候选词的概率来自同一个分布？
+
+verl-project/verl 于 2026-12-09 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/verl-project/verl/pull/8899)
 
 <a id="disc098"></a>
 
@@ -2124,6 +2532,20 @@ Google 开发者团队的 Philipp Schmid 介绍 Genie 4 API。帖子展示从图
 
 查阅于 2026-11-20 · [看原帖](https://x.com/_philschmid/status/2123465741592637445) · [看 Google 的 API 发布文](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/)
 
+<a id="disc181"></a>
+
+### 同一张图做八次 GRPO 采样，需要预处理八遍吗？
+
+GitHub · 设计提案 #8738 · 2026-11-18 · 已读原帖
+
+verl 提案建议把同一提示的媒体解码和预处理只做一次，在 TransferQueue 中保存一份多模态输入，各条轨迹持有引用。
+
+**讨论焦点** 第一轮共享图片没问题。第二轮某条轨迹调用工具后带回了新图，哪些字段还能共享？最后一个引用由谁释放？
+
+verl-project/verl · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/verl-project/verl/issues/8738) · [讨论中 PR #8578](https://github.com/verl-project/verl/pull/8578)
+
 <a id="disc067"></a>
 
 ### 开放权重音频转 MIDI，模型变小之后复杂乐曲还转得准吗？
@@ -2147,6 +2569,48 @@ Hacker News · 算法讨论 · 2026-11-15 · 已读原帖
 **讨论焦点** 理解位置编码时，怎样把推导落到一个能复现的对比？比如对照外推长度、任务类型和训练时窗口。
 
 查阅于 2026-11-20 · [看原帖](https://news.ycombinator.com/item?id=50506376) · [看原技术文章](https://magazine.sebastianraschka.com/p/understanding-positional-embeddings)
+
+<a id="disc189"></a>
+
+### 只算高概率词的 KL，低概率那一截怎么办？
+
+GitHub · 设计提案 #8536 · 2026-11-04 · 已读原帖
+
+verl 的提案考虑精算参考策略概率最高的 k 个词，再用采样到的词估计尾部修正。作者希望减小单次采样的方差，同时避免传输完整词表。
+
+**讨论焦点** 如果两种策略给尾部的总概率相同，内部却分配给了不同的词，把整个尾部压成一项会漏掉什么？
+
+verl-project/verl · 查阅时 Issue 仍开放。帖子讨论估计量及其梯度，收益仍需在相同采样设置下比较。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/verl-project/verl/issues/8536)
+
+<a id="disc185"></a>
+
+### 明明限制了输入长度，为什么一到 GRPO 更新就显存溢出？
+
+GitHub · 问题复现 #10504 · 2026-11-03 · 已读原帖
+
+ms-swift 用户在 GRPO 训练中怀疑生成端只截短了编码后的输入，训练端却又把原消息完整编码了一次。回复提到，只限制输入与回答的总长度仍可能让两边看到不同内容。
+
+**讨论焦点** 构造一个超长问题和一个很短的回答，除了比张量长度，还该逐项比对哪些 token 和掩码？
+
+modelscope/ms-swift · 查阅时 Issue 已关闭。关联修复于 2026-11-11 合并。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/modelscope/ms-swift/issues/10504) · [已合并 PR #10549](https://github.com/modelscope/ms-swift/pull/10549)
+
+<a id="disc182"></a>
+
+### Agent 第一个 token 都没生成，为什么答案里有整段提示词？
+
+GitHub · 问题复现 #8478 · 2026-11-01 · 已读原帖
+
+在 verl 的一次复现里，工具循环首轮中止，响应长度为零。按这个长度从序列末尾切片时，起点恰好变成零，整段输入就被当成了回答。
+
+**讨论焦点** 做 Agentic RL 时，这类轨迹该保留空回答、重新采样还是剔除？三种处理如何改变同组奖励统计？
+
+verl-project/verl · 查阅时 Issue 已关闭。关联 PR 也已关闭，未合并。原帖最后讨论了应当在哪一层处理空样本。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/verl-project/verl/issues/8478) · [已关闭未合并 PR #8479](https://github.com/verl-project/verl/pull/8479)
 
 <a id="disc117"></a>
 
@@ -2175,3 +2639,169 @@ Hacker News · 算法讨论 · 2026-11-15 · 已读原帖
 已读公开笔记。成绩为作者在所述环境中的实验结果。
 
 查阅于 2026-11-21 · [看原帖](https://xhslink.cn/o/1fdduBamAX9) · [看公开索引的实验条目](https://bubblevan.github.io/career/interview/2026-09-sources/)
+
+<a id="discussions-opensource"></a>
+
+## 开源与协作
+
+<a id="disc161"></a>
+
+### Copilot 审查选了 Max，仓库上限又是 Balanced，界面该显示什么？
+
+GitHub · 社区建议 #215806 · 2026-12-17 · 已读原帖
+
+发帖人把审查强度和允许的最高档位逐一配对，发现有些组合让人猜不准最终效果。他建议把自动选择、固定档位和上限分开显示。
+
+**讨论焦点** 在一个 PR 上，怎样让开发者看清这次实际用了哪一档、受哪一级设置影响？
+
+原帖讨论界面设计。另附 GitHub 对 Adaptive 模式的说明。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/215806) · [功能公告 #215301](https://github.com/orgs/community/discussions/215301)
+
+<a id="disc158"></a>
+
+### 有人下载、有新 Star，GitHub Traffic 怎么还是零？
+
+GitHub · 社区提问 #215694 · 2026-12-16 · 已读原帖
+
+一个刚公开的技能仓库已经有人收藏、派生和下载发布包，作者看到的访问与克隆图表却仍是零。回帖指出，用户可以通过直链下载发布包。
+
+**讨论焦点** 如果要验证项目有没有人用，仓库浏览、Git 克隆、发布包下载分别漏掉了哪些人？
+
+原帖没有确认统计是否延迟。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/215694)
+
+<a id="disc166"></a>
+
+### 自动更新分支失败，为什么连原来的 PR 都关了？
+
+GitHub · 已合并 PR #88724 · 2026-12-14 · 已读原帖
+
+GitHub Agentic Workflows 的旧流程会先移除原分支，再尝试写入替代版本。新提交被拒时，旧 PR 也可能随分支关闭。修复让替换操作先核对原提交。
+
+**讨论焦点** 如果重试前有人刚推了新代码，自动化应当在哪一步停下来，怎样保留人工改动？
+
+github/gh-aw 于 2026-12-15 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/github/gh-aw/pull/88724) · [关联 Issue #88240](https://github.com/github/gh-aw/issues/88240)
+
+<a id="disc162"></a>
+
+### 同一个 Skill，Copilot 写代码时会用，审 PR 时为什么没用？
+
+GitHub · 社区实测 #215058 · 2026-12-08 · 已读原帖
+
+作者把一条审查规则分别放在共享插件和 PR 分支里。按他的测试，审查只识别了后者。他还在原帖撤回了一次结论，因为那次准备步骤根本没执行。
+
+**讨论焦点** 复测前，怎样确认加载的是哪个分支、哪一版规则？识别到技能和实际调用技能各要看什么？
+
+作者的公开仓库对照实验。讨论因提交格式被关闭。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/215058)
+
+<a id="disc168"></a>
+
+### 换一个编程 Agent 接手，光读 AGENTS.md 够吗？
+
+GitHub · 设计提案 #65305 · 2026-12-02 · 已读原帖
+
+Codex 社区有人建议，仓库除了写明协作规则，还应留下已经确认的需求、技术取舍、责任归属和验收证据。这样切换模型或会话后也能追溯决定。
+
+**讨论焦点** 下一个 Agent 怎么分清已经拍板的设计和上轮讨论里放弃的备选方案？哪些记录可以直接复用 Git 与 PR 历史？
+
+openai/codex · 查阅时 Issue 仍开放。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/openai/codex/issues/65305)
+
+<a id="disc163"></a>
+
+### Copilot 能跨仓库共享，给 Issue 打标签后触发的流程也能吗？
+
+GitHub · 社区建议 #213400 · 2026-11-17 · 已读原帖
+
+作者用标签串起问题分派、生成修复和处理评审意见。换到第二个仓库，Agent 能复用，触发流程却要重搭。有人建议把公共步骤放进可复用的 Actions 工作流。
+
+**讨论焦点** 同一个标签被重复添加时，怎样让流程找到已有 PR，避免再开一个？
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/213400)
+
+<a id="disc164"></a>
+
+### GitHub MCP 能查 Copilot 任务了，任务分组又解决了什么？
+
+GitHub · 已合并 PR #3859 · 2026-11-16 · 已读原帖
+
+这次改动给 GitHub MCP Server 增加了两类工具，分别用于管理自动化分组和查询 Copilot 任务状态。作者也交代了调用方使用分组接口需要满足的条件。
+
+**讨论焦点** 一个组里有十个任务，两个还在排队，一个失败。助手汇报进度时该保留哪些单任务信息？
+
+github/github-mcp-server 于 2026-12-10 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/github/github-mcp-server/pull/3859)
+
+<a id="disc165"></a>
+
+### 让 Agent 把评测报告挂在 PR 上，怎么知道它测的是哪版代码？
+
+GitHub · 已合并 PR #3843 · 2026-11-13 · 已读原帖
+
+GitHub MCP Server 增加了实验性的 PR 附件工具，可以列出、更新和删除附件。PR 说明区分了客户端能看到工具和目标仓库能使用接口这两个条件。
+
+**讨论焦点** 同一个分支又推了两次提交，旧版报告最后才跑完。按文件名更新报告会出什么问题？
+
+github/github-mcp-server 于 2026-11-18 合并此 PR。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/github/github-mcp-server/pull/3843)
+
+<a id="disc160"></a>
+
+### Copilot 的代码审查要不要等 GitHub Actions 跑完？
+
+GitHub · 社区建议 #212717 · 2026-11-11 · 已读原帖
+
+有人遇到 Copilot 先做审查，测试还在排队，意见里只说检查尚未完成。作者想设一个最长等待时间，回帖建议先试试检查通过后手动发起审查。
+
+**讨论焦点** 如果单元测试两分钟就有结果，集成测试却要半小时，哪一批结果值得等？哪些意见能先发？
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/212717)
+
+<a id="disc167"></a>
+
+### Copilot CLI 每轮都留检查点，提交图快看不清了
+
+GitHub · 功能请求 #5323 · 2026-11-02 · 已读原帖
+
+用户在显示所有引用的 Git 工具里，看到了大量 Agent 检查点，连只读问答也会留下记录。帖子提出了单独保存、允许关闭或会话结束时清理等方案。
+
+**讨论焦点** 检查点放在仓库里方便回退。哪些操作确实需要留档，哪些只需要短期撤销？
+
+github/copilot-cli · 查阅时 Issue 仍开放。这些是额外的 Git 引用，不能据此认定主分支增加了提交。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/github/copilot-cli/issues/5323)
+
+<a id="disc157"></a>
+
+### 一天涨了 93 颗 Star，为什么没上 GitHub Trending？
+
+GitHub · 社区提问 #208864 · 2026-09-26 · 已读原帖
+
+作者说自己的第一个开源项目经推广后，24 小时内新增 93 颗 Star。他在同语言榜单上看到了涨幅更小的项目，想知道新仓库有没有等待期。
+
+**讨论焦点** 简历里写项目热度，除了某天的 Star 增量，还有哪些证据能说明有人持续使用？
+
+增长数字由发帖人提供。原帖未证实 Trending 的排序规则。
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/208864)
+
+<a id="disc159"></a>
+
+### 给外部贡献者设 PR 上限，能帮维护者省多少时间？
+
+GitHub · 社区公告 #198851 · 2026-06-12 · 已读原帖
+
+GitHub 公告介绍了按贡献者限制同时开放的 PR 数量，以及为受信贡献者设置例外的做法。评论里有人建议，已经认领 Issue 的人也应当有机会直接提 PR。
+
+**讨论焦点** 一个新人把改动拆成三个能单独审阅的小 PR，却撞上了上限。项目该怎样鼓励小步提交？
+
+查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/198851)
