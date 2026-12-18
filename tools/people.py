@@ -509,6 +509,7 @@ def build_people_index():
     )
     lines = [
         '# 人物目录', '',
+        '[热点人物与资料核对](people-in-the-news.md)', '',
         f'[打开网页版]({people_url()}) · [只看大模型人物]({people_url("llm")}) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)', '',
         f'[国内高校与科研院所](people-by-team.md#teams-{ACADEMIC_TEAM_GROUP}) · [在网页版按院校和方向筛选]({people_url(focus=ACADEMIC_FOCUS)})', '',
         f'[国内领军人物详档](people-domestic-leaders.md) · [网页版查详情]({people_url(focus=DOMESTIC_LEADERS_FOCUS)})', '',

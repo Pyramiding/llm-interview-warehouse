@@ -10,6 +10,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 from career import build_career_indexes
 from discussions import build_discussion_index
+from trending import build_trending_index
 from layoffs import build_layoff_index
 from people import build_people_index
 from recruiting import build_recruiting_index
@@ -284,6 +285,7 @@ def main():
     build_career_indexes(recruiting)
     build_technology_indexes(recruiting, TOPICS)
     build_discussion_index()
+    build_trending_index()
     build_layoff_index(recruiting['jobs'])
     build_people_index()
     interviews = read_json(ROOT/'data/interviews.json')

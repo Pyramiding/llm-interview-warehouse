@@ -82,6 +82,7 @@
           <a href="./career.html?module=competitions">算法竞赛</a>
           <a data-library-view="people" href="?view=people#library">人物目录</a>
           <a class="discussions-entry" data-library-view="discussions" href="?view=discussions#library">逛话题</a>
+          <a href="./trending.html">GitHub 热榜 ↗</a>
           <a class="layoffs-entry" data-library-view="layoffs" href="?view=layoffs#library">裁员动态</a>
         </nav>
         <p class="update-note">面经更新于 <time datetime="__AS_OF__">__AS_OF__</time></p>
@@ -129,9 +130,15 @@
 
     <div class="library-heading" id="library" data-view="interviews">
       <h2 id="library-title">面经原帖</h2>
-      <p id="discussion-caption" class="discussion-caption" hidden>算法和大模型圈最近在聊什么？从模型实测、工程踩坑到求职故事，点原帖接着看。</p>
+      <nav id="discussion-caption" class="people-shortcuts" aria-label="话题快捷入口" hidden>
+        <a class="topic-link" href="./trending.html">GitHub Trending · __TRENDING_COUNT__ 个项目 ↗</a>
+        <a class="topic-link" href="?view=discussions&amp;discussion_category=spotlight#library">热点人物</a>
+        <a class="topic-link" href="?view=discussions&amp;platform=GitHub#library">GitHub 讨论</a>
+        <a class="topic-link" href="__REPO_URL__/blob/main/docs/people-in-the-news.md" target="_blank" rel="noopener noreferrer">人物时间线与出处 ↗</a>
+      </nav>
       <p id="layoff-caption" class="discussion-caption" hidden>按公司或平台查公开动态。最近核验 <time datetime="__LAYOFF_CHECKED__">__LAYOFF_CHECKED__</time>。<a href="__LAYOFF_REDNOTE_SEARCH__" target="_blank" rel="noopener noreferrer">小红书站内搜索（需登录）</a></p>
       <nav id="people-shortcuts" class="people-shortcuts" aria-label="人物快捷入口" hidden>
+        <a class="topic-link" href="?view=discussions&amp;discussion_category=spotlight#library">热点人物</a>
         <a class="topic-link" data-library-view="people" href="?view=people&amp;people_area=llm#library">大模型人物</a>
         <a class="topic-link" data-library-view="people" href="?view=people&amp;people_area=foundations#library">计算机与 AI 基础</a>
         <a class="topic-link" href="?view=people&amp;people_focus=domestic-leaders#library">国内领军人物</a>

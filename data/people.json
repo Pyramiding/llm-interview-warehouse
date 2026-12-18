@@ -13350,6 +13350,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "PPL6182",
+      "title": "孙俊涵",
+      "aliases": [
+        "Junhan Sun"
+      ],
+      "area": "multimodal-models",
+      "homepage_kind": "personal",
+      "url": "https://davidsunok.github.io/",
+      "scholar_url": "https://scholar.google.com/citations?user=CoqxbcUAAAAJ",
+      "keywords": [
+        "世界模型",
+        "具身智能",
+        "JEPA",
+        "SADL",
+        "表征坍塌"
+      ],
+      "summary": "浙江大学计算机方向博士生，研究预测表征、世界模型和具身控制。第一作者预印本 SADL 研究 JEPA 编码器的表征坍塌，比较了不同随机种子下的训练稳定性。",
+      "evidence_label": "SADL 预印本",
+      "evidence_url": "https://arxiv.org/abs/2611.21596",
+      "affiliations": {
+        "zju-cs": {
+          "credit": "SADL 项目页将孙俊涵列为第一作者，署名浙江大学 CAD&CG 实验室。",
+          "url": "https://zju3dv.github.io/SADL/"
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-motion="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按方向查大模型、Agent 和 LLM Infra 开源项目，对比 GitHub Trending 日、周、月榜新增 Star。">
+  <meta name="theme-color" content="#070b1b">
+  <meta name="site-version" content="__SITE_VERSION__">
+  <link rel="canonical" href="__SITE_URL__trending.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./styles.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./technology.css?v=__SITE_VERSION__">
+  <link rel="stylesheet" href="./trending.css?v=__SITE_VERSION__">
+  <title>GitHub Trending · 大模型面经仓库</title>
+  <script type="module" src="./trending.js?v=__SITE_VERSION__"></script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">跳到项目列表</a>
+  __HUB_HEADER__
+  <main class="page-shell trending">
+    <header>
+      <div class="snapshot"><time datetime="__TRENDING_DATE__">__TRENDING_DATE__</time> · 北京时间 __TRENDING_WINDOW__ · 榜单快照</div>
+      <h1>GitHub <span class="title-accent">Trending</span></h1>
+      <p>从 GitHub 全站和语言榜中选出 __TRENDING_COUNT__ 个开源项目。点项目名读仓库，点新增数看原榜。</p>
+      <nav aria-label="相关内容">
+        <a href="./?view=discussions&amp;platform=GitHub#library">GitHub 讨论</a>
+        <a href="./?view=discussions&amp;discussion_category=spotlight#library">热点人物</a>
+        <a href="__REPO_URL__/blob/main/docs/github-trending.md">在仓库阅读 ↗</a>
+      </nav>
+    </header>
+    <search hidden>
+      <form action="./trending.html" method="get">
+        <fieldset>
+          <legend>方向</legend>
+          <input type="radio" id="tr-all" name="direction" value="" checked><label for="tr-all">全部</label>
+          <input type="radio" id="tr-model" name="direction" value="model"><label for="tr-model">大模型与应用</label>
+          <input type="radio" id="tr-agent" name="direction" value="agent"><label for="tr-agent">Agent</label>
+          <input type="radio" id="tr-infra" name="direction" value="infra"><label for="tr-infra">LLM Infra</label>
+        </fieldset>
+        <div><label for="query">搜索项目</label>
+          <input id="query" name="q" type="search" placeholder="仓库、任务或技术，如 MoE" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="100">
+        </div>
+        <div><label for="order">排序与周期</label>
+          <select id="order" name="sort">
+            <option value="stars">总 Star 从高到低</option>
+            <option value="monthly">月榜新增从高到低</option>
+            <option value="weekly">周榜新增从高到低</option>
+            <option value="daily">日榜新增从高到低</option>
+          </select>
+        </div>
+        <button type="reset">重置</button>
+      </form>
+    </search>
+    <div class="result-line">
+      <p role="status">共 __TRENDING_COUNT__ 个项目</p>
+      <details><summary>统计说明 · 百分比为估算</summary>
+        <p>__TRENDING_METHOD__</p>
+      </details>
+    </div>
+    <ol id="projects" tabindex="-1">__TRENDING_ROWS__</ol>
+    <a class="back" href="#top">回到顶部 ↑</a>
+  </main>
+</body>
+</html>

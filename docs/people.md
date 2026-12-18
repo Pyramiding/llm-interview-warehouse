@@ -1,5 +1,7 @@
 # 人物目录
 
+[热点人物与资料核对](people-in-the-news.md)
+
 [打开网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=people#library) · [只看大模型人物](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_area=llm#library) · [按公司或实验室](people-by-team.md) · [国内公司传统 AI](people-domestic-industry.md) · [领军人物与新一代](people-highlights.md) · [回到仓库首页](../README.md)
 
 [国内高校与科研院所](people-by-team.md#teams-academic-domestic) · [在网页版按院校和方向筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_focus=domestic-academia#library)
@@ -10,7 +12,7 @@
 
 [字节跳动与 Seed 人物](people-bytedance-seed.md) · [在网页版查 Seed](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library)
 
-共收录 6181 位，其中大模型专题 1774 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
+共收录 6182 位，其中大模型专题 1775 位。简介从有代表性的研究、系统或项目切入。个人维护的网站、机构档案和学术作者页各有标注。
 
 [国内企业论文作者名录](people-publications.md) · [国内学术论文作者名录](people-academia.md) · [海外企业论文作者名录](people-overseas-industry.md) · [海外学术论文作者名录](people-overseas-academia.md)
 
@@ -311,6 +313,7 @@
 - <a id="ppl6177"></a>**Xin Yan**。个人主页列有 Seedream 图像生成项目。署名的 Presto 论文研究利用分段跨注意力和多样化数据进行长视频生成。 [个人主页](https://cakeyan.github.io/) · [Presto · 视频扩散论文](https://arxiv.org/abs/2412.01316)
 - <a id="ppl6178"></a>**郑光聪 Guangcong Zheng**。从事视频生成和高效注意力研究。Compact Attention 论文利用时空稀疏结构降低视频生成的注意力开销。 [个人主页](https://zgctroy.github.io/guangcongzheng.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=i1PqK7kAAAAJ) · [Compact Attention](https://arxiv.org/abs/2508.12969)
 - <a id="ppl6180"></a>**Xin Chen（视频生成）**。个人主页介绍其在字节从事视频生成，并列出 Seedance 2.0 等公开项目以及多模态研究贡献。 [个人主页](https://chenxin.tech/) · [Seedance 2.0 项目页](https://seed.bytedance.com/zh/seedance2_0)
+- <a id="ppl6182"></a>**孙俊涵**。浙江大学计算机方向博士生，研究预测表征、世界模型和具身控制。第一作者预印本 SADL 研究 JEPA 编码器的表征坍塌，比较了不同随机种子下的训练稳定性。 [个人主页](https://davidsunok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CoqxbcUAAAAJ) · [SADL 预印本](https://arxiv.org/abs/2611.21596)
 
 **跨领域人物**
 

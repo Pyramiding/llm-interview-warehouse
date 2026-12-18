@@ -7,7 +7,8 @@
     "applications": "产品与业务",
     "careers": "求职与职场",
     "research": "算法与研究",
-    "opensource": "开源与协作"
+    "opensource": "开源与协作",
+    "spotlight": "热点人物"
   },
   "discussions": [
     {
@@ -3022,6 +3023,38 @@
       "summary": "SGLang 提案附了 DeepSeek-V4.1-Flash 的数学题对照实验。提高推理段温度后，作者观察到截断减少。推理温度相同时，两组不同输出温度的总答对数只差一次。",
       "angle": "数学题只要交一个结果，工具调用还要满足字段约束。换成后者，应该怎样同时看正确率、格式错误和重复生成？",
       "note": "sgl-project/sglang · 查阅时 Issue 仍开放。原帖用 60 道 AIME 题、两个随机种子、三组温度共做 360 次采样，未独立复跑。",
+      "verification": "opened",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": "DISC202",
+      "title": "孙俊涵称已解决 JEPA，公开实验验证了哪一步？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-12-13",
+      "post_type": "研究者发言",
+      "url": "https://x.com/DavidSunok47/status/2132123317746499813",
+      "summary": "浙江大学博士生孙俊涵在 X 上称已解决 JEPA，并表示会开源。此前他与合作者公开的 SADL 预印本研究的是表征坍塌，即编码器把不同输入映射得过于相似。论文在特定任务上比较了十个随机种子的训练结果。",
+      "angle": "解决表征坍塌之后，模型能否在没见过的环境里预测动作后果？怎样分别测表征质量、规划成功率和跨任务泛化？",
+      "note": "X 直页受限，发言按公开镜像和 IT 之家 12 月 15 日报道核对。SADL 首版早于发帖，未确认它就是帖中预告的工作。现有材料不足以验证对整个 JEPA 方向的概括。",
+      "evidence_url": "https://arxiv.org/abs/2611.21596",
+      "evidence_label": "SADL 预印本与版本记录",
+      "verification": "excerpt",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": "DISC203",
+      "title": "交嵘智能张林引发讨论，万亿参数和机器人能力有什么关系？",
+      "platform": "澎湃新闻",
+      "category": "spotlight",
+      "published": "2026-12-18",
+      "post_type": "澎湃号文章",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34726203?commTag=true",
+      "summary": "澎湃号·湃客文章将交嵘智能创始人张林与网传群聊联系起来，转述了半年内发布万亿参数人形机器人和筹集千亿元资金的计划。红星新闻另行查询了企业登记信息，报道说发稿前未获公司答复。",
+      "angle": "评估具身智能项目时，先问总参数中有多少在每次决策时激活，推理放在机身还是云端。再看真实任务成功率、控制延迟和人工接管频次。",
+      "note": "澎湃号文章由入驻作者发布。红星新闻只称“张某”。未独立核实群聊全貌及上海交通大学校友身份，未查到上述资金到账或产品发布的可核实凭据。",
+      "evidence_url": "https://weibo.com/2/detail/5377234036591151",
+      "evidence_label": "红星新闻 12 月 17 日报道",
       "verification": "opened",
       "accessed": "2026-12-18"
     }

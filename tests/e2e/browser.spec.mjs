@@ -1,4 +1,7 @@
 import {test, expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+
+const trending = JSON.parse(readFileSync(new URL('../../data/github-trending.json', import.meta.url), 'utf8'));
 
 // Exercise the built site through real browser events. Never contact third-party
 // sources or the production analytics service from CI.
@@ -235,6 +238,34 @@ test('catalog search finds archived JDs and links to company interviews', async 
   await expect(jd).toBeHidden();
   await expect(page.locator('#tab-interviews')).toHaveAttribute('aria-selected', 'true');
   await expect(page.locator('#company-filter')).toHaveValue('字节');
+});
+
+test('trending keeps each reporting period separate and restores a filtered URL', async ({page}) => {
+  await ready(page);
+  await page.getByRole('link', {name: /GitHub 热榜/}).click();
+  const rows = page.locator('#projects li:visible');
+  await expect(rows).toHaveCount(trending.projects.length);
+  const order = page.getByLabel('排序与周期');
+  for (const period of ['daily', 'weekly', 'monthly']) {
+    await order.selectOption(period);
+    const expected = trending.projects.filter(p => p.placements[period])
+      .sort((a, b) => b.placements[period].added - a.placements[period].added || b.stars - a.stars);
+    await expect(rows).toHaveCount(expected.length);
+    const actual = await rows.evaluateAll(items => items.map(item => item.querySelector('h2 a').href));
+    expect(actual).toEqual(expected.map(p => 'https://github.com/' + p.repo));
+  }
+  await page.locator('label[for="tr-infra"]').click();
+  const first = await rows.first().locator('h2 a').getAttribute('href');
+  await page.getByLabel('搜索项目').fill(first.split('github.com/')[1]);
+  await expect(rows).toHaveCount(1);
+  await page.reload();
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first().locator('h2 a')).toHaveAttribute('href', first);
+  await expect(page.locator('#tr-infra')).toBeChecked();
+  await expect(order).toHaveValue('monthly');
+  await page.getByRole('button', {name: '重置'}).click();
+  await expect(rows).toHaveCount(trending.projects.length);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
 test('discussion board filters, bookmarks and restores a shared thread', async ({page}) => {

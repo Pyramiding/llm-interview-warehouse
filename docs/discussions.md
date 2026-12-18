@@ -6,13 +6,13 @@
 大厂动态收录日报、人事报道和社区观点。有对应的公司回应、公告或报道时，附在条目下方。
 日期为原帖发布时间。部分页面需登录或在 App 里继续阅读，已知限制见各条备注。
 
-共 201 条，按话题分组，组内按发帖日期倒序。
+共 203 条，按话题分组，组内按发帖日期倒序。
 
-[大厂动态（56）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource)
+[大厂动态（56）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource) · [热点人物（2）](#discussions-spotlight)
 
 在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（28）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（20）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library)
 
-[GitHub 话题索引](github-discussions.md)按方向列出原帖、关联 Issue 和 PR，方便追查改动进展。
+[GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)
 
 <a id="discussions-bigtech"></a>
 
@@ -2805,3 +2805,35 @@ GitHub 公告介绍了按贡献者限制同时开放的 PR 数量，以及为受
 **讨论焦点** 一个新人把改动拆成三个能单独审阅的小 PR，却撞上了上限。项目该怎样鼓励小步提交？
 
 查阅于 2026-12-18 · [看原帖](https://github.com/orgs/community/discussions/198851)
+
+<a id="discussions-spotlight"></a>
+
+## 热点人物
+
+<a id="disc203"></a>
+
+### 交嵘智能张林引发讨论，万亿参数和机器人能力有什么关系？
+
+澎湃新闻 · 澎湃号文章 · 2026-12-18 · 已读原帖
+
+澎湃号·湃客文章将交嵘智能创始人张林与网传群聊联系起来，转述了半年内发布万亿参数人形机器人和筹集千亿元资金的计划。红星新闻另行查询了企业登记信息，报道说发稿前未获公司答复。
+
+**讨论焦点** 评估具身智能项目时，先问总参数中有多少在每次决策时激活，推理放在机身还是云端。再看真实任务成功率、控制延迟和人工接管频次。
+
+澎湃号文章由入驻作者发布。红星新闻只称“张某”。未独立核实群聊全貌及上海交通大学校友身份，未查到上述资金到账或产品发布的可核实凭据。
+
+查阅于 2026-12-18 · [看原帖](https://www.thepaper.cn/newsDetail_forward_34726203?commTag=true) · [红星新闻 12 月 17 日报道](https://weibo.com/2/detail/5377234036591151)
+
+<a id="disc202"></a>
+
+### 孙俊涵称已解决 JEPA，公开实验验证了哪一步？
+
+X · 研究者发言 · 2026-12-13 · 已读公开摘录
+
+浙江大学博士生孙俊涵在 X 上称已解决 JEPA，并表示会开源。此前他与合作者公开的 SADL 预印本研究的是表征坍塌，即编码器把不同输入映射得过于相似。论文在特定任务上比较了十个随机种子的训练结果。
+
+**讨论焦点** 解决表征坍塌之后，模型能否在没见过的环境里预测动作后果？怎样分别测表征质量、规划成功率和跨任务泛化？
+
+X 直页受限，发言按公开镜像和 IT 之家 12 月 15 日报道核对。SADL 首版早于发帖，未确认它就是帖中预告的工作。现有材料不足以验证对整个 JEPA 方向的概括。
+
+查阅于 2026-12-18 · [看原帖](https://x.com/DavidSunok47/status/2132123317746499813) · [SADL 预印本与版本记录](https://arxiv.org/abs/2611.21596)

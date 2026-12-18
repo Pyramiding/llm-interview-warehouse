@@ -12,6 +12,7 @@ from build_indexes import (ROOT, TOPICS, access_label, normalized_companies,
                            platform, read_json, source_label, source_note)
 from career import career_catalog
 from discussions import VERIFICATION_LABELS as DISCUSSION_ACCESS_LABELS, load_discussions
+from trending import load_trending, trending_replacements
 from layoffs import (COMMUNITY_ACCESS_LABELS, REDNOTE_SEARCH_URL,
                      STATUS_LABELS as LAYOFF_STATUS_LABELS, load_layoffs)
 from people import (FOCUS_LABELS, HOMEPAGE_LABELS, SECTION_LABELS as PEOPLE_SECTION_LABELS,
@@ -24,10 +25,10 @@ SITE_URL = 'https://pyramiding.github.io/llm-interview-warehouse/'
 REPO_URL = 'https://github.com/Pyramiding/llm-interview-warehouse'
 STATIC_FILES = ('index.html', 'styles.css', 'app.js', 'core.mjs', 'effects.mjs',
                 'analytics.mjs', 'analytics-config.json', 'favicon.svg',
-                'technology.html', 'technology.css', 'technology.js',
+                'technology.html', 'technology.css', 'technology.js', 'trending.html', 'trending.css', 'trending.js',
                 'preparation.html', 'preparation.js', 'career.html', 'career.css', 'career.js', 'hub.mjs')
-HUB_PAGES = ('technology.html', 'preparation.html', 'career.html')
-VERSIONED_SCRIPTS = ('app.js', 'technology.js', 'preparation.js', 'career.js')
+HUB_PAGES = ('technology.html', 'preparation.html', 'career.html', 'trending.html')
+VERSIONED_SCRIPTS = ('app.js', 'technology.js', 'preparation.js', 'career.js', 'trending.js')
 
 
 def encoded(value):
@@ -199,6 +200,8 @@ def build(output=ROOT / '_site'):
     header_template = (ROOT / 'site/hub-header.html').read_text()
     digest = hashlib.sha256((encoded(catalog) + encoded(questions) + encoded(technology) + encoded(preparation) + encoded(career)).encode())
     digest.update(header_template.encode())
+    trending = load_trending()
+    digest.update(encoded(trending).encode())
     for name, content in sorted(assets.items()):
         digest.update(name.encode() + content)
     version = digest.hexdigest()[:12]
@@ -213,6 +216,7 @@ def build(output=ROOT / '_site'):
                     'CATALOG_DATA': script_json(catalog), 'QUESTION_DATA': script_json(questions),
                     'TECHNOLOGY_DATA': script_json(technology), 'PREPARATION_DATA': script_json(preparation),
                     'CAREER_DATA': script_json(career)}
+    replacements.update(trending_replacements(trending))
     output = Path(output)
     (output / 'data').mkdir(parents=True, exist_ok=True)
     for name, content in assets.items():
@@ -232,7 +236,7 @@ def build(output=ROOT / '_site'):
     (output / 'data/career.json').write_text(encoded(career) + '\n')
     (output / '.nojekyll').write_text('')
     (output / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + SITE_URL + 'sitemap.xml\n')
-    pages = (SITE_URL, SITE_URL + 'technology.html', SITE_URL + 'preparation.html', SITE_URL + 'career.html')
+    pages = (SITE_URL, *(SITE_URL + name for name in HUB_PAGES))
     locations = ''.join(f'<url><loc>{xml_escape(url)}</loc></url>\n' for url in pages)
     (output / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

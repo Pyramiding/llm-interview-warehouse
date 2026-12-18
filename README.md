@@ -72,6 +72,8 @@
 
 ## 人物目录
 
+[热点人物](docs/people-in-the-news.md) · [孙俊涵与 JEPA](docs/people-in-the-news.md#junhan-sun) · [交嵘智能张林与人形机器人计划](docs/people-in-the-news.md#zhang-lin) · [网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=spotlight#library)
+
 [六家大模型团队人物](docs/people-model-teams.md) · [按研究方向查](docs/people-model-teams.md#model-directions)。收录阿里通义、腾讯混元、DeepSeek、Kimi、智谱和 MiniMax 研究者。
 
 [字节跳动与 Seed 人物](docs/people-bytedance-seed.md) · [网页版查 Seed](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=seed#library)
@@ -88,6 +90,14 @@
 传统方向 · [搜索与信息检索](docs/people.md#information-retrieval) · [计算广告](docs/people.md#computational-advertising) · [推荐系统](docs/people.md#recommender-systems) · [自然语言处理](docs/people.md#natural-language-processing) · [计算机视觉](docs/people.md#computer-vision) · [语音与音频](docs/people.md#speech-and-audio) · [图学习与数据挖掘](docs/people.md#graph-learning-and-mining)
 
 ## 话题区
+
+### GitHub Trending
+
+[打开项目榜](https://pyramiding.github.io/llm-interview-warehouse/trending.html) · [大模型与应用](docs/github-trending.md#trending-model) · [Agent](docs/github-trending.md#trending-agent) · [LLM Infra](docs/github-trending.md#trending-infra)
+
+每个项目都附仓库链接、用途、Star 总数和上榜周期内的新增量。网页版可按日榜、周榜、月榜分别比较。
+
+### 社区讨论
 
 [全部话题](docs/discussions.md) · [只看 GitHub](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [只看大厂动态](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=bigtech#library)
 
@@ -109,6 +119,7 @@
 
 ## 最近更新
 
+- **2026-12-18** 收录 [50 个 GitHub Trending 项目](docs/github-trending.md)，新增[热点人物](docs/people-in-the-news.md)，整理孙俊涵和张林相关的公开材料。
 - **2026-12-18** 新增 [45 条 GitHub 话题](docs/github-discussions.md)，涉及开源协作、Agent 记忆与自进化、强化学习、推理和评测，另附 15 条关联链接。
 - **2026-12-16** [四个方向的大厂面经](docs/interviews/frontier-cases.md)新增 51 篇记录和 153 个问题，另补充腾讯算法岗二面内容。
 - **2026-12-16** 补充[十个前沿实验](docs/technology/frontiers-2026-12.md#labs)，每篇附可运行代码、预期输出和两道面试题。

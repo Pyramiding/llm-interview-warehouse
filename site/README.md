@@ -4,6 +4,7 @@
 
 | 想查什么 | 入口 |
 |---|---|
+| 按方向看 GitHub Trending 新增 Star | [项目榜](https://pyramiding.github.io/llm-interview-warehouse/trending.html) · [Markdown 快照](../docs/github-trending.md) |
 | 面经、题解、岗位、人物和行业动态 | [首页资料库](https://pyramiding.github.io/llm-interview-warehouse/#library) |
 | 按岗位方向或一条 JD 准备 | [岗位备战路线](https://pyramiding.github.io/llm-interview-warehouse/preparation.html) |
 | 公司与团队、工业案例、技能与开源实验 | [团队与技术](https://pyramiding.github.io/llm-interview-warehouse/technology.html) |

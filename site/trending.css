@@ -1,0 +1,92 @@
+.trending {
+  max-inline-size: 1280px;
+  padding-block: clamp(1.25rem, 4vw, 3.5rem);
+  overflow-wrap: anywhere;
+}
+.trending header { margin-block-end: 1rem; }
+.snapshot { font-size: .84rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.snapshot time { color: var(--cyan); font-weight: 650; }
+.trending h1 { margin: .25rem 0; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.25; letter-spacing: -.035em; }
+.trending p { margin: .4rem 0; color: var(--muted); }
+.trending nav, .result-line { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: start; }
+.trending nav a, .back { color: var(--blue); display: inline-flex; align-items: center; min-block-size: 3rem; }
+.trending a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.trending form {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  display: grid;
+  align-items: end;
+  gap: 1rem;
+  padding: 1rem;
+  grid-template-columns: auto minmax(12rem, 1fr) auto auto;
+}
+.trending fieldset { display: flex; margin: 0; border: 0; padding: 0; min-inline-size: 0; }
+.trending legend, .trending form div label { display: block; color: var(--muted); padding: 0 0 .25rem; font-size: .84rem; }
+.trending fieldset input { position: absolute; inline-size: 1px; block-size: 1px; clip-path: inset(50%); }
+.trending fieldset label, .trending button, .trending select, #query {
+  min-block-size: 3rem;
+  padding: .625rem .875rem;
+  background: var(--panel);
+  border: 1px solid var(--subtle);
+  color: var(--fg);
+  border-radius: .6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.trending select, #query { inline-size: 100%; min-inline-size: 0; }
+#query { cursor: text; }
+.trending fieldset label { border-radius: 0; text-align: center; }
+.trending fieldset label:first-of-type { border-radius: .6rem 0 0 .6rem; }
+.trending fieldset label:last-of-type { border-radius: 0 .6rem .6rem 0; }
+.trending fieldset input:checked + label { background: var(--accent); color: var(--accent-fg); font-weight: 700; }
+.trending fieldset input:focus-visible + label, .trending :focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+.trending button:hover, .trending fieldset label:hover { border-color: var(--cyan); }
+.result-line { margin-block: .5rem; justify-content: space-between; align-items: baseline; }
+.result-line p { font-variant-numeric: tabular-nums; }
+.result-line summary { cursor: pointer; color: var(--blue); padding-block: .8rem; }
+.result-line details[open] { flex-basis: 100%; }
+#projects { list-style: none; margin: 0; padding: 0; scroll-margin-block-start: 8rem; }
+#projects li {
+  --tone: var(--cyan);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.6rem;
+  padding: 1.35rem;
+  margin-block-end: .85rem;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--tone);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+#projects li[hidden] { display: none; }
+#projects li[data-direction="agent"] { --tone: var(--violet); }
+#projects li[data-direction="infra"] { --tone: var(--blue); }
+#projects li:hover { background: var(--surface-hover); }
+#projects h2 { margin: .2rem 0; font-size: 1.15rem; }
+#projects p { margin: 0; }
+#projects .topic { color: var(--tone); font-size: .84rem; font-weight: 600; }
+#projects dl { margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; align-self: center; }
+#projects dt, #projects small { color: var(--muted); font-size: .8rem; }
+#projects dd { margin: .25rem 0 0; font-variant-numeric: tabular-nums; }
+#projects b { font-size: 1.125rem; display: block; }
+#projects dd a { min-block-size: 3rem; display: block; color: var(--cyan); }
+#projects dd span, #projects small { display: block; }
+#projects .missing { color: var(--subtle); }
+@media (max-width: 65rem) {
+  .trending form { grid-template-columns: 1fr auto auto; }
+  .trending fieldset { grid-column: 1 / -1; }
+  #projects li { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 42rem) {
+  .trending form { grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; padding: .8rem; }
+  .trending form div:first-of-type { grid-column: 1 / -1; }
+  .trending fieldset, #projects dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trending fieldset label, .trending fieldset label:first-of-type, .trending fieldset label:last-of-type {
+    border-radius: .35rem; padding-inline: .2rem;
+  }
+  .trending select, .trending button { padding-inline: .45rem; }
+  #projects li { padding: 1rem; }
+  #projects dl { border-block-start: 1px solid var(--line); padding-block-start: .75rem; }
+  #projects b { font-size: 1.025rem; }
+}

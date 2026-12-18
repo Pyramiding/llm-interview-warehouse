@@ -72,6 +72,7 @@ def build_github_index(rows, categories):
     groups = {key: [row for row in github if row['category'] == key] for key in categories}
     lines = [
         '# GitHub 话题索引', '',
+        '[GitHub Trending 项目与涨星记录](github-trending.md)', '',
         f'[在网页筛选这 {len(github)} 条话题]({SITE_URL}?{query}#library) · [全部来源](discussions.md) · [仓库首页](../README.md)', '',
         '点标题读中文摘要和讨论焦点，点来源看原帖。日期按发帖或创建 PR 的时间排列，合并时间见条目备注。',
         '提案记录的是作者的建议。PR 已合并只说明代码进入了目标分支，具体版本是否包含该改动还要查发布记录。', '',
@@ -119,7 +120,7 @@ def build_discussion_index():
     if channel_links:
         lines.extend(['在网页按来源浏览 ' + ' · '.join(channel_links), ''])
     build_github_index(rows, data['categories'])
-    lines.extend(['[GitHub 话题索引](github-discussions.md)按方向列出原帖、关联 Issue 和 PR，方便追查改动进展。', ''])
+    lines.extend(['[GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)', ''])
     for category, label in data['categories'].items():
         selected = by_category[category]
         if not selected:

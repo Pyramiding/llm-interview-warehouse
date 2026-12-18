@@ -1,5 +1,7 @@
 # GitHub 话题索引
 
+[GitHub Trending 项目与涨星记录](github-trending.md)
+
 [在网页筛选这 50 条话题](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [全部来源](discussions.md) · [仓库首页](../README.md)
 
 点标题读中文摘要和讨论焦点，点来源看原帖。日期按发帖或创建 PR 的时间排列，合并时间见条目备注。

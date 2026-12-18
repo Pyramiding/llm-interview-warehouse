@@ -1128,11 +1128,12 @@
 
 <a id="team-zju-cs"></a>
 
-### 浙江大学 / 计算机学院（1 位）
+### 浙江大学 / 计算机学院（2 位）
 
 [在网页筛选](https://pyramiding.github.io/llm-interview-warehouse/?view=people&people_team=zju-cs#library) · [团队官网或项目](https://www.cs.zju.edu.cn/)
 
 - **[王灿 Can Wang](people.md#ppl420)** · 浙江大学教师主页及预印本的浙江大学署名。 [机构人物页](https://person.zju.edu.cn/en/wangcan) · [Google Scholar](https://scholar.google.com/citations?user=C63q3HoAAAAJ) · [Making Collaborative Signals Count: Graph-Aware Large Language Models for Sequential Recommendation](https://arxiv.org/abs/2608.12184)
+- **[孙俊涵](people.md#ppl6182)** · SADL 项目页将孙俊涵列为第一作者，署名浙江大学 CAD&CG 实验室。 [个人主页](https://davidsunok.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CoqxbcUAAAAJ) · [SADL 预印本](https://arxiv.org/abs/2611.21596) · [团队或任职出处](https://zju3dv.github.io/SADL/)
 
 <a id="team-nju-nlp"></a>
 

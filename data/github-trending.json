@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-18",
+  "window": "20:28–20:29",
+  "note": "本期 gemini-skills 的全站日榜新增 711，Python 周榜新增 570，均保留原榜数值。",
+  "projects": [
+    {
+      "repo": "jingyaogong/minimind",
+      "direction": "model",
+      "tag": "从零预训练",
+      "summary": "用小规模语言模型串起分词、预训练和指令微调。可以沿着同一份模型定义，比较不同训练阶段怎样构造输入和标签。",
+      "stars": 77405,
+      "placements": {
+        "monthly": {
+          "board": "all",
+          "rank": 14,
+          "added": 11949
+        }
+      }
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "direction": "model",
+      "tag": "微调与量化",
+      "summary": "为本地微调提供模型加载、低显存训练和导出工具。适合比较不同精度、上下文长度对可训练批大小的影响。",
+      "stars": 84562,
+      "placements": {
+        "monthly": {
+          "board": "python",
+          "rank": 8,
+          "added": 5009
+        },
+        "weekly": {
+          "board": "python",
+          "rank": 16,
+          "added": 1379
+        }
+      }
+    },
+    {
+      "repo": "NVIDIA-NeMo/Nemotron",
+      "direction": "model",
+      "tag": "模型与数据",
+      "summary": "NVIDIA 汇集的 Nemotron 训练方案、数据集和使用示例。按具体模型查找相应的训练流程与评测材料。",
+      "stars": 2697,
+      "placements": {
+        "monthly": {
+          "board": "jupyter-notebook",
+          "rank": 6,
+          "added": 347
+        },
+        "weekly": {
+          "board": "jupyter-notebook",
+          "rank": 2,
+          "added": 112
+        }
+      }
+    },
+    {
+      "repo": "rasbt/LLMs-from-scratch",
+      "direction": "model",
+      "tag": "从零预训练",
+      "summary": "用 PyTorch 逐步实现 GPT 风格的语言模型。从文本切片到注意力、权重加载和指令微调，都有分章节代码。",
+      "stars": 110154,
+      "placements": {
+        "monthly": {
+          "board": "jupyter-notebook",
+          "rank": 13,
+          "added": 1762
+        },
+        "weekly": {
+          "board": "jupyter-notebook",
+          "rank": 10,
+          "added": 373
+        },
+        "daily": {
+          "board": "jupyter-notebook",
+          "rank": 14,
+          "added": 59
+        }
+      }
+    },
+    {
+      "repo": "karpathy/llm.c",
+      "direction": "model",
+      "tag": "训练实现",
+      "summary": "用 C 和 CUDA 写出 GPT 训练过程。适合对照高层框架，逐层检查前向、梯度与显存分配。",
+      "stars": 31739,
+      "placements": {
+        "monthly": {
+          "board": "cuda",
+          "rank": 2,
+          "added": 267
+        },
+        "weekly": {
+          "board": "cuda",
+          "rank": 3,
+          "added": 68
+        },
+        "daily": {
+          "board": "cuda",
+          "rank": 7,
+          "added": 8
+        }
+      }
+    },
+    {
+      "repo": "huggingface/tokenizers",
+      "direction": "model",
+      "tag": "分词",
+      "summary": "Hugging Face 的 Rust 分词库。把规范化、预切分、词表训练与编码拆开，可以比较同一段中英文在不同词表下的长度。",
+      "stars": 11424,
+      "placements": {
+        "daily": {
+          "board": "rust",
+          "rank": 11,
+          "added": 10
+        }
+      }
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "direction": "model",
+      "tag": "时序基础模型",
+      "summary": "将金融市场的 K 线序列编码为离散符号，再预测后续序列。可用来理解时序分词与文本分词的差异。",
+      "stars": 50086,
+      "placements": {
+        "weekly": {
+          "board": "all",
+          "rank": 14,
+          "added": 1358
+        }
+      }
+    },
+    {
+      "repo": "Wan-Video/Wan2.2",
+      "direction": "model",
+      "tag": "视频生成",
+      "summary": "万相视频生成模型，提供文生视频、图生视频等推理入口。可对照不同任务的条件输入和显存要求。",
+      "stars": 20206,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 15,
+          "added": 646
+        }
+      }
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "direction": "model",
+      "tag": "反思优化",
+      "summary": "让模型阅读运行反馈，提出新的提示词或代码候选，再用多目标搜索筛选版本。适合研究 Agent 如何从失败样例中改进。",
+      "stars": 7890,
+      "placements": {
+        "monthly": {
+          "board": "jupyter-notebook",
+          "rank": 16,
+          "added": 419
+        }
+      }
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "direction": "model",
+      "tag": "检索增强生成",
+      "summary": "把文档解析、切分、检索和生成接在一起。可以从答案的引用反查原文，区分切分错误和召回遗漏。",
+      "stars": 95663,
+      "placements": {
+        "daily": {
+          "board": "go",
+          "rank": 19,
+          "added": 38
+        }
+      }
+    },
+    {
+      "repo": "Tencent/WeKnora",
+      "direction": "model",
+      "tag": "知识库",
+      "summary": "腾讯的文档问答和知识管理项目。既能把文件组织成可检索的知识库，也能观察 Agent 怎样将多份资料整理成 Wiki。",
+      "stars": 39676,
+      "placements": {
+        "daily": {
+          "board": "go",
+          "rank": 15,
+          "added": 49
+        }
+      }
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "direction": "model",
+      "tag": "评测与观测",
+      "summary": "收集模型调用和工具执行轨迹，结合模拟对话与评测定位错误。可追查一次失败发生在检索、生成还是工具调用。",
+      "stars": 3065,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 7,
+          "added": 684
+        }
+      }
+    },
+    {
+      "repo": "openai/openai-cookbook",
+      "direction": "model",
+      "tag": "应用示例",
+      "summary": "OpenAI 的公开代码与教程合集。按任务查找模型调用、工具使用和评测示例，适合为新方案先搭一个对照版本。",
+      "stars": 78439,
+      "placements": {
+        "monthly": {
+          "board": "jupyter-notebook",
+          "rank": 2,
+          "added": 1323
+        },
+        "weekly": {
+          "board": "jupyter-notebook",
+          "rank": 1,
+          "added": 671
+        }
+      }
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "direction": "agent",
+      "tag": "通用助手",
+      "summary": "Hermes 可以调用工具、保留跨会话记忆，并把重复任务整理成可复用技能。适合追踪一次用户纠正怎样影响后续任务。",
+      "stars": 274108,
+      "placements": {
+        "monthly": {
+          "board": "python",
+          "rank": 16,
+          "added": 10985
+        },
+        "weekly": {
+          "board": "all",
+          "rank": 12,
+          "added": 4257
+        }
+      }
+    },
+    {
+      "repo": "NousResearch/hermes-agent-self-evolution",
+      "direction": "agent",
+      "tag": "自进化",
+      "summary": "为 Hermes 提供基于 DSPy 和 GEPA 的优化实验，尝试改进技能、提示词或代码。阅读实验结果时要分清历史样例与新任务表现。",
+      "stars": 5999,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 19,
+          "added": 125
+        }
+      }
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "direction": "agent",
+      "tag": "长期记忆",
+      "summary": "把保存经历、按需召回和基于记忆反思拆为不同操作。适合测试偏好改变后，助手能否同时回答当前状态和历史问题。",
+      "stars": 74709,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 10,
+          "added": 6103
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "direction": "agent",
+      "tag": "工具调用",
+      "summary": "将有图形界面的软件封装成 Agent 可操作的命令行工具。可以对比同一任务用点击和结构化参数完成时的差异。",
+      "stars": 74530,
+      "placements": {
+        "monthly": {
+          "board": "all",
+          "rank": 5,
+          "added": 15649
+        }
+      }
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "direction": "agent",
+      "tag": "对话机器人",
+      "summary": "将模型、知识库和插件接到多个聊天平台。可以顺着一条消息查看如何选择工作流、维护会话和发送回复。",
+      "stars": 25749,
+      "placements": {
+        "weekly": {
+          "board": "all",
+          "rank": 5,
+          "added": 4378
+        }
+      }
+    },
+    {
+      "repo": "Tencent/LoopForge",
+      "direction": "agent",
+      "tag": "研发协作",
+      "summary": "腾讯的自托管编码流程工具。可以把不同编程助手、脚本和人工审批放进同一个交付流程，跟踪代码在哪一步通过验收。",
+      "stars": 6918,
+      "placements": {
+        "monthly": {
+          "board": "go",
+          "rank": 2,
+          "added": 4644
+        },
+        "daily": {
+          "board": "go",
+          "rank": 12,
+          "added": 68
+        }
+      }
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "direction": "agent",
+      "tag": "编程助手",
+      "summary": "可在终端等界面使用的编程 Agent，能切换模型提供方。适合对比同一仓库任务在不同模型上的工具调用和改动范围。",
+      "stars": 234081,
+      "placements": {
+        "daily": {
+          "board": "rust",
+          "rank": 9,
+          "added": 406
+        }
+      }
+    },
+    {
+      "repo": "openai/codex",
+      "direction": "agent",
+      "tag": "编程助手",
+      "summary": "OpenAI 的本地编程 Agent。可以从终端发起任务，查看它怎样读取仓库、执行命令、修改文件和呈现差异。",
+      "stars": 139029,
+      "placements": {
+        "weekly": {
+          "board": "rust",
+          "rank": 7,
+          "added": 1223
+        }
+      }
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "direction": "agent",
+      "tag": "编程运行时",
+      "summary": "MiniMax 将终端交互、无界面命令行和 SDK 接入同一个运行时。适合比较人在场的编程会话与流水线任务。",
+      "stars": 3862,
+      "placements": {
+        "weekly": {
+          "board": "typescript",
+          "rank": 5,
+          "added": 940
+        }
+      }
+    },
+    {
+      "repo": "obra/superpowers",
+      "direction": "agent",
+      "tag": "研发技能",
+      "summary": "把需求澄清、计划、测试驱动开发和代码审查拆成可复用技能。可以从一次需求变更观察哪些步骤需要重新执行。",
+      "stars": 340137,
+      "placements": {
+        "monthly": {
+          "board": "all",
+          "rank": 13,
+          "added": 23443
+        },
+        "daily": {
+          "board": "all",
+          "rank": 8,
+          "added": 715
+        }
+      }
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "direction": "agent",
+      "tag": "模型接入",
+      "summary": "为编码助手整理 Gemini API、SDK 与模型交互的使用指南。适合检查 Agent 写出的调用方式是否符合当前接口。",
+      "stars": 6335,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 5,
+          "added": 570
+        },
+        "daily": {
+          "board": "all",
+          "rank": 5,
+          "added": 711
+        }
+      }
+    },
+    {
+      "repo": "mattpocock/skills",
+      "direction": "agent",
+      "tag": "工程实践",
+      "summary": "Matt Pocock 公开的工程技能集，可以单独挑选需求梳理、测试或重构方法，观察不同任务怎样触发不同指导。",
+      "stars": 351480,
+      "placements": {
+        "daily": {
+          "board": "all",
+          "rank": 1,
+          "added": 1242
+        }
+      }
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "direction": "agent",
+      "tag": "多智能体",
+      "summary": "Python 框架，用于配置多个助手的分工、工具和调度。可把定时任务与支出限制放在一起考察。",
+      "stars": 10546,
+      "placements": {
+        "weekly": {
+          "board": "python",
+          "rank": 17,
+          "added": 651
+        }
+      }
+    },
+    {
+      "repo": "simular-ai/Agent-S",
+      "direction": "agent",
+      "tag": "电脑操作",
+      "summary": "用屏幕理解和动作执行完成桌面任务。可以沿一段交互记录区分看错控件、点错位置与任务规划出错。",
+      "stars": 13238,
+      "placements": {
+        "weekly": {
+          "board": "swift",
+          "rank": 3,
+          "added": 82
+        }
+      }
+    },
+    {
+      "repo": "agentscope-ai/AgentTeams",
+      "direction": "agent",
+      "tag": "多智能体",
+      "summary": "以 Matrix 房间组织多人和多个 Agent 的协作，保留任务交接与人工参与的过程。适合观察并发分工时如何同步状态。",
+      "stars": 6353,
+      "placements": {
+        "daily": {
+          "board": "go",
+          "rank": 11,
+          "added": 8
+        }
+      }
+    },
+    {
+      "repo": "upstash/context7",
+      "direction": "agent",
+      "tag": "上下文检索",
+      "summary": "给编程助手提供按库和版本查询文档的工具，帮助生成代码前先取回对应版本的 API 说明和示例。",
+      "stars": 66594,
+      "placements": {
+        "monthly": {
+          "board": "typescript",
+          "rank": 19,
+          "added": 1702
+        }
+      }
+    },
+    {
+      "repo": "stablyai/orca",
+      "direction": "agent",
+      "tag": "并行开发",
+      "summary": "从桌面、手机或协作工具分派编码任务，让多个机器人在本地或远端运行。适合跟踪并行任务何时需要人介入。",
+      "stars": 193614,
+      "placements": {
+        "monthly": {
+          "board": "all",
+          "rank": 10,
+          "added": 64558
+        },
+        "weekly": {
+          "board": "all",
+          "rank": 16,
+          "added": 19640
+        },
+        "daily": {
+          "board": "typescript",
+          "rank": 7,
+          "added": 2868
+        }
+      }
+    },
+    {
+      "repo": "netease-youdao/LobsterAI",
+      "direction": "agent",
+      "tag": "桌面助手",
+      "summary": "网易有道的本地优先桌面 Agent，支持办公文件编辑和浏览器操作。可以把生成文档与实际修改原文件的流程分开看。",
+      "stars": 6787,
+      "placements": {
+        "weekly": {
+          "board": "typescript",
+          "rank": 15,
+          "added": 332
+        }
+      }
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "direction": "agent",
+      "tag": "编程工作台",
+      "summary": "把 Claude Code、Codex 等编程会话集中在同一界面管理。可在电脑或手机上接续任务、查看改动和追加要求。",
+      "stars": 104459,
+      "placements": {
+        "monthly": {
+          "board": "all",
+          "rank": 7,
+          "added": 40810
+        }
+      }
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "direction": "infra",
+      "tag": "本地推理",
+      "summary": "用 C/C++ 实现语言模型推理，支持 GGUF、量化和多种计算后端。可以对比不同量化档位对内存、首字等待和生成速度的影响。",
+      "stars": 139703,
+      "placements": {
+        "monthly": {
+          "board": "c++",
+          "rank": 11,
+          "added": 5262
+        }
+      }
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "direction": "infra",
+      "tag": "昇腾适配",
+      "summary": "让 vLLM 在华为昇腾 NPU 上运行的社区硬件插件。对照主项目和插件，可以看出调度、模型执行与设备算子的分工。",
+      "stars": 3469,
+      "placements": {
+        "daily": {
+          "board": "all",
+          "rank": 12,
+          "added": 136
+        }
+      }
+    },
+    {
+      "repo": "flashinfer-ai/flashinfer",
+      "direction": "infra",
+      "tag": "推理算子",
+      "summary": "为模型服务提供注意力等 GPU 算子和生成工具。适合对照预填充和逐词解码时不同的访存模式。",
+      "stars": 7133,
+      "placements": {
+        "monthly": {
+          "board": "cuda",
+          "rank": 1,
+          "added": 183
+        },
+        "weekly": {
+          "board": "cuda",
+          "rank": 1,
+          "added": 38
+        },
+        "daily": {
+          "board": "cuda",
+          "rank": 2,
+          "added": 4
+        }
+      }
+    },
+    {
+      "repo": "deepseek-ai/DeepEP",
+      "direction": "infra",
+      "tag": "专家并行",
+      "summary": "DeepSeek 为 MoE 提供的专家并行通信库，负责把词元发往目标专家再合并结果。可比较训练吞吐和在线解码延迟的不同要求。",
+      "stars": 10529,
+      "placements": {
+        "monthly": {
+          "board": "cuda",
+          "rank": 4,
+          "added": 84
+        },
+        "weekly": {
+          "board": "cuda",
+          "rank": 5,
+          "added": 14
+        },
+        "daily": {
+          "board": "cuda",
+          "rank": 1,
+          "added": 2
+        }
+      }
+    },
+    {
+      "repo": "deepseek-ai/DeepGEMM",
+      "direction": "infra",
+      "tag": "矩阵计算",
+      "summary": "DeepSeek 的 GPU 矩阵乘法库，覆盖低精度与分组计算。可结合 MoE 的专家负载分布研究小批量矩阵乘法。",
+      "stars": 9286,
+      "placements": {
+        "monthly": {
+          "board": "cuda",
+          "rank": 8,
+          "added": 102
+        },
+        "weekly": {
+          "board": "cuda",
+          "rank": 8,
+          "added": 19
+        },
+        "daily": {
+          "board": "cuda",
+          "rank": 4,
+          "added": 1
+        }
+      }
+    },
+    {
+      "repo": "mirage-project/mirage",
+      "direction": "infra",
+      "tag": "内核融合",
+      "summary": "把模型计算编译成常驻 GPU 的大型内核。适合研究减少算子启动开销后，任务调度和数据依赖如何处理。",
+      "stars": 2671,
+      "placements": {
+        "monthly": {
+          "board": "cuda",
+          "rank": 9,
+          "added": 55
+        }
+      }
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "direction": "infra",
+      "tag": "跨设备推理",
+      "summary": "OpenVINO 提供模型转换、优化和部署工具。可在 CPU、GPU 或 NPU 上比较相同模型的延迟和内存占用。",
+      "stars": 13892,
+      "placements": {
+        "monthly": {
+          "board": "c++",
+          "rank": 14,
+          "added": 2757
+        },
+        "daily": {
+          "board": "c++",
+          "rank": 5,
+          "added": 12
+        }
+      }
+    },
+    {
+      "repo": "ollama/ollama",
+      "direction": "infra",
+      "tag": "本地服务",
+      "summary": "提供本地模型管理、命令行和服务接口。适合把模型下载、加载、对话请求与常驻内存分开排查。",
+      "stars": 190593,
+      "placements": {
+        "monthly": {
+          "board": "go",
+          "rank": 22,
+          "added": 4121
+        }
+      }
+    },
+    {
+      "repo": "google-ai-edge/LiteRT-LM",
+      "direction": "infra",
+      "tag": "端侧部署",
+      "summary": "Google 面向端侧设备的语言模型推理框架。可比较不同设备后端上的模型加载、上下文容量与响应速度。",
+      "stars": 7138,
+      "placements": {
+        "daily": {
+          "board": "c++",
+          "rank": 6,
+          "added": 38
+        }
+      }
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "direction": "infra",
+      "tag": "分层存储",
+      "summary": "把模型分布到 GPU、主存和 SSD，让设备在显存不足时仍可尝试推理。重点看哪些权重常驻、哪些按需搬入。",
+      "stars": 22059,
+      "placements": {
+        "monthly": {
+          "board": "rust",
+          "rank": 4,
+          "added": 13825
+        },
+        "weekly": {
+          "board": "all",
+          "rank": 10,
+          "added": 5835
+        }
+      }
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "direction": "infra",
+      "tag": "硬件优化",
+      "summary": "针对 NVIDIA Blackwell 的本地推理引擎。比较不同引擎时可固定权重和上下文长度，分别测提示处理与持续生成。",
+      "stars": 8188,
+      "placements": {
+        "monthly": {
+          "board": "c++",
+          "rank": 6,
+          "added": 6823
+        },
+        "weekly": {
+          "board": "all",
+          "rank": 15,
+          "added": 2461
+        }
+      }
+    },
+    {
+      "repo": "jundot/omlx",
+      "direction": "infra",
+      "tag": "苹果芯片推理",
+      "summary": "面向 Apple Silicon 的本地模型服务，支持连续批处理与 SSD 缓存。可观察长上下文请求复用缓存时的变化。",
+      "stars": 25943,
+      "placements": {
+        "monthly": {
+          "board": "python",
+          "rank": 9,
+          "added": 2306
+        }
+      }
+    },
+    {
+      "repo": "Helldez/BigMoeOnEdge",
+      "direction": "infra",
+      "tag": "端侧 MoE",
+      "summary": "把每步必需的权重和常用专家留在内存，其他专家从闪存按需读取。适合研究专家命中率与逐词延迟的关系。",
+      "stars": 1682,
+      "placements": {
+        "monthly": {
+          "board": "c++",
+          "rank": 16,
+          "added": 677
+        }
+      }
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "direction": "infra",
+      "tag": "容量估算",
+      "summary": "根据本机硬件筛选适合运行的模型和量化方案。可先估算可用空间，再用实际上下文长度检验估算误差。",
+      "stars": 41519,
+      "placements": {
+        "weekly": {
+          "board": "rust",
+          "rank": 5,
+          "added": 1757
+        }
+      }
+    },
+    {
+      "repo": "vllm-project/semantic-router",
+      "direction": "infra",
+      "tag": "语义路由",
+      "summary": "根据请求内容和策略选择模型或计算资源。适合比较固定调用单一模型与分流后在质量、成本和延迟上的差异。",
+      "stars": 6765,
+      "placements": {
+        "weekly": {
+          "board": "go",
+          "rank": 20,
+          "added": 86
+        }
+      }
+    },
+    {
+      "repo": "mostlygeek/llama-swap",
+      "direction": "infra",
+      "tag": "模型切换",
+      "summary": "在统一接口后面管理多个本地推理服务，按请求切换所需模型。适合测量显存复用带来的加载等待。",
+      "stars": 6531,
+      "placements": {
+        "weekly": {
+          "board": "go",
+          "rank": 13,
+          "added": 88
+        }
+      }
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "direction": "infra",
+      "tag": "模型网关",
+      "summary": "用统一调用格式接入多种模型提供方，支持路由和花费跟踪。比较不同后端前，可以先检查请求参数和用量字段如何映射。",
+      "stars": 65271,
+      "placements": {
+        "daily": {
+          "board": "python",
+          "rank": 6,
+          "added": 86
+        }
+      }
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "direction": "infra",
+      "tag": "桌面推理",
+      "summary": "面向个人电脑的本地模型运行工具，覆盖多种硬件与操作系统。可从设备适配和模型选择两方面比较本地部署门槛。",
+      "stars": 65695,
+      "placements": {
+        "monthly": {
+          "board": "c++",
+          "rank": 9,
+          "added": 20517
+        },
+        "weekly": {
+          "board": "c++",
+          "rank": 3,
+          "added": 5827
+        }
+      }
+    }
+  ]
+}
