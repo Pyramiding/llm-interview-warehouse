@@ -72,7 +72,7 @@
 
 ## 人物目录
 
-[热点人物](docs/people-in-the-news.md) · [孙俊涵与 JEPA](docs/people-in-the-news.md#junhan-sun) · [交嵘智能张林与人形机器人计划](docs/people-in-the-news.md#zhang-lin) · [网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=spotlight#library)
+[热点人物与回应（30 条）](docs/people-in-the-news.md) · [数学证明争议](docs/people-in-the-news.md#science) · [模型与 Agent](docs/people-in-the-news.md#model) · [孙俊涵与 JEPA](docs/people-in-the-news.md#junhan-sun) · [交嵘智能张林与人形机器人计划](docs/people-in-the-news.md#zhang-lin) · [网页版](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=spotlight#library)
 
 [六家大模型团队人物](docs/people-model-teams.md) · [按研究方向查](docs/people-model-teams.md#model-directions)。收录阿里通义、腾讯混元、DeepSeek、Kimi、智谱和 MiniMax 研究者。
 
@@ -119,7 +119,7 @@
 
 ## 最近更新
 
-- **2026-12-18** 收录 [50 个 GitHub Trending 项目](docs/github-trending.md)，新增[热点人物](docs/people-in-the-news.md)，整理孙俊涵和张林相关的公开材料。
+- **2026-12-18** 收录 [50 个 GitHub Trending 项目](docs/github-trending.md)，[热点人物](docs/people-in-the-news.md)整理了 30 条讨论，附小红书、脉脉、知乎和 X 的原帖，区分本人回应、机构答复和待核实消息。
 - **2026-12-18** 新增 [45 条 GitHub 话题](docs/github-discussions.md)，涉及开源协作、Agent 记忆与自进化、强化学习、推理和评测，另附 15 条关联链接。
 - **2026-12-16** [四个方向的大厂面经](docs/interviews/frontier-cases.md)新增 51 篇记录和 153 个问题，另补充腾讯算法岗二面内容。
 - **2026-12-16** 补充[十个前沿实验](docs/technology/frontiers-2026-12.md#labs)，每篇附可运行代码、预期输出和两道面试题。

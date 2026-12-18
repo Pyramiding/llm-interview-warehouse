@@ -296,6 +296,19 @@ test('discussion board filters, bookmarks and restores a shared thread', async (
   await expect(reader.getByRole('heading', {name: /Gemini 4 Neon 写代码/})).toBeVisible();
 });
 
+test('spotlight keeps the discussion, personal reply and independent evidence separate', async ({page}) => {
+  const query = new URLSearchParams({view: 'discussions', discussion_category: 'spotlight', platform: '知乎', q: 'Alpöge'});
+  await ready(page, '/?' + query + '#library');
+  const card = page.locator('[data-record="DISC211"]');
+  await expect(card.getByRole('link', {name: '看原帖'})).toHaveAttribute('href', 'https://www.zhihu.com/question/2116999105213884119');
+  await card.getByRole('button', {name: '讨论焦点'}).click();
+  const reader = page.getByRole('dialog');
+  await expect(reader.getByRole('heading', {name: '核实情况'})).toBeVisible();
+  await expect(reader.getByRole('link', {name: 'Alpöge 直接回复'})).toHaveAttribute('href', 'https://x.com/__alpoge__/status/2132615618272886987');
+  await expect(reader.getByRole('list').getByRole('link', {name: /Sutherland/})).toHaveAttribute('href', 'https://github.com/AndrewVSutherland/alpoge-anon-claude');
+  await expect(reader.getByText('12 月 18 日上榜', {exact: false})).toBeVisible();
+});
+
 test('people directory opens with the keyboard and keeps topic and profile links on reload', async ({page}) => {
   await ready(page);
   await page.getByRole('tab', {name: /^面经/}).focus();

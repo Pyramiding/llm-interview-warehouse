@@ -9,6 +9,7 @@ from urllib.parse import urlencode, urlsplit
 from recruiting import ROOT, SITE_URL, is_https
 
 PLATFORM_HOSTS = {
+    '知乎': ('zhihu.com',),
     '脉脉': ('maimai.cn',),
     '大厂观察': ('innews.site',),
     '凤凰网科技': ('ifeng.com',),
@@ -60,6 +61,12 @@ def load_discussions():
             assert row['note'].strip(), f'Missing note about partial access: {key}'
         if row.get('evidence_url'):
             assert is_https(row['evidence_url']) and row['evidence_label'].strip(), f'Invalid evidence link: {key}'
+        related = {url, row.get('evidence_url')}
+        for source in row.get('related_sources', []):
+            link = source['url']
+            assert is_https(link) and source['label'].strip(), f'Invalid related source: {key}'
+            assert link not in related, f'Duplicate related source: {key}'
+            related.add(link)
         ids.add(key)
         urls.add(url)
     return data
@@ -112,7 +119,7 @@ def build_discussion_index():
     lines.extend([' · '.join(f'[{label}（{len(by_category[key])}）](#discussions-{key})'
                              for key, label in data['categories'].items() if by_category[key]), ''])
     channel_links = []
-    for platform in ('GitHub', '脉脉', '小红书'):
+    for platform in ('GitHub', '脉脉', '小红书', '知乎', 'X'):
         count = sum(row['platform'] == platform for row in rows)
         if count:
             query = urlencode({'view': 'discussions', 'platform': platform})
@@ -127,11 +134,12 @@ def build_discussion_index():
             continue
         lines.extend([f'<a id="discussions-{category}"></a>', '', f'## {label}', ''])
         for row in selected:
-            published = row['published'] or '日期未确认'
+            published = row['published'] or ('发帖日未确认' if category == 'spotlight' else '日期未确认')
             verification = VERIFICATION_LABELS[row['verification']]
             links = [f'[看原帖]({row["url"]})']
             if row.get('evidence_url'):
                 links.append(f'[{row["evidence_label"]}]({row["evidence_url"]})')
+            links.extend(f'[{source["label"]}]({source["url"]})' for source in row.get('related_sources', []))
             lines.extend([
                 f'<a id="{row["id"].lower()}"></a>', '', f'### {row["title"]}', '',
                 f'{row["platform"]} · {row["post_type"]} · {published} · {verification}', '', row['summary'], '',

@@ -454,7 +454,7 @@ function jobCard(record) {
 
 function discussionCard(record) {
   const tones = {models: 'violet', agents: 'cyan', infra: 'blue', applications: 'pink', careers: 'amber', research: 'violet'};
-  const date = record.published ? `<time datetime="${esc(record.published)}">${esc(record.published)}</time>` : '日期未确认';
+  const date = record.published ? `<time datetime="${esc(record.published)}">${esc(record.published)}</time>` : '发帖日未确认';
   return `<article class="record-card discussion-card" data-tone="${tones[record.category] || 'blue'}" data-record="${esc(record.id)}">
     <header>
       <div class="record-eyebrow"><span class="discussion-platform">${esc(record.platform)}</span><span>${date}</span><span>${esc(record.post_type)}</span>${bookmarkButton(record)}</div>
@@ -624,6 +624,9 @@ function jobDetails(record) {
 }
 
 function discussionDetails(record) {
+  const related = (record.related_sources ?? []).map(source =>
+    '<li>' + externalLink(source.url, source.label) + '</li>'
+  ).join('');
   const metadata = [
     ['话题', record.category_label], ['来源', record.platform + ' · ' + record.post_type],
     ['发帖日期', record.published || '未确认'], ['查阅日期', record.accessed], ['阅读情况', record.access_label],
@@ -631,7 +634,8 @@ function discussionDetails(record) {
   return '<dl class="detail-metadata">' + metadata.map(([label, value]) => metadataRow(label, value)).join('') + '</dl>' +
     section('原帖在聊什么', '<p>' + esc(record.summary) + '</p>') +
     section('讨论焦点', '<p>' + esc(record.angle) + '</p>') +
-    section('来源备注', record.note ? '<p>' + esc(record.note) + '</p>' : '', 'notes');
+    section(record.category === 'spotlight' ? '核实情况' : '来源备注', record.note ? '<p>' + esc(record.note) + '</p>' : '', 'notes') +
+    section('对照阅读', related ? '<ul class="community-source-list">' + related + '</ul>' : '');
 }
 
 function layoffDetails(record) {
