@@ -602,13 +602,27 @@
       "category": "bigtech",
       "post_type": "人事热议",
       "published": "2026-11-03",
-      "accessed": "2026-11-21",
+      "accessed": "2026-12-25",
       "verification": "opened",
       "summary": "发帖人把 36 氪的混元多模态强化学习负责人离职报道和 7 月基础模型部合并放在一起来看。主帖讨论语言模型、多模态和 Agent 研究该集中到哪里。",
       "angle": "研究方向是否被收缩，要看项目和后续招聘怎么落地。岗位名称一样，离预训练、生成或评测的距离也可能差很远。",
-      "note": "人员变动采用报道口径。帖子对变动原因和下一步去向的说法未获当事人公开确认。",
+      "note": "人员变动采用报道口径。帖子对变动原因和下一步去向的说法未获当事人公开确认。11 月的报道指向庞天宇。其个人主页和小红书资料仍列腾讯混元，能看到多模态强化学习招募笔记的标题。主页可能滞后，招聘帖也无法证明当前在职。未找到本人就离任消息公开作答。",
       "evidence_label": "看 36 氪刊载的组织调整报道",
-      "evidence_url": "https://www.36kr.com/p/4051899019515522"
+      "evidence_url": "https://www.36kr.com/p/4051899019515522",
+      "related_sources": [
+        {
+          "label": "庞天宇个人主页",
+          "url": "https://ml.cs.tsinghua.edu.cn/~tianyu/"
+        },
+        {
+          "label": "庞天宇小红书主页，含历史招募帖",
+          "url": "https://xhslink.com/m/lGSaMidNL9"
+        },
+        {
+          "label": "离任消息的报道",
+          "url": "https://aiorang.com/article/LZmOhT3.html"
+        }
+      ]
     },
     {
       "id": "DISC041",
@@ -634,13 +648,19 @@
       "category": "bigtech",
       "post_type": "人事热议",
       "published": "2026-11-01",
-      "accessed": "2026-11-21",
+      "accessed": "2026-12-25",
       "verification": "opened",
       "summary": "脉脉帖回顾了字节 Seed 研发负责人之一周畅的消息。10 月 26 日媒体援引接近字节的人士否认其离职，之后又有媒体报道其已离职，方向可能是物理 AI。",
       "angle": "两次说法有不同的采访时间和来源。帖子还能用来回看大家为什么在讨论视觉生成、世界模型和机器人会不会放在同一支团队。",
-      "note": "这条记录的是不同报道的时间线。创业方向、融资以及团队接手安排没有在这些来源中获当事人确认。",
+      "note": "这条记录的是不同报道的时间线。创业方向、融资以及团队接手安排没有在这些来源中获当事人确认。12 月 7 日，鉅亨网刊载的报道又称周畅仍在字节，与早前的离职说法有出入。未找到本人或字节对最终去留的确认，不能用后续的部门重组代替个人答复。",
       "evidence_label": "看 36 氪对多模态路线的后续报道",
-      "evidence_url": "https://www.36kr.com/p/4053264494171008"
+      "evidence_url": "https://www.36kr.com/p/4053264494171008",
+      "related_sources": [
+        {
+          "label": "12 月 7 日不同说法",
+          "url": "https://news.cnyes.com/news/id/6682583"
+        }
+      ]
     },
     {
       "id": "DISC043",
@@ -2021,11 +2041,21 @@
       "url": "https://maimai.cn/article/detail?efid=rqiNiVEHUWwSVJKrbp1_BQ&fid=1935791376",
       "summary": "一位猎头在脉脉转述彭博对语用科技新融资的报道，并讨论早期团队可能需要的后训练和 Agent 工程能力。",
       "angle": "看一家产品还没公开的 AI 初创时，哪些岗位和团队信号值得从公开 JD 再确认？",
-      "note": "融资与估值来自媒体引述知情人士，岗位需求是发帖人的判断。",
+      "note": "融资与估值来自媒体引述知情人士，岗位需求是发帖人的判断。林俊旸在 8 月的公开发言中确认创办语用科技，并介绍了数字世界和物理世界的智能体研究方向。该帖早于 11 月的报道，不能用来证实这轮融资数字。",
       "evidence_label": "看彭博报道",
       "evidence_url": "https://bloomberg.com/news/articles/2026-11-20/ex-alibaba-star-s-ai-startup-doubles-valuation-to-5-billion",
       "verification": "opened",
-      "accessed": "2026-11-25"
+      "accessed": "2026-12-25",
+      "related_sources": [
+        {
+          "label": "林俊旸本人介绍创业方向",
+          "url": "https://x.com/JustinLin610/status/2087214239643730227"
+        },
+        {
+          "label": "联合早报报道",
+          "url": "https://www.zaobao.com.sg/news/china/story20260812-9506044"
+        }
+      ]
     },
     {
       "id": "DISC134",
@@ -3968,7 +3998,7 @@
       "url": "https://xhslink.com/o/93IB4TyI7mN",
       "summary": "蔡盛曲在小红书和个人博客讨论视觉学习的成本。12 月 24 日，他和合作者提交了新预印本。研究者让语言模型每隔几帧更新场景描述，再由视频生成器补足画面细节，观察画面能否长时间保持一致。",
       "angle": "假设玩家拆掉门边的一块砖，转身后再回来，砖却重新出现了。是文字状态漏记了这次操作，还是画面生成器没有照着记录去画？",
-      "note": "笔记显示 12 月 7 日编辑、36 条评论，本人 X 账号也转引了长文。新增进展是 12 月 24 日的论文。作者在 Minecraft 中做实验，迁移到真实环境的效果尚待验证。未独立复现。",
+      "note": "笔记显示 12 月 7 日编辑、36 条评论，本人 X 账号也转引了长文。新增进展是 12 月 24 日的论文。作者在 Minecraft 中做实验，迁移到真实环境的效果尚待验证。未独立复现。蔡盛曲的长文还注明部分观点参考了黄思乔的小红书文章《离具身越近，离智能越远》。可核对引文和链接，原笔记需在 App 中查看，未把这次引用当成双方论战。",
       "evidence_url": "https://arxiv.org/abs/2612.41447",
       "evidence_label": "12 月 24 日预印本",
       "related_sources": [
@@ -3983,6 +4013,14 @@
         {
           "label": "论文全文及局限",
           "url": "https://arxiv.org/html/2612.41447v1"
+        },
+        {
+          "label": "黄思乔原笔记，见蔡文文末引用",
+          "url": "https://www.xiaohongshu.com/discovery/item/6afc11cd000000002b0186f9"
+        },
+        {
+          "label": "黄思乔本人主页",
+          "url": "https://knightnemo.github.io/"
         }
       ],
       "verification": "opened",
@@ -4139,6 +4177,519 @@
         {
           "label": "12 月 19 日榜单",
           "url": "https://silklinedata.com/zh/zhihu-hot/2026-12-19"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC246",
+      "title": "离开 Novix 项目后，Jinyan Su 为什么不评价团队，却专门写了智能体的失败案例？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-12-24",
+      "post_type": "项目参与者复盘",
+      "url": "https://x.com/SuJinyan6/status/2135906890785886223",
+      "summary": "12 月 24 日，Jinyan Su 说自己参与过国内创业团队 Novix 发起的 HF Mission。他提到离开前没写完项目博客，也说明由于存在利益关联，不会公开评价公司或项目好坏。随后他分享了智能体反复自查的例子。",
+      "angle": "平台已经安排独立验证，智能体还给自己的检查再写一层检查。哪些步骤真能发现新错误，哪些只是在重复消耗实验预算？",
+      "note": "本人发帖和项目主页可查。发帖人没说明合同关系或离开原因。个别运行记录能说明问题如何出现，无法据此判断整个项目的失败率。",
+      "evidence_url": "https://x.com/SuJinyan6/status/2135940618002260443",
+      "evidence_label": "Su 的后续案例",
+      "related_sources": [
+        {
+          "label": "HF Mission 项目主页",
+          "url": "https://hf-mission.com/"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC247",
+      "title": "唐飞虎离开 Kimi 后，为什么社交账号和大会讲者页写着不同的公司？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-12-08",
+      "post_type": "本人跟进",
+      "url": "https://x.com/MinakoOikawa/status/2130187795750851056",
+      "summary": "唐飞虎的社交简介一度让人以为他去了 Anthropic。12 月 8 日，他用玩笑回应了身份被发现一事。AI Maker Summit 北京站的讲者介绍列出他此前在 Kimi 的经历，活动头衔是捷配集团首席架构师。",
+      "angle": "社交简介、当事人玩笑和会议主办方列出的职务各自对应哪个时间点？哪一条能确认实际入职日期？",
+      "note": "本人帖显示 151 条回复。大会页面能核对活动方给出的头衔。未找到 Anthropic 的任命信息，也未见双方说明劳动关系的生效日期。",
+      "evidence_url": "https://aimakersummit.com/2026/beijing/speaker/tangfeihu.html",
+      "evidence_label": "大会讲者介绍",
+      "related_sources": [
+        {
+          "label": "12 月 2 日早期报道",
+          "url": "https://www.zaobao.com.sg/news/china/story20261202-10093809"
+        },
+        {
+          "label": "12 月 9 日后续报道",
+          "url": "https://finance.sina.com.cn/tech/discovery/2026-12-09/doc-inkcnset2800568.shtml"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC248",
+      "title": "陈广宇告别 Kimi 后去了哪里？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-12-03",
+      "post_type": "本人公布去向",
+      "url": "https://x.com/nathancgy4/status/2128282520152375367",
+      "summary": "10 月告别月之暗面时，陈广宇说自己将去湾区。评论区有人邀请他去 Anthropic。被问到是否决定加入时，他明确否认。12 月的新帖中，他谈到了加入 Discovery Loop 之后与同事一起解决的问题。",
+      "angle": "最早的发言只提到工作地点。收到公开邀请、决定加入和已经开始工作，分别能从哪段本人发言里确认？",
+      "note": "已核对两条本人发言。否认加入 Anthropic 的评论由《联合早报》转述。新帖能确认他自述已在 Discovery Loop 工作，没有给出精确入职日期或管理职务。",
+      "evidence_url": "https://x.com/nathancgy4/status/2110522061953327565",
+      "evidence_label": "本人告别 Kimi",
+      "related_sources": [
+        {
+          "label": "联合早报记录评论区答复",
+          "url": "https://www.zaobao.com.sg/news/china/story20261017-9852709"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC249",
+      "title": "MiniMax M4 发布前一小时，RyanLee 还在忙什么？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-12-05",
+      "post_type": "发布参与者自述",
+      "url": "https://x.com/RyanLeeMiniMax/status/2129187740348821720",
+      "summary": "RyanLee 在 X 上回顾 M4 发布前连续四晚赶工的经历。他说，临近上线，团队还在写论文、准备发布材料，并同不同时区的合作方核对评测结果。他也表示，希望短期内不用再经历这样的工作强度。",
+      "angle": "如果报告里的最终数字要等外部评测方确认，模型、评测和发布团队分别应该在什么时候冻结版本？临时改动需要重跑哪些结果？",
+      "note": "本人帖显示 260 条回复。官方博客可核对 M4 的发布内容。工时来自个人回忆，无法据此推断其他员工的工时、公司考勤制度或长期工作节奏。",
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "evidence_label": "MiniMax 官方发布说明",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC250",
+      "title": "姚顺雨说 Hy4 Flash 每个任务约两角钱，省在单价还是调用次数？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-11-16",
+      "post_type": "负责人发言与读者追问",
+      "url": "https://x.com/ShunyuYao12/status/2122259898033729926",
+      "summary": "姚顺雨在发布帖里给出了平均任务成本。Hasan Toor 直接追问，究竟是每个 token 更便宜，还是模型用了更少的推理步骤和工具调用。腾讯混元的发布帖还列出了按百万 token 计的价格和日常任务盲测结果。",
+      "angle": "同一批任务按成功完成次数结算，把输入、输出、工具费和失败重试分别记账，最后每次成功的总成本相差多少？",
+      "note": "核到本人帖、提问和官方发布帖。不同任务用量差别很大，文中金额不宜当成固定报价。未见姚顺雨在这条追问下给出完整的成本分解，也未独立复测。",
+      "evidence_url": "https://x.com/hasantoxr/status/2122422131120361769",
+      "evidence_label": "Hasan Toor 直接追问",
+      "related_sources": [
+        {
+          "label": "混元官方发布帖",
+          "url": "https://x.com/TencentHunyuan/status/2122217770314301469"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC251",
+      "title": "顾全全离开字节 Seed 后创办了什么公司？原来负责的范围如何核对？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-09-09",
+      "post_type": "本人介绍新公司",
+      "url": "https://x.com/QuanquanGu/status/2097760765810024671",
+      "summary": "6 月，顾全全在告别帖中回顾了自己在字节参与的药物研发和大模型预训练工作。界面新闻随后引述 Seed 相关人士，确认他参与了部分工作，同时否认他全面负责两个研究方向。9 月，他介绍新公司 Geodesic Intelligence。11 月，他又公布了新团队的项目。",
+      "angle": "在履历里，“参加过一项研究”和“负责整条研究线”对应的职责有什么区别？当事人的原文究竟说到了哪一层？",
+      "note": "离开 Seed 和创办公司有本人发言。对原职位的解释来自媒体采访的相关人士。6 月受访者说不了解创业安排，不能用它否定 9 月以后的本人披露。",
+      "evidence_url": "https://x.com/QuanquanGu/status/2061638562362392788",
+      "evidence_label": "顾全全告别 Seed",
+      "related_sources": [
+        {
+          "label": "界面新闻采访 Seed 相关人士",
+          "url": "https://m.jiemian.com/article/14550705.html"
+        },
+        {
+          "label": "11 月本人发布团队进展",
+          "url": "https://x.com/QuanquanGu/status/2120216260424462424"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC252",
+      "title": "从告别 Qwen 到创办语用科技，林俊旸和惠彬元分别说了什么？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-08-11",
+      "post_type": "本人创业公告",
+      "url": "https://x.com/JustinLin610/status/2087214239643730227",
+      "summary": "林俊旸先在 X 上告别 Qwen，惠彬元也在自己的账号发帖告别。8 月，林俊旸宣布在上海创办 Pragmatik Labs，中文名为语用科技，研究能在数字和物理环境中执行任务的下一代智能体。",
+      "angle": "两位研究者各自的告别帖能证明哪些去留信息？要确认谁是新公司的共同创始人，还需要哪一方公开列出团队名单？",
+      "note": "林俊旸的创业帖有 289 条回复。两份告别帖均可核对，没有说明离职原因或全组人员安排。不能据此把其他离开 Qwen 的同事列作语用科技创始人。",
+      "evidence_url": "https://x.com/JustinLin610/status/2028865835373359513",
+      "evidence_label": "林俊旸告别 Qwen",
+      "related_sources": [
+        {
+          "label": "惠彬元本人发帖",
+          "url": "https://x.com/huybery/status/2028976346416988612"
+        },
+        {
+          "label": "联合早报核对创业公告",
+          "url": "https://www.zaobao.com.sg/news/china/story20260812-9506044"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC253",
+      "title": "罗福莉把 MiMo 强化学习训练进度放到网上，能算出团队花了多少钱吗？",
+      "platform": "X",
+      "category": "spotlight",
+      "published": "2026-09-16",
+      "post_type": "团队技术披露",
+      "url": "https://x.com/_LuoFuli/status/2100296686719610932",
+      "summary": "罗福莉介绍 MiMo-V2.6 训练进度时，公开讨论了计算规模和训练过程。小米提供了训练展示页面，一些媒体又据此估算了每小时开销。读者看到的数字来自两套材料。",
+      "angle": "训练页面能看到哪些进度指标？要把设备规模换算成实际支出，还要知道运行时间、利用率、采购折扣和哪些任务共用了机器。",
+      "note": "本人帖有 421 条回复。页面和发帖可核对团队公开了什么，未见罗福莉确认媒体估算的每小时支出。公开一段训练进度也不足以推出整次训练的预算。",
+      "evidence_url": "https://mimo.xiaomi.com/rl/",
+      "evidence_label": "小米 MiMo 训练展示页",
+      "related_sources": [
+        {
+          "label": "包含成本估算的报道",
+          "url": "https://aitntnews.com/newDetail.html?newId=29434"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC254",
+      "title": "薄列峰离任了吗？腾讯混元的个人去留和部门调整要分开看",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-11-09",
+      "post_type": "行业专栏与后续报道",
+      "url": "https://maimai.cn/article/detail?efid=fZ8lE9GjzyBy7BhWJ7X1Rg&fid=1934290558",
+      "summary": "11 月 9 日的脉脉文章串起了基础模型部合并和几位研究人员的动向。其中关于薄列峰的说法是已启动离职流程。12 月 7 日，另一篇报道说他仍在腾讯。12 月 23 日，澎湃新闻又向知情人士核实了团队岗位变化。",
+      "angle": "部门合并、岗位变动、开始办手续、正式离职，哪两件事可能同时发生？一篇报道写在流程中途，还需要后续哪份材料才能判断结果？",
+      "note": "未查到薄列峰的公开答复，个人去留待核。12 月 23 日受访人士认可有架构调整，否认网传四成裁员。该答复未给出完整人数或名单，不能当成腾讯正式公告，也不能据此确认某个人的去向。",
+      "evidence_url": "https://news.cnyes.com/news/id/6682583",
+      "evidence_label": "12 月 7 日留任说法",
+      "related_sources": [
+        {
+          "label": "11 月离职流程报道",
+          "url": "https://www.sina.cn/news/detail/5361457047013563.html"
+        },
+        {
+          "label": "澎湃新闻 12 月 23 日报道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34771783"
+        },
+        {
+          "label": "IT 之家追溯组织合并",
+          "url": "https://www.ithome.com/1/046/578.htm"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC255",
+      "title": "陈宇森统筹阿里企业 AI 后，千问办公、钉钉、Qoder 和瓴羊怎么分工？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-06-18",
+      "post_type": "早期分工与 12 月调整",
+      "url": "https://maimai.cn/article/detail?efid=1Mo7s9dfASkiuukgsy9RDA&fid=1917588629",
+      "summary": "6 月的脉脉文章记录的是陈宇森接手钉钉后的一轮调整。12 月 9 日，据澎湃新闻报道，阿里在 ATH 成立企业 AI 事业部，由陈宇森统筹四支团队。丁宇负责千问办公与 Qoder 的产研，朋新宇还要组建技术服务团队。",
+      "angle": "一个企业客户想让办公助手调用代码工具，谁维护产品接口、谁负责权限和审计、出了问题谁支持客户？这比只看组织名称更容易看清分工。",
+      "note": "12 月职责以阿里宣布调整当天的报道为准。6 月旧帖只作背景，未找到三人就这篇帖子单独答复。组织合并后产品是否共用模型、账号和权限体系还要看实际发布。",
+      "evidence_url": "https://m.thepaper.cn/newsDetail_forward_34659404",
+      "evidence_label": "12 月 9 日澎湃财讯",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC256",
+      "title": "从追觅到乐享科技，郭人杰为什么让团队选择家庭陪伴？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-12-07",
+      "post_type": "创业团队观察",
+      "url": "https://maimai.cn/article/detail?efid=5G1LCtNrL3cuSa794nSjJQ&fid=1937304876",
+      "summary": "脉脉专栏回顾郭人杰从追觅中国区转向家庭具身智能的经历。12 月 8 日的采访里，他谈到两种家庭需求。一种是打扫卫生，结果立刻看得见。另一种是陪伴，产品得及时感知使用者并给出回应。",
+      "angle": "把陪伴作为第一个场景，感知、对话和硬件团队该先测什么？识别错人、打断用户或长时间没有回应，哪类问题更容易让用户放弃使用？",
+      "note": "本人专访可核对经历和产品判断。乐享创办于 2024 年底，这次更新是 12 月的新访谈。原帖提到的交付数字未独立核实。",
+      "evidence_url": "https://finance.eastmoney.com/a/202612083950245152.html",
+      "evidence_label": "科创板日报对话郭人杰",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC257",
+      "title": "张博离开 DeepSeek 后，Simplex AI 开源了什么？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-11-23",
+      "post_type": "创业与开源",
+      "url": "https://maimai.cn/article/detail?efid=v_iP4xYxuaA5Wu6Rsp9plw&fid=1935796580",
+      "summary": "一篇脉脉专栏把张博参与 DeepSeek-VL 的经历与后来的个人智能体项目 Linger 联系起来。张博 11 月 19 日在 X 上宣布开源，希望用户在自己的电脑上管理上下文和数据。项目仓库列出了运行方式和代码。",
+      "angle": "要判断一个个人助手能在本地独立完成哪些工作，除了仓库，还要查模型推理的位置、外部接口和文件权限。断开网络后，哪些任务仍能完成？",
+      "note": "可核对本人发布帖和 Simplex AI 仓库。原帖关于谁是首位或唯一创业者的判断需要完整的人员去向统计，这里不沿用。未见本人就脉脉帖作答。",
+      "evidence_url": "https://x.com/zhangboknight/status/2123237197050794364",
+      "evidence_label": "张博发布 Linger",
+      "related_sources": [
+        {
+          "label": "Simplex AI 代码仓库",
+          "url": "https://github.com/simplexai-labs/linger"
+        },
+        {
+          "label": "36 氪人物报道",
+          "url": "https://www.36kr.com/p/4078868729599110"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC258",
+      "title": "李昕、陈明修和睦灵科技，最初的离职消息后来补上了哪些信息？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-11-12",
+      "post_type": "具身创业报道",
+      "url": "https://maimai.cn/article/detail?efid=hQwStcIe96D2uWbjI0FwUA&fid=1934688649",
+      "summary": "11 月 12 日，脉脉出现李昕离开达摩院创业的讨论。新浪科技当时向阿里求证，发稿前未获回应。11 月 19 日，经济参考网报道两人共同创业，分别提到李昕此前的 Rynn 模型研究与陈明修的具身平台经历。",
+      "angle": "模型训练团队和机器人平台团队合到一起，最先要解决哪项协作问题？在仿真中发现的失败如何回到真机验证，再进入下一轮训练？",
+      "note": "共同创业及研究方向有后续报道支持。未见两人的公开答复或阿里就离任日期的确认，不能把公司注册日当成两人同时离职的日期。",
+      "evidence_url": "https://www.jjckb.cn/20261119/725cd76f4c19462996d0cebd08c7c86e/c.html",
+      "evidence_label": "经济参考网后续报道",
+      "related_sources": [
+        {
+          "label": "新浪科技最初求证",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-12/doc-iniyniff3907690.shtml"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC259",
+      "title": "关于黄文灏离开字节 Seed 评测团队，创业的说法从哪里来？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-11-03",
+      "post_type": "人事报道转述",
+      "url": "https://maimai.cn/article/detail?efid=pKRy7wEpjLzKC3T_NHVyPg&fid=1933623877",
+      "summary": "脉脉文章回顾了黄文灏在 Seed 从事模型评测的经历。往前一天看，凤凰网科技转述的报道将离职和下一步安排分开写。关于创业，报道援引的人士只说这是一种可能。",
+      "angle": "评测负责人变动后，谁能继续维护保密题集、版本回归和上线验收？没有新任命时，不能只靠招聘需求猜测接替者。",
+      "note": "目前能追溯到媒体转述，未找到黄文灏本人对这篇文章的回应。新公司、融资、离任动机和继任人均不作确认。",
+      "evidence_url": "https://original.ifeng.com/c/8xjODciQMMu",
+      "evidence_label": "凤凰网科技 11 月 2 日报道",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC260",
+      "title": "叶德珩加入字节 Seed，个人主页确认了哪些工作内容？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-10-30",
+      "post_type": "研究人员流动",
+      "url": "https://maimai.cn/article/detail?efid=AclHhITOE8wKS7yOxY7FpA&fid=1933190456",
+      "summary": "脉脉文章介绍了叶德珩从腾讯转向字节的经历。他在个人主页列出 2017 至 2026 年在腾讯、2026 年起在字节工作，并介绍自己在 Seed 研究基础模型。",
+      "angle": "从游戏智能体转向基础模型，哪些做过的实验能说明经验可迁移？比如长程决策的评估方法，换到工具调用任务后还适用吗？",
+      "note": "本人主页可以核对任职和研究方向。10 月 30 日是脉脉发帖日，主页只列年份，没有写具体入职日、直属上级或在 Seed 的带队规模。",
+      "evidence_url": "https://yedeheng.github.io/",
+      "evidence_label": "叶德珩个人主页",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC261",
+      "title": "百度确认吴甜离任，原来的技术分工还要看哪些资料？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-10-29",
+      "post_type": "公司回应对照",
+      "url": "https://maimai.cn/article/detail?efid=yxQbwEl5vosCCEfk0uGkJg&fid=1933090939",
+      "summary": "10 月 29 日，脉脉出现吴甜离开百度的讨论。新浪科技同日报道，百度公关人员确认她已结束在百度的任职，并提到文心团队近期的技术发布。",
+      "angle": "一位高管离任、交接一项研究工作、发布新模型可能发生在不同月份。要找某一版模型的具体负责人，可以核对哪一版报告和哪一场发布会？",
+      "note": "百度方面的回应由媒体转述，可以确认结束任职。没有找到吴甜本人就原因和下一站作出的公开说明，也没有依据把某次产品发布与离任联系起来。",
+      "evidence_url": "https://finance.sina.com.cn/jjxw/2026-10-29/doc-iniwwtuu2755358.shtml",
+      "evidence_label": "新浪科技转述百度方面回应",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC262",
+      "title": "胡瀚创办 Winverse AI 后，12 月的股东变更能证明 10 月那轮融资吗？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-10-14",
+      "post_type": "创业与投资跟进",
+      "url": "https://maimai.cn/article/detail?efid=u-QD0mbEIYQEY3XxWiBWVA&fid=1931294085",
+      "summary": "10 月的脉脉讨论关注原腾讯混元研究人员胡瀚创业，媒体当时称交易尚未敲定。12 月，每日经济新闻报道，上海温宇瓦力新增了 DeepSeek 的运营主体为股东，该公司还申请了 Winverse 相关商标。",
+      "angle": "商标由谁申请？股东变更发生在哪家公司？要确认消息里提到的投资条款，还缺什么证据？",
+      "note": "每日经济新闻也指出，直接股东名单未列出胡瀚。现有材料不足以把两个主体完全等同，或确认早前流传的金额和估值。未见胡瀚就交易细节直接回应。",
+      "evidence_url": "https://m.nbd.com.cn/articles/2026-12-08/4673049.html",
+      "evidence_label": "12 月股东与商标查询报道",
+      "related_sources": [
+        {
+          "label": "10 月原始交易报道",
+          "url": "https://m.21jingji.com/article/20261013/herald/2904a5d4ecc3d1ca6f53023f8428e012_zaker.html"
+        },
+        {
+          "label": "21 财经 12 月跟进",
+          "url": "https://m.21jingji.com/article/20261210/herald/03ce0764fc74d112ac725c06a87f9405.html"
+        }
+      ],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC263",
+      "title": "TRAE 合并产品线时，原负责人石扬的离职报道说了什么？",
+      "platform": "脉脉",
+      "category": "spotlight",
+      "published": "2026-10-09",
+      "post_type": "产品线调整与人事报道",
+      "url": "https://maimai.cn/article/detail?efid=z3l71ozGcUYtZALgHN18Tw&fid=1930665859",
+      "summary": "10 月 9 日，脉脉出现原 TRAE 负责人石扬离职的消息。次日的报道转述了他的 LinkedIn 履历，其中字节任职时间截至 9 月。TraeWork 与 TraeCode 的合并消息则在 10 月公开。",
+      "angle": "把产品公告和个人履历放在一条时间线上，哪些先后顺序能核对？若要说明组织调整导致离职，还缺哪一方的直接解释？",
+      "note": "履历经媒体转述，未直接核对 LinkedIn 原页。未见石扬或字节说明离职原因，后续项目的公司名称、融资和团队去向均不从这篇文章推断。",
+      "evidence_url": "https://m.21jingji.com/article/20261010/herald/a6ce556ee5c34cb10adf24d5756afda1.html",
+      "evidence_label": "21 财经刊载的履历报道",
+      "related_sources": [],
+      "verification": "opened",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC264",
+      "title": "Kimi K3.1 Pro 推广争议里，谁公开了截图，谁回应了付费合作？",
+      "platform": "小红书",
+      "category": "spotlight",
+      "published": "2026-10-26",
+      "post_type": "营销从业者评论",
+      "url": "https://xhslink.cn/o/ADcqwI4gXlB",
+      "summary": "创作者 Elshayib 在 X 上展示了他称与 Kimi 推广有关的材料。另一位创作者 Chubby 表示，自己没有收到这份材料，也没有收取 Kimi 的费用。Rika 随后在小红书从营销从业者的视角讨论合作披露。",
+      "angle": "核对一条模型测评时，能否找到作者的合作声明、完整测试条件和可重跑的样例？一位作者的声明能否代表同一批发布者？",
+      "note": "小红书标题、作者、日期和导语可读，未核对全部图卡，按摘录收录。截图来源和覆盖范围未独立验证。月之暗面曾为使用额度问题致歉，未找到公司对这份推广材料的直接确认。不能从截图推断其他创作者的利益关系。",
+      "evidence_url": "https://x.com/elshayib_/status/2113710752741892476",
+      "evidence_label": "Elshayib 原帖",
+      "related_sources": [
+        {
+          "label": "Chubby 本人说明",
+          "url": "https://x.com/kimmonismus/status/2113872950214438955"
+        },
+        {
+          "label": "Rika 转引自己的笔记",
+          "url": "https://x.com/Web3rika/status/2115375092867747897"
+        },
+        {
+          "label": "Pekingnology 对材料来源的说明",
+          "url": "https://www.pekingnology.com/p/kimis-global-momentand-a-very-chinese"
+        },
+        {
+          "label": "南华早报报道额度问题",
+          "url": "https://www.scmp.com/tech/big-tech/article/3372247/moonshot-apologises-after-kimi-k31-pro-roll-out-stumbles-promotional-scrutiny-widens"
+        }
+      ],
+      "verification": "excerpt",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC265",
+      "title": "智谱连续几版沿用同一基座，唐杰如何回应“只做后训练”的质疑？",
+      "platform": "小红书",
+      "category": "spotlight",
+      "published": null,
+      "post_type": "9 月 1 日收录于研究日报",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a962ea6000000000d024e10",
+      "summary": "小红书作者「技术尺度_小明」整理了唐杰谈训练数据的内容。面对 GLM-5.1 到 5.3 沿用基座的质疑，唐杰在业绩会上说，团队要比较现有数据和算力下各阶段的边际收益。刘德兵还介绍了下一代基座的进度。",
+      "angle": "同一份预算，扩大预训练、改进合成数据和增加长程任务环境，哪一种更能减少实际任务中的失败？用同一批留出任务，能否把各阶段的变化分开测？",
+      "note": "小红书页面提示扫码，标题和原始链接来自公开日报。唐杰的 X 长文和业绩会发言回应的是技术路线，未见针对这篇笔记的直接回复。后续 GLM-5.4 有单独技术说明，不能沿用早期结论推算团队编制。",
+      "evidence_url": "https://x.com/jietang/status/2089941544581403107",
+      "evidence_label": "唐杰本人谈模型规模",
+      "related_sources": [
+        {
+          "label": "业绩会问答报道",
+          "url": "https://finance.sina.cn/2026-09-03/detail-iniqqfvq1031861.d.html"
+        },
+        {
+          "label": "9 月 1 日研究日报",
+          "url": "https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-09-01/"
+        },
+        {
+          "label": "GLM-5.4 团队技术说明",
+          "url": "https://z.ai/blog/glm-5.4?lang=en"
+        }
+      ],
+      "verification": "excerpt",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC266",
+      "title": "美团 Tabbit 2.0 上线，回看「陪读蛙」作者当时要求解决的代码问题",
+      "platform": "小红书",
+      "category": "spotlight",
+      "published": null,
+      "post_type": "开源作者发帖与团队答复",
+      "url": "https://xhslink.com/o/4TCpCJs7AHn",
+      "summary": "12 月 15 日美团上线 Tabbit 2.0。早在 3 月，Read Frog（陪读蛙）作者「梦溪睡了吗」就翻译功能使用开源代码提出过质疑。Tabbit 团队随后承认前期对许可了解不足，表示会移除相关代码，并公开翻译项目。作者也说明了双方的沟通过程。",
+      "angle": "核对一次开源整改，应看哪个版本、哪个组件、哪一份仓库记录？翻译模块的源码能说明整款浏览器的授权范围吗？",
+      "note": "两则小红书短链在网页端均未能完整打开。原作者在 LINUX DO 发布的帖子保留了小红书链接，联合声明另有公开转引和报道。双方当时就处理办法达成共识。没有证据表明 2.0 仍有相同问题，也没有把声明当成司法裁定。",
+      "evidence_url": "https://linux.do/t/topic/1680479",
+      "evidence_label": "原作者的公开帖与更新",
+      "related_sources": [
+        {
+          "label": "联合声明小红书链接",
+          "url": "https://xhslink.com/o/8j6pYjy3rkF"
+        },
+        {
+          "label": "声明公开转引",
+          "url": "https://linux.do/t/topic/1680479?page=28"
+        },
+        {
+          "label": "IT 之家对照双方发言",
+          "url": "https://www.ithome.com/0/925/476.htm"
+        },
+        {
+          "label": "Tabbit 翻译项目",
+          "url": "https://github.com/Tabbit-Browser/read-frog"
+        },
+        {
+          "label": "美团 12 月版本消息",
+          "url": "https://www.meituan.com/news/NN261219308001454"
+        }
+      ],
+      "verification": "excerpt",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "DISC267",
+      "title": "千问否认周昊离职，原报道把负责人的名字也写错了",
+      "platform": "澎湃新闻",
+      "category": "spotlight",
+      "published": "2026-11-27",
+      "post_type": "公司澄清的媒体记录",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34573977",
+      "summary": "11 月 27 日，千问大模型官方就一篇后训练负责人的离职报道作出澄清。团队指出文章写错了周昊的姓名，明确否认当天流传的离职说法，并表示将追究相关责任。",
+      "angle": "同名、错字和旧头衔都可能让一条人事消息串到另一个人身上。转述前能否把姓名、团队和消息日期与公司原有记录逐项对上？",
+      "note": "两家媒体记录的是同一份公司声明。没有找到周昊本人单独回应，也没有可独立核验的涉事社区原帖，因此以澎湃报道作入口。公司表示将采取行动，后续进度未核实。",
+      "evidence_url": "https://www.ithome.com/1/033/341.htm",
+      "evidence_label": "IT 之家收录的声明截图",
+      "related_sources": [
+        {
+          "label": "新浪财经刊载的报道",
+          "url": "https://finance.sina.com.cn/stock/t/2026-11-27/doc-inkaeneh5549711.shtml"
         }
       ],
       "verification": "opened",
