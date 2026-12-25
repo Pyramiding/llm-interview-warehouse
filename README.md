@@ -99,6 +99,8 @@
 
 ### 社区讨论
 
+[X 前沿文章与讨论](docs/x-frontier.md) · [网页筛选与收藏](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=frontier#library) · [长期记忆与自进化](docs/x-frontier.md#x-memory) · [LLM Infra](docs/x-frontier.md#x-infra) · [具身智能与世界模型](docs/x-frontier.md#x-world)
+
 [全部话题](docs/discussions.md) · [只看 GitHub](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [只看大厂动态](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&discussion_category=bigtech#library)
 
 [GitHub 话题索引](docs/github-discussions.md)把原帖和后续改动放在一起。可以从这三个问题开始读。
@@ -119,6 +121,7 @@
 
 ## 最近更新
 
+- **2026-12-25** 新增 [34 条 X 前沿文章与讨论](docs/x-frontier.md)，按六个方向整理。可以从 [CLI 和 MCP 的取舍](docs/discussions.md#disc300)、[按字节训练和先分词的争论](docs/discussions.md#disc284)和 [Kimi 推理成本](docs/discussions.md#disc291)开始读。
 - **2026-12-25** [国内 AI 公司与团队](docs/people-in-the-news.md#cn-teams)增补 22 条人物话题，跟进 4 条已有讨论。可按公司查团队调整和当事人发言，包括[腾讯混元](docs/discussions.md#disc254)、[通义千问](docs/discussions.md#disc267)和 [Kimi](docs/discussions.md#disc248)。
 - **2026-12-25** [热点人物](docs/people-in-the-news.md#week-1225)新增 16 条讨论，跟进 4 条。可对照[孙俊涵的真机演示与第三方仿真成绩](docs/people-in-the-news.md#junhan-sun)，也可查[Claude 预训练研究限制](docs/discussions.md#disc235)和[蔡盛曲的世界模型论文](docs/discussions.md#disc239)。
 - **2026-12-18** 收录 [50 个 GitHub Trending 项目](docs/github-trending.md)，[热点人物](docs/people-in-the-news.md)整理了 30 条讨论，附小红书、脉脉、知乎和 X 的原帖，区分本人回应、机构答复和待核实消息。

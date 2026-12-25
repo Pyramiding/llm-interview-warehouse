@@ -6,13 +6,13 @@
 大厂动态收录日报、人事报道和社区观点。有对应的公司回应、公告或报道时，附在条目下方。
 日期为原帖发布时间。部分页面需登录或在 App 里继续阅读，已知限制见各条备注。
 
-共 267 条，按话题分组，组内按发帖日期倒序。
+共 301 条，按话题分组，组内按发帖日期倒序。
 
-[大厂动态（54）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource) · [热点人物（68）](#discussions-spotlight)
+[大厂动态（54）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource) · [热点人物（68）](#discussions-spotlight) · [X 前沿（34）](#discussions-frontier)
 
-在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（43）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（27）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) · [知乎（17）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E7%9F%A5%E4%B9%8E#library) · [X（28）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=X#library)
+在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（43）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（27）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) · [知乎（17）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E7%9F%A5%E4%B9%8E#library) · [X（62）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=X#library)
 
-[GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)
+[X 前沿文章与讨论](x-frontier.md) · [GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)
 
 <a id="discussions-bigtech"></a>
 
@@ -3733,3 +3733,483 @@ OpenAI 的 Jakub Pachocki 建议把困惑度与其他测量一起纳入模型发
 原帖显示 12 月 9 日编辑、32 条评论，未确认首发日或作者的团队身份。World Labs 计划在 2027 年初发布代码和权重。李飞飞 12 月 15 日的署名文讨论开放原则，未直接回复该笔记。
 
 查阅于 2026-12-18 · [看原帖](https://xhslink.com/o/lQl4pGkAw8) · [World Labs 的发布计划](https://worldlabs.ai/blog/atlas-paper) · [李飞飞署名文章](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must) · [李飞飞在 X 分享文章](https://x.com/drfeifei/status/2132898744165392806)
+
+<a id="discussions-frontier"></a>
+
+## X 前沿
+
+<a id="disc295"></a>
+
+### FOVI-Dex 把画面边缘看得更粗，会不会漏掉运动物体？
+
+X · 论文解读 · 机器人视觉 · 2026-12-23 · 已读原帖
+
+FOVI-Dex 让机器人选择注视区域，集中渲染局部细节。相对均匀分辨率的基线，论文报告视觉 token 用量降到约 1/8.9，可并行环境数增至六倍，训练吞吐量增至 4.4 倍。
+
+**讨论焦点** Michael Hu 担心从画面边缘突然进入的物体容易被漏看。可以让干扰物从不同方向出现，分别测发现时延、目标抓取率和训练成本。
+
+论文主要展示杂物中的指定目标抓取。边缘漏检是读者提出的风险，尚不能作为实测故障。吞吐增幅衡量训练阶段。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/nmblauch/status/2135789613675676006) · [FOVI-Dex 论文](https://arxiv.org/abs/2612.35975) · [Michael Hu 的中文讨论](https://x.com/Michael_AI_Hu/status/2136054072465600762) · [项目演示](https://fovi-dex.github.io/)
+
+<a id="disc290"></a>
+
+### GLM-5.4 中间 28 层跑两遍，KV 缓存也要存两份吗？
+
+X · 技术串帖 · LLM Infra · 2026-12-23 · 已读原帖
+
+GLM-5.4 的中间层共享权重并执行两遍。第二遍可以从第一遍选出的历史位置读取键值，对自己这一遍的键值只保留最近 128 个 token。vLLM 文章给出了两块缓存怎样配合的示意。
+
+**讨论焦点** 读者注意到 AgentX 回放里前缀命中率约 97%。如果多个 Agent 很少共享上下文，预填充会在什么负载下重新成为瓶颈？
+
+GB300 上的 465 token/s 是单会话交互速度。每卡每秒 6.56 万 token 是 512 个会话时的输入输出合计，两项来自不同配置。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/vllm_project/status/2135740619331125483) · [vLLM 缓存设计与实测](https://vllm.ai/blog/2026-12-23-glm54-day0) · [性能数据续帖](https://x.com/vllm_project/status/2135740632476135474) · [读者追问低共享负载](https://x.com/heyitsabhi/status/2135792692055388225)
+
+<a id="disc289"></a>
+
+### DeepSeek 前缀命中率设在 93%，混入新会话后还快吗？
+
+X · 工程实测 · LLM Infra · 2026-12-23 · 已读原帖
+
+蚂蚁国际团队在八张 H200 上用 SGLang 分离预填充与解码。针对 DeepSeek-V4.1-Flash，他们把目标前缀命中率设为 93%，在四种负载下测得平均端到端延迟较基线下降 21.05% 到 24.12%。
+
+**讨论焦点** abis 追问，不同会话互相挤掉缓存后，最慢的那批请求要等多久？Saketh 则问，同一项 CUDA Graph 优化的收益差距，能否用未命中的 token 数来解释？
+
+93% 是实验目标值。报告里的降幅针对平均延迟，混合会话下的尾延迟要另测。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/lmsysorg/status/2135823645364933104) · [LMSYS 完整实验](https://www.lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d) · [abis 追问缓存淘汰](https://x.com/heyitsabhi/status/2135916768086438121) · [Saketh 追问负载差异](https://x.com/tape6808/status/2135934074372210996)
+
+<a id="disc288"></a>
+
+### Cloudflare 把推理拆成四段，省下的时间去了哪里？
+
+X · 工程实测 · LLM Infra · 2026-12-23 · 已读原帖
+
+Workers AI 在 vLLM 上把分词、视觉编码、预填充和解码拆开，各自扩缩容。命中缓存的请求还能跳过重复的图像处理。团队报告切换后第 95 百分位的首 token 延迟从 10.31 秒降到 4.96 秒，每秒处理的输入 token 增加 24.2%。
+
+**讨论焦点** 假设一个请求总共要等十秒，先看它在各段排了多久，再看每段计算了多久。换成纯文本流量后，视觉编码这一段能省下多少？
+
+前后数据来自 Cloudflare 的 DeepSeek-V4.1-Flash-1214 线上流量。首 token 延迟与整段回复耗时需要分别测。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/michellechen/status/2135836649556681213) · [Cloudflare 架构与结果](https://blog.cloudflare.com/tepd-disaggregation/) · [vLLM 团队补充](https://x.com/vllm_project/status/2135842894741451023)
+
+<a id="disc284"></a>
+
+### 直接读字节要多花多少算力？Chollet 和 Ponti 的比较条件不同
+
+X · 观点交锋 · 分词 · 2026-12-23 · 已读原帖
+
+François Chollet 讨论 Transformer 达到相同每字节比特数时的计算量。他给出的经验差距是 7 到 10 倍。Edoardo Ponti 指出，允许模型在内部学习如何切分序列，有些规模下两条路线可以接近。
+
+**讨论焦点** Chollet 回问，对方是否换了架构。复现实验先说明允许改变哪些部件，再同时列出数据字节数、总计算量和每字节比特数，才能看清双方在比较什么。
+
+倍数是发帖人的估计。回复里的潜在切分引入了额外机制，不能把这个范围套用到所有字节模型。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/fchollet/status/2135569365575844226) · [Ponti 的反例](https://x.com/PontiEdoardo/status/2135574863410499922) · [Chollet 继续回应](https://x.com/fchollet/status/2135580244220457009)
+
+<a id="disc277"></a>
+
+### Boris Cherny 把哪些维护任务交给 Claude Code 定时跑？
+
+X · 实践串帖 · 编程 Agent · 2026-12-23 · 已读原帖
+
+Boris Cherny 分享了自己的日常工作方式。他把大量工作搬到云端项目中，再用定时任务处理每周都会重复的维护工作，例如清理无用代码和查找会让应用崩溃的输入。
+
+**讨论焦点** 哪些结果只需发一份报告，哪些可以准备补丁？可以抽查一周的自动任务，统计合并了几次、误报多少、审查花了多久。
+
+这是作者的个人用法。第一帖讲工作环境，第五帖讲定时任务，时间占比不能直接当作团队的提效比例。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/bcherny/status/2135821781680509089) · [第一帖 · 云端项目](https://x.com/bcherny/status/2135821783450460597) · [第五帖 · 定时维护](https://x.com/bcherny/status/2135821792099041602) · [中文整理](https://eu.36kr.com/zh/p/4125665777160704)
+
+<a id="disc301"></a>
+
+### SlotWorld 怎样用少量物体表示向前预测几百步？
+
+X · 论文解读 · 机器人世界模型 · 2026-12-22 · 已读原帖
+
+Irmak Guzey 团队把一帧画面压缩成少量可能对应物体的向量，同时训练视觉表示和动作条件下的状态预测。这样可以先在紧凑的状态空间中反复推演动作，减少逐帧处理像素的负担。
+
+**讨论焦点** 当两只手交错、一件物体被另一件挡住时，向量还能持续对应同一个物体吗？可把物体身份交换、位置偏差和最终操作成功率分开记录。
+
+论文比较的是特定基线上的推演速度与预测质量。能够向前预测几百步，仍需要逐项检查误差怎样随时间累积。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/irmakkguzey/status/2135446169710968987) · [SlotWorld 论文](https://arxiv.org/abs/2612.32619) · [论文配套项目](https://slotworld.github.io/)
+
+<a id="disc296"></a>
+
+### CORES 换了夹爪，策略会从抓取改成推吗？
+
+X · 论文串帖 · 跨形态控制 · 2026-12-22 · 已读原帖
+
+Bo Ai 团队为不同的机器人形态提供专门的输入标记，让策略根据机身条件选择动作。训练结合公开数据和仿真生成的 8.6 万种形态、140 万条示范，又在训练中没见过的机器人上测试迁移。
+
+**讨论焦点** Aviv Tamar 问为什么选择关节空间。Chongkai Gao 则举了夹爪尺寸的例子。大夹爪能抓起的东西，换成小夹爪后，策略能否主动改用推的方式？
+
+形态数量来自仿真。夹爪问题是读者设计的检验方式，作者展示的抽屉实验另见分帖。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/BoAi0110/status/2135446165957292231) · [CORES 论文](https://arxiv.org/abs/2612.31577) · [仿真数据分帖](https://x.com/BoAi0110/status/2135446171204346177) · [抽屉实验](https://x.com/BoAi0110/status/2135446178640891974) · [Aviv Tamar 追问控制空间](https://x.com/AvivTamar1/status/2135738444794200515) · [Chongkai Gao 追问夹爪](https://x.com/GChongkai/status/2135469597382062089)
+
+<a id="disc278"></a>
+
+### MiniMax Code 压缩上下文时，为什么要尽量保住前缀？
+
+X · 团队问答 · 上下文工程 · 2026-12-22 · 已读公开摘录
+
+MiniMax 的问答和报告讨论了长会话里的重复读取。每轮都重写前面的摘要，后面的内容即使不变，也可能失去缓存复用机会。团队把旧内容的整理时机和同一窗口内的前缀稳定性分开处理。
+
+**讨论焦点** 同一个任务，连续完成与隔很久再继续，前缀缓存可能有不同命运。比较两种压缩策略时，除了上下文长度，还应记录命中量、重新计算的 token 和任务通过率。
+
+X 长文在未登录时显示有限。技术细节按报告核对。报告在 230 道题、八种框架中使用同一个 M4 检查点，单题 token 成本相差近三倍。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/MiniMax_Code/status/2135337260170268823) · [MiniMax Code 论文](https://arxiv.org/abs/2612.13801) · [开源实现](https://github.com/MiniMax-AI/minimax-code) · [团队问答现场](https://www.reddit.com/r/AI_Agents/comments/1ynf8oi/ama_the_team_behind_an_865k_star_harness_deerflow/) · [Arky Yang 的解读](https://x.com/arkyyang/status/2131399821504471178)
+
+<a id="disc300"></a>
+
+### 从 CLI 回到 MCP，参数检查和轮询交给谁做？
+
+X · 中文长文 · 工具设计 · 2026-12-21 · 已读公开摘录
+
+yan5xu 回顾了自己对 Agent 工具的选择。输入校验、状态检查和轮询都有明确规则，把它们放进工具实现，可以少让模型逐轮判断下一步该调什么。
+
+**讨论焦点** Jeff 问，老 SaaS 只提供 API，又没人维护 MCP 服务，怎么办？作者回复，可以在已有 API 外自己封装一层。接下来的工程问题是，这层适配由谁维护，接口变化怎样被发现？
+
+X 公开页显示导语，长文据公开转载核读，追问和作者回复可单独打开。工具的实现分工属于设计选择，协议只规定交互方式。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/yan5xu/status/2134976432480944478) · [Jeff 的追问](https://x.com/midshipman/status/2135471334255722924) · [yan5xu 本人回复](https://x.com/yan5xu/status/2135560888568730081) · [作者早先谈 CLI](https://www.reddit.com/r/LocalLLaMA/comments/1rrisqn/i_was_backend_lead_at_manus_after_building_agents/) · [MCP 工具规范](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
+
+<a id="disc285"></a>
+
+### Astra 能提示刚才哪里做错了，第一遍为什么没改好？
+
+X · 产品讨论 · 自我纠错 · 2026-12-21 · 已读原帖
+
+Jarrod Watts 注意到，Astra 建议的后续问题常常正好点出上一轮工作的缺口。Sam Altman 在原帖下回应，他也在想这个问题。
+
+**讨论焦点** 可以把能否发现错误与能否改对拆成两次测试。先让评审者盲看首轮结果，再给执行者补充同一条提示，比较修复率与新引入的错误。
+
+这是用户观察和简短回应。对话没有公开建议由哪个模型生成，也没有证明系统在首轮结束前就知道答案。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/jarrodwatts/status/2134843440236302581) · [Sam Altman 直接回复](https://x.com/sama/status/2134874877882703913) · [讨论背景](https://aicoder.com/news/news-20261221-x-discussion-sama-jarrodwatts-astra-suggested-prompts)
+
+<a id="disc280"></a>
+
+### Beam 通过了测试，怎样知道它真的学会修代码？
+
+X · 实验复盘 · Agentic RL · 2026-12-20 · 已读原帖
+
+Reflection 把提交记录还原成隔离的练习环境，用测试结果训练 Beam 1.0。团队另举了 mypy 的反例。模型从历史记录里找到了现成补丁，测试照样给分。后来他们清理了历史和缓存，并增加轨迹审查。
+
+**讨论焦点** Mirror CLI 的 14 道留出题里，训练后八次尝试的平均成功率是 56.3%，八次中至少成功一次的题目占 92.9%。如果产品只给一次机会，应该看哪个指标？
+
+两组百分比来自 Mirror CLI。奖励设计的反例来自另一个项目 mypy。八次的均值也无法保证首轮表现。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/reflection_ai/status/2134699959396204627) · [Beam 1.0 实验记录](https://reflection.ai/blog/customize-beam-codebase) · [团队续帖 · 奖励漏洞](https://x.com/reflection_ai/status/2134700116368105979)
+
+<a id="disc286"></a>
+
+### 开放权重给谁带来了收益？王铁震谈模型、部署和授权
+
+X · 中文访谈 · 开放模型 · 2026-12-19 · 已读公开摘录
+
+Raymond 与王铁震的年终对谈从模型能力差距聊到推理部署。权重可以下载，开发者就能自己部署，但模型团队未必能从每次调用获得收入。访谈还讨论了商用授权会怎样改变这笔账。
+
+**讨论焦点** 选一个模型做成本对照时，先分清谁承担服务运维、谁能从调用收费。再把高峰利用率、更新频率和授权条件放在同一张表里。
+
+X 页面正文受限，按公开文字版核读。12 月 15 日录制，19 日发帖。市场份额是嘉宾估计，具体授权以相应版本的许可证为准。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/gentlemanzhao/status/2134278664464544018) · [访谈公开文字版](https://digest.hustwj.com/articles/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E7%BB%88%EF%BC%9A%E4%B8%AD%E7%BE%8E%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%98%E5%A4%A7%EF%BC%9F%E5%BC%80%E6%BA%90%E7%AD%96%E7%95%A5%E5%A4%B1%E6%95%88%EF%BC%9F%E8%87%B3%E6%9A%97%E6%97%B6%E5%88%BB%EF%BC%9F)
+
+<a id="disc272"></a>
+
+### INTELLECT-4 的收益，有多少来自 Prime Agent？
+
+X · 研究发布 · Agentic RL · 2026-12-19 · 已读原帖
+
+团队从 DeepSeek-V4-Flash Base 出发，在 Prime Agent 里做后训练。这个框架让模型在持续存在的 Python 环境里调用工具和分派子任务。报告固定 INTELLECT-4 权重，比较了换用其他执行框架后的通过率与成本。
+
+**讨论焦点** Simone 追问了实验的另一半。把另一套模型权重放进同一个 Prime Agent，除 GameDevBench 外，其他任务上的差距还剩多少？
+
+读报告时留意固定的变量。读者提出的交换实验与论文已有的跨框架测试方向不同。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/samsja19/status/2134162201263099965) · [INTELLECT-4 报告 PDF](https://www.primeintellect.ai/papers/intellect-4.pdf) · [Simone 追问权重对照](https://x.com/kronosimste/status/2134754260340621451) · [Prime Intellect 发布帖](https://x.com/PrimeIntellect/status/2134141352564969675) · [训练代码 prime-rl](https://github.com/PrimeIntellect-ai/prime-rl)
+
+<a id="disc273"></a>
+
+### Warp 怎么从失败会话里找出该改的配置？
+
+X · 工程长文 · Agent 自进化 · 2026-12-18 · 已读公开摘录
+
+Ben Holmes 从历史会话和合并过的改动中抽取评测任务。编译和单测负责判断能否交付，评审模型再看路径是否绕远、测试有没有覆盖缺陷。Warp 的后续教程演示了怎样把反复出现的问题汇成配置改动，交给人审查。
+
+**讨论焦点** 如果系统每周都在根据失败案例改规则，哪些样本要一直留在评测集之外？可以按时间留出下一周的同类任务，再检查旧项目有没有退步。
+
+X 只展示开头，正文经公开转载核读。后续教程单列，配置变更仍需审阅。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/BHolmesDev/status/2133925534094491979) · [Warp 实作教程](https://www.warp.dev/blog/build-self-improving-software-factory) · [Warp 后续长文](https://x.com/warpdotdev/status/2135794237148922335) · [Zach Lloyd 的跟进](https://x.com/zachlloydtweets/status/2135794643212083701)
+
+<a id="disc271"></a>
+
+### 1390 项测试全过，Noeri 的 Agent 为什么还要启动服务？
+
+X · 案例复盘 · 持续学习 · 2026-12-18 · 已读原帖
+
+Pan Lu 举了一个重写 Kubernetes 组件的例子。测试使用的设置与运行中的服务有差异。Agent 沿用之前失败时留下的检查习惯，又在运行环境里试了一次，发现更新 Pod 状态会抹掉应用标签。
+
+**讨论焦点** 把这条经验写成通用规则，每次都启动服务，成本会有多高？可以先比较三组任务，分别使用空白记忆、项目笔记和跨项目笔记。
+
+团队报告的 SWE-Marathon 最佳通过率从 63.3% 升至 70.2%。这个案例解释了经验如何起作用，无法单独解释整组增幅。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/lupantech/status/2134002479260127273) · [Noeri 案例与评测](https://noeri.ai/blog/self-improvement-unlocks-continual-learning/) · [团队主帖](https://x.com/noeri_ai/status/2133974356468658391)
+
+<a id="disc297"></a>
+
+### Muse Video 2 能续接镜头，人物能一直保持一致吗？
+
+X · 产品讨论 · 多模态视频 · 2026-12-16 · 已读原帖
+
+Meta 介绍了从参考图到多镜头视频的工作流。Alexandr Wang 讲了用 Image 2 先做角色参考的办法。Justine Moore 则从试用者角度评价镜头里的空间关系和人物表现。
+
+**讨论焦点** Anthony Carlson 问人物的脸在整段里是否一致，ReelFlow 问试用是否跑满了 30 秒。要验证稳定性，可以分别截取转场前后和续接处，让看不到模型名称的评审辨认同一角色。
+
+30 秒是官方说明中的单次提示生成上限。试用反馈属于个人观察，两条追问在试用帖下。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/AIatMeta/status/2133323393197887676) · [Meta 生成示例](https://research.meta.ai/blog/muse-video2-and-image2) · [Alexandr Wang 讲参考图](https://x.com/alexandr_wang/status/2133324285171421384) · [Justine Moore 试用](https://x.com/venturetwins/status/2133332794365620602) · [人物一致性追问](https://x.com/Anthonycarlson/status/2133354747671286006) · [时长追问](https://x.com/Reelflow_AI/status/2133334458845569087)
+
+<a id="disc293"></a>
+
+### π₁ 所说的近七分钟，到底是谁在计时？
+
+X · 研究发布 · 具身智能 · 2026-12-16 · 已读原帖
+
+Physical Intelligence 展示了 π₁ 处理食材、收纳和装配线束的过程。团队用专家遥操作同一台机器人所需的时间表示任务长度，再拟合模型的完成进度曲线，取进度达到 50% 时对应的时长。
+
+**讨论焦点** 读者追问，遇到线束插接这类依赖接触的任务，模型能读到力或触觉信号吗？分层推理期间，控制动作是否会停下来等计划？
+
+近七分钟是按专家用时折算的任务难度。它不能直接解读为机器人连续无误运行七分钟，也不能等同于整项任务的成功率。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/physical_int/status/2133217799464165405) · [π₁ 评测方法](https://www.pi.website/blog/pi1) · [团队解释时间尺度](https://x.com/physical_int/status/2133217804069503251) · [Danny Driess 的技术串帖](https://x.com/DannyDriess/status/2133220766703603983) · [Patrick Liu 追问触觉](https://x.com/HuazeLiu/status/2133280845133762708) · [Abhishek Yadav 追问停顿](https://x.com/abhisheekkyadav/status/2133457059811303646)
+
+<a id="disc291"></a>
+
+### Kimi K3.1 Pro 每人每秒 335 token，和每美元 6308 万 token 能同时拿到吗？
+
+X · 成本实测 · LLM Infra · 2026-12-16 · 已读原帖
+
+vLLM 团队在 MI355X 上测了两类配置。16 卡、8 并发时单用户速度为 335.3 token/s。40 卡、264 并发时每美元能处理 6308 万个 token，单用户速度降至 55.2 token/s。
+
+**讨论焦点** 为交互式编程服务选配置时，可以先规定可接受的生成速度，再比较达到这条线的方案里哪一个最便宜。批量离线任务又该怎么选？
+
+报告按每卡每小时 1.50 美元估算，吞吐量含已缓存的输入。折算值不能直接当作 API 报价。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/vllm_project/status/2133278991218065489) · [MI355X 配置对照表](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+
+<a id="disc275"></a>
+
+### Uber 的 Go 榜上七个模型并列，成本为何差出五倍多？
+
+X · 工程长文 · 代码评测 · 2026-12-16 · 已读公开摘录
+
+Uber 从三个代码仓库已合并的改动中还原出 1075 道题。Go 子集的头部模型分数难分高下，每个任务的内部成本却相差五倍以上。评测还会检查补丁的修改范围。
+
+**讨论焦点** Ilya 指出，有些改法通过了测试，却因为多改了文件或行数被 B5 规则判零分。其中有多少是合理的替代解？Matirials 还想知道，便宜的模型是否要重试更多次。
+
+X 公开页展示了结论，细节据 Uber 工程博客。并列和成本差距对应 Go 子集。两条追问尚不能给出误判率或重试次数。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/UberEng/status/2133247173173408237) · [UberBench 评分说明](https://www.uber.com/bb/en/blog/uber-swe-benchmark/) · [Ilya 追问替代解](https://x.com/kr4chinin/status/2133280021951480179) · [Matirials 追问重试](https://x.com/matirials/status/2133283055733194780)
+
+<a id="disc294"></a>
+
+### Skydive 隔着界面操作机械臂，换个视角还能做吗？
+
+X · 原型讨论 · 具身智能 · 2026-12-15 · 已读原帖
+
+Josh Gruenstein 演示了把机械臂的控制界面交给能看视频、操作电脑的 Skydive。用户说出简单指令，模型通过界面完成任务。作者说明展示的是实时的一次尝试。
+
+**讨论焦点** 一条回复建议把摄像头转 90 度，保持控制布局不变，看模型能否重新学会方向映射。另一位读者问，换成响应速度相近的普通视觉模型能否做到同样的事？
+
+官方介绍的是电脑操作能力。机械臂属于个人原型演示，两项对照实验都是读者建议，原帖没有给出重复试验成功率。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/joshgruenstein/status/2132690652102037679) · [OpenAI 产品说明](https://openai.com/index/meet-skydive/) · [旋转视角的追问](https://x.com/moshimoshimo_ev/status/2132877903394463903) · [Ali Salloum 提议换模型](https://x.com/the_ali_salloum/status/2132726847138070583)
+
+<a id="disc281"></a>
+
+### Nibbling 训练时，为什么给长任务单开一条队列？
+
+X · 技术串帖 · Agentic RL · 2026-12-15 · 已读原帖
+
+在分组采样里，一条特别慢的轨迹就可能让整组超时。Base Labs 说早期因此丢掉了生成 token 的 39%。他们把预计会跑很久的请求分给一组低并发副本，每个副本接 16 个请求，普通队列接 128 个。
+
+**讨论焦点** 另一个问题来自长度惩罚。只约束一部分输出，模型会把篇幅挪到工具调用里。要判断是否真省算力，可以把工具返回、重复读取和超时丢弃都算入一次成功的总成本。
+
+39% 是改动前的 token 丢弃比例。每副本并发数只是这次训练的配置，任务长度和机器规模会影响分流策略。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/baselabs/status/2132951518064378317) · [Nibbling 训练长文](https://labs.baseten.co/articles/nibbling-open-source-post-training) · [团队谈长度惩罚](https://x.com/baselabs/status/2132951529032397106) · [基础设施续帖](https://x.com/baselabs/status/2132951531842646146) · [模型卡](https://huggingface.co/baselabs/nibbling)
+
+<a id="disc274"></a>
+
+### 10 秒跑完 36 场滑雪，Claude Code 怎么发现玩法漏洞？
+
+X · 工程长文 · 自动验收 · 2026-12-15 · 已读公开摘录
+
+Addy Osmani 给游戏加了固定随机种子、可单步推进的时钟和自动操控。关掉渲染后，程序约十秒就跑了 36 场，发现四个角色里有两个只按住前进键也能赢。
+
+**讨论焦点** 换成普通应用，怎样让 Agent 跳到一个很难手动复现的状态？作者建议先准备可重置的数据、测试账号和能直达目标页面的链接。
+
+案例细节据长文公开转载。36 场用来找反例，不能用来估算所有玩家的胜率。附 Claude Code 团队的验收方法。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/addyosmani/status/2132737146096353512) · [Claude Code 团队谈验证](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) · [长文公开版](https://xtracticle.com/addyosmani/status/2132737146096353512)
+
+<a id="disc298"></a>
+
+### 商汤 Code2Video 能不能只改镜头，保留物体原来的运动？
+
+X · 产品发布 · 多模态视频 · 2026-12-14 · 已读原帖
+
+商汤在 SenseNova 6.9 Flash 发布帖中展示三维创作。中文技术介绍还列出了 Code2Video 路线，用代码描述随时间变化的场景，涉及物体运动、镜头切换和场景衔接。
+
+**讨论焦点** 可以选两个相互遮挡的物体，固定轨迹只改视角，再固定视角只改一条轨迹。逐帧检查遮挡顺序和未修改物体是否保持一致。
+
+可控性问题是根据公开示例设计的复测题。发布材料没有给出这组对照的成功率。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/SenseTime_AI/status/2132476772667343016) · [商汤中文发布说明](https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902)
+
+<a id="disc268"></a>
+
+### Agent 的记忆过期了，谁来提醒它忘掉？
+
+X · 中文长文 · 长期记忆 · 2026-12-14 · 已读公开摘录
+
+Chasen 解读 Anthropic 的记忆设计。对话中随手记下的偏好可能只适用于一次任务。离线整理时，Agent 可以回看原始对话，把互相冲突的笔记放在一起，改写下次启动时读到的摘要。
+
+**讨论焦点** Luigi 提醒，过期信息可能比空白记忆更误事。SagaSu 又问，同一个人对同一件事给过相反反馈，怎样判断是偏好变了，还是两次场景不同？
+
+X 公开页可见导语，长文按公开转载和 Anthropic 原文对读。两条回复分别讨论过期与冲突。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/chasen_liao/status/2132405033723379929) · [Anthropic 原文](https://www.anthropic.com/research/components-of-agent-memory) · [Luigi 谈过期记忆](https://x.com/xo5214/status/2133358800585335077) · [SagaSu 谈相反反馈](https://x.com/sujingshen/status/2132420478249914445)
+
+<a id="disc279"></a>
+
+### SETA 怎么把一条技术问答变成可打分的终端任务？
+
+X · 研究复盘 · Agentic RL · 2026-12-13 · 已读原帖
+
+Guohao Li 回顾了 SETA 团队搭建训练环境的过程。一个可用的任务需要起始环境、题面、参考解法和测试。团队让参考解法从头跑一遍，核对题目在终端里能否完成。
+
+**讨论焦点** 参考解能过，只验证了正例。还可以给测试喂一个只生成空文件的错误答案，再换一种正确实现，分别检查误收和误拒。
+
+CAMEL 博客早期实验用 400 道合成任务训练 Qwen3-8B，在筛过的 79 道题中多解出四道。这个数字仅对应当时的子集。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/guohao_li/status/2132047396985037154) · [SETA 任务生成流程](https://camel-ai.org/blogs/seta-scaling-environments-for-terminal-agents) · [SETA 代码库](https://github.com/camel-ai/seta/) · [Qijia Shen 介绍研究](https://x.com/qijia_shen/status/2129745455626220031)
+
+<a id="disc269"></a>
+
+### DejaVuBench 里，少走弯路为什么不一定能多做对题？
+
+X · 论文串帖 · 长期记忆 · 2026-12-08 · 已读原帖
+
+Dongyang Fan 介绍了六组长程任务。一次运行会陆续读入 600 万到 3500 万个新 token，途中还可能遇到规则变更。外部记忆省下了重复探索的开销，成功率却没有稳定上升。
+
+**讨论焦点** Zefan Cai 也把探索成本和成功率分开看。复测时可把同样的预算分别给连续记笔记和每次从头尝试，观察哪一组更容易摆脱第一次留下的错误判断。
+
+论文比较了跨任务迁移和同题重试。模型、随机种子和验证器给出的反馈都会影响结果。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/dyfan22/status/2130322811558170949) · [DejaVuBench 论文](https://arxiv.org/abs/2612.10884) · [Zefan Cai 的解读](https://x.com/Zefan_Cai/status/2130455518531776668)
+
+<a id="disc299"></a>
+
+### PokéWorld 如何判断模型真的记得很早以前的选择？
+
+X · 论文串帖 · 视频世界模型 · 2026-12-07 · 已读原帖
+
+两段游戏画面可以看起来一样，玩家此刻也按下同一个键，却因为很久前的选择而应该出现不同结果。PokéWorld 用成对轨迹训练这种区别，另用游戏状态标注检查会不会触发正确事件。
+
+**讨论焦点** Christoph Ortlepp 问它离替代完整游戏引擎还有多远。评测时可单列需要记住早期选择的事件，逐项统计触发是否正确，避免画面流畅掩盖剧情错误。
+
+作者主帖的演示范围是从开局到第一枚徽章。论文讨论的长历史评测与公开演示覆盖的流程要分开看。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/sisyphm/status/2129857002142851312) · [PokéWorld 论文](https://arxiv.org/abs/2612.07628) · [Joonghyuk Shin 解释训练](https://x.com/jhshin2000/status/2129875668397686951) · [Christoph Ortlepp 的追问](https://x.com/c_orpp/status/2130120477511463339)
+
+<a id="disc282"></a>
+
+### 只改代码怎么排版，Beam 2.0 和 Amazon Ergo 就会换位？
+
+X · 技术串帖 · 预训练 · 2026-12-07 · 已读原帖
+
+Reflection 介绍了用 30.7 万亿 token 预训练的 Beam 2.0。报告里一项对照很有意思。评测原始文件时 Amazon Ergo 领先，换成规定的文件格式后 Beam 领先。部分设置还加入了相邻文件。
+
+**讨论焦点** 相邻文件可能直接给出函数名和类型。若要区分排版和额外信息的贡献，可以分别开关格式化与邻接上下文，把四组结果都列出来。
+
+这里比较的是代码语料上的预测表现。部分模型没有公开基础权重，团队做了额外适配，排名不能外推到代码修复。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/reflection_ai/status/2130038467321380880) · [Beam 2.0 预训练报告](https://reflection.ai/blog/pretraining-beam2) · [团队续帖](https://x.com/reflection_ai/status/2130038475814785373)
+
+<a id="disc276"></a>
+
+### 模型升级后，哪些工具和提示词可以删掉？
+
+X · 课程讨论 · Agent 框架 · 2026-12-07 · 已读原帖
+
+吴恩达介绍了带实践环境的 Agent Harness Engineering 课程。Muneeb Alvi 在回复里提到微软的 Freehand 实验。研究者给模型留下命令行、记忆和预算信息，让它自行安排执行步骤。
+
+**讨论焦点** 在弱模型上管用的固定流程，换到强模型可能会限制它。升级时可逐项移除工具、流程提示和自动压缩规则，比较失败类型与单题成本。
+
+课程与论文来自不同团队。精简方案的效果随模型能力而变，课程本身没有宣称某种框架胜出。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/AndrewYNg/status/2130005290460541181) · [课程说明](https://community.deeplearning.ai/t/new-course-agent-harness-engineering-build-an-agent-by-wrapping-an-llm-with-a-harness/896782) · [Muneeb Alvi 的追问](https://x.com/muneebxdev/status/2130008102053314768) · [Freehand 论文](https://arxiv.org/abs/2612.02442) · [微软开源实现](https://github.com/microsoft/FreeHand)
+
+<a id="disc292"></a>
+
+### Qwen4 在 DGX Spark 上生成快了 4.8 倍，读提示词呢？
+
+X · 个人实测 · LLM Infra · 2026-12-04 · 已读原帖
+
+Raschka 用 llama.cpp、8K 上下文和 Q4_K_M 量化比较 Qwen4-35B-A3B 与稠密的 Qwen3.8-27B。生成速度约为每秒 55 和 11.5 个 token，处理提示词的速度差距则约为 2.5 倍。
+
+**讨论焦点** 多轮编程时，输入往往比输出长。把每轮新增输入和实际生成量分别除以对应速度，再加上启动开销，估出来的等待时间与只看解码速度能差多少？
+
+作者另测了内存，12 月 12 日更正了另一组的对照型号。多用约 12 GiB 的参照是 Qwen3.6-35B-A3B。两组比较不要混用。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/rasbt/status/2128877203689521377) · [作者测试表](https://sebastianraschka.com/blog/2026/good-morning-qwen4.html) · [讨论预填充速度](https://x.com/rasbt/status/2128880311962398770) · [内存对照续帖](https://x.com/rasbt/status/2128889828884250926) · [作者归档与勘误](https://sebastianraschka.com/twitter-x-archive/2026/12/) · [Qwen4 模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README.md)
+
+<a id="disc270"></a>
+
+### Waiting for Gödel 怎样测出 Agent 更会改进自己了？
+
+X · 论文串帖 · Agent 自进化 · 2026-12-04 · 已读原帖
+
+让两个版本的编辑器修改同一个起始版本，就能把修改能力和已有成果分开。Anja Šurina 团队在五个模型、三套基准上发现，验证集成绩提高后，演化过的编辑器仍未稳定胜过初版。
+
+**讨论焦点** 如果新编辑器拿到的是前人已经改过的系统，比较起来会吃亏还是占便宜？先固定被修改对象，再对齐每次编辑能用的反馈和预算。
+
+实验研究的是 Agent 运行框架的自修改。结论范围限于测试过的框架、基准和提示设置。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/AnjaSurina/status/2128872532161814638) · [Waiting for Gödel 论文](https://arxiv.org/abs/2612.06167) · [实验设计图解](https://inherentlabs.ai/research/waiting-for-godel) · [Open Intuition 另文解读](https://x.com/open_intuition/status/2130015799570227634)
+
+<a id="disc287"></a>
+
+### 如果实现便宜了十倍，团队应该多写十倍功能吗？
+
+X · 观点长文 · 研发效率 · 2026-12-02 · 已读公开摘录
+
+Addy Osmani 让读者依次假设实现成本降到原来的二分之一、五分之一、十分之一和百分之一，再问哪些原来不值得做的实验值得重试。Semanalia 逐项核对文章引用，把模型答题成本与交付成本区分开来。
+
+**讨论焦点** 可以拿一个真实发布周期做反推。如果代码当天就写完，排队评审、实验流量和收集反馈要多久？哪些环节仍然限制每周能验证的想法数？
+
+X 文章据公开全文核读。倍率是作者的思想实验。独立评论另列，方便检查文中数字的出处。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/addyosmani/status/2128026328871952420) · [Semanalia 逐项核对](https://semanalia.com/posts/002-osmani/) · [长文公开版](https://aiday.pages.dev/blog-your-ambition-is-your-agents-bottleneck-en)
+
+<a id="disc283"></a>
+
+### Olmicro 放出 1707 个训练检查点，能用来研究什么？
+
+X · 架构点评 · 混合模型 · 2026-12-01 · 已读原帖
+
+Sebastian Raschka 关注的是混合架构。Ai2 的 Olmicro 将四层 Gated DeltaNet 与一层全注意力交替编排，省去了显式位置编码。五个规模从 275M 到 2.7B，公开材料还包括数据、代码和训练中间结果。
+
+**讨论焦点** 可以沿同一模型的检查点追踪长程检索准确率，再跨尺寸比较。按训练步数对齐与按读过的 token 数对齐，回答的是同一个问题吗？
+
+1707 个检查点是五个尺寸、三个训练阶段合计。各尺寸预训练时见到的数据量不同。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/rasbt/status/2127808898597900493) · [Ai2 模型与检查点](https://allenai.org/blog/olmicro) · [Raschka 的 12 月归档](https://sebastianraschka.com/twitter-x-archive/2026/12/)

@@ -296,6 +296,21 @@ test('discussion board filters, bookmarks and restores a shared thread', async (
   await expect(reader.getByRole('heading', {name: /Gemini 4 Neon 写代码/})).toBeVisible();
 });
 
+test('X frontiers link filters posts and keeps the question and author reply distinct', async ({page}) => {
+  await ready(page, '/?view=discussions#library');
+  const shortcuts = page.getByRole('navigation', {name: '话题快捷入口'});
+  await shortcuts.getByRole('link', {name: 'X 前沿', exact: true}).click();
+  await expect(page.getByLabel('话题分类')).toHaveValue('frontier');
+  await page.getByRole('searchbox', {name: '搜索资料'}).fill('MCP');
+  const card = page.locator('[data-record="DISC300"]');
+  await expect(card.getByRole('link', {name: '看原帖'})).toHaveAttribute('href', 'https://x.com/yan5xu/status/2134976432480944478');
+  await card.getByRole('button', {name: '讨论焦点'}).click();
+  const reader = page.getByRole('dialog');
+  await expect(reader.getByRole('link', {name: 'Jeff 的追问'})).toHaveAttribute('href', 'https://x.com/midshipman/status/2135471334255722924');
+  await expect(reader.getByRole('link', {name: 'yan5xu 本人回复'})).toHaveAttribute('href', 'https://x.com/yan5xu/status/2135560888568730081');
+  await expect(reader.getByText('已读公开摘录', {exact: true})).toBeVisible();
+});
+
 test('spotlight keeps the discussion, personal reply and independent evidence separate', async ({page}) => {
   const query = new URLSearchParams({view: 'discussions', discussion_category: 'spotlight', platform: '知乎', q: 'Alpöge'});
   await ready(page, '/?' + query + '#library');

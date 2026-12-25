@@ -127,7 +127,7 @@ def build_discussion_index():
     if channel_links:
         lines.extend(['在网页按来源浏览 ' + ' · '.join(channel_links), ''])
     build_github_index(rows, data['categories'])
-    lines.extend(['[GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)', ''])
+    lines.extend(['[X 前沿文章与讨论](x-frontier.md) · [GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)', ''])
     for category, label in data['categories'].items():
         selected = by_category[category]
         if not selected:
