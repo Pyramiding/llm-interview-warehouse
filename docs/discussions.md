@@ -6,11 +6,11 @@
 大厂动态收录日报、人事报道和社区观点。有对应的公司回应、公告或报道时，附在条目下方。
 日期为原帖发布时间。部分页面需登录或在 App 里继续阅读，已知限制见各条备注。
 
-共 229 条，按话题分组，组内按发帖日期倒序。
+共 245 条，按话题分组，组内按发帖日期倒序。
 
-[大厂动态（54）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource) · [热点人物（30）](#discussions-spotlight)
+[大厂动态（54）](#discussions-bigtech) · [模型与评测（19）](#discussions-models) · [Agent 与编程（26）](#discussions-agents) · [算力与推理（20）](#discussions-infra) · [产品与业务（20）](#discussions-applications) · [求职与职场（30）](#discussions-careers) · [算法与研究（18）](#discussions-research) · [开源与协作（12）](#discussions-opensource) · [热点人物（46）](#discussions-spotlight)
 
-在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（32）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（23）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) · [知乎（11）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E7%9F%A5%E4%B9%8E#library) · [X（14）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=X#library)
+在网页按来源浏览 [GitHub（50）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=GitHub#library) · [脉脉（33）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E8%84%89%E8%84%89#library) · [小红书（24）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E5%B0%8F%E7%BA%A2%E4%B9%A6#library) · [知乎（17）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=%E7%9F%A5%E4%B9%8E#library) · [X（20）](https://pyramiding.github.io/llm-interview-warehouse/?view=discussions&platform=X#library)
 
 [GitHub 话题索引](github-discussions.md) · [GitHub Trending 项目榜](github-trending.md) · [热点人物与资料核对](people-in-the-news.md)
 
@@ -2782,6 +2782,118 @@ GitHub 公告介绍了按贡献者限制同时开放的 PR 数量，以及为受
 
 ## 热点人物
 
+<a id="disc230"></a>
+
+### 吴永辉的职务调整和离职消息，有哪些公开依据？
+
+IT之家 · 人事报道 · 2026-12-25 · 已读原帖
+
+12 月 24 日，每经网转引新京报贝壳财经的消息称，吴永辉将离开字节跳动。次日，IT 之家汇总了贝壳财经和每日经济新闻的报道。此前已有职责调整的消息，读者想知道离职是否已经生效。
+
+**讨论焦点** 卸任部门负责人和离开公司可能相隔一段时间。两件事各能从哪份公告确认，具体生效日有无披露？
+
+几篇报道均引述知情人士，转载会重复同一说法。截至 12 月 25 日，未查到吴永辉本人或字节跳动的公开确认，生效日期和下一站仍待核实。
+
+查阅于 2026-12-25 · [看原帖](https://www.ithome.com/1/047/270.htm) · [每日经济新闻记者报道](https://m.nbd.com.cn/articles/2026-12-24/4686955.html) · [每经网转引贝壳财经](https://www.nbd.com.cn/articles/2026-12-24/4686906.html)
+
+<a id="disc231"></a>
+
+### Weiyang Jin 测出的 5.2%，能和孙俊涵的真机演示比吗？
+
+X · 评测者自述 · 2026-12-24 · 已读原帖
+
+Jin 公布了 LatentBench-Robo 的首组结果。在十项 MuJoCo 仿真任务上，评测者用三个随机种子比较不同策略。榜上标为 INTACT-Zero 的两行分别用语言指令和目标图像指定任务，得分为 5.2% 和 4.1%。对应代码注明参考了社区项目 open_solved_jepa。
+
+**讨论焦点** 以语言指令组为例，标准测试成功 21 次、共 360 次，直接相除约为 5.8%。榜上的 5.2% 是加权值。换成另一套任务、权重或实机，两个数都得重新测。
+
+原帖有 2 条回复，作为争议的技术补充收录。任务统计来自公开记录的复算，未独立重跑。评测用的是第三方实现，不能据此判断演示中的策略在真机上能成功几次。未见孙俊涵就该排行直接回应。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/JinWeiyang18434/status/2136231686337876290) · [评测实现与来源注释](https://github.com/WayneJin0918/LatentLab/blob/93311c18ca37773dd6e0c6e7821a1afc0b2f649d/latentlab/models/robo_v2_multitask.py) · [分项成绩与加权口径](https://jepa.fyi/zh/pulse/solved-jepa-tracker/) · [孙俊涵的演示帖](https://x.com/DavidSunok47/status/2135715950850867289) · [团队的真机任务](https://roboparty.github.io/INTACT-Zero/)
+
+<a id="disc233"></a>
+
+### 黄仁勋为什么愿意提前安排临时运营团队，却不指定接班人？
+
+IT之家 · 访谈报道 · 2026-12-23 · 已读原帖
+
+在 12 月 22 日的 No Priors 访谈中，黄仁勋说，过早指定一个人可能让其他管理者失去发展空间。他也谈到与董事会商议的临时运营团队，重点是遇到突发情况时，供应链、销售和财务还能继续运转。
+
+**讨论焦点** 发生突发情况时谁负责交付？长期来看，董事会怎样观察一个技术负责人能否协调公司各条业务线？
+
+可对照访谈约 29 分 37 秒处及后续文字稿。这段答问介绍了应急安排，没有公布下一任 CEO 的人选或交接日期。
+
+查阅于 2026-12-25 · [看原帖](https://www.ithome.com/1/046/074.htm) · [No Priors 访谈原片](https://www.youtube.com/watch?v=RW2ExRs1U3o&t=1777s) · [访谈文字稿](https://singjupost.com/full-transcript-of-jensen-huang-interview-on-no-priors-podcast-dec-22-2026/)
+
+<a id="disc232"></a>
+
+### Sam Altman 提议给前沿 AI 设上限，谁来判断越过了哪条线？
+
+X · 本人提案 · 2026-12-23 · 已读原帖
+
+Altman 提议成立美国联邦机构，聚焦少数可能造成严重损害的前沿系统。他希望机构既保护公众安全，也让更多人用得上 AI，要求开发者在越过特定能力门槛前提交安全证据。他还提出，长远看可以用人的能力作参照。
+
+**讨论焦点** 一个模型写程序很强、长时间独立执行任务却不稳定，该按哪项能力分级？谁能复核实验，结论多久重测一次？
+
+本人长帖可读，页面显示 10,640 条回复。文中提出的是监管建议，不能把建议里的门槛当成现行规定。他谈到公司主动放慢能力提升，帖中没有可供独立对照的进度数据。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/sama/status/2135841878721589325) · [TechCrunch 对提案的报道](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
+<a id="disc234"></a>
+
+### 王闯谈年轻人独当一面，怎样看脉脉上的具身智能高薪案例？
+
+脉脉 · 招聘专栏 · 2026-12-21 · 已读原帖
+
+一篇脉脉专栏把视觉语言动作模型（VLA）工程师跳槽、应届生岗位报价和王闯的校招发言放在一起。智元官网记录了他在四川大学宣讲时对年轻人承担项目责任的期待。
+
+**讨论焦点** 社招邀约、校招薪资上限和实际签约收入差在哪？面试时可以追问，新人能否自己负责一次从数据采集到真机验收的迭代。
+
+页面仅 1 条评论，列作补充观察。智元稿件来自另一场宣讲，能核对人才培养观点，不能证实帖中的具体报价。相似的化名案例在 4 月已有报道，未见王闯对该帖作答。
+
+查阅于 2026-12-25 · [看原帖](https://maimai.cn/article/detail?efid=rpd_hO63VUopIpFYjSkGEg&fid=1938682907) · [智元 9 月川大宣讲记录](https://www.agibot.com.cn/news/company/post-219) · [4 月具身智能招聘采访](https://www.shobserver.com/wx/detail.do?id=1100951)
+
+<a id="disc236"></a>
+
+### Chollet 提起 JAX 和 Transformer，前沿模型应向研究者开放到哪一步？
+
+X · 研究者评论 · 2026-12-19 · 已读原帖
+
+讨论研究限制时，François Chollet 列出业界长期共享的基础工作，包括 JAX、Transformer 和历年的公开论文。Yann LeCun 在回复 Stefano Ermon 时主张继续开放研究和模型。两人的发言都能读到原文。
+
+**讨论焦点** 开放论文、允许下载权重、允许用托管模型做下一代模型的实验，分别解决哪类复现难题？哪些权利还取决于服务条款？
+
+Chollet 原帖有 170 条回复。LeCun 回的是 Ermon，NVIDIA AI 也另行发帖。这里并列各方观点，几条短帖没有给出可量化的风险比较。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/fchollet/status/2134320626232123636) · [LeCun 回复 Ermon](https://x.com/ylecun/status/2134280957049921806) · [NVIDIA AI 独立表态](https://x.com/NVIDIAAI/status/2134458337437864235) · [McCandlish 的说明](https://x.com/Sam_McCandlish/status/2134118897267728668) · [讨论背景](https://bigiftrue.lol/stories/what-the-ai-world-thinks-about-anthropic-blocking-ai-research/)
+
+<a id="disc235"></a>
+
+### Sam McCandlish 宣布限制预训练研究，遇到拦截还能用哪个模型？
+
+X · 负责人说明 · 2026-12-19 · 已读原帖
+
+McCandlish 解释，从下一款 Opus 开始，涉及大语言模型预训练数据、分词器、架构、优化器和规模扩展等研究的请求可能被拦截。Anthropic 称，应用内会提示并自动回退到早期模型，API 开发者可以选择启用回退。
+
+**讨论焦点** 一项实验跨越两个模型版本，怎样记录每次请求实际用了哪个模型？如果回退集中出现在最难的样本上，结论会偏向哪边？
+
+原帖有 12,836 条回复。公告写明适用范围覆盖不同参数规模，但下一款 Opus 上多数强化学习和算子工作仍可进行。医学基础模型研究者 Tanishq Mathew Abraham 担心共用技术会被波及，他谈的是风险，未报告已发生的拦截。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/Sam_McCandlish/status/2134118897267728668) · [Anthropic 公告](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Abraham 对误拦的担忧](https://x.com/iScienceLuvr/status/2134349243557310532) · [Chollet 对开放研究的看法](https://x.com/fchollet/status/2134320626232123636)
+
+<a id="disc237"></a>
+
+### Neel Nanda 为什么离开 DeepMind，又在担心哪种监督方法失效？
+
+X · 本人声明 · 2026-12-18 · 已读原帖
+
+Nanda 在 X 和个人主页确认，他已辞去 Google DeepMind 的工作。他此前负责机制可解释性团队，担心安全研究进展跟不上模型能力提升。在后续帖中，他解释了为什么只读模型写出的推理过程会漏掉重要信息。
+
+**讨论焦点** 如果模型少写了几步，研究者还能从哪些可观测行为判断它有没有遵守约束？怎样区分解释写得更短和监督确实失灵？
+
+原帖发布于北京时间 12 月 19 日凌晨，页面显示 4,148 条回复。后续帖中的 3 至 12 个月是他对一种监督手段有效期的个人估计，不能视为行业共识或前雇主的结论。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/NeelNanda5/status/2134011578966216936) · [Nanda 个人主页](https://www.neelnanda.io/) · [本人后续解释](https://x.com/NeelNanda5/status/2134011661073907782)
+
 <a id="disc203"></a>
 
 ### 交嵘智能张林引发讨论，万亿参数和机器人能力有什么关系？
@@ -2792,9 +2904,23 @@ GitHub 公告介绍了按贡献者限制同时开放的 PR 数量，以及为受
 
 **讨论焦点** 评估具身智能项目时，先问总参数中有多少在每次决策时激活，推理放在机身还是云端。再看真实任务成功率、控制延迟和人工接管频次。
 
-澎湃号文章由入驻作者发布。红星新闻只称“张某”。未独立核实群聊全貌及上海交通大学校友身份，未查到上述资金到账或产品发布的可核实凭据。 未找到可核验的本人公开回应。 相关知乎问题显示 566 个回答，题目提及的人物不代表已参与项目。
+澎湃号文章由入驻作者发布，红星新闻只称“张某”。12 月 18 日知乎问页有 566 个回答。12 月 21 日的两篇同题文章仍在转述群聊，其中一篇标明转载自另一篇。快科技提到当事人对履历争议的表态，未附可供核对的原帖。聊天记录全貌、校友身份和接洽对象是否参与均未独立核实，尚未找到本人就融资或交付作出的公开说明、到账凭证或产品发布记录。
 
-查阅于 2026-12-18 · [看原帖](https://www.thepaper.cn/newsDetail_forward_34726203?commTag=true) · [红星新闻 12 月 17 日报道](https://weibo.com/2/detail/5377234036591151) · [知乎讨论机器人创业计划](https://www.zhihu.com/question/2116658830516016963) · [知乎 12 月 18 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-18/)
+查阅于 2026-12-25 · [看原帖](https://www.thepaper.cn/newsDetail_forward_34726203?commTag=true) · [红星新闻 12 月 17 日报道](https://weibo.com/2/detail/5377234036591151) · [知乎讨论机器人创业计划](https://www.zhihu.com/question/2116658830516016963) · [知乎 12 月 18 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-18/) · [12 月 21 日快科技报道](https://m.mydrivers.com/newsview/1174822.html) · [同题转载](https://news.ikanchai.com/2026/1221/675105.shtml)
+
+<a id="disc238"></a>
+
+### Mercor CEO Brendan Foody 宣布月底停止对华销售，进展如何？
+
+X · 本人声明与报道跟进 · 2026-12-17 · 已读原帖
+
+围绕训练数据服务的讨论，Foody 在 12 月 17 日表示，Mercor 计划在当月结束对华销售，并否认替中国实验室做模型蒸馏。12 月 24 日，《财富》跟进报道，回顾了这项承诺及外界对训练数据供应链的关注。
+
+**讨论焦点** 停止新签合同、停止交付和终止既有客户访问是三个时间点。判断业务是否结束时，报道究竟提供了哪一种证据？
+
+原帖有 131 条回复。报道引述了同一份表态，没有独立验证全部合同状态。未找到截至 12 月 25 日已执行完毕的公开记录，也没有依据认定网传指控成立。
+
+查阅于 2026-12-25 · [看原帖](https://x.com/BrendanFoody/status/2133639566049583109) · [《财富》12 月 24 日报道](https://fortune.com/2026/12/24/mercor-china-ai-training-data-sales-brendan-foody/)
 
 <a id="disc229"></a>
 
@@ -2816,13 +2942,13 @@ Barak 分享了他称由 Kai Chen 牵头的 OpenAI 文章。文章讨论如何�
 
 X · 研究者发言 · 2026-12-13 · 已读原帖
 
-浙江大学博士生孙俊涵在 X 上称已解决 JEPA，并表示会开源。此前他与合作者公开的 SADL 预印本研究的是表征坍塌，即编码器把不同输入映射得过于相似。论文在特定任务上比较了十个随机种子的训练结果。
+浙江大学博士生孙俊涵在 X 上称已解决 JEPA，并表示会开源。此前他与合作者公开的 SADL 预印本研究的是表征坍塌，即编码器把不同输入映射得过于相似。论文在特定任务上比较了十个随机种子的训练结果。12 月 23 日，他又发布了 INTACT-Zero 的机械臂演示。项目页称，每项任务用 500 至 1,000 条仿真轨迹训练约 1,800 万参数的策略，随后直接在真机上运行。
 
 **讨论焦点** 解决表征坍塌之后，模型能否在没见过的环境里预测动作后果？怎样分别测表征质量、规划成功率和跨任务泛化？
 
-已读本人 X 原帖，查阅时显示 3,757 条回复，知乎相关问题有 501 个回答。SADL 首版早于发帖，未确认它就是帖中预告的工作。现有材料不足以验证对整个 JEPA 方向的概括。 LeCun 在后续讨论中表示等结果，不能据此认定他已验证这一说法。
+12 月 18 日原帖有 3,757 条回复，相关知乎问题有 501 个回答。LeCun 表示等结果。SADL 首版早于原帖，孙俊涵在新帖中也没有说明 INTACT-Zero 就是当时预告的工作。截至 12 月 25 日，演示帖有 846 条回复。项目仓库可见网页与视频，未找到对应训练脚本、权重和全部尝试次数。仅凭公开视频无法估算真机成功率或验证整项主张。
 
-查阅于 2026-12-18 · [看原帖](https://x.com/DavidSunok47/status/2132123317746499813) · [SADL 预印本与版本记录](https://arxiv.org/abs/2611.21596) · [知乎讨论 JEPA 声明](https://www.zhihu.com/question/2115851561859667903) · [LeCun 在讨论串的后续回复](https://x.com/ylecun/status/2132431062282244154) · [浙大 SADL 项目页](https://zju3dv.github.io/SADL/)
+查阅于 2026-12-25 · [看原帖](https://x.com/DavidSunok47/status/2132123317746499813) · [SADL 预印本与版本记录](https://arxiv.org/abs/2611.21596) · [知乎讨论 JEPA 声明](https://www.zhihu.com/question/2115851561859667903) · [LeCun 在讨论串的后续回复](https://x.com/ylecun/status/2132431062282244154) · [浙大 SADL 项目页](https://zju3dv.github.io/SADL/) · [孙俊涵 12 月 23 日演示](https://x.com/DavidSunok47/status/2135715950850867289) · [INTACT-Zero 项目页](https://roboparty.github.io/INTACT-Zero/) · [项目仓库](https://github.com/Roboparty/INTACT-Zero) · [另一个实现的仿真评测](https://x.com/JinWeiyang18434/status/2136231686337876290)
 
 <a id="disc223"></a>
 
@@ -3020,6 +3146,104 @@ Scott Alexander 请 Amodei 说明暂停的参与范围。Amodei 在 12 月 7 日
 
 查阅于 2026-12-18 · [看原帖](https://maimai.cn/article/detail?efid=zJwbyerwbyAYUWwFNYkxyg&fid=1933484614) · [彭志辉专访](https://www.thepaper.cn/newsDetail_forward_34362477?commTag=true) · [看智元创新日发布](https://www.agibot.com.cn/article/315/detail/261.html?lang=zh)
 
+<a id="disc245"></a>
+
+### 蔡浩宇参与的 AI 游戏《星之低语》停服，玩家买到的内容还能留下多少？
+
+知乎 · 12 月 19 日上榜 · 发帖日未确认 · 已读原帖
+
+《Whispers from the Star》靠语音和文字让玩家与角色交谈。团队在 12 月 15 日的 Steam 公告中更改此前继续运营的安排，宣布于北京时间 12 月 24 日零点停服，并列出退款办法。IT 之家随后报道了关服进展。
+
+**讨论焦点** 如果角色对话需要在线推理，停服后还有哪些内容能离线运行？玩家能否导出对话、保存剧情进度或申请退款？
+
+知乎题名译作《群星低语》，可用英文名核对同一款游戏。团队公告只说明公司政策调整，未见蔡浩宇个人答复或可以验证成本猜测的财务数据。12 月 25 日问页显示 24 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2116871722620277259) · [Steam 官方公告](https://steamcommunity.com/app/3730100/announcements/) · [IT 之家停服报道](https://www.ithome.com/1/047/223.htm) · [12 月 19 日榜单](https://silklinedata.com/zh/zhihu-hot/2026-12-19)
+
+<a id="disc244"></a>
+
+### David Baker 团队用 AI 自查，清单里的四篇论文都是新发现吗？
+
+知乎 · 12 月 19 日上榜 · 发帖日未确认 · 已读原帖
+
+12 月 12 日，Baker 就外部工具指出的一篇论文中的问题致歉。17 日，他在研究所网站更新说明，团队用 AI 辅助检查了两百多篇论文，列出四篇需要进一步核对的论文。其中包括最初那一篇。
+
+**讨论焦点** 工具标出疑点之后，谁来查原始记录？已知问题、待核线索和期刊最终处理决定应该怎样分别记录？
+
+本人说明附有清单和时间线。研究所说仍在逐项核查，不能据此认定四篇均存在科研不端或已撤稿。12 月 25 日问页显示 31 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2117572483922633444) · [Baker 的声明与更新](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/) · [12 月 19 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-19/)
+
+<a id="disc243"></a>
+
+### 梁汝波提到的 1.4%，分母是推理 token 还是算力成本？
+
+知乎 · 12 月 20 日上榜 · 发帖日未确认 · 已读原帖
+
+据澎湃新闻 12 月 16 日报道，梁汝波谈到视频可以生成一次、观看多次。1.4% 指视频生成占字节跳动全部推理 token 的比例。知乎进一步讨论了视频、文本和其他业务怎样分配资源。
+
+**讨论焦点** 同样数量的 token，生成视频和续写文章分别要多少 GPU 时间？还要把生成次数、重复播放次数和单次服务成本分开算。
+
+两家媒体转述了本人说法，未找到对问帖的直接回应。缺少各模态的单位成本和训练用量，无法从这个比例倒推出 GPU 预算或整个行业的成本结构。12 月 25 日问页显示 54 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2116511796781752749) · [澎湃新闻报道](https://www.thepaper.cn/newsDetail_forward_34711635) · [IT 之家相关报道](https://www.ithome.com/1/042/620.htm) · [12 月 20 日榜单](https://silklinedata.com/zh/zhihu-hot/2026-12-20)
+
+<a id="disc242"></a>
+
+### Rozz Games 说要退出游戏业，“20 分钟复刻”究竟做出了什么？
+
+知乎 · 12 月 21 日上榜 · 发帖日未确认 · 已读原帖
+
+一款独立赛车游戏被快速仿作的说法引发争论。开发者 Rozz Games 在 12 月 18 日写道，计划在 2027 年 1 月下旬发布正式版，2 月离开这个行业，同时继续为游戏提供支持。
+
+**讨论焦点** 拿一段仿作视频对比原游戏，能看出画面像不像。操控手感、完整赛道、性能、存档和后续维护，要用哪些可玩版本来比较？
+
+本人帖可核对计划，尚未到计划退出的日期。没有足够材料核准“20 分钟”或两个版本的功能对等程度，也不能据这条帖把退出归因于单一事件。12 月 25 日问页显示 276 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2118265509506564240) · [开发者本人计划](https://x.com/games_rozz/status/2134026825496232082) · [Dexerto 报道](https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/) · [游民星空报道](https://www.gamersky.com/news/202612/2275370.shtml) · [12 月 21 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-21/)
+
+<a id="disc241"></a>
+
+### Sergey Brin 说 Gemini 参与研发下一代，离递归自我改进还有多远？
+
+知乎 · 12 月 21 日上榜 · 发帖日未确认 · 已读原帖
+
+12 月热议的片段出自 10 月的访谈。Brin 说，团队发布一版 Gemini 时，内部已经在使用更新的模型，研究人员和模型一起研发下一版。他用递归自我改进（RSI）形容这种迭代趋势。
+
+**讨论焦点** 如果模型能写实验脚本，但研究问题、训练预算和最终验收都由人决定，要证明整轮研发提速，还缺哪些对照？
+
+访谈能核对人机协作的说法，无法据此断言模型已能独立完成整个研发周期，或内外版本始终相差两代。未见 Brin 直接回应知乎提问。12 月 25 日问页显示 71 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2117995424757961464) · [Gemini 4 Argon 访谈](https://www.youtube.com/watch?v=Jh6mgf9M06M) · [访谈逐字稿](https://ceointerviews.ai/interview/3064437/) · [片段和日期核对](https://rsi.watch/claims/brin-rsi-treadmill/) · [12 月 21 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-21/)
+
+<a id="disc240"></a>
+
+### 丘成桐谈数学审美，AI 给出证明后，学生还该练什么？
+
+知乎 · 12 月 23 日上榜 · 发帖日未确认 · 已读原帖
+
+丘成桐在 12 月 22 日的署名文章中谈到，研究者要能选方向、提问题，也要判断一个结果为什么值得继续做。知乎读者围绕数学训练的价值展开讨论。
+
+**讨论焦点** 给学生一份现成证明，让他解释哪一步最关键，去掉哪个假设会出错，再设计一个值得研究的变体。这些能力分别该怎么评价？
+
+可核对本人文章，未见他另行回复知乎提问。这里记录教育与研究判断，不对文中提到的数学成果作独立认证。12 月 25 日问页显示 61 个回答。
+
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2118750723336958852) · [新华网刊载的署名文章](https://www1.xinhuanet.com/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/c.html) · [12 月 23 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-23/)
+
+<a id="disc239"></a>
+
+### 蔡盛曲谈世界模型，转身再回来，门口还会少一块砖吗？
+
+小红书 · 作者笔记与论文进展 · 发帖日未确认 · 已读原帖
+
+蔡盛曲在小红书和个人博客讨论视觉学习的成本。12 月 24 日，他和合作者提交了新预印本。研究者让语言模型每隔几帧更新场景描述，再由视频生成器补足画面细节，观察画面能否长时间保持一致。
+
+**讨论焦点** 假设玩家拆掉门边的一块砖，转身后再回来，砖却重新出现了。是文字状态漏记了这次操作，还是画面生成器没有照着记录去画？
+
+笔记显示 12 月 7 日编辑、36 条评论，本人 X 账号也转引了长文。新增进展是 12 月 24 日的论文。作者在 Minecraft 中做实验，迁移到真实环境的效果尚待验证。未独立复现。
+
+查阅于 2026-12-25 · [看原帖](https://xhslink.com/o/93IB4TyI7mN) · [12 月 24 日预印本](https://arxiv.org/abs/2612.41447) · [蔡盛曲的中文长文](https://primecai.github.io/blog/revisiting-vision-and-world-models.html?lang=zh) · [本人 X 转引](https://x.com/prime_cai/status/2130032595610243389) · [论文全文及局限](https://arxiv.org/html/2612.41447v1)
+
 <a id="disc221"></a>
 
 ### 邓煜谈自主思考，研究者用 AI 时哪些判断还得自己做？
@@ -3040,13 +3264,13 @@ Scott Alexander 请 Amodei 说明暂停的参与范围。Amodei 在 12 月 7 日
 
 知乎 · 11 月 29 日上榜 · 发帖日未确认 · 已读原帖
 
-Raad 在 X 预测，未来半年会有更多模型提供方增加商用限制，并表达了对 DeepSeek 长期路线的判断。知乎讨论有 49 个回答。
+Raad 在 X 预测，未来半年会有更多模型提供方增加商用限制，并表达了对 DeepSeek 长期路线的判断。12 月 18 日知乎讨论有 49 个回答。
 
 **讨论焦点** 把下载权重、内部部署、对外提供推理服务和再分发分开，升级一个模型版本需要重新核对哪些条件？
 
-11 月 26 日的原帖可读，预测代表发帖人个人看法。未见相关模型厂商在这条讨论中承诺将来采用何种许可。实际使用须查对应版本的许可文本。
+11 月 26 日的原帖可读，预测代表发帖人个人看法。未见相关模型厂商在这条讨论中承诺将来采用何种许可。实际使用须查对应版本的许可文本。12 月 25 日，另一个关于蚂蚁 MITNC-1.0 的知乎问题有 31 个回答。以 RefineICL-2 模型卡为例，TabArena 注册层列为 MIT，原始运行代码与模型权重另列为 MITNC-1.0。这个例子无法验证 Raad 对其他厂商的预测，未见他就此作答。
 
-查阅于 2026-12-18 · [看原帖](https://www.zhihu.com/question/2109702035419484364) · [Raad 本人原帖](https://x.com/thdxr/status/2126034662187581563) · [知乎 11 月 29 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-11-29/)
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2109702035419484364) · [Raad 本人原帖](https://x.com/thdxr/status/2126034662187581563) · [知乎 11 月 29 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-11-29/) · [知乎讨论 MITNC-1.0](https://www.zhihu.com/question/2118867828426265455) · [RefineICL-2 模型卡的许可说明](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2#license)
 
 <a id="disc219"></a>
 
@@ -3142,9 +3366,9 @@ OpenAI 的 Jakub Pachocki 建议把困惑度与其他测量一起纳入模型发
 
 **讨论焦点** 如果大家都能生成相似的短片，差距会出现在叙事、审美、反复修改的成本，还是工具获取和分发渠道？
 
-已直接核对本人微博和两个问页。原文附个人创作示例，未给出适用于所有行业的生产率对照实验。未见他另行回复两个提问。
+已直接核对本人微博和两个问页。原文附个人创作示例，未给出适用于所有行业的生产率对照实验。未见他另行回复两个提问。12 月 22 日，李开复在采访中谈到“大睡理论”。他担心通用功能会被下一代模型覆盖，但认为企业自己的业务流程仍需要人来梳理。采访针对这一流行说法，未见两人直接对话。
 
-查阅于 2026-12-18 · [看原帖](https://www.zhihu.com/question/2115460419850655172) · [冯骥 12 月 12 日微博](https://weibo.com/6603744955/RvBDIDDUO) · [知乎讨论提示技巧](https://www.zhihu.com/question/2116084112406716441) · [澎湃号转载全文](https://www.thepaper.cn/newsDetail_forward_34690914) · [知乎 12 月 18 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-18/) · [知乎 12 月 15 日榜单](https://silklinedata.com/zh/zhihu-hot/2026-12-15)
+查阅于 2026-12-25 · [看原帖](https://www.zhihu.com/question/2115460419850655172) · [冯骥 12 月 12 日微博](https://weibo.com/6603744955/RvBDIDDUO) · [知乎讨论提示技巧](https://www.zhihu.com/question/2116084112406716441) · [澎湃号转载全文](https://www.thepaper.cn/newsDetail_forward_34690914) · [知乎 12 月 18 日榜单](https://okdata.online/zh/tools/hot-search/zhihu/2026-12-18/) · [知乎 12 月 15 日榜单](https://silklinedata.com/zh/zhihu-hot/2026-12-15) · [李开复 12 月 22 日答记者问](https://m.jiemian.com/article/15475264.html) · [红星新闻梳理讨论缘起](https://static.cdsb.com/micropub/Articles/202612/c4e4d0e2ed16651a27d177feeb3d3832.html)
 
 <a id="disc212"></a>
 
